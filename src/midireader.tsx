@@ -29,6 +29,7 @@ import { volumeToMasterGainDb } from "./sf2/master-bus.ts";
 import { resolveOrchestraPan } from "./audio/orchestra-pan.ts";
 import { buildSwedenSheetMusicMidi, isSupportedSheetMusicImageFile, parseSheetMusicToMidi, type ParsedSheetMusicWithLayout } from "./sheet-music-reader.ts";
 import { buildMidiSendEvents } from "./midi-output.ts";
+import { isStaleSeekGen } from "./midi-seek.ts";
 import { midiFileStore } from "./midi-file-store.ts";
 import type { LiveTakeControls } from "./live-take.ts";
 import { resolveViewportHeightPx } from "./viewport-height.ts";
@@ -685,6 +686,17 @@ export default function MidiReader({
   const presetOptionMapRef = useRef<Map<number, PresetOption>>(new Map());
   const pendingRestoreSecRef = useRef<number | null>(null);
   const lastPersistedTimeRef = useRef<number>(0);
+  const seekGenRef = useRef(0);
+  // Last play/loadMidi seekGen. Used so a stale paused/ended from an earlier
+  // transport is dropped after a newer play, without dropping a pause that
+  // simply raced with a seek.
+  const playSeekGenRef = useRef(0);
+
+  const bumpSeekGen = (transport = false): number => {
+    seekGenRef.current += 1;
+    if (transport) playSeekGenRef.current = seekGenRef.current;
+    return seekGenRef.current;
+  };
 
   const timelineW = 1000;
   const trackH = 108;
@@ -789,7 +801,7 @@ export default function MidiReader({
     updatePlayhead(sec);
     if (opts.scrollTimeline !== false) scrollTimelineToSec(sec);
     setSongTime(sec);
-    workerRef.current?.postMessage({ type: "seek", sec });
+    workerRef.current?.postMessage({ type: "seek", sec, seekGen: bumpSeekGen() });
     updatePersistedMidiTime(sec);
     return sec;
   };
@@ -1038,10 +1050,11 @@ export default function MidiReader({
         setTrackCcControls({});
         setTrackMixState({});
         updatePlayhead(nextSec);
-        if (nextSec > 0) worker.postMessage({ type: "seek", sec: nextSec });
+        if (nextSec > 0) worker.postMessage({ type: "seek", sec: nextSec, seekGen: bumpSeekGen() });
         return;
       }
       if (msg.type === "tick") {
+        if (isStaleSeekGen(msg.seekGen as number | undefined, seekGenRef.current)) return;
         if (!isSeekingRef.current) {
           const sec = (msg.sec as number) ?? 0;
           setSongTime(sec);
@@ -1058,6 +1071,7 @@ export default function MidiReader({
         return;
       }
       if (msg.type === "paused") {
+        if (isStaleSeekGen(msg.seekGen as number | undefined, playSeekGenRef.current)) return;
         const sec = (msg.sec as number) ?? 0;
         setSongTime(sec);
         updatePlayhead(sec);
@@ -1066,6 +1080,7 @@ export default function MidiReader({
         return;
       }
       if (msg.type === "ended") {
+        if (isStaleSeekGen(msg.seekGen as number | undefined, playSeekGenRef.current)) return;
         const sec = (msg.sec as number) ?? 0;
         setSongTime(sec);
         updatePlayhead(sec);
@@ -1075,6 +1090,7 @@ export default function MidiReader({
         return;
       }
       if (msg.type === "programChangeRequest") {
+        if (isStaleSeekGen(msg.seekGen as number | undefined, seekGenRef.current)) return;
         const trackIndex = msg.trackIndex as number;
         const presetIndex =
           trackPresetOverridesRef.current[trackIndex] != null
@@ -1087,6 +1103,7 @@ export default function MidiReader({
           presetIndex,
           override: trackPresetOverridesRef.current[trackIndex] != null,
           regions,
+          seekGen: msg.seekGen,
         });
         return;
       }
@@ -1503,7 +1520,7 @@ export default function MidiReader({
           throw new Error("Failed to resume audio: " + resumeMsg);
         }
       }
-      workerRef.current.postMessage({ type: "play", startSec: songTime });
+      workerRef.current.postMessage({ type: "play", startSec: songTime, seekGen: bumpSeekGen(true) });
       setIsPlaying(true);
       setSongError("");
     } catch (err) {
@@ -1594,7 +1611,7 @@ export default function MidiReader({
     disconnectTrackNodes();
     pendingRestoreSecRef.current = opts.restoreSec ?? null;
     playerBridge.onPlayerLoadedBuffer(buf.slice(0), name, opts.restoreSec != null, opts.startup === true);
-    workerRef.current.postMessage({ type: "loadMidi", midiData: buf }, [buf]);
+    workerRef.current.postMessage({ type: "loadMidi", midiData: buf, seekGen: bumpSeekGen(true) }, [buf]);
     setSelectedMidiPath(selectedPath);
     setCurrentMidiSource(source);
     setSongName(name);
