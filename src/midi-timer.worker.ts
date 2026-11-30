@@ -1,6 +1,12 @@
 import { controllerStateAt, ctlToSynth, type CtlPlayEvent, type MixBase } from "./workstation/controller-events.ts";
 import { BankSelectTracker, createSynthIngress, type SynthIngress } from "./synth-ingress.ts";
 import type { SF2Region } from "./sf2/soundfont.ts";
+import {
+  applyInboundSeekGen,
+  isStaleSeekGen,
+  nextEventIndexAt,
+  seekRestoreDecision,
+} from "./midi-seek.ts";
 interface ParsedTempoEvent {
   seq: number;
   tick: number;
@@ -166,6 +172,7 @@ function sinkFor(state: WorkerTrackState): SynthIngress | null {
 interface LoadMidiMsg {
   type: "loadMidi";
   midiData: ArrayBuffer;
+  seekGen?: number;
 }
 
 interface AttachPortsMsg {
@@ -179,11 +186,13 @@ interface SetTrackPresetMsg {
   regions?: unknown[];
   override?: boolean;
   presetIndex?: number | null;
+  seekGen?: number;
 }
 
 interface PlayMsg {
   type: "play";
   startSec?: number;
+  seekGen?: number;
 }
 
 interface PauseMsg {
@@ -193,6 +202,7 @@ interface PauseMsg {
 interface SeekMsg {
   type: "seek";
   sec?: number;
+  seekGen?: number;
 }
 
 interface SetDebugPlaybackMsg {
@@ -477,6 +487,7 @@ let playing = false;
 let startPerf = 0;
 let startSec = 0;
 let lastTickEmit = 0;
+let seekGen = 0;
 let debugPlayback = false;
 let debugEventSeq = 0;
 
@@ -503,6 +514,39 @@ function restoreControllers(sec: number): void {
     const state = trackState[i];
     if (!state?.port) continue;
     for (const ev of controllerStateAt(song.tracks[i].playEvents, sec, mixBase.get(i))) state.port.postMessage(ctlToSynth(ev));
+  }
+}
+
+/** Restore the last program/bank strictly before `sec` (not events at `sec`). */
+function restorePrograms(sec: number): void {
+  if (!song) return;
+  for (let i = 0; i < song.tracks.length; i += 1) {
+    const track = song.tracks[i];
+    const state = trackState[i];
+    if (!state) continue;
+    const decision = seekRestoreDecision({
+      override: state.override,
+      hasPort: !!state.port,
+      playEvents: track.playEvents,
+      targetSec: sec,
+    });
+    state.waitingForPreset = decision.waitingForPreset;
+    if (!decision.emitProgramChange) continue;
+    postPlaybackDebug({
+      kind: "programChangeRequest",
+      trackIndex: i,
+      eventSec: sec,
+      program: decision.program,
+      bank: decision.bank,
+      restore: true,
+    });
+    workerGlobal.postMessage({
+      type: "programChangeRequest",
+      trackIndex: i,
+      program: decision.program,
+      bank: decision.bank,
+      seekGen,
+    });
   }
 }
 
@@ -534,13 +578,16 @@ function pauseInternal(): void {
   clearTimer();
   stopNotes();
   playing = false;
-  workerGlobal.postMessage({ type: "paused", sec: nowSec });
+  workerGlobal.postMessage({ type: "paused", sec: nowSec, seekGen });
 }
 
 function setTrackPreset(payload: SetTrackPresetMsg): void {
+  if (isStaleSeekGen(payload.seekGen, seekGen)) return;
   const state = trackState[payload.trackIndex];
   const sink = state ? sinkFor(state) : null;
   if (!sink) return;
+  // A delayed restore reply must not clear a manual preset the user just picked.
+  if (typeof payload.seekGen === "number" && state.override && !payload.override) return;
   sink.setPreset((payload.regions ?? []) as SF2Region[]);
   state.waitingForPreset = false;
   state.override = !!payload.override;
@@ -583,6 +630,7 @@ function runTick(): void {
             trackIndex: i,
             program: ev.program,
             bank: ev.bank,
+            seekGen,
           });
           state.nextEventIndex += 1;
           break;
@@ -612,7 +660,7 @@ function runTick(): void {
   }
 
   if (nowSec - lastTickEmit > 0.09) {
-    workerGlobal.postMessage({ type: "tick", sec: nowSec });
+    workerGlobal.postMessage({ type: "tick", sec: nowSec, seekGen });
     lastTickEmit = nowSec;
   }
 
@@ -620,7 +668,7 @@ function runTick(): void {
     clearTimer();
     stopNotes();
     playing = false;
-    workerGlobal.postMessage({ type: "ended", sec: song.durationSec });
+    workerGlobal.postMessage({ type: "ended", sec: song.durationSec, seekGen });
   }
 }
 
@@ -634,6 +682,7 @@ workerGlobal.onmessage = (event: MessageEvent<InboundMsg>) => {
 
   if (msg.type === "loadMidi") {
     try {
+      seekGen = applyInboundSeekGen(msg.seekGen, seekGen);
       pauseInternal();
       song = parseMidiBuffer(msg.midiData);
       trackState = (song.tracks ?? []).map((t) => ({
@@ -646,7 +695,7 @@ workerGlobal.onmessage = (event: MessageEvent<InboundMsg>) => {
         channels: [...new Set(t.playEvents.map((e) => e.channel))],
         sink: null,
       }));
-      workerGlobal.postMessage({ type: "songLoaded", song });
+      workerGlobal.postMessage({ type: "songLoaded", song, seekGen });
     } catch (err) {
       workerGlobal.postMessage({ type: "error", message: err instanceof Error ? err.message : String(err) });
     }
@@ -675,6 +724,7 @@ workerGlobal.onmessage = (event: MessageEvent<InboundMsg>) => {
 
   if (msg.type === "play") {
     if (!song) return;
+    seekGen = applyInboundSeekGen(msg.seekGen, seekGen);
     const sec = Math.max(0, Math.min(song.durationSec, msg.startSec ?? 0));
     startSec = sec;
     startPerf = performance.now();
@@ -682,14 +732,13 @@ workerGlobal.onmessage = (event: MessageEvent<InboundMsg>) => {
     postPlaybackDebug({ kind: "play", eventSec: sec });
     for (let i = 0; i < song.tracks.length; i += 1) {
       const track = song.tracks[i];
-      const idx = track.playEvents.findIndex((e) => e.sec >= sec);
       const state = trackState[i];
       if (!state) continue;
-      state.nextEventIndex = idx >= 0 ? idx : track.playEvents.length;
+      state.nextEventIndex = nextEventIndexAt(track.playEvents, sec);
       state.active.clear();
-      state.waitingForPreset = false;
     }
     restoreControllers(sec);
+    restorePrograms(sec);
     lastTickEmit = sec;
     clearTimer();
     timer = setInterval(runTick, 5);
@@ -704,21 +753,21 @@ workerGlobal.onmessage = (event: MessageEvent<InboundMsg>) => {
 
   if (msg.type === "seek") {
     if (!song) return;
+    seekGen = applyInboundSeekGen(msg.seekGen, seekGen);
     const sec = Math.max(0, Math.min(song.durationSec, msg.sec ?? 0));
     stopNotes();
     for (let i = 0; i < song.tracks.length; i += 1) {
       const track = song.tracks[i];
-      const idx = track.playEvents.findIndex((e) => e.sec >= sec);
       const state = trackState[i];
       if (!state) continue;
-      state.nextEventIndex = idx >= 0 ? idx : track.playEvents.length;
+      state.nextEventIndex = nextEventIndexAt(track.playEvents, sec);
       state.active.clear();
-      state.waitingForPreset = false;
     }
     restoreControllers(sec);
+    restorePrograms(sec);
     startSec = sec;
     startPerf = performance.now();
     lastTickEmit = sec;
-    workerGlobal.postMessage({ type: "tick", sec });
+    workerGlobal.postMessage({ type: "tick", sec, seekGen });
   }
 };
