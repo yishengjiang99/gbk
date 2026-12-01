@@ -15,12 +15,15 @@ function palette(el: Element): VizTheme {
   const dark = matchMedia("(prefers-color-scheme: dark)").matches; const d = dark ? DEF.dark : DEF.light; const x = dark ? VIZ_THEME_EXTRA.dark : VIZ_THEME_EXTRA.light;
   const cs = getComputedStyle(el); const v = (k: string, f: string) => cs.getPropertyValue(k).trim() || f;
   return { bg: v("--viz-bg", d.bg), grid: v("--viz-grid", d.grid), row: v("--viz-row", d.row), head: v("--viz-head", d.head), bar: v("--viz-bar", d.bar), wave: v("--viz-wave", d.wave), dim: v("--viz-dim", d.dim),
-    keyWhite: v("--so-key-white", x.keyWhite), keyBlack: v("--so-key-black", x.keyBlack), text: v("--so-text", x.text), label: v("--so-overlay", x.label) };
+    keyWhite: v("--so-key-white", x.keyWhite), keyBlack: v("--so-key-black", x.keyBlack), text: v("--so-text", x.text), label: v("--so-overlay", x.label), specFrom: v("--so-spec-from", x.specFrom), specTo: v("--so-spec-to", x.specTo) };
 }
+
+/** Real audio durations seen while a song played, so a paused card can still place its hook marker. */
+const knownDur = new WeakMap<PianoRollPreview, number>();
 
 export interface VizSource { el: HTMLAudioElement | null; analyser: AnalyserNode | null }
 
-export function LiveRoll({ p, playing, source, mode = DEFAULT_VIZ_MODE }: { p: PianoRollPreview; playing: boolean; source: () => VizSource; mode?: VizMode }) {
+export function LiveRoll({ p, playing, source, mode = DEFAULT_VIZ_MODE, hookMs = null }: { p: PianoRollPreview; playing: boolean; source: () => VizSource; mode?: VizMode; hookMs?: number | null }) {
   const ref = useRef<HTMLCanvasElement | null>(null);
   useEffect(() => {
     const c = ref.current!; const ctx = c.getContext("2d")!; let raf = 0, visible = true;
@@ -29,8 +32,9 @@ export function LiveRoll({ p, playing, source, mode = DEFAULT_VIZ_MODE }: { p: P
     const frame = (now: number) => {
       const { W, H, dpr } = size();
       const { el, analyser } = playing ? source() : { el: null, analyser: null };
-      const durationSec = el && isFinite(el.duration) && el.duration > 0 ? el.duration : 30; const timeSec = el ? el.currentTime : 0;
-      drawer.draw(ctx, { notes: p.notes, lo: p.lo, hi: p.hi, colors: p.tracks, trackNames: p.trackNames ?? [], timeSec, durationSec, playing, theme: palette(c), analyser, reducedMotion: rm.matches, W, H, dpr, nowMs: now });
+      const real = el && isFinite(el.duration) && el.duration > 0 ? el.duration : null; if (real) knownDur.set(p, real);
+      const durationSec = real ?? 30; const timeSec = el ? el.currentTime : 0;
+      drawer.draw(ctx, { notes: p.notes, lo: p.lo, hi: p.hi, colors: p.tracks, trackNames: p.trackNames ?? [], timeSec, durationSec, playing, theme: palette(c), analyser, reducedMotion: rm.matches, W, H, dpr, nowMs: now, hookMs, knownDurationSec: knownDur.get(p) ?? null });
       if (playing && visible) raf = requestAnimationFrame(frame); else raf = 0;
     };
     const kick = () => { if (!raf) raf = requestAnimationFrame(frame); };
@@ -39,6 +43,6 @@ export function LiveRoll({ p, playing, source, mode = DEFAULT_VIZ_MODE }: { p: P
     const mq = matchMedia("(prefers-color-scheme: dark)"); mq.addEventListener("change", kick); rm.addEventListener("change", kick);
     kick();
     return () => { cancelAnimationFrame(raf); io.disconnect(); ro.disconnect(); mq.removeEventListener("change", kick); rm.removeEventListener("change", kick); };
-  }, [p, playing, source, mode]);
+  }, [p, playing, source, mode, hookMs]);
   return <canvas ref={ref} className="so-liveroll" data-testid="card-pianoroll" data-viz-mode={mode} data-live={playing ? "1" : "0"} role="img" aria-label={VIZ_ARIA[mode]} />;
 }
