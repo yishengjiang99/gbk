@@ -39,6 +39,17 @@ Constants also live in `docs/social-api.md` → "Client behavior".
 - **Sign out** is in Profile (own profile, below the settings) on web, and in Settings on iOS.
 - Code: `src/components/auth/gate.ts` (`needSignIn`, `takePending`), `src/components/auth/SignInSheet.tsx`. Tests: e2e `sign-in only on demand` (WebKit iPhone, Pixel, desktop Chrome).
 
+## Feed view visualization modes (web)
+
+- A "Visualization" chip (46px, last in the card's right rail) opens a small in-card radio menu. The menu opens up and to the left of the chip, so it never covers the "Swipe up" cue. Escape or a tap outside closes it. Its options use a 16px font.
+- One choice applies to every card and updates live. It's saved on the device in localStorage `gbk_feed_viz_mode`, so guests keep it too. Piano is the default, and an unknown value reads as piano. There's no flag.
+- Mode ids in order: `piano | falling | waveform | lanes | radial | particles`. The picker offers Piano, Falling and Lanes today. Waveform, Radial and Particles are reserved and draw as Piano until they ship.
+- All modes draw on the card's one canvas through a shared drawer interface (`viz-drawers.ts`), from the same preview notes, playback clock, track colors and `--viz-*` palette. Only the on-screen playing card animates.
+  - **Piano**: the original roll plus spectrum overlay, unchanged.
+  - **Falling**: notes fall for 2.0 s onto a keyboard covering the bottom 18% (`--so-key-white`/`--so-key-black`). The keyboard spans the song's pitch range, at least two octaves, and keys light in the track color while their notes sound. When paused, it shows the whole song stacked above the keyboard.
+  - **Lanes**: one labeled row per track that has notes, with that track's notes in a 4 s window. Each row pulses from its own sounding notes, not the mixed audio. Names come from the preview's optional `trackNames`, falling back to "Track N". They're drawn with canvas text only.
+- Reduced motion: Falling shows a still current-state frame (lit keys and a faint column above each one, with no falling notes), and Lanes rows light steadily instead of pulsing.
+
 ## Palette (light default, dark via prefers-color-scheme)
 - All social colours are `--so-*` custom properties on `:root`, in `src/components/social/social.css`. Light is the default; the dark set applies under `@media (prefers-color-scheme: dark)`. The sign-in sheet uses the same variables.
 - Key values (light → dark):
