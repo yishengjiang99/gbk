@@ -1,6 +1,6 @@
 // The feed view's visualization picker on WebKit iPhone (real Composer server): piano by default; the rail chip opens a
-// small radio menu (16px, never over the "Swipe up" cue, closes on Escape / outside tap); picking Falling switches every
-// card and survives a reload; Lanes draws one row per track. Seeds two public songs, deletes them after.
+// small radio menu (16px, never over the "Swipe up" cue, closes on Escape / outside tap); every mode switches every card
+// and survives a reload; the rail never overlaps the meta or the cue on short screens. Seeds two public songs, deletes them after.
 import { test, expect, type APIRequestContext, type Page } from "@playwright/test";
 import { readFileSync } from "node:fs";
 
@@ -19,6 +19,7 @@ test.beforeEach(async ({ page }) => {
     const base = new WeakMap<HTMLMediaElement, number>(); const since = new WeakMap<HTMLMediaElement, number>();
     const now = (el: HTMLMediaElement) => (base.get(el) ?? 0) + (since.has(el) ? (performance.now() - since.get(el)!) / 1000 : 0);
     Object.defineProperty(HTMLMediaElement.prototype, "paused", { configurable: true, get(this: HTMLMediaElement) { return !on.has(this) || off.has(this); } });
+    Object.defineProperty(HTMLMediaElement.prototype, "duration", { configurable: true, get() { return 30; } });
     Object.defineProperty(HTMLMediaElement.prototype, "currentTime", { configurable: true, get(this: HTMLMediaElement) { return now(this); }, set(this: HTMLMediaElement, v: number) { base.set(this, Number(v) || 0); if (since.has(this)) since.set(this, performance.now()); } });
     HTMLMediaElement.prototype.play = function (this: HTMLMediaElement) { if (!since.has(this)) since.set(this, performance.now()); on.add(this); off.delete(this); return Promise.resolve(); };
     HTMLMediaElement.prototype.pause = function (this: HTMLMediaElement) { base.set(this, now(this)); since.delete(this); off.add(this); };
@@ -82,7 +83,7 @@ test("iphone feed view viz: piano by default, picker picks falling for every car
     // open: radios, 16px, piano checked, inside the viewport, clear of the cue
     await chip.tap();
     const menu = card.getByTestId("viz-menu"); await expect(menu).toBeVisible();
-    await expect(menu.getByRole("radio")).toHaveText(["Piano", "Falling", "Lanes"]);
+    await expect(menu.getByRole("radio")).toHaveText(["Piano", "Falling", "Waveform", "Lanes", "Radial", "Particles"]);
     await expect(menu.getByRole("radio", { name: "Piano" })).toHaveAttribute("aria-checked", "true");
     for (const fs of await menu.getByRole("radio").evaluateAll((bs) => bs.map((b) => getComputedStyle(b).fontSize))) expect(fs).toBe("16px");
     const cue = card.getByTestId("feed-scroll-cue"); await expect(cue).toBeVisible();
@@ -132,5 +133,64 @@ test("iphone feed view viz: lanes draws a row per track, names stay text on the 
     await expect(card.getByTestId("feed-scroll-cue")).toBeVisible();
     expect(await noOverflow(page)).toBe(true);
     await page.screenshot({ path: `${SHOTS}/feed-viz-lanes.png` });
+  } finally { await cleanup(); }
+});
+
+for (const [mode, label, aria] of [["waveform", "Waveform", "waveform and spectrum"], ["radial", "Radial", "circle of fifths"], ["particles", "Particles", "note particles"]] as const) {
+  test(`iphone feed view viz: ${mode} draws on every card, survives reload`, async ({ page, baseURL }) => {
+    const cleanup = await seed(page, baseURL!, mode);
+    try {
+      await openFeed(page);
+      const card = page.getByTestId("feed-card").first();
+      await card.getByTestId("card-viz").tap();
+      const menu = card.getByTestId("viz-menu");
+      expect(intersects((await menu.boundingBox())!, (await card.getByTestId("feed-scroll-cue").boundingBox())!)).toBe(false);
+      await menu.getByRole("radio", { name: label }).tap();
+      await expect.poll(() => modes(page)).toEqual([mode, mode]);
+      await expect(card.getByTestId("card-pianoroll")).toHaveAttribute("aria-label", aria);
+      expect(await page.evaluate((k) => localStorage.getItem(k), KEY)).toBe(mode);
+      await expect(card).toHaveAttribute("data-playing", "1", { timeout: 30_000 });
+      await page.waitForTimeout(mode === "particles" ? 2_500 : 1_500);
+      expect(await colorCount(page)).toBeGreaterThan(4);
+      expect(await colorCount(page, 1)).toBeGreaterThan(2); // paused card 2 has its overview
+      await expect(card.getByTestId("feed-scroll-cue")).toBeVisible();
+      expect(await noOverflow(page)).toBe(true);
+      await page.screenshot({ path: `${SHOTS}/feed-viz-${mode}.png` });
+      await page.reload();
+      await expect(page.getByTestId("feed-card").nth(1)).toBeAttached({ timeout: 30_000 });
+      await expect.poll(() => modes(page)).toEqual([mode, mode]);
+      await page.getByTestId("feed-card").first().getByTestId("card-viz").tap();
+      await expect(page.getByTestId("viz-menu").getByRole("radio", { name: label })).toHaveAttribute("aria-checked", "true");
+    } finally { await cleanup(); }
+  });
+}
+
+test("iphone feed view viz: the rail never overlaps the meta or the cue on short screens", async ({ page, baseURL }) => {
+  const cleanup = await seed(page, baseURL!, "rail");
+  try {
+    for (const vp of [{ width: 390, height: 664 }, { width: 375, height: 667 }, { width: 375, height: 600 }, { width: 375, height: 540 }]) {
+      await page.setViewportSize(vp);
+      await openFeed(page);
+      const card = page.getByTestId("feed-card").first(), rail = card.getByTestId("card-rail");
+      await expect(rail.locator(":scope > button, :scope > .so-vizpick > button")).toHaveCount(6);
+      const geo = await card.evaluate((c) => {
+        const r = (s: string) => { const b = c.querySelector(s)!.getBoundingClientRect(); return { x: b.x, y: b.y, width: b.width, height: b.height, bottom: b.bottom }; };
+        return { rail: r(".so-side"), meta: r(".so-meta"), roll: r(".so-rollwrap"), cue: r("[data-testid=feed-scroll-cue]"), level: c.querySelector(".so-side")!.getAttribute("data-rail") };
+      });
+      const tag = `${vp.width}x${vp.height} rail level ${geo.level}`;
+      expect(geo.rail.bottom, tag).toBeLessThanOrEqual(geo.roll.bottom);
+      expect(geo.rail.bottom, tag).toBeLessThanOrEqual(geo.meta.y);
+      expect(intersects(geo.rail, geo.meta), tag).toBe(false);
+      expect(intersects(geo.rail, geo.cue), tag).toBe(false);
+      expect(geo.rail.x, tag).toBeGreaterThanOrEqual(0);
+      expect(await noOverflow(page), tag).toBe(true);
+      // the menu still opens inside the card, clear of the cue
+      await card.getByTestId("card-viz").tap();
+      const mb = (await card.getByTestId("viz-menu").boundingBox())!, cb = (await card.boundingBox())!;
+      expect(mb.y, tag).toBeGreaterThanOrEqual(cb.y); expect(mb.x, tag).toBeGreaterThanOrEqual(0);
+      expect(intersects(mb, geo.cue), tag).toBe(false);
+      await page.keyboard.press("Escape");
+      if (vp.height === 600) await page.screenshot({ path: `${SHOTS}/feed-viz-rail-375x600.png` });
+    }
   } finally { await cleanup(); }
 });

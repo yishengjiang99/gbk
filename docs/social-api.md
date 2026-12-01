@@ -37,7 +37,13 @@ phase that ships it: **P1** schema, profiles/handles, publish, ratings, comments
   "rating_avg": 4.5, "rating_count": 8, "comment_count": 3, "play_count": 120, "fork_count": 1,
   "my_rating": 5,                       // null if not rated / guest (only visible to the rater)
   "media": { "mp3": "https://…/api/shares/<slug>/media/mp3", "wav": "https://…/media/wav", "midi": "https://…/media/midi" }, // null when absent
-  "preview": { "notes": [[pitch, start, dur, track]], "duration": 32.0 }, // piano-roll preview, may be null
+  "preview": {                          // piano-roll preview (server-built from the project, ≤ 2048 notes), may be null
+    "tracks": ["#4fc3f7", "#ffb74d"],   // track colors by track index
+    "trackNames": ["Violin", ""],       // OPTIONAL, by track index, "" when unnamed; absent on older previews -> show "Track N"
+    "lo": 48, "hi": 84,                 // lowest / highest MIDI pitch in the whole song
+    "end": 92160,                       // song length in ticks
+    "notes": [[track, start, length, pitch]] // start/length in 0..1000 of the song; track indexes tracks/trackNames
+  },
   "prompt_shared": false, "prompt_text": null,   // P3; text only when owner opted in
   "parent_slug": null, "is_mine": false,
   "hook_start_ms": 18400,           // Int64 ms, nullable; iOS treats null as 0

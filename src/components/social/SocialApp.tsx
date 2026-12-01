@@ -6,11 +6,12 @@ import { loadWorklet, prepare, preparedCount, songProject, warmSoundFont } from 
 import { startImpression, endImpression, attachAudio, markAction, markRate, noteScroll } from "./impressions.ts";
 import { sharePayload, webShare, type ShareTarget } from "./share-song.ts";
 import { FEED_CUE, bounceFeed, cueDone, markCueDone, prefersReducedMotion } from "./feed-scroll-cue.ts";
-import { useCallback, useEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useLayoutEffect, useRef, useState } from "react";
 import { social, LABELS, type Me, type Song, type SComment, type SUser } from "../../agent/social-client.ts";
 import { PianoRoll } from "../explore/ExplorePage.tsx";
 import { LiveRoll, type VizSource } from "./LiveRoll.tsx";
 import { PICKER_MODES, VIZ_MODE_LABELS, effectiveVizMode, setVizMode, useVizMode } from "./viz-mode.ts";
+import { railLevel } from "./rail-fit.ts";
 import { MySongs } from "../songs/MySongs.tsx";
 import { navigate } from "../../agent/routes.ts";
 import type { SocialRoute } from "../../agent/routes.ts";
@@ -45,8 +46,8 @@ function Chips({ song, onFilter }: { song: Song; onFilter: (f: { label?: string;
 }
 
 /** The feed view's visualization picker: a rail chip opening a small in-card menu of radio options. One choice for every
- *  card (saved on the device); Escape or a tap outside closes it. The menu opens up and to the left of the chip, so it
- *  never reaches the "Swipe up" cue at the bottom of the card. */
+ *  card (saved on the device); Escape or a tap outside closes it. The menu hangs from the top of the rail, to its left,
+ *  so it stays inside the card and clear of the "Swipe up" cue. */
 function VizPicker() {
   const mode = effectiveVizMode(useVizMode()); const [open, setOpen] = useState(false); const box = useRef<HTMLDivElement | null>(null);
   useEffect(() => {
@@ -68,10 +69,19 @@ function VizPicker() {
 
 function Card({ idx, song, me, playing, viz, onPlay, onUpdate, onSheet, onFilter, onOpen, cue }: { cue?: "show" | "hiding"; idx: number; song: Song; me: Me | null; playing: boolean; viz: () => VizSource; onPlay: (s: Song) => void; onUpdate: (s: Song) => void; onSheet: (s: Sheet) => void; onFilter: (f: { label?: string; tag?: string }) => void; onOpen: (slug: string, fork: boolean) => void }) {
   const vizMode = effectiveVizMode(useVizMode());
+  const cardRef = useRef<HTMLElement | null>(null); const [rail, setRail] = useState(0);
+  // Compact the rail when it would run past the bottom of the visualization (short screens): never over the meta or cue.
+  useLayoutEffect(() => {
+    const card = cardRef.current; const roll = card?.querySelector<HTMLElement>(".so-rollwrap"), side = card?.querySelector<HTMLElement>(".so-side");
+    if (!card || !roll || !side) return;
+    const fit = () => { const n = side.querySelectorAll(":scope > button, :scope > .so-vizpick > button").length; setRail(railLevel(n, roll.getBoundingClientRect().bottom - side.getBoundingClientRect().top - 8)); };
+    const ro = new ResizeObserver(fit); ro.observe(card); ro.observe(roll); fit();
+    return () => ro.disconnect();
+  }, [!!song.preview]);
   return (
-    <article className={`so-card${cue ? " so-cued" : ""}`} tabIndex={-1} data-testid="feed-card" data-slug={song.slug} data-idx={idx} data-playing={playing ? "1" : "0"}>
-      <div className="so-rollwrap" onClick={() => onPlay(song)}>{song.preview ? <LiveRoll p={song.preview} playing={playing} source={viz} mode={vizMode} /> : <div className="so-noroll" />}<button type="button" className="so-playbadge" data-testid="card-play" aria-label={playing ? "Pause" : "Play"} aria-pressed={playing} onClick={(e) => { e.stopPropagation(); onPlay(song); }}><span aria-hidden="true">{playing ? "❚❚" : "▶"}</span></button></div>
-      <div className="so-side">
+    <article ref={cardRef} className={`so-card${cue ? " so-cued" : ""}`} tabIndex={-1} data-testid="feed-card" data-slug={song.slug} data-idx={idx} data-playing={playing ? "1" : "0"}>
+      <div className="so-rollwrap" onClick={() => onPlay(song)}>{song.preview ? <LiveRoll p={song.preview} playing={playing} source={viz} mode={vizMode} hookMs={song.hook_start_ms ?? null} /> : <div className="so-noroll" />}<button type="button" className="so-playbadge" data-testid="card-play" aria-label={playing ? "Pause" : "Play"} aria-pressed={playing} onClick={(e) => { e.stopPropagation(); onPlay(song); }}><span aria-hidden="true">{playing ? "❚❚" : "▶"}</span></button></div>
+      <div className="so-side" data-testid="card-rail" data-rail={rail}>
         <button aria-label="Comments" data-testid="card-comments" onClick={() => onSheet({ kind: "comments", song })}>💬<small>{song.comment_count}</small></button>
         <button aria-label="Open in Studio" data-testid="card-open" onClick={() => { markAction(song.slug, "open_studio"); onOpen(song.slug, false); }}>✎<small>open</small></button>
         <button aria-label="Share" data-testid="card-share" data-share-text={sharePayload(target(song)).text} onClick={() => webShare(target(song))}>↗<small>share</small></button>

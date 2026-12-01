@@ -2,6 +2,8 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { VIZ_MODES, PICKER_MODES, VIZ_MODE_KEY, getVizMode, setVizMode, parseVizMode, effectiveVizMode, resetVizModeMemory } from "../src/components/social/viz-mode.ts";
+import { createDrawer, VIZ_ARIA, hookMarkerX, pitchToBar, noteBarLevels, FIFTHS, fifthsIndex, fifthsAngle, nodePos, radialLayout, bloomScale, RADIAL, PARTICLES, spawnOrbs, liveOrbs, orbAt, orbHome, type Orb } from "../src/components/social/viz-drawers.ts";
+import { RAIL_LEVELS, railHeight, railLevel } from "../src/components/social/rail-fit.ts";
 import { FALL, LANES, fallY, keyboardRange, keyboardHeight, keyRect, whiteIndex, whiteKeyCount, laneName, laneRows, laneTracks, laneLevel, isBlack, type PreviewNote } from "../src/components/social/viz-drawers.ts";
 import { buildPreview } from "../src/agent/piano-roll-preview.ts";
 
@@ -16,9 +18,9 @@ function withStorage(store: Map<string, string> | "throws", fn: () => void) {
   try { fn(); } finally { resetVizModeMemory(); if (prev) Object.defineProperty(g, "localStorage", prev); else delete g.localStorage; }
 }
 
-test("mode ids are in plan order; PR1 picker offers piano, falling, lanes", () => {
+test("mode ids are in plan order; the picker offers all six in that order", () => {
   assert.deepEqual([...VIZ_MODES], ["piano", "falling", "waveform", "lanes", "radial", "particles"]);
-  assert.deepEqual([...PICKER_MODES], ["piano", "falling", "lanes"]);
+  assert.deepEqual([...PICKER_MODES], ["piano", "falling", "waveform", "lanes", "radial", "particles"]);
 });
 
 test("storage: piano by default, saved choice round-trips under gbk_feed_viz_mode", () => {
@@ -45,9 +47,10 @@ test("storage: memory fallback when localStorage throws", () => {
   });
 });
 
-test("reserved PR2 ids draw as piano until they ship", () => {
-  assert.equal(effectiveVizMode("waveform"), "piano"); assert.equal(effectiveVizMode("radial"), "piano"); assert.equal(effectiveVizMode("particles"), "piano");
-  assert.equal(effectiveVizMode("falling"), "falling"); assert.equal(effectiveVizMode("lanes"), "lanes");
+test("every mode draws as itself, with its own drawer and label", () => {
+  for (const m of VIZ_MODES) { assert.equal(effectiveVizMode(m), m); assert.equal(typeof createDrawer(m).draw, "function"); }
+  assert.equal(new Set(VIZ_MODES.map((m) => VIZ_ARIA[m])).size, 6, "distinct aria labels");
+  assert.equal(VIZ_ARIA.waveform, "waveform and spectrum"); assert.equal(VIZ_ARIA.radial, "circle of fifths"); assert.equal(VIZ_ARIA.particles, "note particles");
 });
 
 test("falling: y from time — on the keyboard now, at the top 2.0 s ahead, linear between", () => {
@@ -117,4 +120,71 @@ test("preview carries track names when the project has them, and omits them othe
   assert.equal(long.trackNames![0].length, 40);
   assert.equal("trackNames" in buildPreview({ tracks: [{ id: "a" }, { id: "b" }], notes }), false);
   assert.equal(buildPreview({ tracks: [{ id: "a", instrument: "Cello" }], notes }).trackNames![0], "Cello");
+});
+
+test("waveform: hook marker x is hook / duration across the width, clamped; none when unknown", () => {
+  assert.equal(hookMarkerX(15_000, 60, 1000), 250);
+  assert.equal(hookMarkerX(0, 60, 1000), 0);
+  assert.equal(hookMarkerX(90_000, 60, 1000), 1000, "past the end clamps to the right edge");
+  assert.equal(hookMarkerX(null, 60, 1000), null); assert.equal(hookMarkerX(undefined, 60, 1000), null);
+  assert.equal(hookMarkerX(5_000, null, 1000), null); assert.equal(hookMarkerX(5_000, 0, 1000), null); assert.equal(hookMarkerX(Number.NaN, 60, 1000), null);
+});
+
+test("waveform: pitches land in the 48 log bars in order; sounding notes light their bar", () => {
+  assert.equal(pitchToBar(0), 0); assert.equal(pitchToBar(127), 46, "G9 (12.5 kHz) is just under the top bar"); assert.equal(pitchToBar(140), 47, "clamped");
+  assert.ok(pitchToBar(69) > pitchToBar(57) && pitchToBar(81) > pitchToBar(69));
+  const a4 = pitchToBar(69), expected = Math.floor((48 * Math.log(440 / 40)) / Math.log(16000 / 40)); assert.equal(a4, expected);
+  const lv = noteBarLevels([[0, 100, 100, 69]], 3.0, 30); // 30 s song, note 3–6 s
+  assert.ok(Math.abs(lv[a4] - 1) < 1e-9); assert.ok(Math.abs(lv[a4 + 1] - 0.5) < 1e-9);
+  assert.equal(noteBarLevels([[0, 100, 100, 69]], 7, 30)[a4], 0);
+});
+
+test("radial: circle of fifths — C at 12 o'clock, G at 1, F at 11, 30 degrees apart", () => {
+  assert.deepEqual(FIFTHS.slice(0, 3), ["C", "G", "D"]);
+  assert.equal(fifthsIndex(60), 0); assert.equal(fifthsIndex(67), 1); assert.equal(fifthsIndex(62), 2); assert.equal(fifthsIndex(65), 11); assert.equal(fifthsIndex(66), 6);
+  const deg = (p: number) => Math.round((fifthsAngle(p) * 180) / Math.PI);
+  assert.equal(deg(60), -90); assert.equal(deg(67), -60); assert.equal(deg(65), 240); assert.equal(deg(66), 90, "F# at 6 o'clock");
+  assert.equal(fifthsIndex(48), fifthsIndex(72), "octaves share a node");
+  const L = radialLayout(1000, 2000, 2); assert.equal(L.cx, (1000 - RADIAL.railPx * 2) / 2, "centered left of the rail"); assert.equal(L.r, (1000 - RADIAL.railPx * 2) * RADIAL.rFrac);
+  const c = nodePos(60, L); assert.ok(Math.abs(c.x - L.cx) < 1e-9 && Math.abs(c.y - (L.cy - L.r)) < 1e-9);
+  const fs = nodePos(66, L); assert.ok(Math.abs(fs.y - (L.cy + L.r)) < 1e-9);
+});
+
+test("radial: bloom decays toward a steady highlight; reduced motion has no bloom", () => {
+  assert.ok(Math.abs(bloomScale(0, false) - (1.3 + RADIAL.bloomK)) < 1e-9);
+  assert.ok(bloomScale(2, false) < 1.31);
+  assert.equal(bloomScale(0, true), 1.3); assert.equal(bloomScale(5, true), 1.3);
+});
+
+test("particles: one orb per note-on in the frame, capped at 200 newest", () => {
+  const notes: PreviewNote[] = Array.from({ length: 500 }, (_, i) => [i % 3, 100, 50, 40 + (i % 40)]);
+  const orbs = spawnOrbs([], notes, 2.9, 3.1, 30, 10, ["#ff0000", "#00ff00", "#0000ff"], 40, 79);
+  assert.equal(orbs.length, PARTICLES.max); assert.equal(PARTICLES.max, 200);
+  assert.equal(orbs[0].color, ["#ff0000", "#00ff00", "#0000ff"][300 % 3], "oldest dropped first: keeps notes 300..499");
+  assert.equal(spawnOrbs([], notes, 3.0, 3.1, 30, 10, [], 40, 79).length, 0, "note-on before the frame window");
+  assert.equal(spawnOrbs([], notes, null, 3.1, 30, 10, [], 40, 79).length, 0, "first frame spawns nothing");
+  assert.equal(spawnOrbs([], notes, 1.0, 3.1, 30, 10, [], 40, 79).length, 0, "a seek/jump spawns no backlog");
+  assert.equal(spawnOrbs([], notes, 3.5, 3.1, 30, 10, [], 40, 79).length, 0, "backwards seek");
+});
+
+test("particles: orbs drift up and fade over their lifetime, then are dropped", () => {
+  const o: Orb = { x0: 0.5, y0: 0.8, vx: 0.05, vy: -PARTICLES.riseFrac, r: 5, color: "#fff", born: 10 };
+  const a0 = orbAt(o, 0), mid = orbAt(o, PARTICLES.lifeSec / 2), end = orbAt(o, PARTICLES.lifeSec);
+  assert.equal(a0.alpha, 1); assert.equal(a0.y, 0.8);
+  assert.ok(Math.abs(mid.alpha - 0.5) < 1e-9); assert.ok(mid.y < 0.8 && mid.x > 0.5);
+  assert.equal(end.alpha, 0);
+  assert.equal(liveOrbs([o], 10 + PARTICLES.lifeSec - 0.01).length, 1);
+  assert.equal(liveOrbs([o], 10 + PARTICLES.lifeSec).length, 0);
+  const h = orbHome(3, 40, 40, 80), h2 = orbHome(3, 80, 40, 80);
+  assert.equal(h.x, PARTICLES.xLo); assert.ok(Math.abs(h2.x - PARTICLES.xHi) < 1e-9); assert.ok(h.y >= 0.7 && h.y <= 0.9);
+  assert.deepEqual(orbHome(3, 60, 40, 80), orbHome(3, 60, 40, 80), "deterministic home");
+});
+
+test("rail: compacts on short cards, loosest level that fits", () => {
+  assert.equal(railHeight(6, 0), 6 * 46 + 5 * 10);
+  assert.equal(railLevel(6, 400), 0);
+  assert.equal(railLevel(6, 300), 1);
+  assert.equal(railLevel(6, 240), 2);
+  assert.equal(railLevel(6, 150), 3); assert.equal(railHeight(6, 3), 3 * 36 + 2 * 4);
+  assert.equal(railLevel(6, 10), RAIL_LEVELS.length - 1, "tightest when nothing fits");
 });

@@ -1,18 +1,17 @@
 // The feed view's visualization mode: one choice for every card, saved on the device (works for guests too).
-// Order and ids are the plan's; PR1 ships piano, falling and lanes in the picker. waveform, radial and particles
-// are reserved ids (PR2) and render as piano until their drawers land.
+// Order and ids are the plan's; the picker offers all six in this order.
 import { useSyncExternalStore } from "react";
 
 export const VIZ_MODES = ["piano", "falling", "waveform", "lanes", "radial", "particles"] as const;
 export type VizMode = (typeof VIZ_MODES)[number];
 /** Modes the picker offers today, in display order. */
-export const PICKER_MODES: readonly VizMode[] = ["piano", "falling", "lanes"];
+export const PICKER_MODES: readonly VizMode[] = VIZ_MODES;
 export const VIZ_MODE_LABELS: Record<VizMode, string> = { piano: "Piano", falling: "Falling", waveform: "Waveform", lanes: "Lanes", radial: "Radial", particles: "Particles" };
 export const VIZ_MODE_KEY = "gbk_feed_viz_mode";
 export const DEFAULT_VIZ_MODE: VizMode = "piano";
 
 export const parseVizMode = (v: unknown): VizMode => (VIZ_MODES as readonly unknown[]).includes(v) ? (v as VizMode) : DEFAULT_VIZ_MODE;
-/** The mode a card actually draws: a saved id the picker doesn't offer yet falls back to piano. */
+/** The mode a card actually draws: a saved id the picker doesn't offer falls back to piano. */
 export const effectiveVizMode = (m: VizMode): VizMode => (PICKER_MODES.includes(m) ? m : DEFAULT_VIZ_MODE);
 
 let mem: VizMode | null = null; // fallback when localStorage throws (private mode, blocked storage)

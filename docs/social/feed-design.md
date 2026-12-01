@@ -41,14 +41,18 @@ Constants also live in `docs/social-api.md` → "Client behavior".
 
 ## Feed view visualization modes (web)
 
-- A "Visualization" chip (46px, last in the card's right rail) opens a small in-card radio menu. The menu opens up and to the left of the chip, so it never covers the "Swipe up" cue. Escape or a tap outside closes it. Its options use a 16px font.
+- A "Visualization" chip, last in the card's right rail, opens a small in-card radio menu. The menu hangs from the top of the rail, to its left, so it stays inside the card and clear of the "Swipe up" cue. Escape or a tap outside closes it. Its options use a 16px font.
 - One choice applies to every card and updates live. It's saved on the device in localStorage `gbk_feed_viz_mode`, so guests keep it too. Piano is the default, and an unknown value reads as piano. There's no flag.
-- Mode ids in order: `piano | falling | waveform | lanes | radial | particles`. The picker offers Piano, Falling and Lanes today. Waveform, Radial and Particles are reserved and draw as Piano until they ship.
-- All modes draw on the card's one canvas through a shared drawer interface (`viz-drawers.ts`), from the same preview notes, playback clock, track colors and `--viz-*` palette. Only the on-screen playing card animates.
+- The modes, in picker order: Piano, Falling, Waveform, Lanes, Radial, Particles (ids `piano | falling | waveform | lanes | radial | particles`).
+- All modes draw on the card's one canvas through a shared drawer interface (`viz-drawers.ts`), from the same preview notes, playback clock, track colors and palette. Only the on-screen playing card animates.
   - **Piano**: the original roll plus spectrum overlay, unchanged.
-  - **Falling**: notes fall for 2.0 s onto a keyboard covering the bottom 18% (`--so-key-white`/`--so-key-black`). The keyboard spans the song's pitch range, at least two octaves, and keys light in the track color while their notes sound. When paused, it shows the whole song stacked above the keyboard.
-  - **Lanes**: one labeled row per track that has notes, with that track's notes in a 4 s window. Each row pulses from its own sounding notes, not the mixed audio. Names come from the preview's optional `trackNames`, falling back to "Track N". They're drawn with canvas text only.
-- Reduced motion: Falling shows a still current-state frame (lit keys and a faint column above each one, with no falling notes), and Lanes rows light steadily instead of pulsing.
+  - **Falling**: notes fall for 2.0 s onto a keyboard covering the bottom 18% (`--so-key-white`/`--so-key-black`). The keyboard spans the song's pitch range, at least two octaves, and keys light in the track color. When paused, it shows the whole song stacked above the keyboard.
+  - **Waveform**: a full-card version of the 48 log bars (`--so-spec-from` to `--so-spec-to`) with the waveform line. A timeline strip at the top shows progress and a playhead-colored marker at `hook_start_ms`; the marker appears only once the real audio duration is known. Without an analyser, the bars and line follow the sounding notes.
+  - **Lanes**: one labeled row per track that has notes, with that track's notes in a 4 s window. Each row pulses from its own sounding notes. Names come from the preview's optional `trackNames`, falling back to "Track N", and are drawn as canvas text only.
+  - **Radial**: the 12 pitch classes on a circle of fifths (C at 12 o'clock, clockwise), centered left of the rail. Sounding notes bloom in their track color, and a polygon joins them, so chords make shapes. When paused, node size shows how often each pitch class occurs.
+  - **Particles**: each note-on spawns a glowing orb in its track color (x by pitch, left of the rail). Orbs drift up and fade over 2.4 s, capped at the 200 newest. A seek spawns no backlog. When paused, the song shows as a still constellation.
+- Reduced motion: Falling shows a still current-state frame. Lanes rows light steadily. Waveform still follows the audio, but with slow attack and decay and a smoothed line (no flashing). Radial shows a steady highlight with no bloom. Particles shows the sounding notes as still dots.
+- The rail compacts on short screens (`rail-fit.ts`, `data-rail` on `.so-side`) so it always ends above the bottom of the visualization, never over the meta or the cue. The levels go from 46px chips with 10px gaps, to 40px/6px, to 36px/4px, to two columns of 36px chips.
 
 ## Palette (light default, dark via prefers-color-scheme)
 - All social colours are `--so-*` custom properties on `:root`, in `src/components/social/social.css`. Light is the default; the dark set applies under `@media (prefers-color-scheme: dark)`. The sign-in sheet uses the same variables.
