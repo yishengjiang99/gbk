@@ -14,21 +14,55 @@ private let blackKeys: Set<Int> = [1, 3, 6, 8, 10]
 /// Feed now-playing viz, a port of web `LiveRoll` (src/components/social/LiveRoll.tsx, gbk #108, db68404).
 /// The roll fills the canvas: playing = 4 s scrolling window, else the whole song (no playhead). Playing cards overlay
 /// 48 spectrum bars + the 256-point waveform semi-transparently over the bottom 38%; paused cards show a faint idle line.
+/// The feed view's other modes (Falling, Waveform, Lanes, Radial, Particles) are drawn by `FeedVizDrawers`.
 struct NowPlayingVizView: View {
     let preview: SongPreview?
     let playback: CardPlayback?
+    var mode: FeedVizMode = .piano
+    /// Song.hook_start_ms, for the waveform mode's hook marker.
+    var hookMs: Int64? = nil
+    /// Remembers this song's real duration once it has played (web `knownDur`), so paused cards can place the hook.
+    var slug: String? = nil
     @State private var roll = RollNotesCache()
+    @State private var vizNotes = VizNotesCache()
+    @State private var runtime = VizRuntime()
+    @Environment(\.colorScheme) private var colorScheme
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
 
     var body: some View {
         let live = playback?.isPlaying ?? false
         TimelineView(.animation(minimumInterval: nil, paused: !live)) { timeline in
             Canvas { ctx, size in
-                draw(&ctx, size: size, now: timeline.date.timeIntervalSinceReferenceDate, live: live)
+                let now = timeline.date.timeIntervalSinceReferenceDate
+                if mode == .piano { draw(&ctx, size: size, now: now, live: live) } else { drawMode(&ctx, size: size, now: now, live: live) }
             }
         }
         .accessibilityElement()
-        .accessibilityLabel("piano-roll and spectrum")
+        .accessibilityLabel(mode.vizDescription)
+        .accessibilityValue(mode.label)
         .accessibilityIdentifier("card-pianoroll")
+    }
+
+    private func drawMode(_ ctx: inout GraphicsContext, size: CGSize, now: Double, live: Bool) {
+        runtime.use(mode)
+        let real = playback?.duration().flatMap { $0 > 0 && $0.isFinite ? $0 : nil }
+        if let real, let slug { KnownDurations.set(slug, real) }
+        let f = VizFrame(notes: vizNotes.notes(preview),
+                         lo: Int(min(127, max(0, (preview?.lo).flatMap { $0.isFinite ? $0 : nil } ?? 60))),
+                         hi: Int(min(127, max(0, (preview?.hi).flatMap { $0.isFinite ? $0 : nil } ?? 72))),
+                         colors: preview?.tracks ?? [], trackNames: preview?.trackNames ?? [],
+                         t: live ? (playback?.time() ?? 0) : 0, dur: real ?? FeedVisuals.fallbackDuration, playing: live,
+                         pal: VizPalette(colorScheme), analyzer: live ? playback?.analyzer : nil, reducedMotion: reduceMotion,
+                         W: size.width, H: size.height, now: now, hookMs: hookMs.map { Double($0) },
+                         knownDur: real ?? slug.flatMap(KnownDurations.get))
+        switch mode {
+        case .piano: break
+        case .falling: FeedVizDrawers.falling(&ctx, f)
+        case .waveform: FeedVizDrawers.waveform(&ctx, f, runtime)
+        case .lanes: FeedVizDrawers.lanes(&ctx, f)
+        case .radial: FeedVizDrawers.radial(&ctx, f)
+        case .particles: FeedVizDrawers.particles(&ctx, f, runtime)
+        }
     }
 
     private func draw(_ ctx: inout GraphicsContext, size: CGSize, now: Double, live: Bool) {
@@ -110,4 +144,22 @@ final class RollNotesCache {
         key = (preview, dur)
         return value
     }
+}
+
+/// Viz notes for one preview: rebuilt when the song changes, not every frame.
+final class VizNotesCache {
+    private var key: SongPreview??
+    private var value: [VizNote] = []
+    func notes(_ preview: SongPreview?) -> [VizNote] {
+        if let key, key == preview { return value }
+        value = VizNote.from(preview); key = .some(preview)
+        return value
+    }
+}
+
+/// Real audio durations of songs played this session, by slug (web LiveRoll `knownDur`).
+enum KnownDurations {
+    private static var bySlug: [String: Double] = [:]
+    static func set(_ slug: String, _ d: Double) { if bySlug[slug] != d { bySlug[slug] = d } }
+    static func get(_ slug: String) -> Double? { bySlug[slug] }
 }
