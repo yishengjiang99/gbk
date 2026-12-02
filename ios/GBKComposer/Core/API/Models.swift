@@ -99,7 +99,7 @@ struct SongMedia: Codable, Hashable {
 }
 
 /// Piano-roll preview. Prod shape (src/agent/piano-roll-preview.ts):
-/// `{ tracks: [color], lo, hi, end, notes: [[trackIndex, start, length, pitch]] }`.
+/// `{ tracks: [color], trackNames?: [name], lo, hi, end, notes: [[trackIndex, start, length, pitch]] }`.
 /// The doc says `{ notes: [[pitch,start,dur,track]], duration }`; both decode here.
 struct SongPreview: Codable, Hashable {
     let tracks: [String]?
@@ -108,6 +108,8 @@ struct SongPreview: Codable, Hashable {
     let end: Double?
     let duration: Double?
     let notes: [[Double]]?
+    /// Track names by track index ("" when unnamed); missing on previews cached before gbk #254.
+    var trackNames: [String]? = nil
 }
 
 /// Feed item / song detail (`GET /api/feed`, `GET /api/songs/:slug`).

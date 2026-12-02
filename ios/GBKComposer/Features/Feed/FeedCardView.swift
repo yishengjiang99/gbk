@@ -2,8 +2,8 @@ import SwiftUI
 
 /// Feed card, laid out like the web card (src/components/social/SocialApp.tsx): the viz fills the top
 /// with the action rail down its right side and the play button over its bottom-left corner; title,
-/// author line, rating, tags and the prompt box sit below it. The viz itself stays the iOS
-/// piano roll + spectrum/waveform (`NowPlayingVizView`).
+/// author line, rating, tags and the prompt box sit below it. The viz is `NowPlayingVizView` in the
+/// feed view's saved mode (piano roll by default); the rail's viz button cycles the modes.
 /// Width tiers for the feed card, mirroring web 19d0d66 (social.css FEED_DESKTOP_MIN / FEED_SIDE_MIN).
 enum FeedCardLayout: Equatable {
     case phone   // < 768 pt: original card
@@ -57,6 +57,10 @@ struct FeedCardView: View {
     @Environment(\.requestSignIn) private var requestSignIn
     @Environment(\.displayScale) private var displayScale
     @State private var layout: FeedCardLayout = .phone
+    @State private var vizHeight: CGFloat = 0
+    /// One choice for every card (web `gbk_feed_viz_mode`); unknown values draw as piano.
+    @AppStorage(FeedVizMode.storageKey) private var vizModeRaw = FeedVizMode.defaultMode.rawValue
+    private var vizMode: FeedVizMode { FeedVizMode.parse(vizModeRaw) }
 
     var body: some View {
         content
@@ -94,7 +98,16 @@ struct FeedCardView: View {
     }
 
     private var rollRadius: CGFloat { layout == .phone ? 16 : FeedCardLayout.radius }
-    private var railSize: CGFloat { layout == .phone ? 52 : FeedCardLayout.railButton }
+    /// Rail chips: comments, open, share, fork, report/delete, plus viz when the song has a preview (web order).
+    private var railCount: Int { song.preview == nil ? 5 : 6 }
+    /// Web rail-fit.ts: the loosest level whose rail ends above the bottom of the viz (8 pt margin).
+    private var railLevel: RailFit.Level {
+        let base = layout == .phone ? RailFit.Level(chip: 52, gap: FeedCardLayout.railGap, cols: 1)
+                                    : RailFit.Level(chip: FeedCardLayout.railButton, gap: FeedCardLayout.railGap, cols: 1)
+        guard vizHeight > 0 else { return base }
+        let avail = layout == .phone ? vizHeight - 16 : vizHeight - layout.railTopInRoll - 8
+        return RailFit.level(railCount, avail: avail, base: base)
+    }
 
     private var phoneCard: some View {
         VStack(alignment: .leading, spacing: 12) {
@@ -114,9 +127,14 @@ struct FeedCardView: View {
     // MARK: Viz with the web card's overlays
 
     private var vizBlock: some View {
-        NowPlayingVizView(preview: song.preview, playback: playback)
+        NowPlayingVizView(preview: song.preview, playback: playback, mode: vizMode, hookMs: song.hookStartMs, slug: song.slug)
             .environment(\.displayScale, FeedCardLayout.rollScale(displayScale))
             .frame(maxWidth: .infinity, maxHeight: .infinity)
+            .background(GeometryReader { g in
+                Color.clear
+                    .onAppear { vizHeight = g.size.height }
+                    .onChange(of: g.size.height) { _, h in vizHeight = h }
+            })
             .background(RoundedRectangle(cornerRadius: rollRadius, style: .continuous).fill(Theme.vizBg))
             .clipShape(RoundedRectangle(cornerRadius: rollRadius, style: .continuous))
             .overlay(alignment: .top) {
@@ -132,32 +150,11 @@ struct FeedCardView: View {
                 }
             }
             .overlay(alignment: layout == .phone ? .trailing : .topTrailing) {
-                VStack(spacing: FeedCardLayout.railGap) {
-                    railButton(icon: "bubble.left.fill", label: "\(song.commentCount)", action: onComments)
-                        .accessibilityLabel("Comments")
-                    railButton(icon: "pencil", label: "open", action: onOpen)
-                        .accessibilityLabel("Open in Studio")
-                    // Share the full text (title + author + URL). Passing a URL as the item drops the message on iOS (Copy, X).
-                    ShareLink(item: song.shareMessage) {
-                        railLabel(icon: "arrow.up.right", label: "share")
-                    }
-                    .buttonStyle(.plain)
-                    .accessibilityLabel("Share")
-                    .accessibilityIdentifier("feed-share")
-                    railButton(icon: "arrow.triangle.branch", label: "\(song.forkCount)", action: onFork)
-                        .accessibilityLabel("Remix (fork)")
-                    if song.isMine {
-                        railButton(icon: "trash", label: nil, action: onDelete)
-                            .accessibilityLabel("Delete song")
-                    } else {
-                        railButton(icon: "flag", label: nil, action: onReport)
-                            .accessibilityLabel("Report")
-                    }
-                }
-                .padding(.trailing, layout == .phone ? 10 : layout.railTrailingInRoll)
-                .padding(.top, layout == .phone ? 0 : layout.railTopInRoll)
-                .accessibilityElement(children: .contain)
-                .accessibilityIdentifier("feed-rail")
+                rail(railLevel)
+                    .padding(.trailing, layout == .phone ? 10 : layout.railTrailingInRoll)
+                    .padding(.top, layout == .phone ? 0 : layout.railTopInRoll)
+                    .accessibilityElement(children: .contain)
+                    .accessibilityIdentifier("feed-rail")
             }
             .overlay(alignment: .bottomLeading) {
                 HStack(alignment: .center, spacing: 8) {
@@ -192,18 +189,72 @@ struct FeedCardView: View {
             .onTapGesture(perform: onTap)
     }
 
-    /// One circular button in the right-side rail: glyph over a small caption, like the web card.
-    private func railButton(icon: String, label: String?, action: @escaping () -> Void) -> some View {
-        Button(action: action) { railLabel(icon: icon, label: label) }.buttonStyle(.plain)
+    /// The rail, one column or (tightest level) two columns growing to the left, like web rail-fit.
+    @ViewBuilder private func rail(_ lv: RailFit.Level) -> some View {
+        if lv.cols > 1 {
+            let rows = (railCount + lv.cols - 1) / lv.cols
+            HStack(alignment: .top, spacing: lv.gap) {
+                ForEach(0..<lv.cols, id: \.self) { c in
+                    VStack(spacing: lv.gap) {
+                        ForEach(Array(c * rows..<min(railCount, (c + 1) * rows)), id: \.self) { railItem($0, lv) }
+                    }
+                }
+            }
+        } else {
+            VStack(spacing: lv.gap) {
+                ForEach(0..<railCount, id: \.self) { railItem($0, lv) }
+            }
+        }
     }
 
-    private func railLabel(icon: String, label: String?) -> some View {
+    @ViewBuilder private func railItem(_ i: Int, _ lv: RailFit.Level) -> some View {
+        switch i {
+        case 0:
+            railButton(icon: "bubble.left.fill", label: "\(song.commentCount)", lv, action: onComments)
+                .accessibilityLabel("Comments")
+        case 1:
+            railButton(icon: "pencil", label: "open", lv, action: onOpen)
+                .accessibilityLabel("Open in Studio")
+        case 2:
+            // Share the full text (title + author + URL). Passing a URL as the item drops the message on iOS (Copy, X).
+            ShareLink(item: song.shareMessage) {
+                railLabel(icon: "arrow.up.right", label: "share", lv)
+            }
+            .buttonStyle(.plain)
+            .accessibilityLabel("Share")
+            .accessibilityIdentifier("feed-share")
+        case 3:
+            railButton(icon: "arrow.triangle.branch", label: "\(song.forkCount)", lv, action: onFork)
+                .accessibilityLabel("Remix (fork)")
+        case 4:
+            if song.isMine {
+                railButton(icon: "trash", label: nil, lv, action: onDelete)
+                    .accessibilityLabel("Delete song")
+            } else {
+                railButton(icon: "flag", label: nil, lv, action: onReport)
+                    .accessibilityLabel("Report")
+            }
+        default:
+            // Cycles the feed view's visualization for every card; the label names the current mode.
+            railButton(icon: "rectangle.split.2x1", label: "viz", lv) { vizModeRaw = vizMode.next.rawValue }
+                .accessibilityLabel(vizMode.label)
+                .accessibilityHint("Changes the visualization")
+                .accessibilityIdentifier("card-viz")
+        }
+    }
+
+    /// One circular button in the right-side rail: glyph over a small caption, like the web card.
+    private func railButton(icon: String, label: String?, _ lv: RailFit.Level, action: @escaping () -> Void) -> some View {
+        Button(action: action) { railLabel(icon: icon, label: label, lv) }.buttonStyle(.plain)
+    }
+
+    private func railLabel(icon: String, label: String?, _ lv: RailFit.Level) -> some View {
         VStack(spacing: 1) {
-            Image(systemName: icon).font(.system(size: 16, weight: .semibold))
-            if let label { Text(label).font(.caption2.weight(.medium)).lineLimit(1) }
+            Image(systemName: icon).font(.system(size: lv.chip >= 46 ? 16 : lv.chip >= 40 ? 15 : 14, weight: .semibold))
+            if let label { Text(label).font(lv.chip > 36 ? .caption2.weight(.medium) : .system(size: 9, weight: .medium)).lineLimit(1) }
         }
         .foregroundStyle(Theme.text)
-        .frame(width: railSize, height: railSize)
+        .frame(width: lv.chip, height: lv.chip)
         .background(Circle().fill(Theme.surfaceRaised.opacity(0.92)))
         .overlay(Circle().stroke(Theme.border, lineWidth: 1))
         .shadow(color: .black.opacity(0.12), radius: 4, y: 2)
