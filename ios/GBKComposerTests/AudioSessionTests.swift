@@ -19,7 +19,7 @@ final class AudioSessionTests: XCTestCase {
         XCTAssertEqual(c.mode, .default)
         XCTAssertTrue(c.options.contains(.defaultToSpeaker))
         XCTAssertTrue(c.options.contains(.allowBluetoothA2DP))
-        XCTAssertTrue(c.options.contains(.allowBluetooth))
+        XCTAssertTrue(c.options.contains(.allowBluetoothHFP))
         XCTAssertFalse(c.options.contains(.duckOthers))
         for quiet in [AVAudioSession.Mode.measurement, .voiceChat, .videoChat] { XCTAssertNotEqual(c.mode, quiet) }
     }

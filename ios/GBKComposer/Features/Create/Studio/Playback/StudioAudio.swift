@@ -48,7 +48,7 @@ final class StudioAudioDriver: StudioTransportDriver, @unchecked Sendable {
     func ensureFont() async -> SF2SoundFont? {
         if let f = font { return f }
         let f = await SoundFontStore.shared.load().value
-        if let f { fontLock.lock(); _font = f; fontLock.unlock() }
+        if let f { fontLock.withLock { _font = f } }
         return f
     }
 

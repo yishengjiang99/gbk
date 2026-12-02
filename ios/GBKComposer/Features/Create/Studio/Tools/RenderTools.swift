@@ -350,7 +350,7 @@ func artifactViewJSON(_ m: ArtifactMeta) -> JSONValue {
 // MARK: - Tools
 
 func buildRenderTools(_ store: WorkstationStore) -> [GBKTool] {
-    func toolError(_ e: RenderErrorT) -> ToolArgError { ToolArgError(e.code, e.message) }
+    @Sendable func toolError(_ e: RenderErrorT) -> ToolArgError { ToolArgError(e.code, e.message) }
     return [
         GBKTool(name: "gbk_render_wav", description: "Render the committed project to a validated WAV with the SF2 engine, fully headless (no click, no audio unlock, no Player, no pre-loaded SoundFont; GeneralUser GS loads automatically). Snapshot semantics: later edits do not affect the render. output: artifact (default; saved in browser storage, read bytes with gbk_read_wav_bytes), audio (MCP audio content when small and supported, else artifact reference), bytes (inline base64 only if <= 256 KiB, else artifact reference). download defaults to false and never happens unless true. Returns ok only after render + validation; if it takes longer than waitSeconds you get a real jobId to poll with gbk_get_render_status.", inputSchema: schemaObj([
             ("sampleRate", .object([("type", .string("integer")), ("enum", .array([.int(44100), .int(48000)]))])),
