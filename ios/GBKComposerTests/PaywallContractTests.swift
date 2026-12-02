@@ -62,7 +62,7 @@ final class PaywallContractTests: XCTestCase {
         StubProtocol.handler = { req in
             XCTAssertEqual(req.url?.path, "/api/paywall/check")
             XCTAssertEqual(req.httpMethod, "POST")
-            let body = (try? JSONSerialization.jsonObject(with: req.httpBody ?? Data()) as? [String: String]) ?? [:]
+            let body = (try? JSONSerialization.jsonObject(with: StubProtocol.body(of: req)) as? [String: String]) ?? [:]
             XCTAssertEqual(body["action"], "export")
             XCTAssertEqual(body["kind"], "midi")
             XCTAssertNil(req.value(forHTTPHeaderField: "X-GBK-Test"))

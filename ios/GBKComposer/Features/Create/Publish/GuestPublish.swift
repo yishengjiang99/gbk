@@ -133,7 +133,7 @@ struct WebViewGuestPublishService: GuestPublishing {
 struct MockGuestPublishService: GuestPublishing {
     func publish(_ draft: PublishDraft, projectId: String, slug: String?, as username: String) async throws -> PublishResult {
         try? await Task.sleep(nanoseconds: 400_000_000)
-        let slug = "mock-" + String(projectId.prefix(8))
+        let slug = "mock-" + String(projectId.lowercased().filter { $0.isASCII && ($0.isLetter || $0.isNumber) }.prefix(8)) // valid slug: DeepLink rejects "_"
         return PublishResult(slug: slug, url: URL(string: "https://compose.grepawk.com/s/\(slug)")!, author: username.lowercased(), title: draft.title)
     }
 }
