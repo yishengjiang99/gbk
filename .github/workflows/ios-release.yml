@@ -1,6 +1,7 @@
 name: iOS Release (TestFlight)
 
 # Manual only. Unsigned archive, then cloud-managed distribution signing at export via the ASC admin API key; no p12 or profile secrets.
+# Runner: xcode-27, Xcode 27.1 (iOS 27.1 SDK). Set dry_run=true to archive and export without uploading.
 # Secrets: APP_STORE_CONNECT_KEY_ID, APP_STORE_CONNECT_ISSUER_ID, APP_STORE_CONNECT_API_KEY_P8.
 # Bundle com.grepawk.moviefone matches ASC app 6826906431 (GBK Music Composer). Build number = run_number.
 on:
@@ -14,15 +15,20 @@ on:
         description: CFBundleShortVersionString
         required: true
         default: '1.0'
+      dry_run:
+        description: Archive and export only; no App Store Connect or TestFlight upload
+        type: boolean
+        required: false
+        default: false
 
 concurrency:
-  group: ios-release
+  group: ios-release-${{ inputs.dry_run && 'dry' || 'upload' }}
   cancel-in-progress: false
 
 jobs:
   build-upload:
-    name: Archive and upload
-    runs-on: macos-15
+    name: ${{ inputs.dry_run && 'Archive (dry run)' || 'Archive and upload' }}
+    runs-on: xcode-27
     timeout-minutes: 75
     env:
       APP_STORE_CONNECT_KEY_ID: ${{ secrets.APP_STORE_CONNECT_KEY_ID }}
@@ -39,10 +45,11 @@ jobs:
       - name: Select Xcode
         run: |
           set -euo pipefail
-          for app in /Applications/Xcode_26.0.app /Applications/Xcode_26.app /Applications/Xcode_16.4.app /Applications/Xcode_16.3.app /Applications/Xcode.app; do
+          for app in /Applications/Xcode_27.1.app /Applications/Xcode_27.1.0.app /Applications/Xcode_27.app /Applications/Xcode.app; do
             if [[ -d "$app" ]]; then sudo xcode-select -s "$app"; break; fi
           done
           xcodebuild -version
+          xcodebuild -showsdks
 
       - name: Generate project
         working-directory: ios
@@ -163,7 +170,26 @@ jobs:
             -authenticationKeyIssuerID "$APP_STORE_CONNECT_ISSUER_ID"
           test -n "$(find "$EXPORT_PATH" -name '*.ipa' | head -1)"
 
+      - name: Inspect IPA SDK
+        run: |
+          set -euo pipefail
+          IPA=$(find "$EXPORT_PATH" -name '*.ipa' | head -1)
+          echo "IPA=$IPA"
+          TMP="$RUNNER_TEMP/ipa-inspect"
+          mkdir -p "$TMP"
+          unzip -q -o "$IPA" -d "$TMP"
+          PLIST=$(find "$TMP/Payload" -name Info.plist -maxdepth 2 | head -1)
+          echo "=== App Info.plist (SDK / Xcode / version) ==="
+          plutil -p "$PLIST" | tee "$RUNNER_TEMP/ipa-info.txt" | grep -E 'DTSDKName|DTSDKBuild|DTXcode|DTXcodeBuild|DTPlatformName|DTPlatformVersion|MinimumOSVersion|CFBundleShortVersionString|CFBundleVersion|CFBundleIdentifier'
+          {
+            echo "### IPA SDK"
+            echo "\`\`\`"
+            grep -E 'DTSDKName|DTSDKBuild|DTXcode|DTXcodeBuild|DTPlatformName|DTPlatformVersion|MinimumOSVersion|CFBundleShortVersionString|CFBundleVersion|CFBundleIdentifier' "$RUNNER_TEMP/ipa-info.txt"
+            echo "\`\`\`"
+          } >> "$GITHUB_STEP_SUMMARY"
+
       - name: Upload to TestFlight
+        if: ${{ !inputs.dry_run }}
         run: |
           set -euo pipefail
           IPA=$(find "$EXPORT_PATH" -name '*.ipa' | head -1)
@@ -178,8 +204,15 @@ jobs:
         if: success()
         run: |
           {
-            echo "### TestFlight upload"
-            echo "- Bundle: \`$BUNDLE_ID\`"
-            echo "- Version: ${{ github.event.inputs.marketing_version }} (${{ github.run_number }})"
-            echo "- Notes: ${{ github.event.inputs.notes }}"
+            if ${{ inputs.dry_run }}; then
+              echo "### Dry run (no upload)"
+              echo "- Bundle: \`$BUNDLE_ID\`"
+              echo "- Version: ${{ github.event.inputs.marketing_version }} (CFBundleVersion=${{ github.run_number }}, not uploaded to App Store Connect)"
+              echo "- The next real upload will use a later run_number, so this dry run does not block or collide with App Store build numbering."
+            else
+              echo "### TestFlight upload"
+              echo "- Bundle: \`$BUNDLE_ID\`"
+              echo "- Version: ${{ github.event.inputs.marketing_version }} (${{ github.run_number }})"
+              echo "- Notes: ${{ github.event.inputs.notes }}"
+            fi
           } >> "$GITHUB_STEP_SUMMARY"
