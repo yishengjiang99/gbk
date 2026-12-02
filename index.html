@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+      referrerpolicy="no-referrer"
+    />
+    <!-- iOS Smart App Banner: app-argument is the page's own URL (server-rendered for /s, /u; set below for static routes like /studio; kept current on SPA navigation by src/smart-app-banner.ts). -->
+    <meta name="apple-itunes-app" content="app-id=6826906431, app-argument=https://compose.grepawk.com/" />
+    <script>(function(){var m=document.querySelector('meta[name="apple-itunes-app"]');if(m)m.setAttribute("content",m.getAttribute("content").replace(/app-argument=.*$/,"app-argument="+location.href.replace(/,/g,"%2C")));})()</script>
+    <title>GBK Composer: describe music, get editable MIDI</title>
+    <meta name="description" content="GBK Composer writes real, editable MIDI from a chat prompt. Revise one passage at a time, play it with a SoundFont engine, and download MIDI and WAV. Free, in ChatGPT or GBK Studio." />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="GBK Composer" />
+    <meta property="og:title" content="GBK Composer: describe music, get editable MIDI" />
+    <meta property="og:description" content="Real, editable MIDI from a chat prompt. Free in ChatGPT and GBK Studio." />
+    <meta name="twitter:title" content="GBK Composer: describe music, get editable MIDI" />
+    <meta name="twitter:description" content="Real, editable MIDI from a chat prompt. Free in ChatGPT and GBK Studio." />
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"GBK Composer","applicationCategory":"MultimediaApplication","operatingSystem":"Web, ChatGPT","url":"https://compose.grepawk.com/","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
+    <meta property="og:image" content="https://compose.grepawk.com/media/compose-launch-cover.jpg" />
+    <meta property="og:image:width" content="1920" />
+    <meta property="og:image:height" content="1080" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://compose.grepawk.com/media/compose-launch-cover.jpg" />
+    <script src="/attribution.js"></script>
+    <link rel="icon" type="image/svg+xml" href="/icon.svg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
