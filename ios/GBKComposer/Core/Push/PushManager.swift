@@ -45,14 +45,14 @@ final class PushManager: ObservableObject {
     private let center: NotificationAuthorizing
     private let service: AuthServicing
     private let defaults: UserDefaults
-    private let registerRemote: () -> Void
-    private let unregisterRemote: () -> Void
+    private let registerRemote: @MainActor () -> Void
+    private let unregisterRemote: @MainActor () -> Void
 
     init(center: NotificationAuthorizing = SystemNotificationCenter(),
          service: AuthServicing = AuthServices.current,
          defaults: UserDefaults = .standard,
-         registerRemote: @escaping () -> Void = { UIApplication.shared.registerForRemoteNotifications() },
-         unregisterRemote: @escaping () -> Void = { UIApplication.shared.unregisterForRemoteNotifications() }) {
+         registerRemote: @escaping @MainActor () -> Void = { UIApplication.shared.registerForRemoteNotifications() },
+         unregisterRemote: @escaping @MainActor () -> Void = { UIApplication.shared.unregisterForRemoteNotifications() }) {
         self.center = center
         self.service = service
         self.defaults = defaults

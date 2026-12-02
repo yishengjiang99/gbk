@@ -39,7 +39,7 @@ final class ToolExecutor: @unchecked Sendable {
 
     /// A stored result for a duplicate tool_call (never re-executed), if this call was seen before.
     func seenResult(_ key: String) async -> JSONValue? {
-        lock.lock(); let t = seen[key]; lock.unlock()
+        let t = lock.withLock { seen[key] }
         return await t?.value
     }
 
@@ -90,8 +90,8 @@ final class ToolExecutor: @unchecked Sendable {
                 return self.fail("PROJECT_CHANGED", "the open project changed (expected \(expect), now \(self.store.project.id)); re-read the project before editing")
             }
             let toolTask = Task { await runTool(self.store, tool, args) }
-            self.lock.lock(); self.inflight[callId] = toolTask; self.lock.unlock()
-            defer { self.lock.lock(); self.inflight.removeValue(forKey: callId); self.lock.unlock() }
+            self.lock.withLock { self.inflight[callId] = toolTask }
+            defer { self.lock.withLock { _ = self.inflight.removeValue(forKey: callId) } }
             let deadline = max(1000, (deadlineMs == 0 ? 120_000 : deadlineMs) - (pol.cls == "render" ? 5000 : 0))
             var progressTask: Task<Void, Never>? = nil
             if pol.cls == "render", let onProgress {
@@ -221,7 +221,7 @@ final class ToolExecutor: @unchecked Sendable {
         let watchdog = Task { try? await Task.sleep(nanoseconds: UInt64(max(1000, deadlineMs == 0 ? 300_000 : deadlineMs)) * 1_000_000); work.cancel() }
         let result = await work.value
         watchdog.cancel()
-        lock.lock(); inflight.removeValue(forKey: callId); lock.unlock()
+        lock.withLock { _ = inflight.removeValue(forKey: callId) }
         return result
     }
 }

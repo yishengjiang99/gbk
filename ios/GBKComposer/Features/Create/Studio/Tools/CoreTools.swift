@@ -185,7 +185,7 @@ func buildCoreTools(_ store: WorkstationStore) -> [GBKTool] {
         GBKTool(name: "gbk_get_transport", description: "Playback state and position (ticks, seconds, bar/beat).", inputSchema: schemaObj([]), readOnly: true) { _ in
             let p = P(); let t = store.transport
             let bb = tickToBarBeat(p, t.positionTick)
-            var pairs: [(String, JSONValue)] = [
+            let pairs: [(String, JSONValue)] = [
                 ("playing", .bool(t.playing)), ("positionTick", .int(Int64(t.positionTick))),
                 ("audioReady", .bool(t.audioReady)), ("starting", .bool(t.starting)),
                 ("sf2Progress", t.sf2Progress.map { .number($0) } ?? .null),
