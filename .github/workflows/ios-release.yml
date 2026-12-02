@@ -22,7 +22,7 @@ on:
         default: false
 
 concurrency:
-  group: ios-release
+  group: ios-release-${{ inputs.dry_run && 'dry' || 'upload' }}
   cancel-in-progress: false
 
 jobs:
