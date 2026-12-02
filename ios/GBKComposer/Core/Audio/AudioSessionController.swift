@@ -28,7 +28,7 @@ final class AudioSessionController {
             return Config(category: .playback, mode: .default, options: [])
         case .recording:
             return Config(category: .playAndRecord, mode: .default,
-                          options: [.defaultToSpeaker, .allowBluetoothA2DP, .allowBluetooth])
+                          options: [.defaultToSpeaker, .allowBluetoothA2DP, .allowBluetoothHFP])
         }
     }
 

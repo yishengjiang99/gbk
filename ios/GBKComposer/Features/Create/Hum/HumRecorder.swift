@@ -10,7 +10,7 @@ import AVFoundation
 @MainActor
 final class HumRecorder {
     static let maxSeconds = 60.0
-    static let targetRate = 22_050.0
+    nonisolated static let targetRate = 22_050.0
     private static let maxRestarts = 3
 
     /// A stretch of capture at one input sample rate.

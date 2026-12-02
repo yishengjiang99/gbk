@@ -4,7 +4,7 @@ import Foundation
 
 func buildMusicTools(_ store: WorkstationStore) -> [GBKTool] {
     let P = { store.project }
-    func tpb(_ p: Project) -> Int { bars(p, upToTick: 1).first.map { $0.endTick - $0.startTick } ?? p.ppq * 4 }
+    @Sendable func tpb(_ p: Project) -> Int { bars(p, upToTick: 1).first.map { $0.endTick - $0.startTick } ?? p.ppq * 4 }
     return [
         GBKTool(name: "gbk_analyze_passage", description: "Deterministic stats for a passage: pitch classes, range, density, intervals, recurring motifs, approximate key (heuristic), cadence candidates (heuristic).", inputSchema: schemaObj([
             ("range", rangeSchemaBare),
