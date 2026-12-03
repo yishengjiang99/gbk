@@ -1,0 +1,81 @@
+#!/usr/bin/env python3
+"""Fail if MV (the project's marketing version) is not above every closed App Store version.
+
+Read-only App Store Connect query. Env: MV, APP_ID, APP_STORE_CONNECT_KEY_ID,
+APP_STORE_CONNECT_ISSUER_ID, ASC_KEY_PATH. An open pre-release train with the same version is fine.
+"""
+import base64, json, os, re, subprocess, sys, time, urllib.parse, urllib.request
+
+# Trains in these states are closed: ASC rejects uploads at or below their version (ITMS-90186/90062).
+CLOSED = {
+    "READY_FOR_SALE", "PENDING_DEVELOPER_RELEASE", "PENDING_APPLE_RELEASE", "PROCESSING_FOR_APP_STORE",
+    "PROCESSING_FOR_DISTRIBUTION", "REPLACED_WITH_NEW_VERSION", "REMOVED_FROM_SALE",
+    "DEVELOPER_REMOVED_FROM_SALE", "PREORDER_READY_FOR_SALE", "ACCEPTED", "APPROVED",
+}
+
+
+def semver(v):
+    return tuple(int(p) for p in (v.split(".") + ["0", "0"])[:3])
+
+
+def b64(b):
+    return base64.urlsafe_b64encode(b).rstrip(b"=").decode()
+
+
+def der_to_raw(der):
+    # openssl emits a DER ECDSA signature; JWT ES256 wants raw r||s (32 bytes each).
+    i = 3 if der[1] < 0x80 else 4
+    rl = der[i]; r = der[i + 1:i + 1 + rl]
+    j = i + 1 + rl + 1
+    sl = der[j]; s = der[j + 1:j + 1 + sl]
+    return r.lstrip(b"\0").rjust(32, b"\0") + s.lstrip(b"\0").rjust(32, b"\0")
+
+
+def token():
+    head = b64(json.dumps({"alg": "ES256", "kid": os.environ["APP_STORE_CONNECT_KEY_ID"], "typ": "JWT"}).encode())
+    now = int(time.time())
+    body = b64(json.dumps({"iss": os.environ["APP_STORE_CONNECT_ISSUER_ID"], "iat": now, "exp": now + 600,
+                           "aud": "appstoreconnect-v1"}).encode())
+    msg = f"{head}.{body}".encode()
+    der = subprocess.run(["openssl", "dgst", "-sha256", "-sign", os.environ["ASC_KEY_PATH"]],
+                         input=msg, capture_output=True, check=True).stdout
+    return f"{head}.{body}.{b64(der_to_raw(der))}"
+
+
+def get(path, params, tok):
+    url = "https://api.appstoreconnect.apple.com" + path + "?" + urllib.parse.urlencode(params)
+    out = []
+    while url:
+        req = urllib.request.Request(url, headers={"Authorization": f"Bearer {tok}"})
+        with urllib.request.urlopen(req, timeout=30) as r:
+            d = json.load(r)
+        out += d["data"]
+        url = d.get("links", {}).get("next")
+    return out
+
+
+def main():
+    mv, app = os.environ["MV"], os.environ["APP_ID"]
+    if not re.fullmatch(r"\d+\.\d+(\.\d+)?", mv):
+        sys.exit(f"::error::invalid project MARKETING_VERSION '{mv}'")
+    tok = token()
+    versions = get(f"/v1/apps/{app}/appStoreVersions",
+                   {"limit": 200, "fields[appStoreVersions]": "versionString,appStoreState"}, tok)
+    trains = get("/v1/preReleaseVersions", {"filter[app]": app, "limit": 200,
+                                            "fields[preReleaseVersions]": "version"}, tok)
+    rows = [(v["attributes"]["versionString"], v["attributes"].get("appStoreState", "?")) for v in versions]
+    for s, st in sorted(rows, key=lambda r: semver(r[0])):
+        print(f"App Store version {s}: {st}")
+    print("TestFlight trains: " + ", ".join(sorted((t["attributes"]["version"] for t in trains), key=semver)))
+    closed = [s for s, st in rows if st in CLOSED]
+    top = max(closed, key=semver, default=None)
+    print(f"Latest closed App Store version: {top or 'none'}")
+    print(f"Project version: {mv}")
+    if top and semver(mv) <= semver(top):
+        sys.exit(f"::error::project MARKETING_VERSION {mv} is not higher than closed App Store version {top}. "
+                 f"Bump MARKETING_VERSION in ios/project.yml.")
+    print("OK: project version is above the latest closed App Store version.")
+
+
+if __name__ == "__main__":
+    main()
