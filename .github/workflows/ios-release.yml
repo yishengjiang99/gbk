@@ -4,6 +4,7 @@ name: iOS Release (TestFlight)
 # Runner: xcode-27, Xcode 27.1 (iOS 27.1 SDK). Set dry_run=true to archive and export without uploading.
 # Secrets: APP_STORE_CONNECT_KEY_ID, APP_STORE_CONNECT_ISSUER_ID, APP_STORE_CONNECT_API_KEY_P8.
 # Bundle com.grepawk.moviefone matches ASC app 6826906431 (GBK Music Composer). Build number = run_number.
+# Version = MARKETING_VERSION in ios/project.yml; a step checks it against App Store Connect before archiving.
 on:
   workflow_dispatch:
     inputs:
@@ -11,10 +12,6 @@ on:
         description: What to Test notes (optional)
         required: false
         default: CI build
-      marketing_version:
-        description: CFBundleShortVersionString
-        required: true
-        default: '1.0'
       dry_run:
         description: Archive and export only; no App Store Connect or TestFlight upload
         type: boolean
@@ -38,6 +35,7 @@ jobs:
       EXPORT_PATH: ${{ github.workspace }}/build/export
       TEAM_ID: 83D36RPMUM
       BUNDLE_ID: com.grepawk.moviefone
+      APP_ID: "6826906431"
 
     steps:
       - uses: actions/checkout@v4
@@ -72,6 +70,15 @@ jobs:
           cp "$ASC_KEY_PATH" "$HOME/.appstoreconnect/private_keys/AuthKey_${APP_STORE_CONNECT_KEY_ID}.p8"
           chmod 600 "$HOME/.appstoreconnect/private_keys/AuthKey_${APP_STORE_CONNECT_KEY_ID}.p8"
 
+      - name: Check version against App Store Connect
+        # Read-only; runs in dry runs too. Fails fast if the project version is not above the latest closed App Store version.
+        working-directory: ios
+        run: |
+          set -euo pipefail
+          MV=$(awk '/^ *MARKETING_VERSION:/{gsub(/"/,"",$2); print $2; exit}' project.yml)
+          echo "MV=$MV" >> "$GITHUB_ENV"
+          MV="$MV" scripts/check-asc-version
+
       - name: Write ExportOptions.plist
         run: |
           cat > "$GITHUB_WORKSPACE/ExportOptions.plist" << PLIST
@@ -97,11 +104,9 @@ jobs:
       - name: Archive
         working-directory: ios
         env:
-          MV: ${{ github.event.inputs.marketing_version }}
           OMR_REQUIRE_MODELS: "1"
         run: |
           set -euo pipefail
-          [[ "$MV" =~ ^[0-9]+\.[0-9]+(\.[0-9]+)?$ ]] || { echo "::error::invalid marketing_version '$MV'"; exit 1; }
           mkdir -p "$(dirname "$ARCHIVE_PATH")"
           xcodebuild \
             -project GBKComposer.xcodeproj \
@@ -112,7 +117,6 @@ jobs:
             DEVELOPMENT_TEAM="$TEAM_ID" \
             PRODUCT_BUNDLE_IDENTIFIER="$BUNDLE_ID" \
             CURRENT_PROJECT_VERSION="${{ github.run_number }}" \
-            MARKETING_VERSION="$MV" \
             CODE_SIGNING_ALLOWED=NO \
             archive
           test -d "$ARCHIVE_PATH"
@@ -207,12 +211,12 @@ jobs:
             if ${{ inputs.dry_run }}; then
               echo "### Dry run (no upload)"
               echo "- Bundle: \`$BUNDLE_ID\`"
-              echo "- Version: ${{ github.event.inputs.marketing_version }} (CFBundleVersion=${{ github.run_number }}, not uploaded to App Store Connect)"
+              echo "- Version: $MV (CFBundleVersion=${{ github.run_number }}, not uploaded to App Store Connect)"
               echo "- The next real upload will use a later run_number, so this dry run does not block or collide with App Store build numbering."
             else
               echo "### TestFlight upload"
               echo "- Bundle: \`$BUNDLE_ID\`"
-              echo "- Version: ${{ github.event.inputs.marketing_version }} (${{ github.run_number }})"
+              echo "- Version: $MV (${{ github.run_number }})"
               echo "- Notes: ${{ github.event.inputs.notes }}"
             fi
           } >> "$GITHUB_STEP_SUMMARY"
