@@ -235,6 +235,16 @@ final class StubProtocol: URLProtocol {
     }
     override func stopLoading() {}
 
+    /// URLSession hands a stub `httpBodyStream`, never `httpBody`.
+    static func body(of request: URLRequest) -> Data {
+        if let d = request.httpBody { return d }
+        guard let stream = request.httpBodyStream else { return Data() }
+        stream.open(); defer { stream.close() }
+        var out = Data(); var buf = [UInt8](repeating: 0, count: 4096)
+        while stream.hasBytesAvailable { let n = stream.read(&buf, maxLength: buf.count); if n <= 0 { break }; out.append(buf, count: n) }
+        return out
+    }
+
     static func session() -> URLSession {
         let c = URLSessionConfiguration.ephemeral
         c.protocolClasses = [StubProtocol.self]

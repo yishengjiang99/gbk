@@ -127,7 +127,7 @@ final class HumDecoderTests: XCTestCase {
     func testCancelledTranscriptionStops() async throws {
         let url = try XCTUnwrap(Bundle.main.url(forResource: "hum-fixture", withExtension: "wav"))
         let one = try HumRecorder.load(url: url)
-        let long = Array(repeating: one, count: 20).flatMap { $0 }
+        let long = Array(repeating: one, count: Transcriber.maxSamples / one.count).flatMap { $0 } // many windows, under the 60 s limit
         let t = Task { try await HumTranscriber.transcribe(long) }
         t.cancel()
         do { _ = try await t.value; XCTFail("transcription finished after cancel") } catch is CancellationError {}
