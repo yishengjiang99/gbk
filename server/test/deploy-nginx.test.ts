@@ -7,6 +7,8 @@ import { readFileSync, mkdtempSync, writeFileSync, rmSync } from "node:fs";
 import { spawnSync } from "node:child_process";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
+import { buildApp } from "../src/app.ts";
+import { testConfig } from "./helpers.ts";
 
 const conf = readFileSync("deploy/nginx.conf", "utf8");
 const deploy = readFileSync("deploy/deploy.sh", "utf8");
@@ -15,8 +17,56 @@ test("deploy/nginx.conf keeps HTTPS: 443 ssl, cert paths, port-80 redirect; no k
   for (const s of ["listen 443 ssl;", "listen [::]:443 ssl;", "ssl_certificate /etc/letsencrypt/live/compose.grepawk.com/fullchain.pem;", "ssl_certificate_key /etc/letsencrypt/live/compose.grepawk.com/privkey.pem;", "return 301 https://$host$request_uri;"])
     assert.ok(conf.includes(s), s);
   assert.ok(!/BEGIN [A-Z ]*PRIVATE KEY/.test(conf));
-  assert.ok(conf.includes("chatgpt(/install|/gallery"), "install + gallery paths proxied");
-  assert.ok(/\|pricing\(\/thanks\)\?\|plans\|/.test(conf) && conf.includes("privacy/payments-and-ads"), "pricing, plans and payments privacy proxied to the app");
+});
+
+type Location = { modifier: string; pattern: string; body: string };
+function serverLocations(c: string): Location[] {
+  const out: Location[] = [];
+  const re = /^\s*location\s+(=|\^~|~\*?)?\s*(\S+)\s*\{/gm;
+  const end = c.indexOf("\nserver {", c.indexOf("server {") + 1);
+  for (let m; (m = re.exec(c)) && (end < 0 || m.index < end);) out.push({ modifier: m[1] ?? "", pattern: m[2], body: locationBody(c, `${m[1] ? `${m[1]} ` : ""}${m[2]}`) });
+  return out;
+}
+// nginx order: exact match, then the longest prefix (final if ^~), then the first matching regex, else that prefix.
+function nginxLocation(locs: Location[], path: string): Location | undefined {
+  const exact = locs.find((l) => l.modifier === "=" && l.pattern === path);
+  if (exact) return exact;
+  const prefix = locs.filter((l) => (l.modifier === "" || l.modifier === "^~") && !l.pattern.startsWith("@") && path.startsWith(l.pattern))
+    .sort((a, b) => b.pattern.length - a.pattern.length)[0];
+  if (prefix?.modifier === "^~") return prefix;
+  return locs.find((l) => l.modifier.startsWith("~") && new RegExp(l.pattern, l.modifier === "~*" ? "i" : "").test(path)) ?? prefix;
+}
+
+// Path params whose route only answers a specific shape.
+const SAMPLE_PATHS: Record<string, string[]> = {
+  "/og/s/:file": ["/og/s/abcd.png", "/og/s/abcd.mp4"],
+  "/chatgpt/gallery/:slug/:file": ["/chatgpt/gallery/demo/song.wav", "/chatgpt/gallery/demo/song.mid"],
+};
+
+test("deploy/nginx.conf proxies every app route to the app, not the SPA (c8eb66d: /pricing had fallen through to index.html)", async () => {
+  const dataDir = mkdtempSync(join(tmpdir(), "gbk-routes-"));
+  const { app } = await buildApp(testConfig({ COMPOSER_DATA_DIR: dataDir }), { logger: false, persist: false });
+  try {
+    await app.ready();
+    const stack: string[] = [];
+    const routes: string[] = [];
+    for (const line of app.printRoutes({ commonPrefix: false }).split("\n")) {
+      const m = /^(.*?)[├└]── (\S+)/.exec(line);
+      if (!m) continue;
+      const depth = m[1].length / 4;
+      stack.length = depth;
+      stack.push(m[2]);
+      routes.push(stack.join(""));
+    }
+    assert.ok(routes.includes("/pricing"), "route list parsed");
+    const locs = serverLocations(conf);
+    const notProxied = routes.filter((r) => r !== "*").flatMap((route) =>
+      (SAMPLE_PATHS[route] ?? [route.replace(/:[A-Za-z]+/g, "1")]).flatMap((path) => {
+        const loc = nginxLocation(locs, path);
+        return loc?.body.includes("proxy_pass http://gbk_composer;") ? [] : [`${path} -> location ${[loc?.modifier, loc?.pattern].filter(Boolean).join(" ")}`];
+      }));
+    assert.deepEqual(notProxied, [], "add these app routes to a proxy_pass location in deploy/nginx.conf (or a sample path to SAMPLE_PATHS)");
+  } finally { await app.close(); rmSync(dataDir, { recursive: true, force: true }); }
 });
 
 test("install-nginx.sh refuses a config without TLS and leaves the live file untouched", () => {
