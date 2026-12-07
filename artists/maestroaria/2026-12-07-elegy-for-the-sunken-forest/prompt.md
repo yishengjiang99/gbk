@@ -1,0 +1,5 @@
+# Elegy for the Sunken Forest
+
+Prompt (shared on the song page):
+
+Original cinematic elegy for orchestra in C Dorian, 5/2, half note = 60, 28 bars (~2:20). Mood: a forest drowned under a dark lake; slow, broad mourning that swells to a full low-brass lament and sinks back. Low-register writing only: tune in cellos with bassoons an octave below, then violas and low clarinet, then horns, then tutti with trombones; soft low choir, viola and cello counterlines, a slow harp ripple, contrabasses down to C1, tuba and timpani. Hook: the rising C-E-flat-G line that lands on the Dorian A-natural over an F major chord. Form: Intro (1-2) C pedal, horn pickup. A (3-8) cellos. A (9-14) violas and clarinet over a cello counterline, ends on G7. B (15-20) darker turn through E-flat, A-flat and F minor, horns and cellos with choir and trombones, timpani roll on G7. A (21-26) tutti, last phrase turns aside to A-flat. Coda (27-28) F to B-flat to a held C minor. Bass and inner voices searched under strict voice-leading rules (no parallel fifths or octaves). No solo piano or string quartet; no quoted melodies.
