@@ -44,17 +44,7 @@ jobs:
         id: sim
         run: |
           xcodebuild -version
-          UDID=$(xcrun simctl list devices available -j | python3 -c '
-          import json,sys
-          d=json.load(sys.stdin)["devices"]
-          import re
-          ios=[(k,v) for k,v in d.items() if re.search(r"iOS-[0-9]+(-[0-9]+)*$", k)]  # skips device-family runtimes like iOS-27-2-iPhone19-4
-          ios.sort(key=lambda kv: [int(x) for x in re.search(r"iOS-([0-9-]+)$", kv[0]).group(1).split("-")])
-          for k,v in reversed(ios):
-              for dev in v:
-                  if dev["name"].startswith("iPhone"):
-                      print(dev["udid"]); sys.exit()
-          ')
+          UDID=$(scripts/pick-simulator)
           echo "Using simulator $UDID"
           echo "udid=$UDID" >> "$GITHUB_OUTPUT"
       - name: Use the software keyboard in the simulator
@@ -92,16 +82,7 @@ jobs:
         timeout-minutes: 15 # best-effort: a slow second simulator must not eat the job's time budget
         run: |
           APP=$(find ~/Library/Developer/Xcode/DerivedData -path '*Debug-iphonesimulator/GBKComposer.app' -maxdepth 6 | head -1)
-          IPAD=$(xcrun simctl list devices available -j | python3 -c '
-          import json,sys
-          d=json.load(sys.stdin)["devices"]
-          for k in sorted(d, reverse=True):
-              for dev in d[k]:
-                  if "iOS" in k and dev["name"].startswith("iPad Pro 13"): print(dev["udid"]); sys.exit()
-          for k in sorted(d, reverse=True):
-              for dev in d[k]:
-                  if "iOS" in k and dev["name"].startswith("iPad"): print(dev["udid"]); sys.exit()
-          ')
+          IPAD=$(scripts/pick-simulator "iPad Pro 13" iPad)
           echo "app=$APP ipad=$IPAD"
           mkdir -p snapshots
           xcrun simctl boot "$IPAD" || true
