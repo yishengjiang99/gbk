@@ -41,7 +41,7 @@ import type { SavedSong } from "../../agent/share-client.ts";
 import { appUrl, navigate } from "../../agent/routes.ts";
 import { Metronome } from "../../audio/metronome.ts";
 import { sfChoice } from "../../audio/sf-choice.ts";
-import { deploymentBase } from "../../audio/soundfont-loader.ts";
+import { deploymentBase, fetchSoundfontManifest } from "../../audio/soundfont-loader.ts";
 import { reportError } from "../../telemetry/error-reporter.ts";
 import { waitShareOpen } from "../../agent/share-open.ts";
 import { autoGrowTextarea, friendlyError, songSeconds, versionLog, latestArtifactItemId, songCardFor, publishedFeedPath, type SongCard, type SongVersion } from "./studio-logic.ts";
@@ -208,7 +208,7 @@ export function DesktopStudio(props: DesktopStudioProps) {
   // ---- SoundFont bank + patch browser ---------------------------------------------------------------------------------
   const [fonts, setFonts] = useState<{ id: string; label: string; file: string; path: string; bytes: number }[]>([]);
   const [sfCur, setSfCur] = useState(sfChoice.get()); useEffect(() => sfChoice.subscribe(setSfCur), []);
-  useEffect(() => { let live = true; fetch(`${deploymentBase()}static/soundfont-manifest.json`).then((r) => (r.ok ? r.json() : [])).then((xs) => { if (live && Array.isArray(xs)) setFonts(xs.map((e) => ({ ...e, path: e.path.startsWith("/") ? e.path : `${deploymentBase()}${e.path}` }))); }).catch(() => undefined); return () => { live = false; }; }, []);
+  useEffect(() => { let live = true; fetchSoundfontManifest<{ id: string; label: string; file: string; path: string; bytes: number }>().then((xs) => { if (live && xs) setFonts(xs.map((e) => ({ ...e, path: e.path.startsWith("/") ? e.path : `${deploymentBase()}${e.path}` }))); }).catch(() => undefined); return () => { live = false; }; }, []);
   const curFont = fonts.find((f) => sfCur && (f.path === sfCur.path || f.file === sfCur.label || f.label === sfCur.label));
   const [presets, setPresets] = useState(() => workstation.host.listPresets?.() ?? []);
   useEffect(() => { let live = true; const r = () => { if (live) setPresets(workstation.host.listPresets?.() ?? []); };
