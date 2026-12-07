@@ -211,7 +211,7 @@ test("read-only share: piano-roll tap does not throw or report an error; Play wo
   expect(after.notes).toBe(before.notes); expect(after.revision).toBe(before.revision);
   await p.getByTestId("ws-play").or(p.getByTestId("play-pill")).first().click({ timeout: 60_000 });
   await expect.poll(() => p.evaluate(() => (globalThis as any).__gbkWorkstation.state.transport.playing), { timeout: 10_000 }).toBe(true);
-  await p.waitForTimeout(500);
+  await p.waitForTimeout(2_500); // > the error reporter's 2s batch flush: a report queued at load must be visible here, not only on a slow runner
   expect(errors).toEqual([]); expect(reports).toEqual([]);
   await ctx.close();
 });
