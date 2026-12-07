@@ -17,7 +17,7 @@ import sf2ProcessorUrl from "./sf2-processor.ts?worker&url";
 import { DEFAULT_SOUNDFONT_LABEL, DEFAULT_SOUNDFONT_PATH } from "./audio/soundfont-assets.ts";
 import { fetchSoundFontBytes } from "./audio/sf2-fetch.ts";
 import { playerBridge } from "./workstation/player-bridge.ts";
-import { fetchSoundfontManifest, primeSoundFontCache, setActiveSoundFont } from "./audio/soundfont-loader.ts";
+import { fetchSoundFontManifest, primeSoundFontCache, setActiveSoundFont } from "./audio/soundfont-loader.ts";
 import { volumeToMasterGainDb } from "./sf2/master-bus.ts";
 import { synthEvent } from "./synth-ingress.ts";
 import {
@@ -137,7 +137,7 @@ const DEFAULT_SF2 = SAMPLE_FILES[0];
 // soundfonts/catalog.json by scripts/prepare-soundfonts.mjs). Manifest paths
 // are either base-relative ("static/<file>", shipped in dist) or absolute
 // ("/soundfonts/<file>", served by compose.grepawk.com outside the releases).
-interface SoundfontManifestEntry {
+interface SoundFontManifestEntry {
   label: string;
   file: string;
   path: string;
@@ -923,8 +923,8 @@ export default function App() {
   // soundfonts/catalog.json). Falls back silently to just the default font.
   useEffect(() => {
     let cancelled = false;
-    fetchSoundfontManifest<SoundfontManifestEntry>()
-      .then((entries: SoundfontManifestEntry[] | null) => {
+    fetchSoundFontManifest<SoundFontManifestEntry>()
+      .then((entries: SoundFontManifestEntry[] | null) => {
         if (cancelled || !entries) return;
         setSoundfonts(
           entries.map((e) => ({

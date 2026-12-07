@@ -27,3 +27,17 @@ test("AGENTS.md stays small and every repo path it names exists", () => {
   const paths = [...text.matchAll(/`([\w.\-/]+\.(?:ts|tsx|js|mjs|json|md|html|css))`/g)].map((m) => m[1]);
   for (const p of paths) assert.ok(existsSync(new URL(p, root)), `AGENTS.md names missing file ${p}`);
 });
+
+test("soundfont-loader.ts identifiers use SoundFont (capital F), not Soundfont", () => {
+  const src = read("src/audio/soundfont-loader.ts");
+  const hits = [...src.matchAll(/\b[A-Za-z]*Soundfont[A-Za-z]*\b/g)].map((m) => m[0]);
+  assert.deepEqual(hits, [], "use SoundFont (capital F), e.g. fetchSoundFontManifest, loadSoundFont, LoadedSoundFont");
+});
+
+test("composer e2e does not waitForTimeout when asserting client-error reports", () => {
+  const src = read("test/e2e/composer.spec.ts");
+  const tests = src.split(/^(?:test|test\.skip)\(/m).slice(1);
+  const mentionsReports = (t: string) => /client-errors|client-\?errors?|__gbkErrorReporter/i.test(t);
+  const bad = tests.filter((t) => mentionsReports(t) && /waitForTimeout\s*\(/.test(t));
+  assert.equal(bad.length, 0, "flush __gbkErrorReporter instead of waitForTimeout; a short sleep missed reports on fast runners (#264)");
+});
