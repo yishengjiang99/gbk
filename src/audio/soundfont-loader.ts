@@ -16,9 +16,8 @@ export function deploymentBase(): string {
   try { base = (import.meta as unknown as { env?: { BASE_URL?: string } }).env?.BASE_URL ?? "/"; } catch { /* non-Vite runtime */ }
   return base.endsWith("/") ? base : `${base}/`;
 }
-/** The generated static/soundfont-manifest.json entries, or null when this deployment has none. Dev servers and e2e
- *  never generate it and answer with the SPA's index.html (HTTP 200), so a non-JSON body means "no manifest", not an error. */
-export async function fetchSoundfontManifest<T = unknown>(fetchImpl: typeof fetch = fetch): Promise<T[] | null> {
+/** Generated static/soundfont-manifest.json, or null when absent (an HTML 200 from the SPA fallback is not an error). */
+export async function fetchSoundFontManifest<T = unknown>(fetchImpl: typeof fetch = fetch): Promise<T[] | null> {
   const res = await fetchImpl(`${deploymentBase()}static/soundfont-manifest.json`);
   if (!res.ok) return null;
   try { const j: unknown = JSON.parse(await res.text()); return Array.isArray(j) && j.length ? (j as T[]) : null; } catch { return null; }

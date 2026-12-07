@@ -102,6 +102,7 @@ export function installErrorReporter(o: ReporterOptions = {}): ErrorReporter | n
   let base = "/"; try { base = (import.meta as unknown as { env?: { BASE_URL?: string } }).env?.BASE_URL ?? "/"; } catch { /* non-Vite */ }
   const r = new ErrorReporter({ endpoint: `${base.replace(/\/$/, "")}/api/client-errors`, ...o });
   active = r;
+  (globalThis as { __gbkErrorReporter?: ErrorReporter }).__gbkErrorReporter = r;
   window.addEventListener("error", (e) => r.capture("error", e.error ?? { message: e.message, stack: e.filename ? `at ${e.filename}:${e.lineno}:${e.colno}` : "" }));
   window.addEventListener("unhandledrejection", (e) => r.capture("unhandledrejection", e.reason));
   const orig = console.error.bind(console);
@@ -118,4 +119,4 @@ export function installErrorReporter(o: ReporterOptions = {}): ErrorReporter | n
   return r;
 }
 /** Test hook. */
-export function _resetReporter() { active = null; }
+export function _resetReporter() { active = null; delete (globalThis as { __gbkErrorReporter?: ErrorReporter }).__gbkErrorReporter; }
