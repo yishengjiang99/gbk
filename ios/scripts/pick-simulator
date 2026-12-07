@@ -1,0 +1,32 @@
+#!/usr/bin/env python3
+"""Print the UDID of a simulator on the newest plain iOS runtime.
+
+Usage: pick-simulator [--json devices.json] [NAME_PREFIX ...]
+Prefixes are tried in order (default: "iPhone"). Devices come from `xcrun simctl list devices available -j`.
+Runtime keys look like ...SimRuntime.iOS-27-1; device-family runtimes such as iOS-27-2-iPhone19-4 are skipped.
+"""
+import json, re, subprocess, sys
+
+RUNTIME = re.compile(r"iOS-([0-9]+(?:-[0-9]+)*)$")
+
+
+def pick(devices, prefixes):
+    runtimes = sorted(
+        ((tuple(int(x) for x in m.group(1).split("-")), devs) for key, devs in devices.items() if (m := RUNTIME.search(key))),
+        reverse=True,
+    )
+    for prefix in prefixes:
+        for _, devs in runtimes:
+            for dev in devs:
+                if dev["name"].startswith(prefix):
+                    return dev["udid"]
+    raise SystemExit(f"no simulator named {' / '.join(prefixes)} on a plain iOS runtime")
+
+
+if __name__ == "__main__":
+    args = sys.argv[1:]
+    if args[:1] == ["--json"]:
+        raw, args = open(args[1]).read(), args[2:]
+    else:
+        raw = subprocess.check_output(["xcrun", "simctl", "list", "devices", "available", "-j"], text=True)
+    print(pick(json.loads(raw)["devices"], args or ["iPhone"]))
