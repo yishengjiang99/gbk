@@ -1,5 +1,5 @@
 // Feed card piano-roll visualization constants (issue #108), shared by LiveRoll and the server og:video renderer.
-// Constants are shared with GBK iOS; keep them in sync with issue #108.
+// Shared with GBK iOS (FeedVisuals); test/viz-ios-parity.test.ts fails when they differ.
 export const VIZ = {
   windowSec: 4,          // visible seconds
   playheadFrac: 0.25,    // playhead at 25% from left => 1 s past, 3 s upcoming
