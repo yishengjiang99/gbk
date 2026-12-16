@@ -3,10 +3,10 @@
 import { readFileSync, existsSync } from "node:fs";
 import { parseMidi, MidiParseError } from "./midi.mjs";
 import { songFromProject, songFromMidi } from "./song.mjs";
-import { registerStats, motifStats, textureStats, emptyTracks } from "./composition.mjs";
+import { registerStats, motifStats, textureStats, emptyTracks, leadDynamics } from "./composition.mjs";
 import { analyzeAudio, decodeAudioFile } from "./audio.mjs";
 
-export const CHECK_IDS = ["project", "midi", "audio", "emptyTracks", "length", "register", "thematicReturn", "motif", "texture", "loudness", "truePeak", "lowBand", "brightness"];
+export const CHECK_IDS = ["project", "midi", "audio", "emptyTracks", "length", "register", "thematicReturn", "motif", "texture", "dynamics", "loudness", "truePeak", "lowBand", "brightness"];
 
 const clamp01 = (x) => Math.max(0, Math.min(1, x));
 const isObj = (v) => v && typeof v === "object" && !Array.isArray(v);
@@ -101,8 +101,16 @@ export function runGate({ artist, genre, config, project, midiBytes, audio, audi
       { passWhen: "densityContrast >= " + t.texture.densityContrastMin + " or activeTrackRange >= " + t.texture.activeTrackRangeMin },
       txOk ? null : "sections differ only in velocity. Change parts, density or register between sections",
       Math.max(above(tx.densityContrast, t.texture.densityContrastMin, t.texture.densityContrastMin), above(tx.activeTrackRange, t.texture.activeTrackRangeMin, t.texture.activeTrackRangeMin)));
+
+    const dy = leadDynamics(song);
+    measured.dynamics = dy;
+    const dMin = t.dynamics?.leadVelocitySdMin ?? 6;
+    const dOk = dy.velocitySd == null || dy.velocitySd >= dMin;
+    add("dynamics", dOk ? "pass" : "fail", { lead: dy.lead, velocitySd: dy.velocitySd, velocityRange: dy.velocityRange }, { leadVelocitySdMin: dMin },
+      dOk ? null : "flat lead: vary velocity by phrase and accent (sd >= " + dMin + "), not one value for every note",
+      dy.velocitySd == null ? 1 : above(dy.velocitySd, dMin, dMin));
   } else {
-    for (const id of ["emptyTracks", "length", "register", "thematicReturn", "motif", "texture"]) add(id, "fail", null, null, "no readable project or MIDI");
+    for (const id of ["emptyTracks", "length", "register", "thematicReturn", "motif", "texture", "dynamics"]) add(id, "fail", null, null, "no readable project or MIDI");
   }
 
   if (a) {

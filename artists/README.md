@@ -7,6 +7,7 @@ One folder per artist account, then one folder per song: `artists/<handle>/<YYYY
 | Step | Command |
 |---|---|
 | Pull owner feedback (rejected songs, ratings) | `node scripts/artist-feedback.mjs pull --artist <handle>` → `artists/<handle>/rejected.json` |
+| Render a draft (gbk engine + master chain, writes `song.wav`) | `node --import tsx/esm scripts/artist-render.ts <dir>` |
 | Pick the best of 3 drafts | `node scripts/artist-drafts.mjs pick --artist <handle> --out <song>/drafts.json --draft d1=<dir> --draft d2=<dir> --draft d3=<dir>` |
 | Log a revision (before/after) | `node scripts/artist-drafts.mjs revise --artist <handle> --out <song>/drafts.json --name r1 --before d2=<dir> --after r1=<dir> --note "..."` |
 | Gate only | `node scripts/artist-gate.mjs --artist <handle> --dir <song>` |

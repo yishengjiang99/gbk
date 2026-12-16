@@ -58,10 +58,39 @@ function assertTrips(report, id, status, allow = []) {
 
 const goodReport = gate(good());
 
-test("untouched real song passes every check", () => {
+/** The same song with phrase-shaped lead velocities (deterministic accents), the fix the dynamics check asks for. */
+const LEAD_ACCENTS = [12, -4, 6, -10, 9, -7, 3, -12];
+function shapedLead(g) {
+  const lead = g.project.tracks.find((t) => t.name === "Tenor Sax").id;
+  let i = 0;
+  for (const n of g.project.notes) if (n.trackId === lead) n.velocity = Math.max(1, Math.min(127, n.velocity + LEAD_ACCENTS[i++ % LEAD_ACCENTS.length]));
+  return g;
+}
+
+test("untouched real song passes every hard check; its only finding is the flat tenor (velocity sd 3.8)", () => {
   assert.equal(goodReport.ok, true, JSON.stringify(goodReport.hardFails));
-  assert.deepEqual(goodReport.checks.filter((c) => c.status !== "pass").map((c) => c.id), []);
-  assert.equal(goodReport.score, 100);
+  assert.deepEqual(goodReport.checks.filter((c) => c.status !== "pass").map((c) => c.id), ["dynamics"]);
+  assert.equal(goodReport.measured.dynamics.velocitySd, 3.8);
+});
+
+test("the same song with a phrase-shaped lead passes every check with score 100", () => {
+  const r = gate(shapedLead(good()));
+  assert.deepEqual(r.checks.filter((c) => c.status !== "pass").map((c) => c.id), []);
+  assert.equal(r.score, 100);
+});
+
+test("targets: lowBand and brightness are hard; per-artist loudness, bass and brightness from production.md", () => {
+  const t = (h) => resolveTargets(config, h).targets;
+  for (const id of ["lowBand", "brightness"]) assert.ok(config.defaults.hardChecks.includes(id), id);
+  assert.ok(!config.defaults.hardChecks.includes("dynamics"), "dynamics is a warning");
+  assert.deepEqual(t("pixelquest").lufs, { min: -16.5, max: -14.5 });
+  assert.deepEqual(t("novadrift").lufs, { min: -17.5, max: -15 });
+  assert.equal(t("lofiluna").lowBandShareMin, 0.6);
+  assert.equal(t("maestroaria").centroidHzMax, 1200);
+  assert.equal(t("velvetrae").centroidHzMax, 1900);
+  assert.equal(t("clarakeys").lengthMinSec, 60);
+  for (const h of Object.keys(config.artists)) assert.equal(t(h).truePeakMaxDb, -1, h);
+  assert.equal(t("lofiluna").registerPctAtOrAboveC5Max, 12, "genre register ceilings are kept");
 });
 
 test("report carries measured values for every check", () => {
@@ -147,7 +176,7 @@ test("project and audio: missing inputs fail instead of throwing", () => {
   assert.equal(check(r, "project").status, "fail");
   assert.equal(r.measured.register.pctNoteTimeAtOrAboveC5 >= 0, true, "falls back to the MIDI for symbolic checks");
   const r2 = gate({ ...good(), audio: null, audioError: "missing render" });
-  assert.deepEqual(r2.hardFails.sort(), ["audio", "loudness", "truePeak"].sort());
+  assert.deepEqual(r2.hardFails.sort(), ["audio", "loudness", "truePeak", "lowBand", "brightness"].sort());
 });
 
 test("length: a song cut to 60 s fails the 90 s floor", () => {
@@ -172,28 +201,41 @@ test("truePeak: one near-full-scale sample fails", () => {
   assertTrips(gate({ ...good(), audio: a }), "truePeak", "fail");
 });
 
-test("lowBand: the bass high-passed away warns (loudness kept the same)", () => {
+test("lowBand: the bass high-passed away fails (loudness kept the same)", () => {
   const ref = render(UNDERTOW_SEC);
   const hp = biquadHighpass(biquadHighpass(ref.channels[0], ref.sampleRate, 400), ref.sampleRate, 400);
   const r = gate({ ...good(), audio: matchLoudness({ sampleRate: ref.sampleRate, channels: [hp, hp] }, ref) });
-  // Taking the bass out also brightens the spectrum, so the brightness warning may fire too (both are soft).
-  assertTrips(r, "lowBand", "warn", ["brightness"]);
+  // Taking the bass out also brightens the spectrum, so brightness may fail too.
+  assertTrips(r, "lowBand", "fail", ["brightness"]);
   assert.ok(r.measured.audio.lowBandShare < 0.2, String(r.measured.audio.lowBandShare));
 });
 
-test("brightness: added hiss raises the centroid and warns, even though register is unchanged", () => {
+test("brightness: added hiss raises the centroid and fails, even though register is unchanged", () => {
   const ref = render(UNDERTOW_SEC);
   let seed = 3;
   const noise = new Float32Array(ref.channels[0].length).map(() => ((seed = (seed * 1103515245 + 12345) % 2147483648) / 2147483648 - 0.5) * 0.1);
   const hiss = biquadHighpass(biquadHighpass(noise, ref.sampleRate, 5000), ref.sampleRate, 5000);
   const mixed = ref.channels[0].map((v, i) => v + hiss[i]);
   const r = gate({ ...good(), audio: matchLoudness({ sampleRate: ref.sampleRate, channels: [mixed, mixed] }, ref) });
-  assertTrips(r, "brightness", "warn");
+  assertTrips(r, "brightness", "fail");
   assert.equal(r.measured.register.pctNoteTimeAtOrAboveC5, goodReport.measured.register.pctNoteTimeAtOrAboveC5);
 });
 
+test("dynamics: a lead with one velocity for every note warns; the phrase-shaped lead passes", () => {
+  const flat = shapedLead(good());
+  const lead = flat.project.tracks.find((t) => t.name === "Tenor Sax").id;
+  for (const n of flat.project.notes) if (n.trackId === lead) n.velocity = 90;
+  const r = gate(flat);
+  assert.equal(check(r, "dynamics").status, "warn");
+  assert.equal(check(r, "dynamics").hard, false);
+  assert.equal(r.measured.dynamics.velocitySd, 0);
+  assert.equal(r.ok, true, "a warning never blocks publishing");
+  assert.equal(check(gate(shapedLead(good())), "dynamics").status, "pass");
+  assert.ok(gate(shapedLead(good())).measured.dynamics.velocitySd >= 6);
+});
+
 test("every check in the gate has a broken copy above", () => {
-  const covered = ["project", "midi", "audio", "emptyTracks", "length", "register", "thematicReturn", "motif", "texture", "loudness", "truePeak", "lowBand", "brightness"];
+  const covered = ["project", "midi", "audio", "emptyTracks", "length", "register", "thematicReturn", "motif", "texture", "dynamics", "loudness", "truePeak", "lowBand", "brightness"];
   assert.deepEqual(goodReport.checks.map((c) => c.id).sort(), [...covered].sort());
 });
 
