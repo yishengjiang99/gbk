@@ -12,7 +12,7 @@
     "dev": "npm run gen:midi-manifest && npm run gen:songs && vite",
     "build": "npm run gen:midi-manifest && npm run gen:songs && npm run prepare:omr-models && npm run prepare:soundfonts && npm run prepare:ort-runtime && npm run prepare:hum-model && vite build",
     "preview": "vite preview",
-    "test": "node --import tsx/esm --import ./test/support/offline-audio-context.ts --test test/*.test.ts",
+    "test": "node --import tsx/esm --import ./test/support/offline-audio-context.ts --test test/*.test.ts evals/music/*.test.mjs",
     "test:e2e": "playwright test",
     "experiment:midi-clock": "node --import tsx/esm scripts/midi-clock-experiment.ts",
     "test:e2e:sweden:chrome": "PW_VISUAL_CHROME=1 PW_KEEP_CHROME_OPEN=1 playwright test test/e2e/sheet-music-scan.spec.ts --project=chrome-headed --grep \"sweden sheet photo transcribes close to the baseline MIDI\"",

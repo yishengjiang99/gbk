@@ -1,0 +1,107 @@
+{
+  "$comment": "Per-artist targets for scripts/artist-gate.mjs. Resolution: defaults <- genres[genre] <- artists[handle]. hardChecks fail the gate (block publishing); every other check only warns. See artists/CRAFT.md.",
+  "defaults": {
+    "hardChecks": [
+      "project",
+      "midi",
+      "audio",
+      "emptyTracks",
+      "length",
+      "register",
+      "thematicReturn",
+      "loudness",
+      "truePeak"
+    ],
+    "lengthMinSec": 90,
+    "registerPctAtOrAboveC5Max": 12,
+    "thematicReturn": {
+      "unrelatedShareFailAt": 0.9,
+      "motif3RecurrenceFailBelow": 0.15
+    },
+    "motif": {
+      "motif3RecurrenceMin": 0.3,
+      "variedShareMin": 0.2,
+      "literalShareMax": 0.6,
+      "unrelatedShareMax": 0.6
+    },
+    "texture": {
+      "densityContrastMin": 0.5,
+      "activeTrackRangeMin": 2
+    },
+    "lufs": {
+      "min": -17,
+      "max": -14
+    },
+    "truePeakMaxDb": -1,
+    "lowBandShareMin": 0.15,
+    "centroidHzMax": 1600
+  },
+  "genres": {
+    "classical": {
+      "registerPctAtOrAboveC5Max": 10,
+      "lowBandShareMin": 0.15,
+      "centroidHzMax": 1400,
+      "texture": {
+        "densityContrastMin": 0.4,
+        "activeTrackRangeMin": 2
+      }
+    },
+    "jazz": {
+      "registerPctAtOrAboveC5Max": 12,
+      "lowBandShareMin": 0.2,
+      "centroidHzMax": 1700
+    },
+    "lofi": {
+      "registerPctAtOrAboveC5Max": 12,
+      "lowBandShareMin": 0.3,
+      "centroidHzMax": 1500
+    },
+    "rnb": {
+      "registerPctAtOrAboveC5Max": 15,
+      "lowBandShareMin": 0.25,
+      "centroidHzMax": 1700
+    },
+    "pop": {
+      "registerPctAtOrAboveC5Max": 15,
+      "lowBandShareMin": 0.25,
+      "centroidHzMax": 1800
+    },
+    "ambient": {
+      "registerPctAtOrAboveC5Max": 20,
+      "lowBandShareMin": 0.15,
+      "centroidHzMax": 1600
+    },
+    "game": {
+      "registerPctAtOrAboveC5Max": 25,
+      "lowBandShareMin": 0.15,
+      "centroidHzMax": 2000
+    }
+  },
+  "artists": {
+    "clarakeys": {
+      "genre": "classical",
+      "lengthMinSec": 60
+    },
+    "maestroaria": {
+      "genre": "classical"
+    },
+    "juniperblue": {
+      "genre": "jazz"
+    },
+    "lofiluna": {
+      "genre": "lofi"
+    },
+    "velvetrae": {
+      "genre": "rnb"
+    },
+    "drdre": {
+      "genre": "pop"
+    },
+    "novadrift": {
+      "genre": "ambient"
+    },
+    "pixelquest": {
+      "genre": "game"
+    }
+  }
+}
