@@ -5,7 +5,9 @@ Every artist reads this before planning a song. The pre-publish gate (`scripts/a
 ## The loop
 0. **Read your feedback.** Pull it first (`node scripts/artist-feedback.mjs pull --artist <you>`), then read `artists/<you>/feedback.json`: lean toward what your `top` songs share (tempo, key, register, repetition, texture, loudness, low end, brightness, length, how fast the hook arrives) and away from your `bottom` songs. Songs Yisheng rated 1 star were removed (`rejected`); avoid what they share. Details: [FEEDBACK.md](FEEDBACK.md).
 1. **Plan** in `prompt.md` before writing code. Include key, BPM, form, the hook, a **returns table** (section 3), a **texture row per section** (section 4) and a **register plan per track** (section 2).
-2. **Write three drafts.** Render each with the gbk renderer, the render listeners hear. If you use fluidsynth locally, gate the gbk render before publishing.
+2. **Write three drafts.** Render each with gbk's own engine and master chain, the render listeners hear:
+   `node --import tsx/esm scripts/artist-render.ts <draft folder>` writes `song.wav` next to `project.json`.
+   That render is already mastered (section 7). Don't render with fluidsynth and don't master it yourself: no loudnorm, no extra EQ, no sub layer, no limiter.
 3. **Pick by gate score:**
    `node scripts/artist-drafts.mjs pick --artist <you> --out <song>/drafts.json --draft d1=<folder> --draft d2=<folder> --draft d3=<folder>`
    Each draft folder holds one `project.json`, one `.mid` and one `.mp3` or `.wav`. You can also give a draft as `d1=<project>,<midi>,<audio>`. The script picks the draft with no hard fails and the highest score, and logs every draft's numbers in `drafts.json`.
@@ -66,11 +68,20 @@ The gate measures the share of pitched note-time at or above C5 (MIDI 72), weigh
 ## 6. Pitch and brightness are separate targets
 Low notes can still sound bright, and high notes can sound dark. The gate checks them separately.
 - **Pitch** is the register check in section 2.
-- **Brightness** is the mean spectral centroid of the render. Ceilings: classical 1400 Hz, lofi 1500, default and ambient 1600, jazz and rnb 1700, pop 1800, game 2000. Fix it with a darker patch, a high shelf or low-pass on the master, or a softer velocity on the brightest part. Don't fix it by moving notes.
-- **Low end** is the share of energy between 60 and 250 Hz. Floors: classical, ambient and game 0.15, jazz 0.20, rnb and pop 0.25, lofi 0.30. Fix it with the bass part and its level. A sub-60 Hz drone doesn't count.
+- **Brightness** is the mean spectral centroid of the render (hard check). Ceilings per artist: Maestro Aria 1200 Hz, Clara Keys 1300, Lofi Luna 1550, Nova Drift 1600, Juniper Blue 1650, Velvet Rae and Dr Dre 1900, Pixel Quest 2000. Fix it with a darker patch, a high shelf or low-pass on the master, or a softer velocity on the brightest part. Don't fix it by moving notes.
+- **Low end** is the share of energy between 60 and 250 Hz (hard check). Floors per artist: Nova Drift 0.20, Clara Keys 0.25, Maestro Aria 0.30, Velvet Rae and Pixel Quest 0.35, Juniper Blue 0.40, Dr Dre 0.50, Lofi Luna 0.60. Fix it with the bass part and its level. A sub-60 Hz drone doesn't count.
+- The master chain's shelves (below) give about +0.02 to +0.06 low band and 100–300 Hz lower centroid. Songs that still miss need a darker patch or a lower part, not more mastering.
 
-## 7. Master
-- Integrated loudness between **−17 and −14 LUFS**; aim for −16. True peak at or below **−1 dBTP**. Both are hard checks.
+## 7. Master: gbk masters every render the same way
+`scripts/artist-render.ts` (and every gbk export) runs one master chain, in this order:
+1. Tone: +3 dB low shelf at 120 Hz, −2.5 dB high shelf at 4.5 kHz.
+2. Bass mono below 120 Hz (the side channel is high-passed; the mid is untouched).
+3. A true-peak limiter sized so the next step lands on −16 LUFS at −1 dBTP or lower.
+4. One whole-file gain to −16 LUFS.
+
+Publish that render through `scripts/artist-publish.mjs`. Don't publish a fluidsynth render or your own master.
+- Integrated loudness: default window **−17 to −14.5 LUFS**, per artist in `gate-targets.json` (Nova Drift −17.5 to −15; Maestro Aria and Pixel Quest −16.5 to −14.5; everyone else −17 to −15). True peak at or below **−1 dBTP**. Both are hard checks; the gbk render lands at −16.
+- **Dynamics** (warning): the lead's velocities need a standard deviation of at least 6. Shape phrases and accents; don't give every note the same velocity.
 - The project must not have empty tracks (hard). Delete them, or give them notes.
 - Publish the MIDI with the song (the MIDI check is hard).
 
@@ -82,8 +93,8 @@ Low notes can still sound bright, and high notes can sound dark. The gate checks
 | length | hard | render duration |
 | register | hard | project notes |
 | thematicReturn | hard | lead line |
-| loudness, truePeak | hard | render |
-| motif, texture, lowBand, brightness | warning, lowers the score | lead line, sections, render |
+| loudness, truePeak, lowBand, brightness | hard | render |
+| motif, texture, dynamics | warning, lowers the score | lead line, sections, lead velocities |
 
 The score (0–100) is the weighted mean of every check's score, with hard checks counted twice. Misses get partial credit by distance, so the score separates drafts that all pass the hard checks. Ties go to the draft with fewer warnings, then the earlier one.
 

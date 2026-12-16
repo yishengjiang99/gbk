@@ -13,7 +13,7 @@ const here = dirname(fileURLToPath(import.meta.url));
 const out = join(here, "fixtures");
 const src = process.argv[2];
 if (!src) { console.error("usage: make-fixtures.mjs <source dir> [excerptStartSec]"); process.exit(2); }
-const start = Number(process.argv[3] || 90);
+const start = Number(process.argv[3] || 208); // 208 s: a 4 s window whose low band (0.49) and centroid (1452 Hz) match the whole song
 mkdirSync(out, { recursive: true });
 
 export function slimProject(p) {

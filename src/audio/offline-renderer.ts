@@ -12,6 +12,7 @@ import { encodeChunk, wavDataBytes, wavHeader, type WavFormat } from "./wav-enco
 import { StatsAccumulator, validateWav, type AudioStats, type WavInfo } from "./audio-validation.ts";
 import { RenderError, throwIfAborted, yieldToEventLoop } from "./render-error.ts";
 import { LoudnessMeter, chooseGain, LOUDNESS_TARGET_LUFS, type LoudnessReport, type NormalizeMode } from "./loudness.ts";
+import { masterInPlace } from "./master-chain.ts";
 import { resolveOrchestraPan, stereoPanGains } from "./orchestra-pan.ts";
 import { reportError } from "../telemetry/error-reporter.ts";
 
@@ -24,8 +25,9 @@ export interface OfflineRenderOptions {
   /**
    * Whole-file level (ONE gain for the entire file, measured on a first pass; never per section, so CC/velocity
    * dynamics and section contrast are preserved exactly):
-   * - "loudness" (default): integrated BS.1770 loudness to `targetLufs` (-16 LUFS), capped at -1 dBTP true peak.
-   * - "peak" (or `true`): true peak to -1 dBTP.
+   * - "loudness" (default): master chain (tone shelves, bass mono below 120 Hz, true-peak limiter; master-chain.ts),
+   *   then integrated BS.1770 loudness to `targetLufs` (-16 LUFS), capped at -1 dBTP true peak.
+   * - "peak" (or `true`): tone shelves and bass mono, then true peak to -1 dBTP.
    * - "off" (or `false`): raw engine output (master gain -3 dB, like live playback at full volume).
    */
   normalize?: boolean | NormalizeMode;
@@ -267,8 +269,13 @@ export async function renderProjectOffline(project: Project, options: OfflineRen
   if (!plan.audibleNotes && !options.allowSilence) throw new RenderError("UNEXPECTED_SILENCE", "every track with notes is muted (or no notes in range); nothing audible to render");
   const chunk = options.chunkFrames ?? 8192;
   // The whole mix comes back from the OfflineAudioContext as one planar float AudioBuffer (8 bytes/frame).
-  if (totalFrames * 8 + size > (IOS ? 768 : 2048) * 2 ** 20) throw new RenderError("RENDER_TOO_LARGE", `a ${(totalFrames / sr / 60).toFixed(1)} min render needs ${((totalFrames * 8 + size) / 2 ** 20).toFixed(0)} MiB in the browser, over this device's limit; render a shorter range (startTick/endTick) or mono`);
+  // The limiter adds a per-frame true-peak envelope, a gain curve and a padded channel copy (3 x Float32) on top.
+  const work = totalFrames * (mode === "loudness" ? 20 : 8) + size;
+  if (work > (IOS ? 768 : 2048) * 2 ** 20) throw new RenderError("RENDER_TOO_LARGE", `a ${(totalFrames / sr / 60).toFixed(1)} min render needs ${(work / 2 ** 20).toFixed(0)} MiB in the browser, over this device's limit; render a shorter range (startTick/endTick) or mono`);
   const { L, R } = await renderPlanOffline(plan, sr, totalFrames, { signal, env: deps.offlineEnv, parallel: deps.parallel, timeoutMs: options.timeoutMs, stallMs: options.stallMs, onProgress: (x) => onProgress?.(x * 0.9, "rendering") });
+  throwIfAborted(signal);
+  // Master chain in place (tone, bass mono and, for loudness, the true-peak limiter sized for the target).
+  const master = mode !== "off" ? masterInPlace(L, R, totalFrames, sr, options.channels, { limit: mode === "loudness", targetLufs }) : undefined;
   throwIfAborted(signal);
   // Whole-file gain (one value, measured on the exact signal that will be encoded).
   const meter = new LoudnessMeter(sr, options.channels);
@@ -288,6 +295,7 @@ export async function renderProjectOffline(project: Project, options: OfflineRen
     if (((i / chunk) & 31) === 31) { throwIfAborted(signal); onProgress?.(0.9 + 0.1 * (i / totalFrames), "rendering"); await yieldToEventLoop(); }
   }
   if (!loud) loud = chooseGain("off", outMeter!.result(), targetLufs);
+  if (master) loud.master = master;
   if (enc.nonFinite) throw new RenderError("NON_FINITE_SAMPLES", `${enc.nonFinite} NaN/Infinity samples produced by the synth`);
   if (off !== size) throw new RenderError("INTERNAL_ERROR", `encoded ${off} bytes, expected ${size}`);
   onProgress?.(1, "encoding");

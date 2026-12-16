@@ -19,9 +19,9 @@ function kWeighting(sr: number) {
   return [s1, s2];
 }
 
-const TP_TAPS = 16, TP_PHASES = 4;
+export const TP_TAPS = 16, TP_PHASES = 4;
 /** Windowed-sinc polyphase kernel for the 3 intermediate phases of 4x oversampling (BS.1770 Annex 2 style). */
-function truePeakKernel(): Float64Array[] {
+export function truePeakKernel(): Float64Array[] {
   const out: Float64Array[] = [];
   for (let ph = 1; ph < TP_PHASES; ph++) {
     const h = new Float64Array(TP_TAPS); const frac = ph / TP_PHASES;
@@ -38,6 +38,8 @@ function truePeakKernel(): Float64Array[] {
 
 export interface LoudnessStats { integratedLufs: number; truePeakDbTP: number; samplePeakDbFS: number }
 
+import type { MasterReport } from "./master-chain.ts";
+
 export class LoudnessMeter {
   private readonly stages: ReturnType<typeof kWeighting>;
   private readonly z: Float64Array; // per channel, per stage: z1, z2
@@ -47,7 +49,8 @@ export class LoudnessMeter {
   private readonly hist: Float64Array[]; private hi = 0;
   private readonly kern = truePeakKernel();
   private tp = 0; private sp = 0;
-  constructor(readonly sampleRate: number, readonly channels: 1 | 2) {
+  /** truePeak false skips the 4x-oversampled peak (integrated loudness only; result().truePeakDbTP is the sample peak). */
+  constructor(readonly sampleRate: number, readonly channels: 1 | 2, private readonly truePeak = true) {
     this.stages = kWeighting(sampleRate);
     this.z = new Float64Array(channels * 4);
     this.subLen = Math.round(sampleRate * 0.1);
@@ -63,7 +66,7 @@ export class LoudnessMeter {
         const ax = Math.abs(x); if (ax > this.sp) this.sp = ax;
         // True peak: interpolate between the previous samples (delay TP_TAPS/2 is irrelevant for a max).
         const h = this.hist[c]; h[this.hi] = x;
-        for (const k of this.kern) {
+        if (this.truePeak) for (const k of this.kern) {
           let s = 0;
           for (let t = 0; t < TP_TAPS; t++) s += k[t] * h[(this.hi + 1 + t) % TP_TAPS];
           const as = Math.abs(s); if (as > this.tp) this.tp = as;
@@ -109,6 +112,8 @@ export interface LoudnessReport {
   limitedBy: "loudness" | "truePeak" | "none";
   /** Exact linear gain applied to every sample (the dB fields are rounded for reporting). */
   gainLinear: number;
+  /** Master chain run before this gain (tone, bass mono, limiter); absent for normalize "off". */
+  master?: MasterReport;
 }
 /** Defaults for agent / export renders: -16 LUFS integrated (web/podcast/Apple Music target), true peak <= -1 dBTP. */
 export const LOUDNESS_TARGET_LUFS = -16;

@@ -87,6 +87,16 @@ export function leadLine(song) {
   return { name: lead.name, line: monoLine(lead.notes) };
 }
 
+/** Velocity spread of the lead line (population sd). A flat lead (every note the same velocity) sounds mechanical. */
+export function leadDynamics(song) {
+  const { name, line } = leadLine(song);
+  const v = line.map((n) => n.velocity ?? 64);
+  if (v.length < 2) return { lead: name, leadNotes: v.length, velocitySd: null, velocityRange: null };
+  const mean = v.reduce((a, x) => a + x, 0) / v.length;
+  const sd = Math.sqrt(v.reduce((a, x) => a + (x - mean) ** 2, 0) / v.length);
+  return { lead: name, leadNotes: v.length, velocitySd: Math.round(sd * 10) / 10, velocityRange: Math.max(...v) - Math.min(...v) };
+}
+
 // ---------- motif + phrases ----------
 function lev(a, b) {
   if (!a.length) return b.length;
