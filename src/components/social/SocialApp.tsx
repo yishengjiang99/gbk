@@ -26,14 +26,19 @@ const target = (song: Song): ShareTarget => ({ title: song.title, handle: song.a
 export const remix = (slug: string, prompt: string) => { sessionStorage.setItem("gbk.focusComposer", "1"); sessionStorage.setItem("gbk.remixSlug", slug); sessionStorage.setItem("gbk.composerDraft", prompt.slice(0, 4000)); navigate(`s/${slug}?fork=1`); setTimeout(() => window.dispatchEvent(new Event("gbk:focus-composer")), 50); };
 const ago = (t: number) => { const s = (Date.now() - t) / 1000; return s < 60 ? "now" : s < 3600 ? `${Math.floor(s / 60)}m` : s < 86400 ? `${Math.floor(s / 3600)}h` : `${Math.floor(s / 86400)}d`; };
 
-function Stars({ song, me, onChange }: { song: Song; me: Me | null; onChange: (s: Song) => void }) {
+/** Owner rejection: the site owner's 1 star removes the song for everyone (docs/social-api.md), so it asks first. */
+export const OWNER_REJECT_CONFIRM = "Rate 1 star and remove this song? It disappears from gbk for everyone and goes to the artist's rejected list.";
+function Stars({ song, me, onChange, onRemoved }: { song: Song; me: Me | null; onChange: (s: Song) => void; onRemoved?: (slug: string) => void }) {
   const [err, setErr] = useState("");
+  const owner = !!me?.is_owner && !song.is_mine;
   const set = async (n: number) => {
     if (!me) return needSignIn("Sign in to rate songs.", { kind: "rate", slug: song.slug, stars: n }); if (song.is_mine) { setErr("You can't rate your own song"); return; }
-    try { const stars = song.my_rating === n ? null : n; const r = await social.rate(song.slug, stars); markRate(song.slug, stars); onChange({ ...song, ...r }); setErr(""); } catch (e) { setErr((e as Error).message); }
+    const stars = song.my_rating === n ? null : n;
+    if (owner && stars === 1 && !window.confirm(OWNER_REJECT_CONFIRM)) return;
+    try { const r = await social.rate(song.slug, stars); markRate(song.slug, stars); if (r.removed) { onRemoved?.(song.slug); return; } onChange({ ...song, ...r }); setErr(""); } catch (e) { setErr((e as Error).message); }
   };
   return (
-    <div className="so-stars" data-testid="stars">
+    <div className="so-stars" data-testid="stars" data-owner={owner ? "1" : undefined} title={owner ? "Your 1 star removes this song" : undefined}>
       {[1, 2, 3, 4, 5].map((n) => <button key={n} aria-label={`Rate ${n} star${n > 1 ? "s" : ""}`} data-testid={`star-${n}`} className={(song.my_rating ?? 0) >= n ? "on" : ""} onClick={() => void set(n)}>★</button>)}
       <span className="so-dim" data-testid="rating-summary">{song.rating_avg !== null ? `${song.rating_avg.toFixed(1)} (${song.rating_count})` : "no ratings"}</span>
       {err && <span className="so-err">{err}</span>}
@@ -67,7 +72,7 @@ function VizPicker() {
   );
 }
 
-function Card({ idx, song, me, playing, viz, onPlay, onUpdate, onSheet, onFilter, onOpen, cue }: { cue?: "show" | "hiding"; idx: number; song: Song; me: Me | null; playing: boolean; viz: () => VizSource; onPlay: (s: Song) => void; onUpdate: (s: Song) => void; onSheet: (s: Sheet) => void; onFilter: (f: { label?: string; tag?: string }) => void; onOpen: (slug: string, fork: boolean) => void }) {
+function Card({ idx, song, me, playing, viz, onPlay, onUpdate, onRemoved, onSheet, onFilter, onOpen, cue }: { cue?: "show" | "hiding"; idx: number; song: Song; me: Me | null; playing: boolean; viz: () => VizSource; onPlay: (s: Song) => void; onUpdate: (s: Song) => void; onRemoved?: (slug: string) => void; onSheet: (s: Sheet) => void; onFilter: (f: { label?: string; tag?: string }) => void; onOpen: (slug: string, fork: boolean) => void }) {
   const vizMode = effectiveVizMode(useVizMode());
   const cardRef = useRef<HTMLElement | null>(null); const [rail, setRail] = useState(0);
   // Compact the rail when it would run past the bottom of the visualization (short screens): never over the meta or cue.
@@ -92,7 +97,7 @@ function Card({ idx, song, me, playing, viz, onPlay, onUpdate, onSheet, onFilter
       <div className="so-meta">
         <h2 data-testid="card-title">{song.title}</h2>
         <div className="so-dim"><a href={`/u/${song.author.handle}`} onClick={(e) => { e.preventDefault(); markAction(song.slug, "profile_tap"); navigate(`u/${song.author.handle}`); }} data-testid="card-author">@{song.author.handle}</a>{song.author.badge && <span className="so-badge">{song.author.badge}</span>}{song.author.pro && <span className="so-badge so-pro" data-testid="card-pro">Pro</span>} · {song.play_count} plays{song.published_at ? ` · ${ago(song.published_at)}` : ""} · <a href={sharePayload(target(song)).x} target="_blank" rel="noopener noreferrer" data-testid="card-share-x" aria-label="Share to 𝕏" onClick={() => markAction(song.slug, "share")}>Share to 𝕏</a></div>
-        <Stars song={song} me={me} onChange={onUpdate} />
+        <Stars song={song} me={me} onChange={onUpdate} onRemoved={onRemoved} />
         <Chips song={song} onFilter={onFilter} />
         {song.prompt_shared && song.prompt_text && <div className="so-prompt" data-testid="card-prompt"><span className="so-clamp">“{song.prompt_text}”</span><button className="so-btn" data-testid="card-remix" onClick={() => remix(song.slug, song.prompt_text!)}>Remix this prompt</button></div>}
         {!song.preview && !song.media.mp3 && !song.media.wav && <div className="so-dim">No audio preview yet. Open in Studio to play.</div>}
@@ -259,7 +264,7 @@ function FeedView({ me, filter, setFilter, onSheet, onOpen, focusSlug }: { me: M
       <div className="so-feed" data-testid="feed" hidden={!!notFound} ref={feedEl} data-active={active} data-unlocked={audio.unlocked ? "1" : "0"} data-fading={audio.fading ?? ""} data-candidate={candidate}>
         <div ref={audio.host} hidden data-testid="feed-audio" />
         {!audio.unlocked && items.length > 0 && <button className="so-unlock" data-testid="tap-to-play" onClick={() => { const s = items[active]; if (s) audio.start(s, true); }}>🔊 Tap to play</button>}
-        {items.map((s, i) => <Card key={s.slug} idx={i} song={s} me={me} playing={audio.cur === s.slug} viz={audio.viz} onPlay={audio.toggle} onUpdate={(n) => setItems((p) => p.map((x) => x.slug === n.slug ? n : x))} onSheet={onSheet} onFilter={(f) => setFilter({ sort: "new", ...f })} onOpen={onOpen} cue={i === 0 && items.length > 1 && cue !== "off" ? cue : undefined} />)}
+        {items.map((s, i) => <Card key={s.slug} idx={i} song={s} me={me} playing={audio.cur === s.slug} viz={audio.viz} onPlay={audio.toggle} onUpdate={(n) => setItems((p) => p.map((x) => x.slug === n.slug ? n : x))} onRemoved={(slug) => { if (audio.cur === slug) audio.toggle(s); setItems((p) => p.filter((x) => x.slug !== slug)); }} onSheet={onSheet} onFilter={(f) => setFilter({ sort: "new", ...f })} onOpen={onOpen} cue={i === 0 && items.length > 1 && cue !== "off" ? cue : undefined} />)}
         {!loading && !items.length && !err && <div className="so-empty" data-testid="feed-empty">Nothing here yet. <button className="so-btn pri" onClick={() => navigate("studio")}>Compose the first one</button></div>}
         {err && <div className="so-empty so-err">{err} <button className="so-btn" onClick={() => void load(true)}>Retry</button></div>}
         <div ref={sentinel} className="so-sentinel">{loading ? "Loading…" : done && items.length ? "You're all caught up." : ""}</div>
@@ -385,7 +390,9 @@ export function SocialApp({ route, onOpen }: { route: SocialRoute; onOpen: (slug
   useEffect(() => {
     if (!meChecked || !me) return;
     const p = takePending("rate", "comment", "report", "profile", "inbox"); if (!p) return;
-    if (p.kind === "rate") void social.rate(p.slug, p.stars).then(() => { markRate(p.slug, p.stars); say(`Rated ${p.stars}★`); setBump((b) => b + 1); }).catch((e) => say((e as Error).message));
+    // The owner's 1 star deletes, so a 1 star queued before sign-in asks again instead of running.
+    if (p.kind === "rate" && me.is_owner && p.stars === 1 && !window.confirm(OWNER_REJECT_CONFIRM)) return;
+    if (p.kind === "rate") void social.rate(p.slug, p.stars).then((r) => { markRate(p.slug, p.stars); say(r.removed ? "Removed" : `Rated ${p.stars}★`); setBump((b) => b + 1); }).catch((e) => say((e as Error).message));
     else if (p.kind === "comment") void social.song(p.slug).then(async (song) => { try { await social.comment(p.slug, p.text); markAction(p.slug, "comment"); setSheet({ kind: "comments", song: { ...song, comment_count: song.comment_count + 1 } }); } catch (e) { say((e as Error).message); setSheet({ kind: "comments", song, draft: p.text }); } }).catch((e) => say((e as Error).message));
     else if (p.kind === "report") setSheet({ kind: "report", what: p.what, target: p.target, label: p.label });
     else if (p.kind === "profile") navigate(`u/${me.handle}`);

@@ -66,7 +66,7 @@ export function shareRoutes(app: FastifyInstance, cfg: Config, sessions: Session
     if (!guardWrite(cfg, req, reply, s)) return;
     const { slug, kind } = req.params as { slug: string; kind: string };
     const row = store.bySlug(slug);
-    if (!row || row.owner !== s.user) return reply.code(404).send({ code: "NOT_FOUND", message: "no such share of yours" });
+    if (!row || row.owner !== s.user || row.rejected_at) return reply.code(404).send({ code: "NOT_FOUND", message: "no such share of yours" });
     const buf = req.body as Buffer;
     if (!Buffer.isBuffer(buf)) return reply.code(415).send({ code: "BAD_TYPE", message: "send raw bytes" });
     if (kind === "wav") { if (!RIFF(buf)) return reply.code(422).send({ code: "INVALID_WAV", message: "not a RIFF/WAVE file" }); }
@@ -93,7 +93,8 @@ export function shareRoutes(app: FastifyInstance, cfg: Config, sessions: Session
   });
 
   const visible = (req: FastifyRequest, slug: string) => {
-    const row = store.bySlug(slug); if (!row) return null;
+    // Owner-rejected songs are archived: gone for everyone, the artist included (docs/social-api.md).
+    const row = store.bySlug(slug); if (!row || row.rejected_at) return null;
     if (row.public) return row;
     const token = req.headers["x-gbk-project-token"];
     if (typeof token === "string" && row.project_id && guestCanRead?.(token, row.project_id, row.owner)) return row;
@@ -138,7 +139,7 @@ export function shareRoutes(app: FastifyInstance, cfg: Config, sessions: Session
     if (!s) return reply.code(401).send({ code: "UNAUTHENTICATED", message: "log in" });
     if (!guardWrite(cfg, req, reply, s)) return;
     const row = store.bySlug((req.params as { slug: string }).slug);
-    if (!row || row.owner !== s.user) return reply.code(404).send({ code: "NOT_FOUND", message: "no such song of yours" });
+    if (!row || row.owner !== s.user || row.rejected_at) return reply.code(404).send({ code: "NOT_FOUND", message: "no such song of yours" });
     const p = JSON.parse(row.project_json) as { name?: string; tracks?: { name?: string }[]; notes?: unknown[]; tempos?: { bpm?: number }[]; meta?: { key?: string; style?: string; mood?: string } };
     const fallback = (p.name && p.name !== "Untitled" ? p.name : `${p.meta?.style ?? "Sketch"}${p.meta?.key ? ` in ${p.meta.key}` : ""}`).slice(0, 80);
     if (!model || !llmConfigured(cfg) || !titleLimiter.take(s.user)) return { title: fallback, source: "fallback" };
@@ -159,7 +160,7 @@ export function shareRoutes(app: FastifyInstance, cfg: Config, sessions: Session
     if (!s) return reply.code(401).send({ code: "UNAUTHENTICATED", message: "log in" });
     if (!guardWrite(cfg, req, reply, s)) return;
     const row = store.bySlug((req.params as { slug: string }).slug);
-    if (!row || row.owner !== s.user) return reply.code(404).send({ code: "NOT_FOUND", message: "no such share of yours" });
+    if (!row || row.owner !== s.user || row.rejected_at) return reply.code(404).send({ code: "NOT_FOUND", message: "no such share of yours" });
     const b = (req.body ?? {}) as { public?: unknown; title?: unknown };
     if (b.public !== undefined && typeof b.public !== "boolean") return reply.code(400).send({ code: "INVALID_ARGUMENT", message: "public must be boolean" });
     if (b.public === true && isGuestAccount(s.user) && !guestPublishOk(req, reply, s.user)) return;
@@ -175,7 +176,7 @@ export function shareRoutes(app: FastifyInstance, cfg: Config, sessions: Session
     if (!s) return reply.code(401).send({ code: "UNAUTHENTICATED", message: "log in" });
     if (!guardWrite(cfg, req, reply, s)) return;
     const row = store.bySlug((req.params as { slug: string }).slug);
-    if (!row || row.owner !== s.user) return reply.code(404).send({ code: "NOT_FOUND", message: "no such share of yours" });
+    if (!row || row.owner !== s.user || row.rejected_at) return reply.code(404).send({ code: "NOT_FOUND", message: "no such share of yours" });
     store.delete(row.slug); req.log.info({ evt: "share_delete", user: s.user, slug: row.slug }); return { ok: true, deleted: row.slug };
   });
 }

@@ -158,7 +158,7 @@ export async function buildApp(cfg: Config, deps: AppDeps = {}): Promise<{ app: 
   // P3: suggested prompt for opt-in prompt sharing = the owner's first AI Composer prompt (owner edits before sharing).
   app.get("/api/songs/:slug/prompt-suggestion", async (req, reply) => {
     const s = currentSession(req, sessions); const row = shares.bySlug((req.params as { slug: string }).slug);
-    if (!s || !row || row.owner !== s.user) return reply.code(404).send({ code: "NOT_FOUND", message: "no such song of yours" });
+    if (!s || !row || row.owner !== s.user || row.rejected_at) return reply.code(404).send({ code: "NOT_FOUND", message: "no such song of yours" });
     const c = convs.get(s.user); const first = c.messages.find((m) => m.role === "user");
     const text = typeof first?.content === "string" ? first.content : Array.isArray(first?.content) ? (first!.content as { text?: string }[]).map((x) => x.text ?? "").join(" ") : "";
     return { prompt: text.trim().slice(0, 4000) || null, sameProject: !!row.project_id && c.projectId === row.project_id };

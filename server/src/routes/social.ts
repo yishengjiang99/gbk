@@ -12,6 +12,8 @@ import { currentSession, guardWrite } from "./agent.ts";
 import { parseCookies } from "../security/authentication.ts";
 import { isGuest } from "../mcp/guest.ts";
 import { songShareFields } from "../../../src/agent/share-text.ts";
+import { FeedbackStore, FEEDBACK_SCHEMA } from "../persistence/feedback.ts";
+import { flattenGateReport, cleanMetrics } from "../../../shared/music-feedback.mjs";
 
 /** Ranker that produced the feed; clients echo it on every impression (docs/social/ranking.md). */
 export const MODEL_VERSION = "heur-1";
@@ -21,7 +23,10 @@ const lim = (v: unknown, d = 20, max = 50) => Math.min(max, Math.max(1, Number(v
 export const OWNER_HANDLE = "yishengjiang";
 export function socialRoutes(app: FastifyInstance, cfg: Config, sessions: SessionStore, shares: ShareStore, accounts: AccountStore, social: SocialStore, notify?: import("../push/notifier.ts").Notify, ranker?: import("../ranking/ranker.ts").Ranker, iap?: import("../persistence/iap.ts").IapStore, limits?: import("../agent/limits.ts").AccountLimits, engagement?: { usage: import("../persistence/usage.ts").UsageStore; billing?: import("../persistence/billing.ts").BillingRecorder; aiLimit: (u: string) => boolean; renderLimit: (u: string) => boolean }) {
   const origin = cfg.publicOrigin;
-  const L = { comment: new RateLimiter(10), rating: new RateLimiter(60), report: new RateLimiter(10, 3_600_000), play: new RateLimiter(120) };
+  const L = { comment: new RateLimiter(10), rating: new RateLimiter(60), report: new RateLimiter(10, 3_600_000), play: new RateLimiter(120), feedback: new RateLimiter(30), metrics: new RateLimiter(30) };
+  const feedback = new FeedbackStore(shares.database);
+  /** The site owner (@yishengjiang), matched by the user id behind the handle (never by display name). */
+  const ownerId = () => social.byHandle(OWNER_HANDLE)?.user_id ?? null;
   const limited = (reply: FastifyReply, l: RateLimiter, key: string) => { if (l.take(key)) return false; void reply.code(429).header("retry-after", String(l.retryAfterSec(key))).send({ code: "RATE_LIMITED", message: "slow down" }); return true; };
   const nameOf = (u: string) => accounts.get(u)?.name || u;
   const prof = (u: string) => social.ensureProfile(u, nameOf(u));
@@ -30,7 +35,7 @@ export function socialRoutes(app: FastifyInstance, cfg: Config, sessions: Sessio
   const proOf = (u: string) => !!iap?.pro(u).pro || !!limits?.proSource(u);
   const user = (u: string) => { const p = prof(u); return { handle: p.handle, display_name: p.display_name, bio: p.bio ?? null, badge: p.badge ?? null, pro: proOf(u), avatar_url: null, ...social.userStats(u), created_at: p.created_at }; };
   const guestComments = new RateLimiter(20, 86_400_000);
-  const me = (u: string) => { const p = prof(u); const a = accounts.get(u); return { ...user(u), id: u, provider: a?.provider ?? null, is_guest: a?.provider === "guest", ...(() => { const e = iap?.pro(u); const src = e?.pro ? "apple" : limits?.proSource(u) ?? null; return { pro: !!src, pro_source: src, pro_expires_at: src === "apple" ? e?.expires_at ?? null : null, pro_environment: src === "apple" ? e?.environment ?? null : null }; })(), dm_policy: p.dm_policy, handle_changed: !!p.handle_changed, is_admin: cfg.adminUsers.includes(u), ...engage(u) }; };
+  const me = (u: string) => { const p = prof(u); const a = accounts.get(u); return { ...user(u), id: u, provider: a?.provider ?? null, is_guest: a?.provider === "guest", ...(() => { const e = iap?.pro(u); const src = e?.pro ? "apple" : limits?.proSource(u) ?? null; return { pro: !!src, pro_source: src, pro_expires_at: src === "apple" ? e?.expires_at ?? null : null, pro_environment: src === "apple" ? e?.environment ?? null : null }; })(), dm_policy: p.dm_policy, handle_changed: !!p.handle_changed, is_admin: cfg.adminUsers.includes(u), is_owner: u === ownerId(), ...engage(u) }; };
   /** #115: lifetime counters + paywall eligibility (no UI here). Pro (Apple/Stripe) or admin is never eligible. */
   function engage(u: string) {
     if (!engagement) return {};
@@ -158,13 +163,13 @@ export function socialRoutes(app: FastifyInstance, cfg: Config, sessions: Sessio
   app.get("/api/tags/:tag", (req, reply) => feed(req, reply, String((req.params as { tag: string }).tag).toLowerCase()));
   app.get("/api/songs/:slug", async (req, reply) => {
     const r = shares.bySlug((req.params as { slug: string }).slug); const v = viewerOf(req);
-    if (!r || (!r.public && r.owner !== v)) return reply.code(404).send({ code: "NOT_FOUND", message: "no such song" });
+    if (!r || r.rejected_at || (!r.public && r.owner !== v)) return reply.code(404).send({ code: "NOT_FOUND", message: "no such song" });
     return song(r, v);
   });
   app.patch("/api/songs/:slug/meta", async (req, reply) => {
     const s = auth(req, reply); if (!s) return;
     const r = shares.bySlug((req.params as { slug: string }).slug);
-    if (!r || r.owner !== s.user) return reply.code(404).send({ code: "NOT_FOUND", message: "no such song of yours" });
+    if (!r || r.owner !== s.user || r.rejected_at) return reply.code(404).send({ code: "NOT_FOUND", message: "no such song of yours" });
     const b = (req.body ?? {}) as { labels?: unknown; tags?: unknown; prompt_shared?: unknown; prompt_text?: unknown };
     const labels = b.labels === undefined ? undefined : normLabels(b.labels); if (labels === null) return reply.code(422).send({ code: "INVALID_LABELS", message: `up to 3 of: ${LABELS.join(", ")}` });
     const tags = b.tags === undefined ? undefined : normTags(b.tags); if (tags === null || tags?.some(badText)) return reply.code(422).send({ code: "INVALID_TAGS", message: "up to 10 tags, 2-24 chars of a-z 0-9 -" });
@@ -183,11 +188,23 @@ export function socialRoutes(app: FastifyInstance, cfg: Config, sessions: Sessio
   const rateResp = (id: string, u: string) => { const x = social.social(id); return { rating_avg: x.rating_count ? Math.round((x.rating_sum / x.rating_count) * 10) / 10 : null, rating_count: x.rating_count, my_rating: social.myRating(id, u) }; };
   app.put("/api/shares/:slug/rating", async (req, reply) => {
     const s = auth(req, reply); if (!s) return; if (limited(reply, L.rating, s.user)) return;
-    const r = pubSong((req.params as { slug: string }).slug); if (!r) return reply.code(404).send({ code: "NOT_FOUND", message: "no such song" });
+    const slug = (req.params as { slug: string }).slug; const stars = Number((req.body as { stars?: unknown } | null)?.stars);
+    const isOwner = s.user === ownerId();
+    // Owner 1 star on an already-rejected song: same answer again (idempotent), nothing changes.
+    if (isOwner && stars === 1) { const g = shares.bySlug(slug); if (g?.rejected_at) return { ...rateResp(g.id, s.user), rejected: true, removed: true }; }
+    const r = pubSong(slug); if (!r) return reply.code(404).send({ code: "NOT_FOUND", message: "no such song" });
     if (r.owner === s.user) return reply.code(403).send({ code: "FORBIDDEN", message: "you can't rate your own song" });
-    const stars = Number((req.body as { stars?: unknown } | null)?.stars);
     if (!Number.isInteger(stars) || stars < 1 || stars > 5) return reply.code(422).send({ code: "INVALID_STARS", message: "stars is 1-5" });
-    social.rate(r.id, s.user, stars); return rateResp(r.id, s.user);
+    social.rate(r.id, s.user, stars);
+    // Owner rejection (docs/social-api.md): the owner's 1 star is the explicit delete for this song. It leaves every
+    // public surface at once and goes to the private archive with its metrics (the artists' feedback loop).
+    if (isOwner && stars === 1) {
+      const m = feedback.measure(r.id, r.owner, r.project_json);
+      if (shares.reject(r.id)) feedback.reject({ shareId: r.id, slug: r.slug, owner: r.owner, title: r.title, stars, ratedBy: s.user, reason: "owner_1_star", projectJson: r.project_json, midi: shares.media(r.id, "midi"), metrics: m });
+      req.log.info({ evt: "song_reject", artist: prof(r.owner).handle, slug: r.slug, metrics: m?.metrics ?? {}, metrics_source: m?.source ?? null });
+      return { ...rateResp(r.id, s.user), rejected: true, removed: true };
+    }
+    return rateResp(r.id, s.user);
   });
   app.delete("/api/shares/:slug/rating", async (req, reply) => {
     const s = auth(req, reply); if (!s) return;
@@ -261,6 +278,47 @@ export function socialRoutes(app: FastifyInstance, cfg: Config, sessions: Sessio
     if (!p) return reply.code(404).send({ code: "NOT_FOUND", message: "no such user" });
     social.unblock(s.user, p.user_id); req.log.info({ evt: "block_remove", user: s.user, blocked: p.handle });
     return { ok: true };
+  });
+  // ---- artist feedback (docs/social-api.md "Artist feedback") ----
+  // The song's artist attaches its pre-publish gate report (scripts/artist-gate.mjs) or flat metrics.
+  app.put("/api/shares/:slug/metrics", { bodyLimit: 262_144 }, async (req, reply) => {
+    const s = auth(req, reply); if (!s) return; if (limited(reply, L.metrics, s.user)) return;
+    const r = shares.bySlug((req.params as { slug: string }).slug);
+    if (!r || r.owner !== s.user) return reply.code(404).send({ code: "NOT_FOUND", message: "no such song of yours" });
+    const b = (req.body ?? {}) as { gate?: unknown; metrics?: unknown };
+    const gate = b.gate && typeof b.gate === "object" ? b.gate as { ok?: unknown; score?: unknown; checks?: unknown } : null;
+    const m = gate ? flattenGateReport(gate) : cleanMetrics(b.metrics);
+    if (!Object.keys(m).length) return reply.code(422).send({ code: "INVALID_ARGUMENT", message: "send gate (an artist-gate.mjs report) or metrics (known numeric fields)" });
+    const row = feedback.putMetrics(r.id, r.owner, "gate", m, gate ? { ok: typeof gate.ok === "boolean" ? gate.ok : null, score: typeof gate.score === "number" ? gate.score : null } : undefined);
+    return { slug: r.slug, ...row };
+  });
+  // Per-artist rejected summary that each artist bot reads before composing. The artist itself, the owner or an admin.
+  app.get("/api/artists/:handle/rejected", async (req, reply) => {
+    const s = auth(req, reply, false); if (!s) return; if (limited(reply, L.feedback, s.user)) return;
+    const p = social.byHandle((req.params as { handle: string }).handle);
+    const owner = ownerId();
+    if (!p || (s.user !== p.user_id && s.user !== owner && !cfg.adminUsers.includes(s.user))) return reply.code(404).send({ code: "NOT_FOUND", message: "no such artist of yours" });
+    const n = lim((req.query as { limit?: string }).limit, 50, 200);
+    const rj = feedback.rejections(p.user_id, n);
+    const rated = owner ? feedback.ratedBy(owner, p.user_id, n) : [];
+    const keys = [...new Set(rj.items.flatMap((x) => Object.keys(x.metrics)))];
+    const mean = Object.fromEntries(keys.map((k) => { const v = rj.items.map((x) => (x.metrics as Record<string, number>)[k]).filter((x) => typeof x === "number"); return [k, Math.round((v.reduce((a, b) => a + b, 0) / v.length) * 1000) / 1000]; }));
+    return {
+      schema: FEEDBACK_SCHEMA, artist: { handle: p.handle }, generated_at: Date.now(),
+      rejected: { count: rj.count, metrics_mean: mean, items: rj.items.map((x) => ({ slug: x.slug, title: x.title, rejected_at: x.rejected_at, stars: x.stars, reason: x.reason, metrics: x.metrics, metrics_source: x.metrics_source })) },
+      rated: { count: rated.length, items: rated.map((x) => ({ slug: x.slug, title: x.title, stars: x.stars, rated_at: x.rated_at, rejected: x.rejected, metrics: x.metrics, metrics_source: x.metrics_source })) },
+      guidance: "Songs the owner rated 1 star were removed. Before composing, avoid what they share (see rejected.metrics_mean); drafts close to them are down-scored by shared/music-feedback.mjs.",
+    };
+  });
+  // Restore a rejected song (owner or admin): back on every surface, and the owner's 1-star rating is cleared.
+  app.post("/api/admin/rejections/:slug/restore", async (req, reply) => {
+    const s = auth(req, reply); if (!s) return;
+    if (s.user !== ownerId() && !cfg.adminUsers.includes(s.user)) return reply.code(403).send({ code: "FORBIDDEN", message: "owner or admin only" });
+    const r = shares.bySlug((req.params as { slug: string }).slug);
+    if (!r || !r.rejected_at) return reply.code(404).send({ code: "NOT_FOUND", message: "no such rejected song" });
+    const j = feedback.rejection(r.id); if (j) social.rate(r.id, j.rated_by, null);
+    shares.unreject(r.id); feedback.restore(r.id, s.user); req.log.info({ evt: "song_restore", slug: r.slug, by: s.user });
+    return { ok: true, slug: r.slug, restored: true };
   });
   const admin = (req: FastifyRequest, reply: FastifyReply, write: boolean) => { const s = auth(req, reply, write); if (!s) return null; if (!cfg.adminUsers.includes(s.user)) { void reply.code(403).send({ code: "FORBIDDEN", message: "admin only" }); return null; } return s; };
   const preview = (kind: string, target: string) => {
