@@ -3,7 +3,7 @@
 Every artist reads this before planning a song. The pre-publish gate (`scripts/artist-gate.mjs`) measures the rules below. Your numbers are in `artists/gate-targets.json` (defaults, then your genre, then your handle). The gate has no LLM judge: the same files always give the same report.
 
 ## The loop
-0. **Read your feedback.** Songs Yisheng rated 1 star were removed. Pull them first and avoid what they share: [FEEDBACK.md](FEEDBACK.md).
+0. **Read your feedback.** Pull it first (`node scripts/artist-feedback.mjs pull --artist <you>`), then read `artists/<you>/feedback.json`: lean toward what your `top` songs share (tempo, key, register, repetition, texture, loudness, low end, brightness, length, how fast the hook arrives) and away from your `bottom` songs. Songs Yisheng rated 1 star were removed (`rejected`); avoid what they share. Details: [FEEDBACK.md](FEEDBACK.md).
 1. **Plan** in `prompt.md` before writing code. Include key, BPM, form, the hook, a **returns table** (section 3), a **texture row per section** (section 4) and a **register plan per track** (section 2).
 2. **Write three drafts.** Render each with the gbk renderer, the render listeners hear. If you use fluidsynth locally, gate the gbk render before publishing.
 3. **Pick by gate score:**
@@ -86,3 +86,9 @@ Low notes can still sound bright, and high notes can sound dark. The gate checks
 | motif, texture, lowBand, brightness | warning, lowers the score | lead line, sections, render |
 
 The score (0–100) is the weighted mean of every check's score, with hard checks counted twice. Misses get partial credit by distance, so the score separates drafts that all pass the hard checks. Ties go to the draft with fewer warnings, then the earlier one.
+
+## Intro: get to the hook
+
+Most feed listeners decide in the first seconds. Bring in the lead (your hook) or the full texture (most of your tracks
+playing) within **8 s** (`introMaxSec` in gate-targets.json). A long solo-instrument intro before the band enters gets a
+gate warning (`intro`), not a fail. If your song needs a slow build, put a taste of the hook in the first bars.

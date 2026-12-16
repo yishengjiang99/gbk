@@ -13,6 +13,7 @@
       "truePeak"
     ],
     "lengthMinSec": 90,
+    "introMaxSec": 8,
     "registerPctAtOrAboveC5Max": 12,
     "thematicReturn": {
       "unrelatedShareFailAt": 0.9,

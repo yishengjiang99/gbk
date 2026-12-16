@@ -14,6 +14,9 @@ import { isGuest } from "../mcp/guest.ts";
 import { songShareFields } from "../../../src/agent/share-text.ts";
 import { FeedbackStore, FEEDBACK_SCHEMA } from "../persistence/feedback.ts";
 import { flattenGateReport, cleanMetrics } from "../../../shared/music-feedback.mjs";
+import { UsageFeedbackStore } from "../persistence/usage-feedback.ts";
+import gateTargets from "../../../artists/gate-targets.json" with { type: "json" };
+import { isExcludedRequest } from "../security/traffic.ts";
 
 /** Ranker that produced the feed; clients echo it on every impression (docs/social/ranking.md). */
 export const MODEL_VERSION = "heur-1";
@@ -23,8 +26,10 @@ const lim = (v: unknown, d = 20, max = 50) => Math.min(max, Math.max(1, Number(v
 export const OWNER_HANDLE = "yishengjiang";
 export function socialRoutes(app: FastifyInstance, cfg: Config, sessions: SessionStore, shares: ShareStore, accounts: AccountStore, social: SocialStore, notify?: import("../push/notifier.ts").Notify, ranker?: import("../ranking/ranker.ts").Ranker, iap?: import("../persistence/iap.ts").IapStore, limits?: import("../agent/limits.ts").AccountLimits, engagement?: { usage: import("../persistence/usage.ts").UsageStore; billing?: import("../persistence/billing.ts").BillingRecorder; aiLimit: (u: string) => boolean; renderLimit: (u: string) => boolean }) {
   const origin = cfg.publicOrigin;
-  const L = { comment: new RateLimiter(10), rating: new RateLimiter(60), report: new RateLimiter(10, 3_600_000), play: new RateLimiter(120), feedback: new RateLimiter(30), metrics: new RateLimiter(30) };
+  const L = { comment: new RateLimiter(10), rating: new RateLimiter(60), report: new RateLimiter(10, 3_600_000), play: new RateLimiter(120), feedback: new RateLimiter(30), usage: new RateLimiter(30), metrics: new RateLimiter(30), adminUsage: new RateLimiter(10) };
   const feedback = new FeedbackStore(shares.database);
+  const usageFb = new UsageFeedbackStore(shares.database);
+  const storedMetrics = (id: string) => feedback.metrics(id);
   /** The site owner (@yishengjiang), matched by the user id behind the handle (never by display name). */
   const ownerId = () => social.byHandle(OWNER_HANDLE)?.user_id ?? null;
   const limited = (reply: FastifyReply, l: RateLimiter, key: string) => { if (l.take(key)) return false; void reply.code(429).header("retry-after", String(l.retryAfterSec(key))).send({ code: "RATE_LIMITED", message: "slow down" }); return true; };
@@ -181,7 +186,8 @@ export function socialRoutes(app: FastifyInstance, cfg: Config, sessions: Sessio
   app.post("/api/shares/:slug/play", async (req, reply) => {
     const r = pubSong((req.params as { slug: string }).slug); if (!r) return reply.code(404).send({ code: "NOT_FOUND", message: "no such song" });
     const who = viewerOf(req) ?? `ip:${req.ip}`; if (limited(reply, L.play, who)) return;
-    social.play(r.id, who); return { play_count: social.social(r.id).play_count };
+    // Usage feedback: crawler and X-GBK-Test plays are answered but never counted.
+    if (!isExcludedRequest(req.headers, req.url)) social.play(r.id, who); return { play_count: social.social(r.id).play_count };
   });
 
   // ---- ratings ----
@@ -292,6 +298,35 @@ export function socialRoutes(app: FastifyInstance, cfg: Config, sessions: Sessio
     const row = feedback.putMetrics(r.id, r.owner, "gate", m, gate ? { ok: typeof gate.ok === "boolean" ? gate.ok : null, score: typeof gate.score === "number" ? gate.score : null } : undefined);
     return { slug: r.slug, ...row };
   });
+  /** The artist itself, the owner or an admin may read an artist's feedback; anyone else gets 404. */
+  const artistReader = (req: FastifyRequest, reply: FastifyReply, l: RateLimiter) => {
+    const s = auth(req, reply, false); if (!s) return null; if (limited(reply, l, s.user)) return null;
+    const p = social.byHandle((req.params as { handle: string }).handle);
+    if (!p || (s.user !== p.user_id && s.user !== ownerId() && !cfg.adminUsers.includes(s.user))) { void reply.code(404).send({ code: "NOT_FOUND", message: "no such artist of yours" }); return null; }
+    return p;
+  };
+  // Per-artist "what worked / what didn't" from app usage (docs/social-api.md "Usage feedback").
+  app.get("/api/artists/:handle/feedback", async (req, reply) => {
+    const p = artistReader(req, reply, L.usage); if (!p) return;
+    const n = lim((req.query as { limit?: string }).limit, 5, 20);
+    return usageFb.summary(p, ownerId(), storedMetrics, n);
+  });
+  const ownerOrAdmin = (req: FastifyRequest, reply: FastifyReply, write: boolean) => {
+    const s = auth(req, reply, write); if (!s) return null;
+    if (s.user !== ownerId() && !cfg.adminUsers.includes(s.user)) { void reply.code(403).send({ code: "FORBIDDEN", message: "owner or admin only" }); return null; }
+    if (limited(reply, L.adminUsage, s.user)) return null; return s;
+  };
+  // Intro-skip stats and the latest weekly recompute log (proposals only; nothing is applied or committed).
+  app.get("/api/admin/usage-feedback", async (req, reply) => {
+    if (!ownerOrAdmin(req, reply, false)) return; const q = req.query as { week?: string; days?: string };
+    const week = typeof q.week === "string" && /^\d{4}-W\d{2}$/.test(q.week) ? q.week : undefined;
+    return { intro: usageFb.introStats(Math.min(60, Math.max(1, Number(q.days) || 30))), runs: usageFb.runs(week) };
+  });
+  app.post("/api/admin/usage-feedback/run", async (req, reply) => {
+    if (!ownerOrAdmin(req, reply, true)) return;
+    const r = weekly(true); req.log.info({ evt: "usage_feedback_run", ...r, manual: true }); return r;
+  });
+  const weekly = (force = false) => usageFb.weeklyRun(gateTargets as Record<string, unknown>, ownerId(), storedMetrics, force);
   // Per-artist rejected summary that each artist bot reads before composing. The artist itself, the owner or an admin.
   app.get("/api/artists/:handle/rejected", async (req, reply) => {
     const s = auth(req, reply, false); if (!s) return; if (limited(reply, L.feedback, s.user)) return;
@@ -341,5 +376,5 @@ export function socialRoutes(app: FastifyInstance, cfg: Config, sessions: Sessio
     if (action === "hide") { if (rep.kind === "comment") social.removeComment(Number(rep.target_id), "hidden"); if (rep.kind === "song") shares.setPublic(rep.target_id, false); }
     social.resolveReport(rep.id, action === "hide" ? "hidden" : "dismissed"); return { ok: true };
   });
-  return { me };
+  return { me, usageWeekly: () => weekly(false) };
 }

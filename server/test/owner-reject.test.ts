@@ -125,7 +125,7 @@ test("store: a rejected song stays archived (no republish, autosave forks a new 
   const proj = JSON.stringify({ name: "x", tracks: [{ id: "t1", name: "Piano" }, { id: "t2", name: "Empty" }], notes: [{ trackId: "t1", tick: 0, duration: 960, pitch: 76 }, { trackId: "t1", tick: 960, duration: 2880, pitch: 48 }], tempos: [{ tick: 0, microPerQuarter: 500000 }], ppq: 480 });
   const { row } = shares.upsertAutosave({ owner: "u1", projectId: "p1", title: "Song", projectJson: proj });
   shares.setPublic(row.slug, true);
-  const m = fb.measure(row.id, "u1", proj)!; assert.deepEqual(m.metrics, { pctNoteTimeAtOrAboveC5: 25, durationSec: 4, emptyTracks: 1 }); assert.equal(m.source, "server");
+  const m = fb.measure(row.id, "u1", proj)!; assert.deepEqual(m.metrics, { pctNoteTimeAtOrAboveC5: 25, durationSec: 4, emptyTracks: 1, bpm: 120, introSec: 0, fullTextureSec: 0 }); assert.equal(m.source, "server");
   assert.equal(shares.reject(row.id), true); assert.equal(shares.reject(row.id), false, "idempotent");
   assert.equal(fb.reject({ shareId: row.id, slug: row.slug, owner: "u1", title: "Song", stars: 1, ratedBy: "yj", reason: "owner_1_star", projectJson: proj, midi: null, metrics: m }), true);
   assert.equal(fb.reject({ shareId: row.id, slug: row.slug, owner: "u1", title: "Song", stars: 1, ratedBy: "yj", reason: "owner_1_star", projectJson: proj, midi: null, metrics: m }), false, "second record ignored");
