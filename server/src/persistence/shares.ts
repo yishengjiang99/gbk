@@ -7,7 +7,7 @@ import { dirname } from "node:path";
 import { deriveMidi } from "./share-media.ts";
 import { writeShareHook } from "./hook.ts";
 
-export interface ShareRow { id: string; slug: string; owner: string; title: string; project_json: string; parent_id: string | null; created_at: number; public: number; midi: Uint8Array | null; wav: Uint8Array | null; mp3: Uint8Array | null; wav_meta: string | null; project_id: string | null; updated_at: number | null; short_id?: string | null }
+export interface ShareRow { id: string; slug: string; owner: string; title: string; project_json: string; parent_id: string | null; created_at: number; public: number; midi: Uint8Array | null; wav: Uint8Array | null; mp3: Uint8Array | null; wav_meta: string | null; project_id: string | null; updated_at: number | null; short_id?: string | null; rejected_at?: number | null }
 export interface ShareView { slug: string; title: string; owner: string; createdAt: string; public: boolean; parent: { slug: string; title: string; owner: string } | null; hasMidi: boolean; hasWav: boolean; hasMp3: boolean; wav: unknown; forks: number; updatedAt: string; projectId: string | null }
 
 const SLUG = "abcdefghijkmnpqrstuvwxyz23456789";
@@ -19,7 +19,7 @@ export const nameSlug = (title: string, id: string) => { const k = kebabTitle(ti
 /** Short id from any slug form: a bare 8-char id or the trailing "-xxxxxxxx" of a name slug. */
 export const shortIdOf = (s: string) => { const m = /(?:^|-)([a-z0-9]{8})$/.exec(String(s)); return m ? m[1] : null; };
 
-const META_COLS = "id, slug, short_id, owner, title, project_json, parent_id, created_at, public, wav_meta, project_id, updated_at, midi IS NOT NULL AS hm, wav IS NOT NULL AS hw, mp3 IS NOT NULL AS h3";
+const META_COLS = "id, slug, short_id, owner, title, project_json, parent_id, created_at, public, wav_meta, project_id, updated_at, rejected_at, midi IS NOT NULL AS hm, wav IS NOT NULL AS hw, mp3 IS NOT NULL AS h3";
 type MetaRow = Omit<ShareRow, "midi" | "wav" | "mp3"> & { hm: number; hw: number; h3: number };
 const MARK = new Uint8Array(1);
 const toRow = ({ hm, hw, h3, ...r }: MetaRow): ShareRow => ({ ...r, midi: hm ? MARK : null, wav: hw ? MARK : null, mp3: h3 ? MARK : null });
@@ -44,6 +44,8 @@ export class ShareStore {
     // Name slugs: short_id is the stable random id (the old bare slug); slug = kebab(title)-short_id.
     if (!cols.includes("hook_start_ms")) this.db.exec("ALTER TABLE shares ADD COLUMN hook_start_ms INTEGER");
     if (!cols.includes("short_id")) this.db.exec("ALTER TABLE shares ADD COLUMN short_id TEXT");
+    // Owner 1-star rejection (docs/social-api.md "Owner rejection"): set once, the row is archived (never public again).
+    if (!cols.includes("rejected_at")) this.db.exec("ALTER TABLE shares ADD COLUMN rejected_at INTEGER");
     this.db.exec("UPDATE shares SET short_id = slug WHERE short_id IS NULL");
     this.db.exec("CREATE UNIQUE INDEX IF NOT EXISTS shares_short_id ON shares(short_id)");
     for (const r of this.db.prepare("SELECT id, title, short_id, slug FROM shares").all() as { id: string; title: string; short_id: string; slug: string }[]) {
@@ -66,7 +68,7 @@ export class ShareStore {
   }
   /** Auto-save: one PRIVATE row per (owner, local project id); later saves overwrite it (latest version only). */
   upsertAutosave(o: { owner: string; projectId: string; title: string; projectJson: string; parentSlug?: string | null }): { row: ShareRow; created: boolean } {
-    const cur = this.db.prepare("SELECT slug FROM shares WHERE owner = ? AND project_id = ?").get(o.owner, o.projectId) as { slug: string } | undefined;
+    const cur = this.db.prepare("SELECT slug FROM shares WHERE owner = ? AND project_id = ? AND rejected_at IS NULL").get(o.owner, o.projectId) as { slug: string } | undefined;
     if (cur) {
       this.db.prepare("UPDATE shares SET project_json = ?, updated_at = ?, title = CASE WHEN public = 1 THEN title ELSE ? END WHERE slug = ?").run(o.projectJson, Date.now(), o.title, cur.slug);
       const r = this.bySlug(cur.slug)!; this.reslug(r.id);
@@ -107,9 +109,14 @@ export class ShareStore {
   }
   /** Auto-save rewrote the notes: refresh the server MIDI so it never plays a stale (or missing) version. */
   refreshMidi(slugv: string) { const r = this.bySlug(slugv); const midi = r && deriveMidi(r.project_json); if (r && midi) this.setMedia(r.slug, "midi", midi); }
-  setPublic(slugv: string, pub: boolean) { const id = this.idOf(slugv); this.db.prepare("UPDATE shares SET public = ? WHERE id = ?").run(pub ? 1 : 0, id); if (pub) writeShareHook(this.db, id); }
+  /** A rejected (archived) song never becomes public again: publishing it is a no-op. */
+  setPublic(slugv: string, pub: boolean) { const id = this.idOf(slugv); this.db.prepare("UPDATE shares SET public = ? WHERE id = ? AND (? = 0 OR rejected_at IS NULL)").run(pub ? 1 : 0, id, pub ? 1 : 0); if (pub) writeShareHook(this.db, id); }
+  /** Owner 1-star: unpublish and archive. Idempotent; returns false when it was already rejected. */
+  reject(id: string, at = Date.now()): boolean { return Number(this.db.prepare("UPDATE shares SET public = 0, rejected_at = ? WHERE id = ? AND rejected_at IS NULL").run(at, id).changes) > 0; }
+  /** Admin restore of a rejected song: back to public. */
+  unreject(id: string) { if (Number(this.db.prepare("UPDATE shares SET rejected_at = NULL, public = 1 WHERE id = ? AND rejected_at IS NOT NULL").run(id).changes)) writeShareHook(this.db, id); }
   /** MCP project lifecycle: drop or re-own the private Studio snapshot(s) of one MCP composition. */
-  deleteByProject(owner: string, projectId: string) { this.db.prepare("DELETE FROM shares WHERE owner = ? AND project_id = ?").run(owner, projectId); }
+  deleteByProject(owner: string, projectId: string) { this.db.prepare("DELETE FROM shares WHERE owner = ? AND project_id = ? AND rejected_at IS NULL").run(owner, projectId); }
   reassignProject(fromOwner: string, toOwner: string, projectId: string) { this.db.prepare("UPDATE shares SET owner = ? WHERE owner = ? AND project_id = ?").run(toOwner, fromOwner, projectId); }
   /** Account deletion: every song of one owner (social rows go via the cleanup trigger). */
   /** Guest -> account merge: re-own every song (idempotent; a second run finds nothing). */
@@ -118,7 +125,7 @@ export class ShareStore {
   delete(slugv: string) { this.db.prepare("DELETE FROM shares WHERE id = ?").run(this.idOf(slugv)); }
   list(o: { owner?: string; limit: number; offset: number }): ShareView[] {
     const rows = (o.owner
-      ? this.db.prepare("SELECT id, slug, owner, title, parent_id, created_at, public, midi IS NOT NULL AS hm, wav IS NOT NULL AS hw, mp3 IS NOT NULL AS h3, wav_meta, project_id, updated_at FROM shares WHERE owner = ? ORDER BY COALESCE(updated_at, created_at) DESC LIMIT ? OFFSET ?").all(o.owner, o.limit, o.offset)
+      ? this.db.prepare("SELECT id, slug, owner, title, parent_id, created_at, public, midi IS NOT NULL AS hm, wav IS NOT NULL AS hw, mp3 IS NOT NULL AS h3, wav_meta, project_id, updated_at FROM shares WHERE owner = ? AND rejected_at IS NULL ORDER BY COALESCE(updated_at, created_at) DESC LIMIT ? OFFSET ?").all(o.owner, o.limit, o.offset)
       : this.db.prepare("SELECT id, slug, owner, title, parent_id, created_at, public, midi IS NOT NULL AS hm, wav IS NOT NULL AS hw, mp3 IS NOT NULL AS h3, wav_meta, project_id, updated_at FROM shares WHERE public = 1 ORDER BY created_at DESC LIMIT ? OFFSET ?").all(o.limit, o.offset)) as unknown as (ShareRow & { hm: number; hw: number; h3: number })[];
     return rows.map((r) => this.view({ ...r, midi: r.hm ? new Uint8Array(1) : null, wav: r.hw ? new Uint8Array(1) : null, mp3: r.h3 ? new Uint8Array(1) : null }));
   }
