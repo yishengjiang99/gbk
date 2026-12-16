@@ -265,6 +265,7 @@ function FeedView({ me, filter, setFilter, onSheet, onOpen, focusSlug }: { me: M
   const advancing = useRef(false);
   const goTo = useCallback((i: number) => {
     const list = itemsRef.current; const s = list[i]; if (!s) return;
+    activeRef.current = i; // synchronous, so quick repeated next/previous presses step from the right card
     setActive(i); setCandidate(i);
     const f = feedEl.current; const card = f?.querySelector<HTMLElement>(`[data-idx="${i}"]`);
     if (f && card) f.scrollTo({ top: card.offsetTop, behavior: document.hidden ? "auto" : "smooth" });
@@ -276,9 +277,10 @@ function FeedView({ me, filter, setFilter, onSheet, onOpen, focusSlug }: { me: M
     try {
       const list = itemsRef.current; if (!list.length) return;
       // Base the step on the song that ended (or is playing), falling back to the active card.
-      const playingSlug = fromEnded && audio.endedSrc.current ? audio.slugBySrc.current.get(audio.endedSrc.current) : audio.cur;
-      let idx = playingSlug ? list.findIndex((x) => x.slug === playingSlug) : -1;
-      if (idx < 0) idx = activeRef.current;
+      // The active card is the list position (set synchronously by goTo); the playing slug can lag while a song starts.
+      let idx = activeRef.current;
+      if (fromEnded && audio.endedSrc.current) { const ps = audio.slugBySrc.current.get(audio.endedSrc.current); const j = ps ? list.findIndex((x) => x.slug === ps) : -1; if (j >= 0) idx = j; }
+      if (idx >= list.length) idx = list.length - 1;
       const t = advanceTarget(idx, list.length, !doneRef.current && !!cursorRef.current, dir);
       if (t.kind === "index") { goTo(t.index); return; }
       if (t.kind === "loadMore") {
