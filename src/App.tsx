@@ -18,6 +18,8 @@ import { DEFAULT_SOUNDFONT_LABEL, DEFAULT_SOUNDFONT_PATH } from "./audio/soundfo
 import { fetchSoundFontBytes } from "./audio/sf2-fetch.ts";
 import { playerBridge } from "./workstation/player-bridge.ts";
 import { fetchSoundFontManifest, primeSoundFontCache, setActiveSoundFont } from "./audio/soundfont-loader.ts";
+import { backgroundOutput, keepAudioAlive, type BackgroundOutput } from "./audio/background-output.ts";
+
 import { volumeToMasterGainDb } from "./sf2/master-bus.ts";
 import { synthEvent } from "./synth-ingress.ts";
 import {
@@ -27,6 +29,9 @@ import {
 } from "./live-take.ts";
 import { reportError } from "./telemetry/error-reporter.ts";
 import { sfChoice } from "./audio/sf-choice.ts";
+
+let studioOut: BackgroundOutput | null = null;
+let studioKeep: (() => void) | null = null;
 
 // ---------------------------------------------------------------------------
 // Local interface definitions for SF2 internal structures accessed at runtime
@@ -1076,6 +1081,7 @@ export default function App() {
       // (this async function runs synchronously up to its first await). Resuming later needed a second tap.
       if (resume && ctx.state !== "running") {
         void ctx.resume().catch(() => undefined);
+        studioKeep ??= keepAudioAlive(() => audioCtxRef.current, () => playerBridge.playerPlaying, () => studioOut?.el ?? null);
         // Classic iOS unlock: start a 1-frame silent buffer inside the gesture so WebKit marks the context as allowed.
         try { const b = ctx.createBufferSource(); b.buffer = ctx.createBuffer(1, 1, ctx.sampleRate); b.connect(ctx.destination); b.start(0); } catch { /* best effort */ }
       }
@@ -1093,7 +1099,10 @@ export default function App() {
         analyserRef.current = analyser;
         timeDomainRef.current = new Float32Array(analyser.fftSize);
         freqDomainRef.current = new Uint8Array(analyser.frequencyBinCount);
-        analyser.connect(ctx.destination);
+        // Background playback: send the mix to a media element (MediaStream) instead of ctx.destination, so mobile
+        // browsers keep it playing when the tab/app is in the background or the screen is locked.
+        studioOut = backgroundOutput(ctx);
+        analyser.connect(studioOut.node);
       }
 
       if (loadWorklet) {
@@ -1108,6 +1117,10 @@ export default function App() {
           throw new Error("Audio was reset while loading. Press Play to reconnect.");
         }
         setAudioReady(true);
+      }
+      if (resume) {
+        studioOut?.play(); // inside the gesture (iOS); the output element exists by now
+        studioKeep ??= keepAudioAlive(() => audioCtxRef.current, () => playerBridge.playerPlaying, () => studioOut?.el ?? null);
       }
       startAnalyzerLoop();
       return { ctx, input: analyser };

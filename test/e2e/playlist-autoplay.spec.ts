@@ -13,7 +13,7 @@ async function playNearEnd(page: Page) {
   await page.getByRole("button", { name: "Play", exact: true }).click();
 }
 
-test("playlist advances automatically and stops after the final song", async ({ page }) => {
+test("playlist advances automatically and wraps to the first song after the final song (no auto-stop)", async ({ page }) => {
   await page.goto("/gbk/?player=1");
   const playlist = page.getByRole("region", { name: "MIDI playlist" });
   await playlist.getByRole("button", { name: "Never-Gonna-Give-You-Up-1.mid", exact: true }).click();
@@ -30,8 +30,9 @@ test("playlist advances automatically and stops after the final song", async ({ 
   await page.getByRole("button", { name: "Pause", exact: true }).click();
   await expect(page.getByRole("button", { name: "Play", exact: true })).toBeVisible();
   await playNearEnd(page);
-  await expect(page.getByRole("button", { name: "Play", exact: true })).toBeVisible({ timeout: 15000 });
-  await expect(page.locator(".gbk-dock")).toContainText("Queen");
+  // No auto-stop: after the last song the playlist wraps to the first and keeps playing.
+  await expect(page.locator(".gbk-dock")).not.toContainText("Queen", { timeout: 15000 });
+  await expect(page.getByRole("button", { name: "Pause", exact: true })).toBeVisible();
 });
 
 test("pausing does not advance the playlist", async ({ page }) => {
