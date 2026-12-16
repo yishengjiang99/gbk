@@ -181,6 +181,10 @@ export async function buildApp(cfg: Config, deps: AppDeps = {}): Promise<{ app: 
     trainInWorker(ranker, shares.database.location()).then((r) => { if (r && "skipped" in r) app.log.info({ evt: "rank_train_skipped", reason: r.skipped, impressions: r.impressions, n: r.n, holdout: r.holdout, min: r.min, labels: r.labels }); else if (r) app.log.info({ evt: "rank_train", version: r.version, n: r.n, holdout: r.holdout, labels: r.labels, auc: r.auc, auc_heur: r.auc_heur, auc_prev: r.auc_prev, win: r.win, lift: r.lift, lift_ci: r.lift_ci, l2: r.l2, cv: r.cv, folds: r.folds, prev: r.prev, promoted: r.promoted, demoted: r.demoted, previous: r.previous, serving: ranker.version, ms: r.ms }); })
       .catch((e) => app.log.warn({ evt: "rank_train_error", message: (e as Error).message })).finally(() => { training = false; }); }, 600_000); trainTimer.unref();
   const rescoreTimer = setInterval(() => { try { social.rescoreAll(); } catch { /* best effort */ } }, 600_000); rescoreTimer.unref();
+  // Weekly usage feedback (docs/social-api.md "Usage feedback"): Mondays 04:00-05:00 server time (clear of the 03:30
+  // retrain and the 03:30-03:40 UTC no-restart window), one run per ISO week; it only writes usage_feedback_runs rows.
+  const usageTimer = setInterval(() => { const d = new Date(); if (d.getDay() !== 1 || d.getHours() !== 4) return;
+    try { const r = socialApi.usageWeekly(); if (r.ran) app.log.info({ evt: "usage_feedback_run", ...r }); } catch (e) { app.log.warn({ evt: "usage_feedback_error", message: (e as Error).message }); } }, 600_000); usageTimer.unref();
   const mcpService = new CompositionService(cfg, mcpStore, shares, (o) => app.log.info(o));
   mcpService.proOf = (u) => limits.pro(u);
   // MCP renders run in the user's connected Studio tab or the in-chat player; with no tab (Codex, guests, headless

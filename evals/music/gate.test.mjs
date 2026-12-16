@@ -221,6 +221,16 @@ test("brightness: added hiss raises the centroid and fails, even though register
   assert.equal(r.measured.register.pctNoteTimeAtOrAboveC5, goodReport.measured.register.pctNoteTimeAtOrAboveC5);
 });
 
+test("long intro: the band waits 8 bars behind a solo piano -> intro warns (soft check), nothing else breaks", () => {
+  const g = good(), bar = 4 * g.project.ppq;
+  for (const n of g.project.notes) if (g.project.tracks.find((t) => t.id === n.trackId)?.name !== "Piano") n.tick += 8 * bar;
+  const r = gate(g);
+  assertTrips(r, "intro", "warn", ["length", "texture", "motif", "thematicReturn"]);
+  assert.ok(r.measured.intro.introSec >= 30, JSON.stringify(r.measured.intro)); // 8 bars at 64 bpm
+  assert.equal(goodReport.measured.intro.introSec, 0);
+  assert.equal(r.ok, true, "a warning never blocks publishing");
+});
+
 test("dynamics: a lead with one velocity for every note warns; the phrase-shaped lead passes", () => {
   const flat = shapedLead(good());
   const lead = flat.project.tracks.find((t) => t.name === "Tenor Sax").id;
@@ -235,7 +245,7 @@ test("dynamics: a lead with one velocity for every note warns; the phrase-shaped
 });
 
 test("every check in the gate has a broken copy above", () => {
-  const covered = ["project", "midi", "audio", "emptyTracks", "length", "register", "thematicReturn", "motif", "texture", "dynamics", "loudness", "truePeak", "lowBand", "brightness"];
+  const covered = ["project", "midi", "audio", "emptyTracks", "length", "register", "thematicReturn", "motif", "texture", "intro", "dynamics", "loudness", "truePeak", "lowBand", "brightness"];
   assert.deepEqual(goodReport.checks.map((c) => c.id).sort(), [...covered].sort());
 });
 
