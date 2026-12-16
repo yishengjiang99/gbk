@@ -12,6 +12,8 @@ import { PianoRoll } from "../explore/ExplorePage.tsx";
 import { LiveRoll, type VizSource } from "./LiveRoll.tsx";
 import { PICKER_MODES, VIZ_MODE_LABELS, effectiveVizMode, setVizMode, useVizMode } from "./viz-mode.ts";
 import { railLevel } from "./rail-fit.ts";
+import { advanceTarget, afterLoadMore } from "./feed-advance.ts";
+import { bindMediaSession, setMediaSessionSong, setMediaSessionPlayback } from "./media-session.ts";
 import { MySongs } from "../songs/MySongs.tsx";
 import { navigate } from "../../agent/routes.ts";
 import type { SocialRoute } from "../../agent/routes.ts";
@@ -113,14 +115,18 @@ function useAudio() {
   const host = useRef<HTMLDivElement | null>(null); const xf = useRef<Crossfader | null>(null);
   const [st, setSt] = useState<FadeState>({ current: null, fading: null }); const [unlocked, setUnlocked] = useState(false); const counted = useRef(new Set<string>());
   const slugBySrc = useRef(new Map<string, string>());
+  const endedRef = useRef<(() => void) | null>(null); const endedSrc = useRef<string | null>(null);
   useEffect(() => {
     const x = new Crossfader(host.current!, setSt); xf.current = x; warmSoundFont();
+    x.setOnEnded((src) => { endedSrc.current = src; endedRef.current?.(); });
     { const c = x.warm(); if (c) void loadWorklet(c).catch(() => undefined); }
     // test/debug hook (read-only counters)
     (window as unknown as { __gbkFeedAudio?: object }).__gbkFeedAudio = { playing: () => x.playingCount, live: () => x.currentIsLive, prepared: () => preparedCount(), level: () => { const a = x.analyser; if (!a) return 0; const d = new Float32Array(a.fftSize); a.getFloatTimeDomainData(d); let m = 0; for (const v of d) m = Math.max(m, Math.abs(v)); return m; } };
-    const vis = () => { if (document.hidden) x.stop(); };
-    document.addEventListener("visibilitychange", vis);
-    return () => { document.removeEventListener("visibilitychange", vis); x.dispose(); };
+    // Background playback: hiding the tab/app must NOT stop the music (it used to call x.stop() here). The mix goes
+    // through a media element (background-output.ts) that mobile browsers keep playing in the background.
+    (window as unknown as { __gbkFeedEnded?: () => void }).__gbkFeedEnded = () => endedRef.current?.();
+    Object.assign((window as unknown as { __gbkFeedAudio: object }).__gbkFeedAudio, { output: () => { const e = x.outputEl; return e ? { paused: e.paused, stream: !!e.srcObject } : null; }, ctxState: () => x.audioContext?.state ?? null, wants: () => x.wantsPlayback });
+    return () => { x.setOnEnded(null); x.dispose(); };
   }, []);
   const start = useCallback((s: Song, gesture = false) => {
     const x = xf.current!; if (gesture) x.unlock();
@@ -145,11 +151,14 @@ function useAudio() {
   const fading = st.fading ? slugBySrc.current.get(st.fading) ?? null : null;
   const viz = useCallback((): VizSource => ({ el: xf.current?.currentEl ?? null, analyser: xf.current?.analyser ?? null }), []);
   const currentEl = useCallback(() => xf.current?.currentEl ?? null, []);
-  return { cur, fading, unlocked, start, toggle, stop, fadeOut, preload, host, viz, currentEl };
+  return { cur, fading, unlocked, start, toggle, stop, fadeOut, preload, host, viz, currentEl, endedRef, endedSrc, slugBySrc, xf };
 }
 
 function FeedView({ me, filter, setFilter, onSheet, onOpen, focusSlug }: { me: Me | null; filter: { sort: string; label?: string; tag?: string }; setFilter: (f: { sort: string; label?: string; tag?: string }) => void; onSheet: (s: Sheet) => void; onOpen: (slug: string, fork: boolean) => void; focusSlug?: string }) {
-  const [items, setItems] = useState<Song[]>([]); const [cursor, setCursor] = useState<string | null>(null); const [done, setDone] = useState(false); const [err, setErr] = useState(""); const [loading, setLoading] = useState(false);
+  const [items, setItemsState] = useState<Song[]>([]); const [cursor, setCursor] = useState<string | null>(null); const [done, setDone] = useState(false);
+  // Refs mirror the list synchronously so end-of-song / Media Session handlers (which can fire while hidden) see fresh data.
+  const itemsRef = useRef<Song[]>([]); const cursorRef = useRef<string | null>(null); const doneRef = useRef(false);
+  const setItems = useCallback((u: Song[] | ((p: Song[]) => Song[])) => { const n = typeof u === "function" ? (u as (p: Song[]) => Song[])(itemsRef.current) : u; itemsRef.current = n; setItemsState(n); }, []); const [err, setErr] = useState(""); const [loading, setLoading] = useState(false);
   const [labels, setLabels] = useState<string[]>([]); const audio = useAudio(); const mv = useRef("unknown");
   const key = `${filter.sort}|${filter.label ?? ""}|${filter.tag ?? ""}|${focusSlug ?? ""}`; const live = useRef(key);
   // Share link (/s/<slug>): the shared song is pinned at the top of the feed, so it is the
@@ -163,11 +172,11 @@ function FeedView({ me, filter, setFilter, onSheet, onOpen, focusSlug }: { me: M
   // load must not land after the second one). The pin decision is made up front, not after the await,
   // so the response that wins is the one that pins.
   const seq = useRef(0);
-  const load = useCallback(async (reset: boolean) => {
+  const load = useCallback(async (reset: boolean): Promise<Song[] | null> => {
     const my = ++seq.current; setLoading(true); setErr("");
     const pin = reset && focusSlug && focusDone.current !== focusSlug ? focusSlug : null;
     if (pin) focusDone.current = pin;
-    try { const r = await social.feed({ sort: filter.sort, label: filter.label, tag: filter.tag, cursor: reset ? null : cursor, limit: 10 }); if (live.current !== key || seq.current !== my) return;
+    try { const r = await social.feed({ sort: filter.sort, label: filter.label, tag: filter.tag, cursor: reset ? null : (cursorRef.current ?? cursor), limit: 10 }); if (live.current !== key || seq.current !== my) return null;
       let pageItems = r.items;
       if (pin) {
         // A post-Publish pin (?pin=) is one-shot: drop it from the URL so a reload or a later visit ranks normally.
@@ -176,17 +185,20 @@ function FeedView({ me, filter, setFilter, onSheet, onOpen, focusSlug }: { me: M
         // further down — otherwise card 0 (another song) shows and plays for the share link.
         const inPage = pageItems.find((x) => x.slug === pin);
         const s = inPage ?? await social.song(pin).catch(() => null);
-        if (live.current !== key || seq.current !== my) return;
-        if (!s) { setNotFound(pin); return; }
+        if (live.current !== key || seq.current !== my) return null;
+        if (!s) { setNotFound(pin); return null; }
         pageItems = [s, ...pageItems.filter((x) => x.slug !== pin)];
       }
-      setItems((p) => reset ? pageItems : [...p, ...pageItems.filter((x) => !p.some((y) => y.slug === x.slug))]); setCursor(r.next_cursor); setDone(!r.next_cursor); if (r.model_version) mv.current = r.model_version; }
+      const merged = reset ? pageItems : [...itemsRef.current, ...pageItems.filter((x) => !itemsRef.current.some((y) => y.slug === x.slug))];
+      itemsRef.current = merged; cursorRef.current = r.next_cursor; doneRef.current = !r.next_cursor;
+      setItems(merged); setCursor(r.next_cursor); setDone(!r.next_cursor); if (r.model_version) mv.current = r.model_version; return merged; }
     catch (e) { if (seq.current === my) setErr((e as Error).message); } finally { if (seq.current === my) setLoading(false); }
+    return null;
   }, [filter.sort, filter.label, filter.tag, cursor, key, focusSlug]);
   const feedEl = useRef<HTMLDivElement | null>(null); const [active, setActive] = useState(0); const [candidate, setCandidate] = useState(0);
   // Section switch (chip, #tag, Browse): fade the playing song out (58 ms), then start the new section at its first card.
   const focusFirst = useRef(false);
-  useEffect(() => { live.current = key; setNotFound(null); setItems([]); setCursor(null); setDone(false); audio.fadeOut(); feedEl.current?.scrollTo({ top: 0 }); setActive(0); setCandidate(0); focusFirst.current = true; void load(true); /* eslint-disable-next-line react-hooks/exhaustive-deps */ }, [key]);
+  useEffect(() => { live.current = key; setNotFound(null); setItems([]); setCursor(null); setDone(false); cursorRef.current = null; doneRef.current = false; audio.fadeOut(); feedEl.current?.scrollTo({ top: 0 }); setActive(0); setCandidate(0); focusFirst.current = true; void load(true); /* eslint-disable-next-line react-hooks/exhaustive-deps */ }, [key]);
   useEffect(() => { if (!focusFirst.current || !items.length) return; focusFirst.current = false; const f = feedEl.current; if (!f) return; f.scrollTo({ top: 0 }); f.querySelector<HTMLElement>('[data-idx="0"]')?.focus({ preventScroll: true }); }, [items]);
   // Autoplay: the card that is >= 60% in view is active; it plays once audio is unlocked (first tap), and the next card preloads.
   useEffect(() => {
@@ -245,6 +257,54 @@ function FeedView({ me, filter, setFilter, onSheet, onOpen, focusSlug }: { me: M
     };
     window.addEventListener("keydown", onKey); return () => window.removeEventListener("keydown", onKey);
   }, [items, active, audio]);
+
+  // Auto-advance: when a song is over, play the next song in this list (no auto-stop). At the end of the loaded
+  // songs, fetch the next cursor page; when there are no more pages, wrap around to the first song.
+  // Media Session next/previous use the same steps. Works while the page is hidden (timers/events, no rAF).
+  const activeRef = useRef(0); activeRef.current = active;
+  const advancing = useRef(false);
+  const goTo = useCallback((i: number) => {
+    const list = itemsRef.current; const s = list[i]; if (!s) return;
+    setActive(i); setCandidate(i);
+    const f = feedEl.current; const card = f?.querySelector<HTMLElement>(`[data-idx="${i}"]`);
+    if (f && card) f.scrollTo({ top: card.offsetTop, behavior: document.hidden ? "auto" : "smooth" });
+    if (audio.unlocked) audio.start(s);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [audio.unlocked, audio.start]);
+  const step = useCallback(async (dir: 1 | -1, fromEnded: boolean) => {
+    if (advancing.current) return; advancing.current = true;
+    try {
+      const list = itemsRef.current; if (!list.length) return;
+      // Base the step on the song that ended (or is playing), falling back to the active card.
+      const playingSlug = fromEnded && audio.endedSrc.current ? audio.slugBySrc.current.get(audio.endedSrc.current) : audio.cur;
+      let idx = playingSlug ? list.findIndex((x) => x.slug === playingSlug) : -1;
+      if (idx < 0) idx = activeRef.current;
+      const t = advanceTarget(idx, list.length, !doneRef.current && !!cursorRef.current, dir);
+      if (t.kind === "index") { goTo(t.index); return; }
+      if (t.kind === "loadMore") {
+        const before = itemsRef.current.length;
+        const merged = await load(false);
+        goTo(afterLoadMore(before, merged ? merged.length : before));
+      }
+    } finally { advancing.current = false; }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [goTo, load, audio.cur]);
+  useEffect(() => { audio.endedRef.current = () => { void step(1, true); }; return () => { audio.endedRef.current = null; }; }, [step, audio.endedRef]);
+  // Media Session: lock screen / notification controls and metadata.
+  const stepRef = useRef(step); stepRef.current = step;
+  useEffect(() => bindMediaSession({
+    play: () => { const x = audio.xf.current; if (!x) return; if (x.currentPaused) { void x.resumeCurrent().then((ok) => { if (!ok) { const s = itemsRef.current[activeRef.current]; if (s) audio.start(s, true); } }); } },
+    pause: () => { audio.xf.current?.pauseCurrent(); },
+    next: () => { void stepRef.current(1, false); },
+    prev: () => { void stepRef.current(-1, false); },
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }), []);
+  useEffect(() => {
+    const s = audio.cur ? items.find((x) => x.slug === audio.cur) : undefined;
+    const base = (() => { try { return (import.meta as unknown as { env?: { BASE_URL?: string } }).env?.BASE_URL ?? "/"; } catch { return "/"; } })();
+    setMediaSessionSong(s ? { title: s.title, artist: `@${s.author.handle}` } : null, new URL(`${base}icon.png`, location.origin).href);
+    setMediaSessionPlayback(s ? "playing" : audio.unlocked ? "paused" : "none");
+  }, [audio.cur, audio.unlocked, items]);
   const sentinel = useRef<HTMLDivElement | null>(null);
   useEffect(() => { const el = sentinel.current; if (!el) return; const io = new IntersectionObserver((es) => { if (es.some((e) => e.isIntersecting) && !loading && !done && items.length) void load(false); }, { rootMargin: "200px" }); io.observe(el); return () => io.disconnect(); }, [load, loading, done, items.length]);
   const chip = (label: string, f: { sort: string; label?: string; tag?: string }, on: boolean, tid: string) => <button className={`so-chip ${on ? "sel" : ""}`} data-testid={tid} onClick={() => setFilter(f)}>{label}</button>;

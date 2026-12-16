@@ -219,7 +219,7 @@ APNs payload: `{ aps: { alert, badge, sound }, link: "https://compose.grepawk.co
 - The fade starts when the scroll settles on a snapped card (web: `scrollend`, or 120 ms without scroll events). It does not start while the user is still scrolling.
 - At most one voice fades out at a time. A new switch during a fade stops the stale fading voice at once, so audio never piles up.
 - Preload the active card's audio plus the next and previous cards.
-- The first tap unlocks audio (iOS). After that, settling on a card autoplays it. Pause everything when the tab or app is hidden.
+- The first tap unlocks audio (iOS). After that, settling on a card autoplays it. Playback keeps going when the tab or app is in the background or the screen is locked (the mix plays through a hidden media element; Media Session play/pause/next/previous are wired to the feed). When a song ends, the next song in the list plays; at the end of the loaded list the next cursor page is fetched, and when there are no more pages the list wraps to the first song.
 - Web applies gain through Web Audio GainNodes, because iOS Safari ignores `HTMLMediaElement.volume`.
 - **Feed section switch** (For you / New / Top / label / #tag chip, or a Browse pick): the playing song fades out over the same 58 ms at once, and the new section starts at its first card (scroll to top, first card focused, autoplay from card 0 once unlocked).
 - **Create entry / `window.gbkStudio`** (web studio; iOS reads it from the Create web view):

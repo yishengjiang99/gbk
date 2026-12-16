@@ -145,7 +145,7 @@ test("social prompt sharing: off by default, owner opts in, feed shows prompt, R
   } finally { await owner.request.delete(`/api/shares/${sh.slug}`, { headers: oh }); await owner.close(); }
 });
 
-test("social feed switch: next starts at once, old fades out 58ms on settle, one fading voice max, preload neighbours, pause when hidden", async ({ page, browser, baseURL }) => {
+test("social feed switch: next starts at once, old fades out 58ms on settle, one fading voice max, preload neighbours, keeps playing when hidden", async ({ page, browser, baseURL }) => {
   const base = new URL(baseURL!).origin;
   const owner = await browser.newContext({ baseURL }); const oh = await apiLogin(owner.request, base, "e2e-code");
   const slugs: string[] = [];
@@ -164,7 +164,9 @@ test("social feed switch: next starts at once, old fades out 58ms on settle, one
     await expect(cards.first()).toHaveAttribute("data-playing", "1");
     // real-time SF2 engine, not a prerendered file; neighbours' render plans warmed (current + next)
     expect(await page.evaluate(() => (window as unknown as FA).__gbkFeedAudio.live())).toBe(true);
-    expect(await page.getByTestId("feed-audio").evaluate((h) => [...h.querySelectorAll("audio")].filter((a) => !a.paused).length)).toBe(0);
+    // song <audio> elements are silent sources routed through Web Audio; the mix reaches the speakers through the background media element
+    expect(await page.getByTestId("feed-audio").evaluate((h) => [...h.querySelectorAll("audio")].filter((a) => !a.paused && a.dataset.testid !== "bg-audio").length)).toBe(0);
+    expect(await page.getByTestId("feed-audio").evaluate((h) => [...h.querySelectorAll<HTMLAudioElement>('audio[data-testid="bg-audio"]')].filter((a) => !a.paused && !!a.srcObject).length)).toBe(1);
     await expect.poll(() => page.evaluate(() => (window as unknown as FA).__gbkFeedAudio.prepared())).toBeGreaterThanOrEqual(2);
     // settle on card 2: card 1 fades out while card 2 fades in, then only one voice plays
     const sawFade = page.evaluate(() => new Promise<string>((res) => { const f = document.querySelector("[data-testid=feed]")!; const o = new MutationObserver(() => { if (f.getAttribute("data-fading")) { o.disconnect(); res(f.getAttribute("data-fading")!); } }); o.observe(f, { attributes: true }); setTimeout(() => res(""), 3000); }));
@@ -180,10 +182,11 @@ test("social feed switch: next starts at once, old fades out 58ms on settle, one
     expect(await samples).toBeLessThanOrEqual(2);
     await expect(cards.nth(3)).toHaveAttribute("data-playing", "1");
     await expect.poll(playing).toBe(1);
-    // tab hidden pauses everything
-    await page.evaluate(() => { Object.defineProperty(document, "hidden", { configurable: true, get: () => true }); document.dispatchEvent(new Event("visibilitychange")); });
-    await expect.poll(playing).toBe(0);
-    await expect(cards.nth(3)).toHaveAttribute("data-playing", "0");
+    // tab hidden keeps playing (background playback)
+    await page.evaluate(() => { Object.defineProperty(document, "hidden", { configurable: true, get: () => true }); Object.defineProperty(document, "visibilityState", { configurable: true, get: () => "hidden" }); document.dispatchEvent(new Event("visibilitychange")); });
+    await page.waitForTimeout(800);
+    expect(await playing()).toBe(1);
+    await expect(cards.nth(3)).toHaveAttribute("data-playing", "1");
   } finally {
     for (const s of slugs) await owner.request.delete(`/api/shares/${s}`, { headers: oh }); await owner.close();
   }

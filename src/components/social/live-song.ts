@@ -73,7 +73,7 @@ export function loadWorklet(ctx: BaseAudioContext): Promise<void> {
 }
 
 /** Start the prepared song now on ctx -> out, looping at the end (with a short tail). startMs is the hook; at/past the end clamps to 0. */
-export async function startLive(ctx: AudioContext, out: AudioNode, p: Prepared, startMs = 0): Promise<LiveVoice> {
+export async function startLive(ctx: AudioContext, out: AudioNode, p: Prepared, startMs = 0, opts: { loop?: boolean; onEnded?: () => void } = {}): Promise<LiveVoice> {
   await loadWorklet(ctx);
   const gain = ctx.createGain(); gain.gain.value = 1;
   const bus = ctx.createGain(); bus.gain.value = LIVE_HEADROOM; bus.connect(gain); gain.connect(out);
@@ -91,11 +91,20 @@ export async function startLive(ctx: AudioContext, out: AudioNode, p: Prepared, 
   }
   const loopSec = Math.max(1, Math.max(0.25, p.seconds - startSec) + 1.5);
   let t0 = ctx.currentTime; let stopped = false; let timer: ReturnType<typeof setTimeout> | undefined;
-  const kick = () => { if (stopped) return; t0 = ctx.currentTime; seqs.forEach((events, i) => nodes[i].port.postMessage({ type: "setSequence", events })); timer = setTimeout(kick, loopSec * 1000); };
+  // Feed playback plays a song once and reports the end (auto-advance to the next song); Explore previews keep looping.
+  const loop = opts.loop ?? true;
+  const kick = () => { if (stopped) return; t0 = ctx.currentTime; seqs.forEach((events, i) => nodes[i].port.postMessage({ type: "setSequence", events })); if (loop) timer = setTimeout(kick, loopSec * 1000); };
   kick();
-  return {
+  // End detection polls the audio clock (not wall time), so a suspended context never counts as "ended".
+  let endPoll: ReturnType<typeof setInterval> | undefined;
+  if (!loop && opts.onEnded) endPoll = setInterval(() => {
+    if (stopped) { clearInterval(endPoll); return; }
+    if (ctx.state !== "running") return;
+    if (ctx.currentTime - t0 >= loopSec) { clearInterval(endPoll); opts.onEnded!(); }
+  }, 250);
+    return {
     gain,
-    stop: () => { if (stopped) return; stopped = true; clearTimeout(timer); for (const n of nodes) { n.port.postMessage({ type: "setSequence", events: [] }); n.disconnect(); } gain.disconnect(); },
+    stop: () => { if (stopped) return; stopped = true; clearTimeout(timer); clearInterval(endPoll); for (const n of nodes) { n.port.postMessage({ type: "setSequence", events: [] }); n.disconnect(); } gain.disconnect(); },
     clock: { get currentTime() { return Math.max(0, ctx.currentTime - t0); }, duration: loopSec, get paused() { return stopped; } },
   };
 }

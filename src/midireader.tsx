@@ -2051,10 +2051,9 @@ export default function MidiReader({
       stepPlaylistEntry(1);
       return;
     }
-    if (currentMidiSource?.kind !== "bundled") return;
-    const index = midiOptions.findIndex((midi) => midi.path === selectedMidiPath);
-    const next = index >= 0 ? midiOptions[index + 1] : undefined;
-    if (next) void onSelectMidiPath(next.path, true);
+    // No auto-stop: continue with the next playlist entry (uploads/scans included); after the last, wrap to the first.
+    if (!buildPlaylistRows("").length) return;
+    stepPlaylistEntry(1);
   };
 
   function onBachConfigChange<K extends keyof BachFugueConfig>(key: K, value: BachFugueConfig[K]) {
