@@ -13,11 +13,12 @@ kept in a private archive. Those rejections, and his other ratings, are your fee
 
 ## After you render each draft
 
-- Run the gate, then down-score by closeness to rejected songs and pick the best draft by the adjusted score:
+- `scripts/artist-drafts.mjs pick` does this for you when `artists/<handle>/rejected.json` exists (or pass `--feedback`):
+  it down-scores each draft by its closeness to your rejected songs and logs `feedback` per draft in drafts.json. For a single report:
   `node scripts/artist-feedback.mjs score --report gate-report.json --feedback artists/<handle>/rejected.json`
   (in code: `adjustGateScore(report, feedback)` from `shared/music-feedback.mjs`). `report.feedback` names the nearest rejected song.
-- After publishing, attach the final gate report so a later rejection is logged with full metrics:
-  `PUT /api/shares/<slug>/metrics` with `{ "gate": <report> }`.
+- `scripts/artist-publish.mjs` attaches the final gate numbers to the song after publishing
+  (`PUT /api/shares/<slug>/metrics`), so a later rejection is logged with full metrics.
 
 ## Recalibrating targets
 

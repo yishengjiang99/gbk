@@ -2,10 +2,11 @@
 
 One folder per artist account, then one folder per song: `artists/<handle>/<YYYY-MM-DD>-<slug>/`, holding `prompt.md`, `notes.md`, the scripts that made the song, `project.json`, the final `.mid` and the final render.
 
-**Before writing a song, read [CRAFT.md](CRAFT.md).** It covers register, hooks and returns, texture, answer phrases, brightness and the master.
+**Before writing a song, read [CRAFT.md](CRAFT.md) and pull your rejected songs ([FEEDBACK.md](FEEDBACK.md)).** It covers register, hooks and returns, texture, answer phrases, brightness and the master.
 
 | Step | Command |
 |---|---|
+| Pull owner feedback (rejected songs, ratings) | `node scripts/artist-feedback.mjs pull --artist <handle>` → `artists/<handle>/rejected.json` |
 | Pick the best of 3 drafts | `node scripts/artist-drafts.mjs pick --artist <handle> --out <song>/drafts.json --draft d1=<dir> --draft d2=<dir> --draft d3=<dir>` |
 | Log a revision (before/after) | `node scripts/artist-drafts.mjs revise --artist <handle> --out <song>/drafts.json --name r1 --before d2=<dir> --after r1=<dir> --note "..."` |
 | Gate only | `node scripts/artist-gate.mjs --artist <handle> --dir <song>` |
