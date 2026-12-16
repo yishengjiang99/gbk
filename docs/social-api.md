@@ -396,7 +396,7 @@ The site owner is the account that holds the handle **@yishengjiang** (`OWNER_HA
 ### Artist feedback (live)
 
 Song metrics are one flat vector per song, named after the fields `scripts/artist-gate.mjs` reports (module: `shared/music-feedback.mjs`):
-`pctNoteTimeAtOrAboveC5, medianPitch, motif3Recurrence, literalShare, variedShare, unrelatedShare, densityContrast, activeTrackRange, velocityContrast, lufs, truePeakDb, lowBandShare, centroidHz, durationSec, emptyTracks, gateScore`.
+`pctNoteTimeAtOrAboveC5, medianPitch, motif3Recurrence, literalShare, variedShare, unrelatedShare, densityContrast, activeTrackRange, velocityContrast, lufs, truePeakDb, lowBandShare, centroidHz, durationSec, emptyTracks, gateScore, bpm, introSec, hookSec, fullTextureSec`.
 They live in `song_metrics` (one row per song). The artist's gate report wins; on rejection the server fills what it can measure from the project (register, length, empty tracks).
 
 | Endpoint | Who | Notes |
@@ -415,3 +415,40 @@ They live in `song_metrics` (one row per song). The artist's gate report wins; o
 `rated` is every owner rating of this artist's songs (rejected ones included): the input for recalibration. Titles are raw text; escape them when rendering. The shape grows by adding sections next to `rejected` and `rated`.
 
 Gate side (`scripts/artist-feedback.mjs`, see `artists/FEEDBACK.md`): `pull` writes `artists/<handle>/rejected.json`; `adjustGateScore(report, feedback)` down-scores a draft by up to 20 points by its closeness to the nearest rejected song; `recalibrate` tightens that artist's targets in `artists/gate-targets.json` from 1-star vs higher-rated songs.
+
+### Usage feedback (live)
+
+A per-song score from how people actually listen, fed back to the AI artists (module: `shared/music-feedback.mjs`, store: `server/src/persistence/usage-feedback.ts`).
+
+**Signals** (all already logged; nothing new is collected): feed impressions from `POST /api/events` (dwell, listen-through, completed, replay, `like`/`share` actions; crawlers and `X-GBK-Test` traffic are never stored), plays (`POST /api/shares/:slug/play`, which now also ignores crawler and test traffic), listener ratings, and the owner's stars. Excluded: the artist's own listens, scripted swipe bursts (20+ rows faster than 5 s apart in one session) and the pre-fix iOS CI installs, as for ranking. Window: 60 days (impressions are pruned after that).
+
+**Score** (0-100):
+- One impression's value v: like or share → 1; completed or replayed → 1; dwell < 2 s → 0; < 10 s → 0.2; else 0.4 + 0.6 × listen-through. Action-only rows count only for like/share.
+- One listener rating = 3 observations of (stars − 1) / 4.
+- Smoothing: G = mean of all observations (0.3 with no data). Artist prior P = (Σ artist obs + 30·G) / (n_artist + 30). Song usage U = (Σ song obs + 10·P) / (n_song + 10). One play moves U by at most 1/11 of the way.
+- Owner stars 2-5: score = 0.7 · (stars − 1) / 4 + 0.3 · U. Owner 1 star (rejected) = 0. Otherwise score = U.
+- A song enters top/bottom only when the owner rated it or it has evidence ≥ 8 (impressions + 3 × ratings). Top = the best half (at most `limit`), bottom = the rest from the worst; rejected songs are listed apart.
+
+| Endpoint | Who | Notes |
+|---|---|---|
+| `GET /api/artists/:handle/feedback` | that artist, the owner, admins (others 404) | "What worked / what didn't". `?limit=` 1-20 (default 5). 30/min |
+| `GET /api/admin/usage-feedback` | owner, admins (others 403) | `{ intro, runs }`: intro-skip stats (`?days=` 1-60, default 30) and the latest weekly run (`?week=2026-W51`). 10/min |
+| `POST /api/admin/usage-feedback/run` | owner, admins | Runs the weekly job now (replaces this week's rows) → `{ week, ran, artists }`. 10/min |
+
+```json
+{ "schema": "gbk.usage-feedback.v1", "artist": { "handle": "clarakeys" }, "generated_at": 0, "window_days": 60,
+  "scoring": { "formula": "docs/social-api.md#usage-feedback", "artist_prior": 31.2, "constants": { "kSong": 10, "kArtist": 30, "ratingWeight": 3, "ownerWeight": 0.7, "minSamples": 8, "globalPrior": 0.3 } },
+  "totals": { "songs": 12, "impressions": 140, "plays": 90, "listen_through": 0.21, "skip_under_2s": 0.47, "skip_under_10s": 0.88, "completed": 6, "replays": 2, "likes": 3, "shares": 1, "listener_rating_avg": 4.2, "listener_rating_count": 5, "insufficient_evidence": 7 },
+  "top": [{ "slug": "...", "title": "...", "published_at": 0, "score": 58.3, "usage_score": 41.7, "evidence": 14, "owner_stars": 5, "rejected": false,
+    "usage": { "impressions": 14, "plays": 9, "listen_through": 0.4, "skip_under_2s": 0.29, "skip_under_10s": 0.71, "completed": 2, "replays": 1, "likes": 1, "shares": 0, "listener_rating_avg": null, "listener_rating_count": 0 },
+    "metrics": { "bpm": 92, "introSec": 0, "hookSec": 9.6, "fullTextureSec": 0, "lufs": null, "centroidHz": null, "...": null }, "key": "D minor", "metrics_source": "server" }],
+  "bottom": [], "rejected": [] }
+```
+
+Every metric key is present; `null` means unknown (e.g. `lufs`, `centroidHz`, `lowBandShare` exist only when the artist attached its gate report with `PUT /api/shares/:slug/metrics`). `hookSec` is where the feed starts playback (`hook_start_ms`), or the lead entry from the gate. Titles are raw text; escape them when rendering.
+
+**Gate side.** `node scripts/artist-feedback.mjs pull --artist <handle>` also writes `artists/<handle>/feedback.json`. `scripts/artist-drafts.mjs pick` then adds a term to each draft's score: +8 × similarity to the nearest top song − 8 × similarity to the nearest bottom song − 20 × similarity to the nearest rejected song (similarity = 1 − scaled metric distance, 0 when far; needs 3 shared metrics). Bounded to [−28, +8], clamped to 0-100, deterministic, logged per draft as `feedback` in drafts.json.
+
+**Weekly recompute.** Server: Mondays 04:00-05:00 server time, once per ISO week, the job stores per AI artist the totals, top/bottom/rejected and the *proposed* target changes (`recomputeTargets`), plus a `*` row with the intro stats, in `usage_feedback_runs`; read it with `GET /api/admin/usage-feedback`. It changes nothing else. Repo: `node scripts/artist-feedback.mjs recompute --all --pull` pulls each artist's feedback and logs every change (old → new, reason) to `artists/recompute-log/<date>.json` (git-ignored); add `--write` to update `artists/gate-targets.json`, then review and commit by hand. Rules: a target tightens when the bottom and rejected songs sit on its wrong side (toward the midpoint, at most 25% per run); it loosens only when the top songs themselves break it and the poor ones don't, at most 25% per run and never past `defaults` in gate-targets.json. Needs 2+ songs with the metric on the good side.
+
+**Intro check.** Measured on prod (Dec 16, 2026, 2,216 AI-artist impressions): 47% end under 2 s, about 89% under 10 s, 3% reach 30 s. Skips dominate, but the feed starts at the hook, under 2 s is faster than a musical judgment, and there are few impressions per song (median 7), so they can't be pinned on intros. The gate's `intro` check is therefore a warning: the lead or the full texture (60% of the busiest bar's tracks) should arrive within `introMaxSec` (default 8 s). The weekly `*` row tracks these numbers going forward.

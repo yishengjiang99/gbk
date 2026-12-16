@@ -33,3 +33,4 @@ public/hum-models/
 # Python bytecode from ios/ and docs/asc/ scripts (tracked by accident in 1a64cb5 and 257acd0)
 __pycache__/
 *.pyc
+artists/recompute-log/

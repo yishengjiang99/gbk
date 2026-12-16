@@ -19,7 +19,7 @@ test("projectMetrics: register share by note time (drums excluded), length throu
     notes: [{ trackId: "a", tick: 0, duration: 480, pitch: 72 }, { trackId: "a", tick: 480, duration: 1440, pitch: 60 }, { trackId: "d", tick: 0, duration: 4000, pitch: 90 }],
     tempos: [{ tick: 0, microPerQuarter: 500000 }, { tick: 1920, microPerQuarter: 1000000 }] };
   // 4000 ticks: 1920 at 120 bpm (2 s) + 2080 at 60 bpm (4.333 s)
-  assert.deepEqual(projectMetrics(p), { pctNoteTimeAtOrAboveC5: 25, durationSec: 6.3, emptyTracks: 1 });
+  assert.deepEqual(projectMetrics(p), { pctNoteTimeAtOrAboveC5: 25, durationSec: 6.3, emptyTracks: 1, bpm: 120, introSec: 0, fullTextureSec: 0 });
   assert.deepEqual(projectMetrics({}), {});
 });
 

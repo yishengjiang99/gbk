@@ -234,8 +234,18 @@ test("dynamics: a lead with one velocity for every note warns; the phrase-shaped
   assert.ok(gate(shapedLead(good())).measured.dynamics.velocitySd >= 6);
 });
 
+test("long intro: the band waits 8 bars behind a solo piano -> intro warns (soft check), nothing else breaks", () => {
+  const g = good(), bar = 4 * g.project.ppq;
+  for (const n of g.project.notes) if (g.project.tracks.find((t) => t.id === n.trackId)?.name !== "Piano") n.tick += 8 * bar;
+  const r = gate(g);
+  assertTrips(r, "intro", "warn", ["length", "texture", "motif", "thematicReturn"]);
+  assert.ok(r.measured.intro.introSec >= 30, JSON.stringify(r.measured.intro)); // 8 bars at 64 bpm
+  assert.equal(goodReport.measured.intro.introSec, 0);
+  assert.equal(r.ok, true, "a warning never blocks publishing");
+});
+
 test("every check in the gate has a broken copy above", () => {
-  const covered = ["project", "midi", "audio", "emptyTracks", "length", "register", "thematicReturn", "motif", "texture", "dynamics", "loudness", "truePeak", "lowBand", "brightness"];
+  const covered = ["project", "midi", "audio", "emptyTracks", "length", "register", "thematicReturn", "motif", "texture", "dynamics", "intro", "loudness", "truePeak", "lowBand", "brightness"];
   assert.deepEqual(goodReport.checks.map((c) => c.id).sort(), [...covered].sort());
 });
 
