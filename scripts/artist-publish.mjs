@@ -4,7 +4,7 @@
 //     --title "Slow Sunday" --labels lofi --tags chill,study --prompt artists/lofiluna/2026-12-11-slow-sunday/prompt.md
 // Options: --project/--midi/--audio (explicit final files), --private, --dry-run (gate only), --base <url>.
 // Token: $GBK_ARTIST_TOKEN or /home/box/gbk-artists/<handle>.token. The token is never printed.
-// Writes gate-report.json (always) and share-url.txt (on success) into --dir.
+// Writes gate-report.json (always) and share-url.txt (on success) into --dir, and attaches the gate numbers to the song.
 // Exit codes: 0 published (or dry run passed), 1 gate failed (nothing published), 2 usage, 3 an API call failed.
 import { parseArgs } from "node:util";
 import { readFileSync, writeFileSync, existsSync } from "node:fs";
@@ -57,6 +57,10 @@ export async function publishSong(opts, { fetchImpl = fetch, readToken = default
   await call("PUT", "/api/shares/" + encodeURIComponent(slug) + "/media/midi", readFileSync(files.midiPath), "audio/midi");
   const meta = { labels, tags, ...(promptText ? { prompt_shared: true, prompt_text: promptText } : {}) };
   if (labels.length || tags.length || promptText) await call("PATCH", "/api/songs/" + encodeURIComponent(slug) + "/meta", JSON.stringify(meta), "application/json");
+  // Feedback loop (artists/FEEDBACK.md): attach the gate's numbers so an owner 1-star rejection is logged with them.
+  // Best effort: the song is already published, so a failure here only logs.
+  try { await call("PUT", "/api/shares/" + encodeURIComponent(slug) + "/metrics", JSON.stringify({ gate: { ok: report.ok, score: report.score, checks: report.checks.map(({ id, value }) => ({ id, value })) } }), "application/json"); }
+  catch (e) { log("metrics not attached (song is published): " + e.message); }
   if (dir) writeFileSync(join(dir, "share-url.txt"), created.url + "\n");
   log("published " + created.url);
   return { report, published: { slug, url: created.url } };

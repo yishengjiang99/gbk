@@ -9,7 +9,7 @@ export interface SUser { handle: string; display_name: string; bio?: string | nu
 export type PaywallReason = "export" | "ai_budget" | "render_limit" | "third_song";
 export interface MeUsage { compositions: number; ai_runs: number; renders: number; exports: number; shares: number; paywall_views: number; last_paywall_at: number | null }
 export interface MePaywall { eligible: boolean; reason: PaywallReason | null; cooldown_until: number | null; third_song_seen?: boolean }
-export interface Me extends SUser { id: string; dm_policy: "all" | "off"; handle_changed: boolean; is_admin: boolean; pro_source?: "apple" | "stripe" | null; usage?: MeUsage; paywall?: MePaywall }
+export interface Me extends SUser { id: string; dm_policy: "all" | "off"; handle_changed: boolean; is_admin: boolean; /** The site owner (@yishengjiang): a 1-star rating removes the song. */ is_owner?: boolean; pro_source?: "apple" | "stripe" | null; usage?: MeUsage; paywall?: MePaywall }
 export interface Song { slug: string; title: string; url: string; author: SUser; created_at: number; published_at: number | null; labels: string[]; tags: string[]; rating_avg: number | null; rating_count: number; comment_count: number; play_count: number; fork_count: number; my_rating: number | null; media: { mp3: string | null; wav: string | null; midi: string | null }; preview: PianoRollPreview | null; prompt_shared: boolean; prompt_text: string | null; parent_slug: string | null; is_mine: boolean; hook_start_ms?: number | null; share_title?: string; share_text?: string; x_intent_url?: string }
 export interface SComment { id: string; author: SUser; body: string; created_at: number; can_delete: boolean }
 export interface Page<T> { items: T[]; next_cursor: string | null }
@@ -30,7 +30,7 @@ export const social = {
   setMeta: (slug: string, m: { labels?: string[]; tags?: string[]; prompt_shared?: boolean; prompt_text?: string | null }) => call<Song>("PATCH", `/songs/${encodeURIComponent(slug)}/meta`, m),
   promptSuggestion: (slug: string) => call<{ prompt: string | null }>("GET", `/songs/${encodeURIComponent(slug)}/prompt-suggestion`).catch(() => ({ prompt: null })),
   tags: () => call<{ tags: { tag: string; count: number }[]; labels: { label: string; count: number }[] }>("GET", "/tags/top"),
-  rate: (slug: string, stars: number | null) => call<{ rating_avg: number | null; rating_count: number; my_rating: number | null }>(stars === null ? "DELETE" : "PUT", `/shares/${encodeURIComponent(slug)}/rating`, stars === null ? undefined : { stars }),
+  rate: (slug: string, stars: number | null) => call<{ rating_avg: number | null; rating_count: number; my_rating: number | null; rejected?: boolean; removed?: boolean }>(stars === null ? "DELETE" : "PUT", `/shares/${encodeURIComponent(slug)}/rating`, stars === null ? undefined : { stars }),
   comments: (slug: string, cursor?: string | null) => call<Page<SComment>>("GET", `/shares/${encodeURIComponent(slug)}/comments${qs({ cursor })}`),
   comment: (slug: string, body: string) => call<SComment>("POST", `/shares/${encodeURIComponent(slug)}/comments`, { body }),
   deleteComment: (id: string) => call<{ ok: true }>("DELETE", `/comments/${encodeURIComponent(id)}`),

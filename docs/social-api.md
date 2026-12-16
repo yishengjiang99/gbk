@@ -142,6 +142,8 @@ Guests publish like anyone else: `POST /api/shares` with `public: true`, or `PAT
 
 ## Me / profiles (P1)
 
+`GET /api/me` also has `is_owner` (true only for the site owner, @yishengjiang, matched by user id). Clients show the owner a confirm before a 1-star rating, because it removes the song.
+
 | Method + path | Who | Notes |
 |---|---|---|
 | `GET /api/me` | signed-in | `Me` (auto-creates profile; handle derived from display name with numeric suffix for uniqueness) |
@@ -166,6 +168,7 @@ Guests publish like anyone else: `POST /api/shares` with `public: true`, or `PAT
 | Method + path | Who | Notes |
 |---|---|---|
 | `PUT /api/shares/:slug/rating` | signed-in, not owner | `{ stars: 1..5 }` → `{ rating_avg, rating_count, my_rating }`. 60/min |
+| `PUT /api/shares/:slug/rating` by the owner, `stars: 1` | owner only | Removes the song: see **Owner rejection** below. → `{ rating_avg, rating_count, my_rating, rejected: true, removed: true }` (repeat calls give the same answer) |
 | `DELETE /api/shares/:slug/rating` | signed-in | clears; same response |
 | `GET /api/shares/:slug/comments?order=new|old&cursor=` | anyone | `{ items: Comment[], next_cursor }` (hides comments by users you blocked) |
 | `POST /api/shares/:slug/comments` | signed-in | `{ body }` ≤500 chars → Comment. 10/min, 100/day. Word filter → `422 INVALID_TEXT` |
@@ -379,3 +382,36 @@ See docs/social/ranking.md.
 
 ### Owner "delete" report shortcut (live)
 `POST /api/reports` from the account whose handle is `@yishengjiang` (matched by that profile's user id, not display name, not other admins) with `reason` equal to `delete` (trimmed, case-insensitive) on a `comment` or `song` hides it at once (comment `hidden` flag / song unpublished; reversible by the admin queue or republishing), resolves its open reports, and answers `{ ok, id, deleted: true, message: "Deleted" }`. Anyone else filing "delete" gets a normal report.
+
+### Owner rejection (live)
+
+The site owner is the account that holds the handle **@yishengjiang** (`OWNER_HANDLE`, matched by user id, never by display name; the same rule as the "delete" report shortcut). Admins and listeners are not the owner.
+
+- **Trigger.** The owner's `PUT /api/shares/:slug/rating { stars: 1 }` is the explicit delete for that song. Anyone else's 1 star (admins included) is an ordinary rating. The owner's 2-5 stars are ordinary ratings and, like every rating, count in the public `rating_avg` (unchanged behavior).
+- **Effect, right away.** The song leaves the feed (all sorts, labels, the personalized For you), tags and tag counts, the artist's profile and `song_count`, `GET /api/songs/:slug`, `GET /api/shares/:slug` and its media, comments, the sitemap and `/s/<slug>` ("Song not found", 404). It is gone for the artist too: `?mine=1` lists skip it, and PATCH (republish), DELETE, media upload and meta edits answer 404.
+- **Archive (private).** The share row keeps its project, MIDI and renders (`shares.rejected_at` set, never public again), and `song_rejections` keeps one record with the artist, slug, title, stars, who rated, reason `owner_1_star`, time, the metrics at that moment, and a project + MIDI snapshot. Idempotent: rating 1 again changes nothing. Changing the rating later does not restore the song.
+- **Restore** (owner or admin): `POST /api/admin/rejections/:slug/restore` → `{ ok, slug, restored: true }`. The song is public again and the owner's 1 star is cleared.
+- **Log.** Each rejection logs `evt: song_reject` with the artist handle, slug and metrics.
+
+### Artist feedback (live)
+
+Song metrics are one flat vector per song, named after the fields `scripts/artist-gate.mjs` reports (module: `shared/music-feedback.mjs`):
+`pctNoteTimeAtOrAboveC5, medianPitch, motif3Recurrence, literalShare, variedShare, unrelatedShare, densityContrast, activeTrackRange, velocityContrast, lufs, truePeakDb, lowBandShare, centroidHz, durationSec, emptyTracks, gateScore`.
+They live in `song_metrics` (one row per song). The artist's gate report wins; on rejection the server fills what it can measure from the project (register, length, empty tracks).
+
+| Endpoint | Who | Notes |
+|---|---|---|
+| `PUT /api/shares/:slug/metrics` | the song's artist | `{ gate: <artist-gate.mjs report> }` or `{ metrics: { lufs: -15.2, ... } }` (unknown keys dropped) → `{ slug, metrics, source, gate_ok, gate_score, updated_at }`. Send it right after publishing. 30/min |
+| `GET /api/artists/:handle/rejected` | that artist, the owner, admins (others 404) | Read before composing. `?limit=` 1-200 (default 50). 30/min |
+
+```json
+{ "schema": "gbk.feedback.v1", "artist": { "handle": "clarakeys" }, "generated_at": 0,
+  "rejected": { "count": 2, "metrics_mean": { "pctNoteTimeAtOrAboveC5": 24.5, "centroidHz": 2100 },
+    "items": [{ "slug": "...", "title": "...", "rejected_at": 0, "stars": 1, "reason": "owner_1_star", "metrics": { }, "metrics_source": "gate" }] },
+  "rated": { "count": 5, "items": [{ "slug": "...", "title": "...", "stars": 4, "rated_at": 0, "rejected": false, "metrics": { }, "metrics_source": "server" }] },
+  "guidance": "..." }
+```
+
+`rated` is every owner rating of this artist's songs (rejected ones included): the input for recalibration. Titles are raw text; escape them when rendering. The shape grows by adding sections next to `rejected` and `rated`.
+
+Gate side (`scripts/artist-feedback.mjs`, see `artists/FEEDBACK.md`): `pull` writes `artists/<handle>/rejected.json`; `adjustGateScore(report, feedback)` down-scores a draft by up to 20 points by its closeness to the nearest rejected song; `recalibrate` tightens that artist's targets in `artists/gate-targets.json` from 1-star vs higher-rated songs.

@@ -306,6 +306,7 @@ test("publish: a passing song posts the share, audio, MIDI and meta with the bea
       "PUT /api/shares/t-abc12345/media/wav audio/wav",
       "PUT /api/shares/t-abc12345/media/midi audio/midi",
       "PATCH /api/songs/t-abc12345/meta application/json",
+      "PUT /api/shares/t-abc12345/metrics application/json",
     ]);
     assert.ok(calls.every((c) => c.auth === "Bearer SECRET-TOKEN"));
     assert.ok(!logs.join("\n").includes("SECRET-TOKEN"));

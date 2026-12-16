@@ -218,7 +218,7 @@ export class CompositionService {
   importFromShare(owner: string, slug: string): { row: CompositionRow; data: Record<string, unknown> } {
     if (isGuest(owner)) throw new McpError("NOT_FOUND", "importing Studio projects requires a GBK account");
     const share = this.shares.bySlug(slug);
-    if (!share || (!share.public && share.owner !== owner)) throw new McpError("NOT_FOUND", "no such saved Studio project for this account");
+    if (!share || share.rejected_at || (!share.public && share.owner !== owner)) throw new McpError("NOT_FOUND", "no such saved Studio project for this account");
     const project = JSON.parse(share.project_json) as Project;
     project.meta = { ...(project.meta ?? {}), owner: "agent" }; // explicit import => MCP-editable copy; the Studio original is untouched
     const row = this.store.createComposition({ owner, title: project.name || share.title, projectJson: JSON.stringify(project), revision: project.revision ?? 0, source: "studio-import" });

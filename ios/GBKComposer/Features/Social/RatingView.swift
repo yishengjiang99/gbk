@@ -4,6 +4,8 @@ import SwiftUI
 struct RatingView: View {
     let song: Song
     let onChange: (Song) -> Void
+    /// Owner 1-star tap (#269): the feed confirms, then removes the song.
+    var onOwnerOneStar: (Song) -> Void = { _ in }
     @EnvironmentObject private var auth: AuthStore
     @Environment(\.requestSignIn) private var requestSignIn
     @State private var busy = false
@@ -35,6 +37,7 @@ struct RatingView: View {
     }
 
     private func rate(_ stars: Int) async {
+        if OwnerReject.asks(me: auth.me, song: song, stars: stars) { onOwnerOneStar(song); return }
         busy = true; defer { busy = false }
         let ep = song.myRating == stars ? Endpoints.clearRating(song.slug) : Endpoints.rate(song.slug, stars: stars)
         do {

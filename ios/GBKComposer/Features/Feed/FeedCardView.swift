@@ -35,6 +35,7 @@ struct FeedCardView: View {
     let playback: CardPlayback?
     var onTap: () -> Void = {}
     var onRated: (Song) -> Void = { _ in }
+    var onOwnerOneStar: (Song) -> Void = { _ in }
     var onComments: () -> Void = {}
     var onReport: () -> Void = {}
     /// Own songs only: replaces the report action in the rail (you can't report your own song).
@@ -285,7 +286,7 @@ struct FeedCardView: View {
             }
             .foregroundStyle(Theme.textSecondary)
 
-            RatingView(song: song, onChange: onRated)
+            RatingView(song: song, onChange: onRated, onOwnerOneStar: onOwnerOneStar)
 
             if !(song.labels.isEmpty && song.tags.isEmpty) {
                 TagChips(labels: song.labels, tags: song.tags, onTag: onTag)

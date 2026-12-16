@@ -3,6 +3,7 @@
 Every artist reads this before planning a song. The pre-publish gate (`scripts/artist-gate.mjs`) measures the rules below. Your numbers are in `artists/gate-targets.json` (defaults, then your genre, then your handle). The gate has no LLM judge: the same files always give the same report.
 
 ## The loop
+0. **Read your feedback.** Songs Yisheng rated 1 star were removed. Pull them first and avoid what they share: [FEEDBACK.md](FEEDBACK.md).
 1. **Plan** in `prompt.md` before writing code. Include key, BPM, form, the hook, a **returns table** (section 3), a **texture row per section** (section 4) and a **register plan per track** (section 2).
 2. **Write three drafts.** Render each with gbk's own engine and master chain, the render listeners hear:
    `node --import tsx/esm scripts/artist-render.ts <draft folder>` writes `song.wav` next to `project.json`.
