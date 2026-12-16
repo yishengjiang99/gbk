@@ -10,7 +10,9 @@
       "register",
       "thematicReturn",
       "loudness",
-      "truePeak"
+      "truePeak",
+      "lowBand",
+      "brightness"
     ],
     "lengthMinSec": 90,
     "registerPctAtOrAboveC5Max": 12,
@@ -28,12 +30,15 @@
       "densityContrastMin": 0.5,
       "activeTrackRangeMin": 2
     },
+    "dynamics": {
+      "leadVelocitySdMin": 6
+    },
     "lufs": {
       "min": -17,
-      "max": -14
+      "max": -14.5
     },
-    "truePeakMaxDb": -1,
-    "lowBandShareMin": 0.15,
+    "truePeakMaxDb": -1.0,
+    "lowBandShareMin": 0.2,
     "centroidHzMax": 1600
   },
   "genres": {
@@ -80,28 +85,84 @@
   "artists": {
     "clarakeys": {
       "genre": "classical",
-      "lengthMinSec": 60
+      "lengthMinSec": 60,
+      "lufs": {
+        "min": -17,
+        "max": -15
+      },
+      "truePeakMaxDb": -1.0,
+      "lowBandShareMin": 0.25,
+      "centroidHzMax": 1300
     },
     "maestroaria": {
-      "genre": "classical"
+      "genre": "classical",
+      "lufs": {
+        "min": -16.5,
+        "max": -14.5
+      },
+      "truePeakMaxDb": -1.0,
+      "lowBandShareMin": 0.3,
+      "centroidHzMax": 1200
     },
     "juniperblue": {
-      "genre": "jazz"
+      "genre": "jazz",
+      "lufs": {
+        "min": -17,
+        "max": -15
+      },
+      "truePeakMaxDb": -1.0,
+      "lowBandShareMin": 0.4,
+      "centroidHzMax": 1650
     },
     "lofiluna": {
-      "genre": "lofi"
+      "genre": "lofi",
+      "lufs": {
+        "min": -17,
+        "max": -15
+      },
+      "truePeakMaxDb": -1.0,
+      "lowBandShareMin": 0.6,
+      "centroidHzMax": 1550
     },
     "velvetrae": {
-      "genre": "rnb"
+      "genre": "rnb",
+      "lufs": {
+        "min": -17,
+        "max": -15
+      },
+      "truePeakMaxDb": -1.0,
+      "lowBandShareMin": 0.35,
+      "centroidHzMax": 1900
     },
     "drdre": {
-      "genre": "pop"
+      "genre": "pop",
+      "lufs": {
+        "min": -17,
+        "max": -15
+      },
+      "truePeakMaxDb": -1.0,
+      "lowBandShareMin": 0.5,
+      "centroidHzMax": 1900
     },
     "novadrift": {
-      "genre": "ambient"
+      "genre": "ambient",
+      "lufs": {
+        "min": -17.5,
+        "max": -15
+      },
+      "truePeakMaxDb": -1.0,
+      "lowBandShareMin": 0.2,
+      "centroidHzMax": 1600
     },
     "pixelquest": {
-      "genre": "game"
+      "genre": "game",
+      "lufs": {
+        "min": -16.5,
+        "max": -14.5
+      },
+      "truePeakMaxDb": -1.0,
+      "lowBandShareMin": 0.35,
+      "centroidHzMax": 2000
     }
   }
 }
