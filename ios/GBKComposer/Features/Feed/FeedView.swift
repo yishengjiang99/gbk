@@ -1,5 +1,15 @@
 import SwiftUI
 
+/// A card taken out of the feed optimistically, so a failed delete can put it back where it was.
+struct RemovedCard: Equatable {
+    let song: Song
+    let index: Int
+    let wasPinned: Bool
+    let modelVersion: String?
+    /// The card that takes its place: the next one, or the previous if it was last.
+    let successor: String?
+}
+
 @MainActor
 final class FeedViewModel: ObservableObject {
     @Published private(set) var items: [Song] = []
@@ -78,6 +88,22 @@ final class FeedViewModel: ObservableObject {
         items.removeAll { $0.slug == slug }
         modelVersions[slug] = nil
     }
+
+    /// Owner 1-star delete (#269): drop the card now; `undo` restores it if the server call fails.
+    func removeOptimistically(slug: String) -> RemovedCard? {
+        guard let i = items.firstIndex(where: { $0.slug == slug }) else { return nil }
+        let next = i + 1 < items.count ? items[i + 1].slug : (i > 0 ? items[i - 1].slug : nil)
+        let removed = RemovedCard(song: items[i], index: i, wasPinned: pinned?.slug == slug, modelVersion: modelVersions[slug], successor: next)
+        remove(slug: slug)
+        return removed
+    }
+
+    func undo(_ r: RemovedCard) {
+        guard !items.contains(where: { $0.slug == r.song.slug }) else { return }
+        items.insert(r.song, at: min(r.index, items.count))
+        if r.wasPinned { pinned = r.song }
+        modelVersions[r.song.slug] = r.modelVersion
+    }
 }
 
 struct FeedView: View {
@@ -93,6 +119,7 @@ struct FeedView: View {
     @State private var reportFor: Song?
     @State private var deleteFor: Song?
     @State private var deleteError: String?
+    @State private var rejectFor: Song?
     @State private var tagText = ""
     @State private var scrollCue = FeedViewScrollCue()
     @State private var bounceOffset: CGFloat = 0
@@ -109,6 +136,7 @@ struct FeedView: View {
                                          playback: playback(for: song),
                                          onTap: { player.toggle() },
                                          onRated: { model.update($0) },
+                                         onOwnerOneStar: { rejectFor = $0 },
                                          onComments: { commentsFor = song },
                                          onReport: { auth.gate("Sign in to report.", prompt: requestSignIn) { reportFor = song } },
                                          onDelete: { deleteFor = song },
@@ -161,6 +189,14 @@ struct FeedView: View {
             Text("This removes the song from the feed for everyone. Your project in the Studio is not deleted, so you can publish it again.")
         }
         .alert(deleteError ?? "", isPresented: Binding(get: { deleteError != nil }, set: { if !$0 { deleteError = nil } })) {}
+        .confirmationDialog("Remove this song?", isPresented: Binding(get: { rejectFor != nil }, set: { if !$0 { rejectFor = nil } }), titleVisibility: .visible) {
+            Button("Delete", role: .destructive) {
+                if let song = rejectFor { rejectFor = nil; Task { await reject(song) } }
+            }
+            Button("Cancel", role: .cancel) {}
+        } message: {
+            Text(OwnerReject.confirm)
+        }
         .sheet(item: $commentsFor) { song in
             CommentsSheet(song: song) { delta in
                 var s = song; s.commentCount = max(0, s.commentCount + delta); model.update(s)
@@ -248,6 +284,25 @@ struct FeedView: View {
             model.remove(slug: song.slug)
         } catch {
             deleteError = "Couldn't delete the song. Please try again."
+        }
+    }
+
+    /// Owner confirmed a 1-star delete: the card leaves at once and the next song shows; `PUT .../rating {stars: 1}`
+    /// removes it on the server (#269). On failure the card goes back and a short error shows.
+    private func reject(_ song: Song) async {
+        // Move to the successor before the card leaves, so the items change doesn't fall back to card 0.
+        let wasVisible = visibleSlug == song.slug
+        if wasVisible, let i = model.items.firstIndex(where: { $0.slug == song.slug }) {
+            visibleSlug = i + 1 < model.items.count ? model.items[i + 1].slug : (i > 0 ? model.items[i - 1].slug : nil)
+        }
+        guard let removed = model.removeOptimistically(slug: song.slug) else { return }
+        do {
+            _ = try await APIClient.shared.send(Endpoints.rate(song.slug, stars: 1), as: RatingSummary.self)
+            ImpressionLogger.shared.markRate(stars: 1, song: song.slug)
+        } catch {
+            model.undo(removed)
+            if wasVisible { visibleSlug = song.slug }
+            deleteError = "Couldn't remove the song. Please try again."
         }
     }
 

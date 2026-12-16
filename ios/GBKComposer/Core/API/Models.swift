@@ -29,6 +29,8 @@ struct Me: Codable, Hashable {
     let dmPolicy: String?
     let handleChanged: Bool?
     let isAdmin: Bool?
+    /// Site owner (@yishengjiang), matched by user id on the server (#269): a 1-star rating removes the song.
+    var isOwner: Bool? = nil
     /// `"google"|"apple"|"phone"|"github"|"guest"` (guest-accounts spec).
     let provider: String?
     let isGuest: Bool?
@@ -172,6 +174,16 @@ struct RatingSummary: Codable, Hashable {
     let ratingAvg: Double?
     let ratingCount: Int
     let myRating: Int?
+    /// Owner 1-star rejection (#269): the song was removed.
+    var removed: Bool? = nil
+}
+
+/// Owner rejection (#269): only the site owner's 1 star (not a clear, not on his own song) asks to delete.
+enum OwnerReject {
+    static let confirm = "Rate 1 star and remove this song? It disappears from gbk for everyone and goes to the artist's rejected list."
+    static func asks(me: Me?, song: Song, stars: Int) -> Bool {
+        me?.isOwner == true && stars == 1 && song.myRating != 1 && !song.isMine
+    }
 }
 
 struct Comment: Codable, Hashable, Identifiable {
