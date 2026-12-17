@@ -1,0 +1,398 @@
+{
+  "ok": true,
+  "score": 100,
+  "hardFails": [],
+  "warnings": [],
+  "artist": "juniperblue",
+  "genre": "jazz",
+  "targets": {
+    "hardChecks": [
+      "project",
+      "midi",
+      "audio",
+      "emptyTracks",
+      "length",
+      "register",
+      "thematicReturn",
+      "loudness",
+      "truePeak",
+      "lowBand",
+      "brightness"
+    ],
+    "lengthMinSec": 90,
+    "introMaxSec": 8,
+    "registerPctAtOrAboveC5Max": 12,
+    "thematicReturn": {
+      "unrelatedShareFailAt": 0.9,
+      "motif3RecurrenceFailBelow": 0.15
+    },
+    "motif": {
+      "motif3RecurrenceMin": 0.3,
+      "variedShareMin": 0.2,
+      "literalShareMax": 0.6,
+      "unrelatedShareMax": 0.6
+    },
+    "texture": {
+      "densityContrastMin": 0.5,
+      "activeTrackRangeMin": 2
+    },
+    "dynamics": {
+      "leadVelocitySdMin": 6
+    },
+    "lufs": {
+      "min": -17,
+      "max": -15
+    },
+    "truePeakMaxDb": -1,
+    "lowBandShareMin": 0.4,
+    "centroidHzMax": 1650
+  },
+  "checks": [
+    {
+      "id": "project",
+      "hard": true,
+      "status": "pass",
+      "value": {
+        "tracks": 5,
+        "notes": 2628
+      },
+      "target": "gbk project JSON with tracks[] and notes[]",
+      "score": 1
+    },
+    {
+      "id": "midi",
+      "hard": true,
+      "status": "pass",
+      "value": {
+        "notes": 2628,
+        "tracks": 5
+      },
+      "target": "parses and has notes",
+      "score": 1
+    },
+    {
+      "id": "audio",
+      "hard": true,
+      "status": "pass",
+      "value": {
+        "durationSec": 163,
+        "sampleRate": 44100
+      },
+      "target": "the final gbk render (MP3 or WAV)",
+      "score": 1
+    },
+    {
+      "id": "emptyTracks",
+      "hard": true,
+      "status": "pass",
+      "value": [],
+      "target": "no tracks without notes",
+      "score": 1
+    },
+    {
+      "id": "length",
+      "hard": true,
+      "status": "pass",
+      "value": {
+        "durationSec": 163,
+        "from": "render"
+      },
+      "target": {
+        "minSec": 90
+      },
+      "score": 1
+    },
+    {
+      "id": "register",
+      "hard": true,
+      "status": "pass",
+      "value": {
+        "pctNoteTimeAtOrAboveC5": 1.7,
+        "pctNoteTimeBelowC3": 23.3,
+        "medianPitch": 61,
+        "maxPitch": 76
+      },
+      "target": {
+        "pctNoteTimeAtOrAboveC5Max": 12
+      },
+      "score": 1
+    },
+    {
+      "id": "thematicReturn",
+      "hard": true,
+      "status": "pass",
+      "value": {
+        "motif3Recurrence": 0.53,
+        "unrelatedShare": 0.39,
+        "lead": "French Horn"
+      },
+      "target": {
+        "failWhen": "unrelatedShare >= 0.9 and motif3Recurrence < 0.15"
+      },
+      "score": 1
+    },
+    {
+      "id": "motif",
+      "hard": false,
+      "status": "pass",
+      "value": {
+        "motif3Recurrence": 0.53,
+        "literalShare": 0.32,
+        "variedShare": 0.29,
+        "unrelatedShare": 0.39,
+        "phrases2bar": 31
+      },
+      "target": {
+        "motif3RecurrenceMin": 0.3,
+        "variedShareMin": 0.2,
+        "literalShareMax": 0.6,
+        "unrelatedShareMax": 0.6
+      },
+      "score": 1
+    },
+    {
+      "id": "texture",
+      "hard": false,
+      "status": "pass",
+      "value": {
+        "densityContrast": 0.78,
+        "activeTrackRange": 3,
+        "velocityContrast": 12.8,
+        "sections": 15,
+        "sectionSource": "project.meta.sections"
+      },
+      "target": {
+        "passWhen": "densityContrast >= 0.5 or activeTrackRange >= 2"
+      },
+      "score": 1
+    },
+    {
+      "id": "intro",
+      "hard": false,
+      "status": "pass",
+      "value": {
+        "introSec": 0,
+        "leadEntrySec": 5.6,
+        "fullTextureSec": 0,
+        "bpm": 168
+      },
+      "target": {
+        "introMaxSec": 8
+      },
+      "score": 1
+    },
+    {
+      "id": "dynamics",
+      "hard": false,
+      "status": "pass",
+      "value": {
+        "lead": "French Horn",
+        "velocitySd": 7.3,
+        "velocityRange": 51
+      },
+      "target": {
+        "leadVelocitySdMin": 6
+      },
+      "score": 1
+    },
+    {
+      "id": "loudness",
+      "hard": true,
+      "status": "pass",
+      "value": {
+        "lufs": -16
+      },
+      "target": {
+        "min": -17,
+        "max": -15
+      },
+      "score": 1
+    },
+    {
+      "id": "truePeak",
+      "hard": true,
+      "status": "pass",
+      "value": {
+        "truePeakDb": -1.1,
+        "samplePeakDb": -1.1
+      },
+      "target": {
+        "maxDb": -1
+      },
+      "score": 1
+    },
+    {
+      "id": "lowBand",
+      "hard": true,
+      "status": "pass",
+      "value": {
+        "lowBandShare": 0.524,
+        "subShare": 0.073
+      },
+      "target": {
+        "min": 0.4
+      },
+      "score": 1
+    },
+    {
+      "id": "brightness",
+      "hard": true,
+      "status": "pass",
+      "value": {
+        "centroidHz": 1221,
+        "presenceShare": 0.004,
+        "airShare": 0
+      },
+      "target": {
+        "centroidHzMax": 1650
+      },
+      "score": 1
+    }
+  ],
+  "measured": {
+    "audio": {
+      "durationSec": 163,
+      "sampleRate": 44100,
+      "lufs": -16,
+      "samplePeakDb": -1.1,
+      "truePeakDb": -1.1,
+      "lowBandShare": 0.524,
+      "subShare": 0.073,
+      "presenceShare": 0.004,
+      "airShare": 0,
+      "centroidHz": 1221
+    },
+    "register": {
+      "pctNoteTimeAtOrAboveC5": 1.7,
+      "pctNoteTimeBelowC3": 23.3,
+      "medianPitch": 61,
+      "maxPitch": 76,
+      "highTracks": []
+    },
+    "motif": {
+      "lead": "French Horn",
+      "leadNotes": 236,
+      "leadMedianPitch": 66,
+      "motif3Recurrence": 0.53,
+      "phrases2bar": 31,
+      "literalShare": 0.32,
+      "variedShare": 0.29,
+      "unrelatedShare": 0.39
+    },
+    "texture": {
+      "sectionSource": "project.meta.sections",
+      "sections": [
+        {
+          "name": "Intro",
+          "notesPerBeat": 2.69,
+          "activeTracks": 4,
+          "meanVelocity": 66.8
+        },
+        {
+          "name": "Head A1",
+          "notesPerBeat": 6.13,
+          "activeTracks": 5,
+          "meanVelocity": 66.7
+        },
+        {
+          "name": "Head A2",
+          "notesPerBeat": 6.25,
+          "activeTracks": 5,
+          "meanVelocity": 65.7
+        },
+        {
+          "name": "Head B",
+          "notesPerBeat": 5.5,
+          "activeTracks": 5,
+          "meanVelocity": 63.1
+        },
+        {
+          "name": "Head A3",
+          "notesPerBeat": 6.44,
+          "activeTracks": 5,
+          "meanVelocity": 66.7
+        },
+        {
+          "name": "Vibes solo A1",
+          "notesPerBeat": 6.25,
+          "activeTracks": 4,
+          "meanVelocity": 64.8
+        },
+        {
+          "name": "Vibes solo A2",
+          "notesPerBeat": 7.16,
+          "activeTracks": 4,
+          "meanVelocity": 66.7
+        },
+        {
+          "name": "Vibes solo B",
+          "notesPerBeat": 7.06,
+          "activeTracks": 5,
+          "meanVelocity": 71.4
+        },
+        {
+          "name": "Vibes solo A3",
+          "notesPerBeat": 6.53,
+          "activeTracks": 4,
+          "meanVelocity": 71
+        },
+        {
+          "name": "Bass and drums",
+          "notesPerBeat": 4.44,
+          "activeTracks": 2,
+          "meanVelocity": 60.8
+        },
+        {
+          "name": "Trading fours",
+          "notesPerBeat": 4.41,
+          "activeTracks": 4,
+          "meanVelocity": 72.1
+        },
+        {
+          "name": "Out A",
+          "notesPerBeat": 5.91,
+          "activeTracks": 4,
+          "meanVelocity": 68.6
+        },
+        {
+          "name": "Out B",
+          "notesPerBeat": 6.09,
+          "activeTracks": 5,
+          "meanVelocity": 65.8
+        },
+        {
+          "name": "Final A",
+          "notesPerBeat": 6.03,
+          "activeTracks": 5,
+          "meanVelocity": 71.6
+        },
+        {
+          "name": "Coda",
+          "notesPerBeat": 5.19,
+          "activeTracks": 5,
+          "meanVelocity": 59.3
+        }
+      ],
+      "densityContrast": 0.78,
+      "activeTrackRange": 3,
+      "velocityContrast": 12.8
+    },
+    "intro": {
+      "fullTextureSec": 0,
+      "leadEntrySec": 5.6,
+      "introSec": 0,
+      "bpm": 168
+    },
+    "dynamics": {
+      "lead": "French Horn",
+      "leadNotes": 236,
+      "velocitySd": 7.3,
+      "velocityRange": 51
+    }
+  },
+  "inputs": {
+    "project": "artists/juniperblue/2026-12-17-hornbeam-lydian/project.json",
+    "midi": "artists/juniperblue/2026-12-17-hornbeam-lydian/hornbeam_lydian.mid",
+    "audio": "artists/juniperblue/2026-12-17-hornbeam-lydian/hornbeam_lydian.mp3"
+  }
+}

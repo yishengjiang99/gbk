@@ -1,0 +1,739 @@
+{
+  "artist": "juniperblue",
+  "genre": "jazz",
+  "rule": "pick the draft with no hard gate fails and the highest gate score (scripts/artist-gate.mjs); ties go to fewer warnings, then the earlier draft",
+  "drafts": [
+    {
+      "name": "d1",
+      "ok": true,
+      "score": 100,
+      "hardFails": [],
+      "warnings": [],
+      "inputs": {
+        "project": "artists/juniperblue/2026-12-17-hornbeam-lydian/drafts/d1/project.json",
+        "midi": "artists/juniperblue/2026-12-17-hornbeam-lydian/drafts/d1/d1.mid",
+        "audio": "artists/juniperblue/2026-12-17-hornbeam-lydian/drafts/d1/song.wav"
+      },
+      "values": {
+        "project": {
+          "status": "pass",
+          "value": {
+            "tracks": 5,
+            "notes": 2717
+          }
+        },
+        "midi": {
+          "status": "pass",
+          "value": {
+            "notes": 2717,
+            "tracks": 5
+          }
+        },
+        "audio": {
+          "status": "pass",
+          "value": {
+            "durationSec": 163,
+            "sampleRate": 44100
+          }
+        },
+        "emptyTracks": {
+          "status": "pass",
+          "value": []
+        },
+        "length": {
+          "status": "pass",
+          "value": {
+            "durationSec": 163,
+            "from": "render"
+          }
+        },
+        "register": {
+          "status": "pass",
+          "value": {
+            "pctNoteTimeAtOrAboveC5": 1.5,
+            "pctNoteTimeBelowC3": 26.1,
+            "medianPitch": 60,
+            "maxPitch": 76
+          }
+        },
+        "thematicReturn": {
+          "status": "pass",
+          "value": {
+            "motif3Recurrence": 0.53,
+            "unrelatedShare": 0.39,
+            "lead": "French Horn"
+          }
+        },
+        "motif": {
+          "status": "pass",
+          "value": {
+            "motif3Recurrence": 0.53,
+            "literalShare": 0.32,
+            "variedShare": 0.29,
+            "unrelatedShare": 0.39,
+            "phrases2bar": 31
+          }
+        },
+        "texture": {
+          "status": "pass",
+          "value": {
+            "densityContrast": 0.54,
+            "activeTrackRange": 3,
+            "velocityContrast": 13.4,
+            "sections": 15,
+            "sectionSource": "project.meta.sections"
+          }
+        },
+        "intro": {
+          "status": "pass",
+          "value": {
+            "introSec": 0,
+            "leadEntrySec": 5.6,
+            "fullTextureSec": 0,
+            "bpm": 168
+          }
+        },
+        "dynamics": {
+          "status": "pass",
+          "value": {
+            "lead": "French Horn",
+            "velocitySd": 7.2,
+            "velocityRange": 52
+          }
+        },
+        "loudness": {
+          "status": "pass",
+          "value": {
+            "lufs": -16
+          }
+        },
+        "truePeak": {
+          "status": "pass",
+          "value": {
+            "truePeakDb": -1.2,
+            "samplePeakDb": -1.2
+          }
+        },
+        "lowBand": {
+          "status": "pass",
+          "value": {
+            "lowBandShare": 0.448,
+            "subShare": 0.133
+          }
+        },
+        "brightness": {
+          "status": "pass",
+          "value": {
+            "centroidHz": 1060,
+            "presenceShare": 0.007,
+            "airShare": 0
+          }
+        }
+      },
+      "feedback": {
+        "baseScore": 100,
+        "term": 0,
+        "nearestTop": {
+          "slug": "lantern-orchard-hz9z924b",
+          "distance": 1.491,
+          "shared": 4
+        },
+        "nearestBottom": {
+          "slug": "ironwood-run-4qwxbgtf",
+          "distance": 1.538,
+          "shared": 4
+        },
+        "nearestRejected": null
+      }
+    },
+    {
+      "name": "d2",
+      "ok": true,
+      "score": 99,
+      "hardFails": [],
+      "warnings": [
+        "motif"
+      ],
+      "inputs": {
+        "project": "artists/juniperblue/2026-12-17-hornbeam-lydian/drafts/d2/project.json",
+        "midi": "artists/juniperblue/2026-12-17-hornbeam-lydian/drafts/d2/d2.mid",
+        "audio": "artists/juniperblue/2026-12-17-hornbeam-lydian/drafts/d2/song.wav"
+      },
+      "values": {
+        "project": {
+          "status": "pass",
+          "value": {
+            "tracks": 5,
+            "notes": 2283
+          }
+        },
+        "midi": {
+          "status": "pass",
+          "value": {
+            "notes": 2283,
+            "tracks": 5
+          }
+        },
+        "audio": {
+          "status": "pass",
+          "value": {
+            "durationSec": 186.2,
+            "sampleRate": 44100
+          }
+        },
+        "emptyTracks": {
+          "status": "pass",
+          "value": []
+        },
+        "length": {
+          "status": "pass",
+          "value": {
+            "durationSec": 186.2,
+            "from": "render"
+          }
+        },
+        "register": {
+          "status": "pass",
+          "value": {
+            "pctNoteTimeAtOrAboveC5": 1.7,
+            "pctNoteTimeBelowC3": 17.2,
+            "medianPitch": 62,
+            "maxPitch": 75
+          }
+        },
+        "thematicReturn": {
+          "status": "pass",
+          "value": {
+            "motif3Recurrence": 0.22,
+            "unrelatedShare": 0.55,
+            "lead": "Tenor Sax"
+          }
+        },
+        "motif": {
+          "status": "warn",
+          "value": {
+            "motif3Recurrence": 0.22,
+            "literalShare": 0,
+            "variedShare": 0.45,
+            "unrelatedShare": 0.55,
+            "phrases2bar": 20
+          }
+        },
+        "texture": {
+          "status": "pass",
+          "value": {
+            "densityContrast": 0.58,
+            "activeTrackRange": 2,
+            "velocityContrast": 9.6,
+            "sections": 7,
+            "sectionSource": "project.meta.sections"
+          }
+        },
+        "intro": {
+          "status": "pass",
+          "value": {
+            "introSec": 0,
+            "leadEntrySec": 5.8,
+            "fullTextureSec": 0,
+            "bpm": 76
+          }
+        },
+        "dynamics": {
+          "status": "pass",
+          "value": {
+            "lead": "Tenor Sax",
+            "velocitySd": 6.4,
+            "velocityRange": 39
+          }
+        },
+        "loudness": {
+          "status": "pass",
+          "value": {
+            "lufs": -16
+          }
+        },
+        "truePeak": {
+          "status": "pass",
+          "value": {
+            "truePeakDb": -1.2,
+            "samplePeakDb": -1.2
+          }
+        },
+        "lowBand": {
+          "status": "pass",
+          "value": {
+            "lowBandShare": 0.497,
+            "subShare": 0.151
+          }
+        },
+        "brightness": {
+          "status": "pass",
+          "value": {
+            "centroidHz": 1304,
+            "presenceShare": 0.08,
+            "airShare": 0
+          }
+        }
+      },
+      "feedback": {
+        "baseScore": 99.04,
+        "term": 0,
+        "nearestTop": {
+          "slug": "lantern-orchard-hz9z924b",
+          "distance": 3.384,
+          "shared": 4
+        },
+        "nearestBottom": {
+          "slug": "cedar-switch-7ad53589",
+          "distance": 1.478,
+          "shared": 4
+        },
+        "nearestRejected": null
+      }
+    },
+    {
+      "name": "d3",
+      "ok": true,
+      "score": 99.1,
+      "hardFails": [],
+      "warnings": [],
+      "inputs": {
+        "project": "artists/juniperblue/2026-12-17-hornbeam-lydian/drafts/d3/project.json",
+        "midi": "artists/juniperblue/2026-12-17-hornbeam-lydian/drafts/d3/d3.mid",
+        "audio": "artists/juniperblue/2026-12-17-hornbeam-lydian/drafts/d3/song.wav"
+      },
+      "values": {
+        "project": {
+          "status": "pass",
+          "value": {
+            "tracks": 4,
+            "notes": 2390
+          }
+        },
+        "midi": {
+          "status": "pass",
+          "value": {
+            "notes": 2390,
+            "tracks": 4
+          }
+        },
+        "audio": {
+          "status": "pass",
+          "value": {
+            "durationSec": 174.4,
+            "sampleRate": 44100
+          }
+        },
+        "emptyTracks": {
+          "status": "pass",
+          "value": []
+        },
+        "length": {
+          "status": "pass",
+          "value": {
+            "durationSec": 174.4,
+            "from": "render"
+          }
+        },
+        "register": {
+          "status": "pass",
+          "value": {
+            "pctNoteTimeAtOrAboveC5": 5.3,
+            "pctNoteTimeBelowC3": 23.4,
+            "medianPitch": 62,
+            "maxPitch": 77
+          }
+        },
+        "thematicReturn": {
+          "status": "pass",
+          "value": {
+            "motif3Recurrence": 0.4,
+            "unrelatedShare": 0.4,
+            "lead": "Clarinet"
+          }
+        },
+        "motif": {
+          "status": "pass",
+          "value": {
+            "motif3Recurrence": 0.4,
+            "literalShare": 0.16,
+            "variedShare": 0.44,
+            "unrelatedShare": 0.4,
+            "phrases2bar": 25
+          }
+        },
+        "texture": {
+          "status": "pass",
+          "value": {
+            "densityContrast": 0.65,
+            "activeTrackRange": 1,
+            "velocityContrast": 14.1,
+            "sections": 10,
+            "sectionSource": "project.meta.sections"
+          }
+        },
+        "intro": {
+          "status": "pass",
+          "value": {
+            "introSec": 0,
+            "leadEntrySec": 8.1,
+            "fullTextureSec": 0,
+            "bpm": 112
+          }
+        },
+        "dynamics": {
+          "status": "pass",
+          "value": {
+            "lead": "Clarinet",
+            "velocitySd": 6,
+            "velocityRange": 29
+          }
+        },
+        "loudness": {
+          "status": "pass",
+          "value": {
+            "lufs": -16
+          }
+        },
+        "truePeak": {
+          "status": "pass",
+          "value": {
+            "truePeakDb": -1.2,
+            "samplePeakDb": -1.2
+          }
+        },
+        "lowBand": {
+          "status": "pass",
+          "value": {
+            "lowBandShare": 0.716,
+            "subShare": 0.071
+          }
+        },
+        "brightness": {
+          "status": "pass",
+          "value": {
+            "centroidHz": 1599,
+            "presenceShare": 0.009,
+            "airShare": 0.001
+          }
+        }
+      },
+      "feedback": {
+        "baseScore": 100,
+        "term": -0.9,
+        "nearestTop": {
+          "slug": "lantern-orchard-hz9z924b",
+          "distance": 2.23,
+          "shared": 4
+        },
+        "nearestBottom": {
+          "slug": "cedar-switch-7ad53589",
+          "distance": 0.892,
+          "shared": 4
+        },
+        "nearestRejected": null
+      }
+    }
+  ],
+  "picked": "d1",
+  "revisions": [
+    {
+      "name": "r1",
+      "note": "composed 32-bar vibes solo with an arc (space + hook motif, eighth lines, bridge riff sequenced down by steps with 16th/triplet bursts, peak on E5, long landing) replacing the generated line; sparse intro (hi-hat/cross-stick, two piano chords); bass pedal riff and walking line lifted off E1 (sub-60 Hz mud) into A1-D3; breakdown riff varied; comping no longer spills into the next section and chord rolls keep the swing",
+      "before": {
+        "ok": true,
+        "score": 100,
+        "hardFails": [],
+        "inputs": {
+          "project": "artists/juniperblue/2026-12-17-hornbeam-lydian/drafts/d1/project.json",
+          "midi": "artists/juniperblue/2026-12-17-hornbeam-lydian/drafts/d1/d1.mid",
+          "audio": "artists/juniperblue/2026-12-17-hornbeam-lydian/drafts/d1/song.wav"
+        },
+        "values": {
+          "project.tracks": 5,
+          "project.notes": 2717,
+          "midi.notes": 2717,
+          "midi.tracks": 5,
+          "audio.durationSec": 163,
+          "audio.sampleRate": 44100,
+          "emptyTracks.count": 0,
+          "length.durationSec": 163,
+          "register.pctNoteTimeAtOrAboveC5": 1.5,
+          "register.pctNoteTimeBelowC3": 26.1,
+          "register.medianPitch": 60,
+          "register.maxPitch": 76,
+          "thematicReturn.motif3Recurrence": 0.53,
+          "thematicReturn.unrelatedShare": 0.39,
+          "motif.motif3Recurrence": 0.53,
+          "motif.literalShare": 0.32,
+          "motif.variedShare": 0.29,
+          "motif.unrelatedShare": 0.39,
+          "motif.phrases2bar": 31,
+          "texture.densityContrast": 0.54,
+          "texture.activeTrackRange": 3,
+          "texture.velocityContrast": 13.4,
+          "texture.sections": 15,
+          "intro.introSec": 0,
+          "intro.leadEntrySec": 5.6,
+          "intro.fullTextureSec": 0,
+          "intro.bpm": 168,
+          "dynamics.velocitySd": 7.2,
+          "dynamics.velocityRange": 52,
+          "loudness.lufs": -16,
+          "truePeak.truePeakDb": -1.2,
+          "truePeak.samplePeakDb": -1.2,
+          "lowBand.lowBandShare": 0.448,
+          "lowBand.subShare": 0.133,
+          "brightness.centroidHz": 1060,
+          "brightness.presenceShare": 0.007,
+          "brightness.airShare": 0
+        }
+      },
+      "after": {
+        "ok": true,
+        "score": 100,
+        "hardFails": [],
+        "inputs": {
+          "project": "artists/juniperblue/2026-12-17-hornbeam-lydian/drafts/r1/project.json",
+          "midi": "artists/juniperblue/2026-12-17-hornbeam-lydian/drafts/r1/r1.mid",
+          "audio": "artists/juniperblue/2026-12-17-hornbeam-lydian/drafts/r1/song.wav"
+        },
+        "values": {
+          "project.tracks": 5,
+          "project.notes": 2628,
+          "midi.notes": 2628,
+          "midi.tracks": 5,
+          "audio.durationSec": 163,
+          "audio.sampleRate": 44100,
+          "emptyTracks.count": 0,
+          "length.durationSec": 163,
+          "register.pctNoteTimeAtOrAboveC5": 1.7,
+          "register.pctNoteTimeBelowC3": 23.3,
+          "register.medianPitch": 61,
+          "register.maxPitch": 76,
+          "thematicReturn.motif3Recurrence": 0.53,
+          "thematicReturn.unrelatedShare": 0.39,
+          "motif.motif3Recurrence": 0.53,
+          "motif.literalShare": 0.32,
+          "motif.variedShare": 0.29,
+          "motif.unrelatedShare": 0.39,
+          "motif.phrases2bar": 31,
+          "texture.densityContrast": 0.78,
+          "texture.activeTrackRange": 3,
+          "texture.velocityContrast": 13.2,
+          "texture.sections": 15,
+          "intro.introSec": 0,
+          "intro.leadEntrySec": 5.6,
+          "intro.fullTextureSec": 0,
+          "intro.bpm": 168,
+          "dynamics.velocitySd": 7.3,
+          "dynamics.velocityRange": 51,
+          "loudness.lufs": -16,
+          "truePeak.truePeakDb": -1.2,
+          "truePeak.samplePeakDb": -1.2,
+          "lowBand.lowBandShare": 0.433,
+          "lowBand.subShare": 0.043,
+          "brightness.centroidHz": 1106,
+          "brightness.presenceShare": 0.008,
+          "brightness.airShare": 0
+        }
+      },
+      "changed": [
+        {
+          "metric": "project.notes",
+          "before": 2717,
+          "after": 2628
+        },
+        {
+          "metric": "midi.notes",
+          "before": 2717,
+          "after": 2628
+        },
+        {
+          "metric": "register.pctNoteTimeAtOrAboveC5",
+          "before": 1.5,
+          "after": 1.7
+        },
+        {
+          "metric": "register.pctNoteTimeBelowC3",
+          "before": 26.1,
+          "after": 23.3
+        },
+        {
+          "metric": "register.medianPitch",
+          "before": 60,
+          "after": 61
+        },
+        {
+          "metric": "texture.densityContrast",
+          "before": 0.54,
+          "after": 0.78
+        },
+        {
+          "metric": "texture.velocityContrast",
+          "before": 13.4,
+          "after": 13.2
+        },
+        {
+          "metric": "dynamics.velocitySd",
+          "before": 7.2,
+          "after": 7.3
+        },
+        {
+          "metric": "dynamics.velocityRange",
+          "before": 52,
+          "after": 51
+        },
+        {
+          "metric": "lowBand.lowBandShare",
+          "before": 0.448,
+          "after": 0.433
+        },
+        {
+          "metric": "lowBand.subShare",
+          "before": 0.133,
+          "after": 0.043
+        },
+        {
+          "metric": "brightness.centroidHz",
+          "before": 1060,
+          "after": 1106
+        },
+        {
+          "metric": "brightness.presenceShare",
+          "before": 0.007,
+          "after": 0.008
+        }
+      ]
+    },
+    {
+      "name": "r2",
+      "note": "rebalanced by per-section LUFS of gbk stems: vibes had been 4-10 dB louder than the horn, now the horn leads ~2.5 dB over the bass and ~2 dB over the vibes solo; piano +2 dB, drums +4 dB, vibes echoes/counter-lines/pads firmer",
+      "before": {
+        "ok": true,
+        "score": 100,
+        "hardFails": [],
+        "inputs": {
+          "project": "artists/juniperblue/2026-12-17-hornbeam-lydian/drafts/r1/project.json",
+          "midi": "artists/juniperblue/2026-12-17-hornbeam-lydian/drafts/r1/r1.mid",
+          "audio": "artists/juniperblue/2026-12-17-hornbeam-lydian/drafts/r1/song.wav"
+        },
+        "values": {
+          "project.tracks": 5,
+          "project.notes": 2628,
+          "midi.notes": 2628,
+          "midi.tracks": 5,
+          "audio.durationSec": 163,
+          "audio.sampleRate": 44100,
+          "emptyTracks.count": 0,
+          "length.durationSec": 163,
+          "register.pctNoteTimeAtOrAboveC5": 1.7,
+          "register.pctNoteTimeBelowC3": 23.3,
+          "register.medianPitch": 61,
+          "register.maxPitch": 76,
+          "thematicReturn.motif3Recurrence": 0.53,
+          "thematicReturn.unrelatedShare": 0.39,
+          "motif.motif3Recurrence": 0.53,
+          "motif.literalShare": 0.32,
+          "motif.variedShare": 0.29,
+          "motif.unrelatedShare": 0.39,
+          "motif.phrases2bar": 31,
+          "texture.densityContrast": 0.78,
+          "texture.activeTrackRange": 3,
+          "texture.velocityContrast": 13.2,
+          "texture.sections": 15,
+          "intro.introSec": 0,
+          "intro.leadEntrySec": 5.6,
+          "intro.fullTextureSec": 0,
+          "intro.bpm": 168,
+          "dynamics.velocitySd": 7.3,
+          "dynamics.velocityRange": 51,
+          "loudness.lufs": -16,
+          "truePeak.truePeakDb": -1.2,
+          "truePeak.samplePeakDb": -1.2,
+          "lowBand.lowBandShare": 0.433,
+          "lowBand.subShare": 0.043,
+          "brightness.centroidHz": 1106,
+          "brightness.presenceShare": 0.008,
+          "brightness.airShare": 0
+        }
+      },
+      "after": {
+        "ok": true,
+        "score": 100,
+        "hardFails": [],
+        "inputs": {
+          "project": "artists/juniperblue/2026-12-17-hornbeam-lydian/drafts/r2/project.json",
+          "midi": "artists/juniperblue/2026-12-17-hornbeam-lydian/drafts/r2/r2.mid",
+          "audio": "artists/juniperblue/2026-12-17-hornbeam-lydian/drafts/r2/song.wav"
+        },
+        "values": {
+          "project.tracks": 5,
+          "project.notes": 2628,
+          "midi.notes": 2628,
+          "midi.tracks": 5,
+          "audio.durationSec": 163,
+          "audio.sampleRate": 44100,
+          "emptyTracks.count": 0,
+          "length.durationSec": 163,
+          "register.pctNoteTimeAtOrAboveC5": 1.7,
+          "register.pctNoteTimeBelowC3": 23.3,
+          "register.medianPitch": 61,
+          "register.maxPitch": 76,
+          "thematicReturn.motif3Recurrence": 0.53,
+          "thematicReturn.unrelatedShare": 0.39,
+          "motif.motif3Recurrence": 0.53,
+          "motif.literalShare": 0.32,
+          "motif.variedShare": 0.29,
+          "motif.unrelatedShare": 0.39,
+          "motif.phrases2bar": 31,
+          "texture.densityContrast": 0.78,
+          "texture.activeTrackRange": 3,
+          "texture.velocityContrast": 12.8,
+          "texture.sections": 15,
+          "intro.introSec": 0,
+          "intro.leadEntrySec": 5.6,
+          "intro.fullTextureSec": 0,
+          "intro.bpm": 168,
+          "dynamics.velocitySd": 7.3,
+          "dynamics.velocityRange": 51,
+          "loudness.lufs": -16,
+          "truePeak.truePeakDb": -1.2,
+          "truePeak.samplePeakDb": -1.2,
+          "lowBand.lowBandShare": 0.524,
+          "lowBand.subShare": 0.073,
+          "brightness.centroidHz": 1285,
+          "brightness.presenceShare": 0.004,
+          "brightness.airShare": 0
+        }
+      },
+      "changed": [
+        {
+          "metric": "texture.velocityContrast",
+          "before": 13.2,
+          "after": 12.8
+        },
+        {
+          "metric": "lowBand.lowBandShare",
+          "before": 0.433,
+          "after": 0.524
+        },
+        {
+          "metric": "lowBand.subShare",
+          "before": 0.043,
+          "after": 0.073
+        },
+        {
+          "metric": "brightness.centroidHz",
+          "before": 1106,
+          "after": 1285
+        },
+        {
+          "metric": "brightness.presenceShare",
+          "before": 0.008,
+          "after": 0.004
+        }
+      ]
+    }
+  ]
+}
