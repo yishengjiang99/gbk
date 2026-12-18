@@ -1,0 +1,341 @@
+{
+  "ok": true,
+  "score": 98.08,
+  "hardFails": [],
+  "warnings": [
+    "motif"
+  ],
+  "artist": "clarakeys",
+  "genre": "classical",
+  "targets": {
+    "hardChecks": [
+      "project",
+      "midi",
+      "audio",
+      "emptyTracks",
+      "length",
+      "register",
+      "thematicReturn",
+      "loudness",
+      "truePeak",
+      "lowBand",
+      "brightness"
+    ],
+    "lengthMinSec": 60,
+    "introMaxSec": 8,
+    "registerPctAtOrAboveC5Max": 10,
+    "thematicReturn": {
+      "unrelatedShareFailAt": 0.9,
+      "motif3RecurrenceFailBelow": 0.15
+    },
+    "motif": {
+      "motif3RecurrenceMin": 0.3,
+      "variedShareMin": 0.2,
+      "literalShareMax": 0.6,
+      "unrelatedShareMax": 0.6
+    },
+    "texture": {
+      "densityContrastMin": 0.4,
+      "activeTrackRangeMin": 2
+    },
+    "dynamics": {
+      "leadVelocitySdMin": 6
+    },
+    "lufs": {
+      "min": -17,
+      "max": -15
+    },
+    "truePeakMaxDb": -1,
+    "lowBandShareMin": 0.25,
+    "centroidHzMax": 1300
+  },
+  "checks": [
+    {
+      "id": "project",
+      "hard": true,
+      "status": "pass",
+      "value": {
+        "tracks": 3,
+        "notes": 345
+      },
+      "target": "gbk project JSON with tracks[] and notes[]",
+      "score": 1
+    },
+    {
+      "id": "midi",
+      "hard": true,
+      "status": "pass",
+      "value": {
+        "notes": 345,
+        "tracks": 3
+      },
+      "target": "parses and has notes",
+      "score": 1
+    },
+    {
+      "id": "audio",
+      "hard": true,
+      "status": "pass",
+      "value": {
+        "durationSec": 95.1,
+        "sampleRate": 44100
+      },
+      "target": "the final gbk render (MP3 or WAV)",
+      "score": 1
+    },
+    {
+      "id": "emptyTracks",
+      "hard": true,
+      "status": "pass",
+      "value": [],
+      "target": "no tracks without notes",
+      "score": 1
+    },
+    {
+      "id": "length",
+      "hard": true,
+      "status": "pass",
+      "value": {
+        "durationSec": 95.1,
+        "from": "render"
+      },
+      "target": {
+        "minSec": 60
+      },
+      "score": 1
+    },
+    {
+      "id": "register",
+      "hard": true,
+      "status": "pass",
+      "value": {
+        "pctNoteTimeAtOrAboveC5": 1.7,
+        "pctNoteTimeBelowC3": 43.2,
+        "medianPitch": 48,
+        "maxPitch": 73
+      },
+      "target": {
+        "pctNoteTimeAtOrAboveC5Max": 10
+      },
+      "score": 1
+    },
+    {
+      "id": "thematicReturn",
+      "hard": true,
+      "status": "pass",
+      "value": {
+        "motif3Recurrence": 0.1,
+        "unrelatedShare": 0.71,
+        "lead": "English Horn"
+      },
+      "target": {
+        "failWhen": "unrelatedShare >= 0.9 and motif3Recurrence < 0.15"
+      },
+      "score": 1
+    },
+    {
+      "id": "motif",
+      "hard": false,
+      "status": "warn",
+      "value": {
+        "motif3Recurrence": 0.1,
+        "literalShare": 0,
+        "variedShare": 0.29,
+        "unrelatedShare": 0.71,
+        "phrases2bar": 14
+      },
+      "target": {
+        "motif3RecurrenceMin": 0.3,
+        "variedShareMin": 0.2,
+        "literalShareMax": 0.6,
+        "unrelatedShareMax": 0.6
+      },
+      "detail": "motif3Recurrence 0.1 < 0.3; unrelatedShare 0.71 > 0.6 (too little recurring material)",
+      "score": 0.5
+    },
+    {
+      "id": "texture",
+      "hard": false,
+      "status": "pass",
+      "value": {
+        "densityContrast": 0.85,
+        "activeTrackRange": 0,
+        "velocityContrast": 17,
+        "sections": 5,
+        "sectionSource": "project.meta.sections"
+      },
+      "target": {
+        "passWhen": "densityContrast >= 0.4 or activeTrackRange >= 2"
+      },
+      "score": 1
+    },
+    {
+      "id": "intro",
+      "hard": false,
+      "status": "pass",
+      "value": {
+        "introSec": 0,
+        "leadEntrySec": 0,
+        "fullTextureSec": 0,
+        "bpm": 80
+      },
+      "target": {
+        "introMaxSec": 8
+      },
+      "score": 1
+    },
+    {
+      "id": "dynamics",
+      "hard": false,
+      "status": "pass",
+      "value": {
+        "lead": "English Horn",
+        "velocitySd": 6.4,
+        "velocityRange": 35
+      },
+      "target": {
+        "leadVelocitySdMin": 6
+      },
+      "score": 1
+    },
+    {
+      "id": "loudness",
+      "hard": true,
+      "status": "pass",
+      "value": {
+        "lufs": -16.3
+      },
+      "target": {
+        "min": -17,
+        "max": -15
+      },
+      "score": 1
+    },
+    {
+      "id": "truePeak",
+      "hard": true,
+      "status": "pass",
+      "value": {
+        "truePeakDb": -1.5,
+        "samplePeakDb": -1.5
+      },
+      "target": {
+        "maxDb": -1
+      },
+      "score": 1
+    },
+    {
+      "id": "lowBand",
+      "hard": true,
+      "status": "pass",
+      "value": {
+        "lowBandShare": 0.306,
+        "subShare": 0.003
+      },
+      "target": {
+        "min": 0.25
+      },
+      "score": 1
+    },
+    {
+      "id": "brightness",
+      "hard": true,
+      "status": "pass",
+      "value": {
+        "centroidHz": 933,
+        "presenceShare": 0.011,
+        "airShare": 0
+      },
+      "target": {
+        "centroidHzMax": 1300
+      },
+      "score": 1
+    }
+  ],
+  "measured": {
+    "audio": {
+      "durationSec": 95.1,
+      "sampleRate": 44100,
+      "lufs": -16.3,
+      "samplePeakDb": -1.5,
+      "truePeakDb": -1.5,
+      "lowBandShare": 0.306,
+      "subShare": 0.003,
+      "presenceShare": 0.011,
+      "airShare": 0,
+      "centroidHz": 933
+    },
+    "register": {
+      "pctNoteTimeAtOrAboveC5": 1.7,
+      "pctNoteTimeBelowC3": 43.2,
+      "medianPitch": 48,
+      "maxPitch": 73,
+      "highTracks": []
+    },
+    "motif": {
+      "lead": "English Horn",
+      "leadNotes": 106,
+      "leadMedianPitch": 67,
+      "motif3Recurrence": 0.1,
+      "phrases2bar": 14,
+      "literalShare": 0,
+      "variedShare": 0.29,
+      "unrelatedShare": 0.71
+    },
+    "texture": {
+      "sectionSource": "project.meta.sections",
+      "sections": [
+        {
+          "name": "A, F minor",
+          "notesPerBeat": 2.91,
+          "activeTracks": 3,
+          "meanVelocity": 65.2
+        },
+        {
+          "name": "B, A-flat major",
+          "notesPerBeat": 3.25,
+          "activeTracks": 3,
+          "meanVelocity": 71.3
+        },
+        {
+          "name": "A returns, D half-diminished shadow",
+          "notesPerBeat": 3.31,
+          "activeTracks": 3,
+          "meanVelocity": 67
+        },
+        {
+          "name": "Coda",
+          "notesPerBeat": 3.17,
+          "activeTracks": 3,
+          "meanVelocity": 54.3
+        },
+        {
+          "name": "end",
+          "notesPerBeat": 1,
+          "activeTracks": 3,
+          "meanVelocity": 54.8
+        }
+      ],
+      "densityContrast": 0.85,
+      "activeTrackRange": 0,
+      "velocityContrast": 17
+    },
+    "intro": {
+      "fullTextureSec": 0,
+      "leadEntrySec": 0,
+      "introSec": 0,
+      "bpm": 80
+    },
+    "dynamics": {
+      "lead": "English Horn",
+      "leadNotes": 106,
+      "velocitySd": 6.4,
+      "velocityRange": 35
+    }
+  },
+  "inputs": {
+    "project": "/workspace/clara39/final/project.json",
+    "midi": "/workspace/clara39/final/cavatina-the-clockmakers-shop.mid",
+    "audio": "/workspace/clara39/final/cavatina-the-clockmakers-shop.mp3"
+  }
+}

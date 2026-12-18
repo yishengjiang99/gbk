@@ -1,0 +1,635 @@
+{
+  "artist": "clarakeys",
+  "genre": "classical",
+  "rule": "pick the draft with no hard gate fails and the highest gate score (scripts/artist-gate.mjs); ties go to fewer warnings, then the earlier draft",
+  "drafts": [
+    {
+      "name": "d1",
+      "ok": true,
+      "score": 99.6,
+      "hardFails": [],
+      "warnings": [
+        "motif",
+        "dynamics"
+      ],
+      "inputs": {
+        "project": "/workspace/clara39/g_d1/project.json",
+        "midi": "/workspace/clara39/g_d1/d1.mid",
+        "audio": "/workspace/clara39/g_d1/d1.mp3"
+      },
+      "values": {
+        "project": {
+          "status": "pass",
+          "value": {
+            "tracks": 2,
+            "notes": 457
+          }
+        },
+        "midi": {
+          "status": "pass",
+          "value": {
+            "notes": 457,
+            "tracks": 2
+          }
+        },
+        "audio": {
+          "status": "pass",
+          "value": {
+            "durationSec": 92.6,
+            "sampleRate": 44100
+          }
+        },
+        "emptyTracks": {
+          "status": "pass",
+          "value": []
+        },
+        "length": {
+          "status": "pass",
+          "value": {
+            "durationSec": 92.6,
+            "from": "render"
+          }
+        },
+        "register": {
+          "status": "pass",
+          "value": {
+            "pctNoteTimeAtOrAboveC5": 0,
+            "pctNoteTimeBelowC3": 49,
+            "medianPitch": 48,
+            "maxPitch": 70
+          }
+        },
+        "thematicReturn": {
+          "status": "pass",
+          "value": {
+            "motif3Recurrence": 0.55,
+            "unrelatedShare": 0.47,
+            "lead": "Bassoon"
+          }
+        },
+        "motif": {
+          "status": "warn",
+          "value": {
+            "motif3Recurrence": 0.55,
+            "literalShare": 0.35,
+            "variedShare": 0.18,
+            "unrelatedShare": 0.47,
+            "phrases2bar": 17
+          }
+        },
+        "texture": {
+          "status": "pass",
+          "value": {
+            "densityContrast": 0.82,
+            "activeTrackRange": 0,
+            "velocityContrast": 15.2,
+            "sections": 6,
+            "sectionSource": "project.meta.sections"
+          }
+        },
+        "intro": {
+          "status": "pass",
+          "value": {
+            "introSec": 0,
+            "leadEntrySec": 0,
+            "fullTextureSec": 0,
+            "bpm": 100
+          }
+        },
+        "dynamics": {
+          "status": "warn",
+          "value": {
+            "lead": "Bassoon",
+            "velocitySd": 4,
+            "velocityRange": 25
+          }
+        },
+        "loudness": {
+          "status": "pass",
+          "value": {
+            "lufs": -16.3
+          }
+        },
+        "truePeak": {
+          "status": "pass",
+          "value": {
+            "truePeakDb": -3.5,
+            "samplePeakDb": -3.5
+          }
+        },
+        "lowBand": {
+          "status": "pass",
+          "value": {
+            "lowBandShare": 0.251,
+            "subShare": 0.004
+          }
+        },
+        "brightness": {
+          "status": "pass",
+          "value": {
+            "centroidHz": 905,
+            "presenceShare": 0.01,
+            "airShare": 0
+          }
+        }
+      },
+      "feedback": {
+        "baseScore": 97.76,
+        "term": 1.8,
+        "nearestTop": {
+          "slug": "gavotte-and-musette-in-b-flat-major-the-weatherv-ifbrkyj9",
+          "distance": 0.5,
+          "shared": 4
+        },
+        "nearestBottom": {
+          "slug": "pastorale-in-c-major-hayfields-before-rain-sy64234e",
+          "distance": 0.724,
+          "shared": 4
+        },
+        "nearestRejected": null
+      }
+    },
+    {
+      "name": "d2",
+      "ok": true,
+      "score": 93.1,
+      "hardFails": [],
+      "warnings": [
+        "motif"
+      ],
+      "inputs": {
+        "project": "/workspace/clara39/g_d2/project.json",
+        "midi": "/workspace/clara39/g_d2/d2.mid",
+        "audio": "/workspace/clara39/g_d2/d2.mp3"
+      },
+      "values": {
+        "project": {
+          "status": "pass",
+          "value": {
+            "tracks": 3,
+            "notes": 318
+          }
+        },
+        "midi": {
+          "status": "pass",
+          "value": {
+            "notes": 318,
+            "tracks": 3
+          }
+        },
+        "audio": {
+          "status": "pass",
+          "value": {
+            "durationSec": 95.1,
+            "sampleRate": 44100
+          }
+        },
+        "emptyTracks": {
+          "status": "pass",
+          "value": []
+        },
+        "length": {
+          "status": "pass",
+          "value": {
+            "durationSec": 95.1,
+            "from": "render"
+          }
+        },
+        "register": {
+          "status": "pass",
+          "value": {
+            "pctNoteTimeAtOrAboveC5": 1.4,
+            "pctNoteTimeBelowC3": 44,
+            "medianPitch": 48,
+            "maxPitch": 73
+          }
+        },
+        "thematicReturn": {
+          "status": "pass",
+          "value": {
+            "motif3Recurrence": 0.09,
+            "unrelatedShare": 0.64,
+            "lead": "English Horn"
+          }
+        },
+        "motif": {
+          "status": "warn",
+          "value": {
+            "motif3Recurrence": 0.09,
+            "literalShare": 0.14,
+            "variedShare": 0.21,
+            "unrelatedShare": 0.64,
+            "phrases2bar": 14
+          }
+        },
+        "texture": {
+          "status": "pass",
+          "value": {
+            "densityContrast": 0.79,
+            "activeTrackRange": 0,
+            "velocityContrast": 17,
+            "sections": 5,
+            "sectionSource": "project.meta.sections"
+          }
+        },
+        "intro": {
+          "status": "pass",
+          "value": {
+            "introSec": 0,
+            "leadEntrySec": 0,
+            "fullTextureSec": 0,
+            "bpm": 80
+          }
+        },
+        "dynamics": {
+          "status": "pass",
+          "value": {
+            "lead": "English Horn",
+            "velocitySd": 6.5,
+            "velocityRange": 35
+          }
+        },
+        "loudness": {
+          "status": "pass",
+          "value": {
+            "lufs": -16.3
+          }
+        },
+        "truePeak": {
+          "status": "pass",
+          "value": {
+            "truePeakDb": -1.4,
+            "samplePeakDb": -1.4
+          }
+        },
+        "lowBand": {
+          "status": "pass",
+          "value": {
+            "lowBandShare": 0.25,
+            "subShare": 0.003
+          }
+        },
+        "brightness": {
+          "status": "pass",
+          "value": {
+            "centroidHz": 921,
+            "presenceShare": 0.01,
+            "airShare": 0
+          }
+        }
+      },
+      "feedback": {
+        "baseScore": 98.08,
+        "term": -5,
+        "nearestTop": {
+          "slug": "sicilienne-in-e-minor-the-ferryman-s-lantern-fyvvuj8q",
+          "distance": 0.849,
+          "shared": 4
+        },
+        "nearestBottom": {
+          "slug": "pavane-in-b-flat-minor-rooks-over-the-abbey-2uejnxa5",
+          "distance": 0.218,
+          "shared": 4
+        },
+        "nearestRejected": null
+      }
+    },
+    {
+      "name": "d3",
+      "ok": true,
+      "score": 95.5,
+      "hardFails": [],
+      "warnings": [
+        "motif"
+      ],
+      "inputs": {
+        "project": "/workspace/clara39/g_d3/project.json",
+        "midi": "/workspace/clara39/g_d3/d3.mid",
+        "audio": "/workspace/clara39/g_d3/d3.mp3"
+      },
+      "values": {
+        "project": {
+          "status": "pass",
+          "value": {
+            "tracks": 1,
+            "notes": 347
+          }
+        },
+        "midi": {
+          "status": "pass",
+          "value": {
+            "notes": 347,
+            "tracks": 1
+          }
+        },
+        "audio": {
+          "status": "pass",
+          "value": {
+            "durationSec": 63.9,
+            "sampleRate": 44100
+          }
+        },
+        "emptyTracks": {
+          "status": "pass",
+          "value": []
+        },
+        "length": {
+          "status": "pass",
+          "value": {
+            "durationSec": 63.9,
+            "from": "render"
+          }
+        },
+        "register": {
+          "status": "pass",
+          "value": {
+            "pctNoteTimeAtOrAboveC5": 3.5,
+            "pctNoteTimeBelowC3": 34.9,
+            "medianPitch": 55,
+            "maxPitch": 74
+          }
+        },
+        "thematicReturn": {
+          "status": "pass",
+          "value": {
+            "motif3Recurrence": 0.4,
+            "unrelatedShare": 0.56,
+            "lead": "Piano"
+          }
+        },
+        "motif": {
+          "status": "warn",
+          "value": {
+            "motif3Recurrence": 0.4,
+            "literalShare": 0.39,
+            "variedShare": 0.06,
+            "unrelatedShare": 0.56,
+            "phrases2bar": 18
+          }
+        },
+        "texture": {
+          "status": "pass",
+          "value": {
+            "densityContrast": 0.68,
+            "activeTrackRange": 0,
+            "velocityContrast": 15.6,
+            "sections": 6,
+            "sectionSource": "project.meta.sections"
+          }
+        },
+        "intro": {
+          "status": "pass",
+          "value": {
+            "introSec": 0,
+            "leadEntrySec": 0,
+            "fullTextureSec": 0,
+            "bpm": 76
+          }
+        },
+        "dynamics": {
+          "status": "pass",
+          "value": {
+            "lead": "Piano",
+            "velocitySd": 13.6,
+            "velocityRange": 58
+          }
+        },
+        "loudness": {
+          "status": "pass",
+          "value": {
+            "lufs": -16.3
+          }
+        },
+        "truePeak": {
+          "status": "pass",
+          "value": {
+            "truePeakDb": -2.2,
+            "samplePeakDb": -2.2
+          }
+        },
+        "lowBand": {
+          "status": "pass",
+          "value": {
+            "lowBandShare": 0.272,
+            "subShare": 0.005
+          }
+        },
+        "brightness": {
+          "status": "pass",
+          "value": {
+            "centroidHz": 878,
+            "presenceShare": 0.01,
+            "airShare": 0
+          }
+        }
+      },
+      "feedback": {
+        "baseScore": 99.04,
+        "term": -3.5,
+        "nearestTop": {
+          "slug": "sicilienne-in-e-minor-the-ferryman-s-lantern-fyvvuj8q",
+          "distance": 0.696,
+          "shared": 4
+        },
+        "nearestBottom": {
+          "slug": "pastorale-in-c-major-hayfields-before-rain-sy64234e",
+          "distance": 0.253,
+          "shared": 4
+        },
+        "nearestRejected": null
+      }
+    }
+  ],
+  "picked": "d1",
+  "revisions": [
+    {
+      "name": "r1",
+      "note": "cello takes the sighing answer figure in B and echoes the hook; cello more present (CC7 84 to 96); hook returns varied; rhythmic variety; fuller bass",
+      "before": {
+        "ok": true,
+        "score": 98.08,
+        "hardFails": [],
+        "inputs": {
+          "project": "/workspace/clara39/g_d2/project.json",
+          "midi": "/workspace/clara39/g_d2/d2.mid",
+          "audio": "/workspace/clara39/g_d2/d2.mp3"
+        },
+        "values": {
+          "project.tracks": 3,
+          "project.notes": 318,
+          "midi.notes": 318,
+          "midi.tracks": 3,
+          "audio.durationSec": 95.1,
+          "audio.sampleRate": 44100,
+          "emptyTracks.count": 0,
+          "length.durationSec": 95.1,
+          "register.pctNoteTimeAtOrAboveC5": 1.4,
+          "register.pctNoteTimeBelowC3": 44,
+          "register.medianPitch": 48,
+          "register.maxPitch": 73,
+          "thematicReturn.motif3Recurrence": 0.09,
+          "thematicReturn.unrelatedShare": 0.64,
+          "motif.motif3Recurrence": 0.09,
+          "motif.literalShare": 0.14,
+          "motif.variedShare": 0.21,
+          "motif.unrelatedShare": 0.64,
+          "motif.phrases2bar": 14,
+          "texture.densityContrast": 0.79,
+          "texture.activeTrackRange": 0,
+          "texture.velocityContrast": 17,
+          "texture.sections": 5,
+          "intro.introSec": 0,
+          "intro.leadEntrySec": 0,
+          "intro.fullTextureSec": 0,
+          "intro.bpm": 80,
+          "dynamics.velocitySd": 6.5,
+          "dynamics.velocityRange": 35,
+          "loudness.lufs": -16.3,
+          "truePeak.truePeakDb": -1.4,
+          "truePeak.samplePeakDb": -1.4,
+          "lowBand.lowBandShare": 0.25,
+          "lowBand.subShare": 0.003,
+          "brightness.centroidHz": 921,
+          "brightness.presenceShare": 0.01,
+          "brightness.airShare": 0
+        }
+      },
+      "after": {
+        "ok": true,
+        "score": 98.08,
+        "hardFails": [],
+        "inputs": {
+          "project": "/workspace/clara39/g_rev/project.json",
+          "midi": "/workspace/clara39/g_rev/rev.mid",
+          "audio": "/workspace/clara39/g_rev/rev.mp3"
+        },
+        "values": {
+          "project.tracks": 3,
+          "project.notes": 345,
+          "midi.notes": 345,
+          "midi.tracks": 3,
+          "audio.durationSec": 95.1,
+          "audio.sampleRate": 44100,
+          "emptyTracks.count": 0,
+          "length.durationSec": 95.1,
+          "register.pctNoteTimeAtOrAboveC5": 1.7,
+          "register.pctNoteTimeBelowC3": 43.2,
+          "register.medianPitch": 48,
+          "register.maxPitch": 73,
+          "thematicReturn.motif3Recurrence": 0.1,
+          "thematicReturn.unrelatedShare": 0.71,
+          "motif.motif3Recurrence": 0.1,
+          "motif.literalShare": 0,
+          "motif.variedShare": 0.29,
+          "motif.unrelatedShare": 0.71,
+          "motif.phrases2bar": 14,
+          "texture.densityContrast": 0.85,
+          "texture.activeTrackRange": 0,
+          "texture.velocityContrast": 17,
+          "texture.sections": 5,
+          "intro.introSec": 0,
+          "intro.leadEntrySec": 0,
+          "intro.fullTextureSec": 0,
+          "intro.bpm": 80,
+          "dynamics.velocitySd": 6.4,
+          "dynamics.velocityRange": 35,
+          "loudness.lufs": -16.3,
+          "truePeak.truePeakDb": -1.5,
+          "truePeak.samplePeakDb": -1.5,
+          "lowBand.lowBandShare": 0.306,
+          "lowBand.subShare": 0.003,
+          "brightness.centroidHz": 933,
+          "brightness.presenceShare": 0.011,
+          "brightness.airShare": 0
+        }
+      },
+      "changed": [
+        {
+          "metric": "project.notes",
+          "before": 318,
+          "after": 345
+        },
+        {
+          "metric": "midi.notes",
+          "before": 318,
+          "after": 345
+        },
+        {
+          "metric": "register.pctNoteTimeAtOrAboveC5",
+          "before": 1.4,
+          "after": 1.7
+        },
+        {
+          "metric": "register.pctNoteTimeBelowC3",
+          "before": 44,
+          "after": 43.2
+        },
+        {
+          "metric": "thematicReturn.motif3Recurrence",
+          "before": 0.09,
+          "after": 0.1
+        },
+        {
+          "metric": "thematicReturn.unrelatedShare",
+          "before": 0.64,
+          "after": 0.71
+        },
+        {
+          "metric": "motif.motif3Recurrence",
+          "before": 0.09,
+          "after": 0.1
+        },
+        {
+          "metric": "motif.literalShare",
+          "before": 0.14,
+          "after": 0
+        },
+        {
+          "metric": "motif.variedShare",
+          "before": 0.21,
+          "after": 0.29
+        },
+        {
+          "metric": "motif.unrelatedShare",
+          "before": 0.64,
+          "after": 0.71
+        },
+        {
+          "metric": "texture.densityContrast",
+          "before": 0.79,
+          "after": 0.85
+        },
+        {
+          "metric": "dynamics.velocitySd",
+          "before": 6.5,
+          "after": 6.4
+        },
+        {
+          "metric": "truePeak.truePeakDb",
+          "before": -1.4,
+          "after": -1.5
+        },
+        {
+          "metric": "truePeak.samplePeakDb",
+          "before": -1.4,
+          "after": -1.5
+        },
+        {
+          "metric": "lowBand.lowBandShare",
+          "before": 0.25,
+          "after": 0.306
+        },
+        {
+          "metric": "brightness.centroidHz",
+          "before": 921,
+          "after": 933
+        },
+        {
+          "metric": "brightness.presenceShare",
+          "before": 0.01,
+          "after": 0.011
+        }
+      ]
+    }
+  ]
+}
