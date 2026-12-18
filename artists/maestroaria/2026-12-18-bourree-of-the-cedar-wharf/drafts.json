@@ -1,0 +1,616 @@
+{
+  "artist": "maestroaria",
+  "genre": "classical",
+  "rule": "pick the draft with no hard gate fails and the highest gate score (scripts/artist-gate.mjs); ties go to fewer warnings, then the earlier draft",
+  "drafts": [
+    {
+      "name": "d1",
+      "ok": true,
+      "score": 100,
+      "hardFails": [],
+      "warnings": [],
+      "inputs": {
+        "project": "../d1dir/project.json",
+        "midi": "../d1dir/d1dir.mid",
+        "audio": "../d1dir/song.wav"
+      },
+      "values": {
+        "project": {
+          "status": "pass",
+          "value": {
+            "tracks": 11,
+            "notes": 1838
+          }
+        },
+        "midi": {
+          "status": "pass",
+          "value": {
+            "notes": 1838,
+            "tracks": 11
+          }
+        },
+        "audio": {
+          "status": "pass",
+          "value": {
+            "durationSec": 106.4,
+            "sampleRate": 44100
+          }
+        },
+        "emptyTracks": {
+          "status": "pass",
+          "value": []
+        },
+        "length": {
+          "status": "pass",
+          "value": {
+            "durationSec": 106.4,
+            "from": "render"
+          }
+        },
+        "register": {
+          "status": "pass",
+          "value": {
+            "pctNoteTimeAtOrAboveC5": 0.2,
+            "pctNoteTimeBelowC3": 30.2,
+            "medianPitch": 54,
+            "maxPitch": 74
+          }
+        },
+        "thematicReturn": {
+          "status": "pass",
+          "value": {
+            "motif3Recurrence": 0.45,
+            "unrelatedShare": 0.54,
+            "lead": "composite top voice"
+          }
+        },
+        "motif": {
+          "status": "pass",
+          "value": {
+            "motif3Recurrence": 0.45,
+            "literalShare": 0.08,
+            "variedShare": 0.38,
+            "unrelatedShare": 0.54,
+            "phrases2bar": 24
+          }
+        },
+        "texture": {
+          "status": "pass",
+          "value": {
+            "densityContrast": 0.56,
+            "activeTrackRange": 5,
+            "velocityContrast": 41,
+            "sections": 6,
+            "sectionSource": "project.meta.sections"
+          }
+        },
+        "intro": {
+          "status": "pass",
+          "value": {
+            "introSec": 0,
+            "leadEntrySec": null,
+            "fullTextureSec": 0,
+            "bpm": 112
+          }
+        },
+        "dynamics": {
+          "status": "pass",
+          "value": {
+            "lead": "composite top voice",
+            "velocitySd": 13,
+            "velocityRange": 70
+          }
+        },
+        "loudness": {
+          "status": "pass",
+          "value": {
+            "lufs": -16
+          }
+        },
+        "truePeak": {
+          "status": "pass",
+          "value": {
+            "truePeakDb": -1.2,
+            "samplePeakDb": -1.2
+          }
+        },
+        "lowBand": {
+          "status": "pass",
+          "value": {
+            "lowBandShare": 0.305,
+            "subShare": 0.008
+          }
+        },
+        "brightness": {
+          "status": "pass",
+          "value": {
+            "centroidHz": 1133,
+            "presenceShare": 0.009,
+            "airShare": 0
+          }
+        }
+      },
+      "feedback": {
+        "baseScore": 100,
+        "term": 0,
+        "nearestTop": {
+          "slug": "pavane-of-the-ironwood-pilgrims-mq8i4h37",
+          "distance": 1.182,
+          "shared": 4
+        },
+        "nearestBottom": {
+          "slug": "legend-of-the-cinder-fjord-jgrzwzvy",
+          "distance": 1.384,
+          "shared": 4
+        },
+        "nearestRejected": null
+      }
+    },
+    {
+      "name": "d2",
+      "ok": true,
+      "score": 100,
+      "hardFails": [],
+      "warnings": [],
+      "inputs": {
+        "project": "../d2dir/project.json",
+        "midi": "../d2dir/d2dir.mid",
+        "audio": "../d2dir/song.wav"
+      },
+      "values": {
+        "project": {
+          "status": "pass",
+          "value": {
+            "tracks": 9,
+            "notes": 1961
+          }
+        },
+        "midi": {
+          "status": "pass",
+          "value": {
+            "notes": 1961,
+            "tracks": 9
+          }
+        },
+        "audio": {
+          "status": "pass",
+          "value": {
+            "durationSec": 113.8,
+            "sampleRate": 44100
+          }
+        },
+        "emptyTracks": {
+          "status": "pass",
+          "value": []
+        },
+        "length": {
+          "status": "pass",
+          "value": {
+            "durationSec": 113.8,
+            "from": "render"
+          }
+        },
+        "register": {
+          "status": "pass",
+          "value": {
+            "pctNoteTimeAtOrAboveC5": 0,
+            "pctNoteTimeBelowC3": 38.7,
+            "medianPitch": 50,
+            "maxPitch": 70
+          }
+        },
+        "thematicReturn": {
+          "status": "pass",
+          "value": {
+            "motif3Recurrence": 0.59,
+            "unrelatedShare": 0.32,
+            "lead": "Horns"
+          }
+        },
+        "motif": {
+          "status": "pass",
+          "value": {
+            "motif3Recurrence": 0.59,
+            "literalShare": 0.36,
+            "variedShare": 0.32,
+            "unrelatedShare": 0.32,
+            "phrases2bar": 22
+          }
+        },
+        "texture": {
+          "status": "pass",
+          "value": {
+            "densityContrast": 0.62,
+            "activeTrackRange": 4,
+            "velocityContrast": 35.4,
+            "sections": 6,
+            "sectionSource": "project.meta.sections"
+          }
+        },
+        "intro": {
+          "status": "pass",
+          "value": {
+            "introSec": 0,
+            "leadEntrySec": 0,
+            "fullTextureSec": 0,
+            "bpm": 104
+          }
+        },
+        "dynamics": {
+          "status": "pass",
+          "value": {
+            "lead": "Horns",
+            "velocitySd": 15.8,
+            "velocityRange": 56
+          }
+        },
+        "loudness": {
+          "status": "pass",
+          "value": {
+            "lufs": -16
+          }
+        },
+        "truePeak": {
+          "status": "pass",
+          "value": {
+            "truePeakDb": -1.2,
+            "samplePeakDb": -1.2
+          }
+        },
+        "lowBand": {
+          "status": "pass",
+          "value": {
+            "lowBandShare": 0.37,
+            "subShare": 0.025
+          }
+        },
+        "brightness": {
+          "status": "pass",
+          "value": {
+            "centroidHz": 1007,
+            "presenceShare": 0.007,
+            "airShare": 0
+          }
+        }
+      },
+      "feedback": {
+        "baseScore": 100,
+        "term": 0.2,
+        "nearestTop": {
+          "slug": "pavane-of-the-ironwood-pilgrims-mq8i4h37",
+          "distance": 0.976,
+          "shared": 4
+        },
+        "nearestBottom": {
+          "slug": "legend-of-the-cinder-fjord-jgrzwzvy",
+          "distance": 1.279,
+          "shared": 4
+        },
+        "nearestRejected": null
+      }
+    },
+    {
+      "name": "d3",
+      "ok": true,
+      "score": 100,
+      "hardFails": [],
+      "warnings": [],
+      "inputs": {
+        "project": "../d3dir/project.json",
+        "midi": "../d3dir/d3dir.mid",
+        "audio": "../d3dir/song.wav"
+      },
+      "values": {
+        "project": {
+          "status": "pass",
+          "value": {
+            "tracks": 11,
+            "notes": 2364
+          }
+        },
+        "midi": {
+          "status": "pass",
+          "value": {
+            "notes": 2364,
+            "tracks": 11
+          }
+        },
+        "audio": {
+          "status": "pass",
+          "value": {
+            "durationSec": 96.9,
+            "sampleRate": 44100
+          }
+        },
+        "emptyTracks": {
+          "status": "pass",
+          "value": []
+        },
+        "length": {
+          "status": "pass",
+          "value": {
+            "durationSec": 96.9,
+            "from": "render"
+          }
+        },
+        "register": {
+          "status": "pass",
+          "value": {
+            "pctNoteTimeAtOrAboveC5": 1.1,
+            "pctNoteTimeBelowC3": 38.1,
+            "medianPitch": 50,
+            "maxPitch": 72
+          }
+        },
+        "thematicReturn": {
+          "status": "pass",
+          "value": {
+            "motif3Recurrence": 0.95,
+            "unrelatedShare": 0.17,
+            "lead": "composite top voice"
+          }
+        },
+        "motif": {
+          "status": "pass",
+          "value": {
+            "motif3Recurrence": 0.95,
+            "literalShare": 0.44,
+            "variedShare": 0.39,
+            "unrelatedShare": 0.17,
+            "phrases2bar": 18
+          }
+        },
+        "texture": {
+          "status": "pass",
+          "value": {
+            "densityContrast": 0.47,
+            "activeTrackRange": 2,
+            "velocityContrast": 33.3,
+            "sections": 5,
+            "sectionSource": "project.meta.sections"
+          }
+        },
+        "intro": {
+          "status": "pass",
+          "value": {
+            "introSec": 0,
+            "leadEntrySec": null,
+            "fullTextureSec": 0,
+            "bpm": 138
+          }
+        },
+        "dynamics": {
+          "status": "pass",
+          "value": {
+            "lead": "composite top voice",
+            "velocitySd": 12.1,
+            "velocityRange": 40
+          }
+        },
+        "loudness": {
+          "status": "pass",
+          "value": {
+            "lufs": -16
+          }
+        },
+        "truePeak": {
+          "status": "pass",
+          "value": {
+            "truePeakDb": -1.2,
+            "samplePeakDb": -1.2
+          }
+        },
+        "lowBand": {
+          "status": "pass",
+          "value": {
+            "lowBandShare": 0.407,
+            "subShare": 0.022
+          }
+        },
+        "brightness": {
+          "status": "pass",
+          "value": {
+            "centroidHz": 1037,
+            "presenceShare": 0.008,
+            "airShare": 0
+          }
+        }
+      },
+      "feedback": {
+        "baseScore": 100,
+        "term": 0,
+        "nearestTop": {
+          "slug": "pavane-of-the-ironwood-pilgrims-mq8i4h37",
+          "distance": 1.959,
+          "shared": 4
+        },
+        "nearestBottom": {
+          "slug": "legend-of-the-cinder-fjord-jgrzwzvy",
+          "distance": 1.856,
+          "shared": 4
+        },
+        "nearestRejected": null
+      }
+    }
+  ],
+  "picked": "d1",
+  "revisions": [
+    {
+      "name": "r1",
+      "note": "d1 revision: removed 2 parallel fifths (Cm->Gm answer phrase now falls from G4 instead of rising Bb3->? stepwise), removed the D5 peak (max pitch 74->71, 0% note-time >= C5), tuba under the bass in A and A2 plus louder contrabass/tuba/cello (low band 0.305->0.341), centroid 1133->1097 Hz",
+      "before": {
+        "ok": true,
+        "score": 100,
+        "hardFails": [],
+        "inputs": {
+          "project": "../d1dir/project.json",
+          "midi": "../d1dir/d1dir.mid",
+          "audio": "../d1dir/song.wav"
+        },
+        "values": {
+          "project.tracks": 11,
+          "project.notes": 1838,
+          "midi.notes": 1838,
+          "midi.tracks": 11,
+          "audio.durationSec": 106.4,
+          "audio.sampleRate": 44100,
+          "emptyTracks.count": 0,
+          "length.durationSec": 106.4,
+          "register.pctNoteTimeAtOrAboveC5": 0.2,
+          "register.pctNoteTimeBelowC3": 30.2,
+          "register.medianPitch": 54,
+          "register.maxPitch": 74,
+          "thematicReturn.motif3Recurrence": 0.45,
+          "thematicReturn.unrelatedShare": 0.54,
+          "motif.motif3Recurrence": 0.45,
+          "motif.literalShare": 0.08,
+          "motif.variedShare": 0.38,
+          "motif.unrelatedShare": 0.54,
+          "motif.phrases2bar": 24,
+          "texture.densityContrast": 0.56,
+          "texture.activeTrackRange": 5,
+          "texture.velocityContrast": 41,
+          "texture.sections": 6,
+          "intro.introSec": 0,
+          "intro.fullTextureSec": 0,
+          "intro.bpm": 112,
+          "dynamics.velocitySd": 13,
+          "dynamics.velocityRange": 70,
+          "loudness.lufs": -16,
+          "truePeak.truePeakDb": -1.2,
+          "truePeak.samplePeakDb": -1.2,
+          "lowBand.lowBandShare": 0.305,
+          "lowBand.subShare": 0.008,
+          "brightness.centroidHz": 1133,
+          "brightness.presenceShare": 0.009,
+          "brightness.airShare": 0
+        }
+      },
+      "after": {
+        "ok": true,
+        "score": 100,
+        "hardFails": [],
+        "inputs": {
+          "project": "../r1dir/project.json",
+          "midi": "../r1dir/r1dir.mid",
+          "audio": "../r1dir/song.wav"
+        },
+        "values": {
+          "project.tracks": 11,
+          "project.notes": 1871,
+          "midi.notes": 1871,
+          "midi.tracks": 11,
+          "audio.durationSec": 106.4,
+          "audio.sampleRate": 44100,
+          "emptyTracks.count": 0,
+          "length.durationSec": 106.4,
+          "register.pctNoteTimeAtOrAboveC5": 0,
+          "register.pctNoteTimeBelowC3": 33,
+          "register.medianPitch": 53,
+          "register.maxPitch": 71,
+          "thematicReturn.motif3Recurrence": 0.45,
+          "thematicReturn.unrelatedShare": 0.58,
+          "motif.motif3Recurrence": 0.45,
+          "motif.literalShare": 0.08,
+          "motif.variedShare": 0.33,
+          "motif.unrelatedShare": 0.58,
+          "motif.phrases2bar": 24,
+          "texture.densityContrast": 0.55,
+          "texture.activeTrackRange": 4,
+          "texture.velocityContrast": 41,
+          "texture.sections": 6,
+          "intro.introSec": 0,
+          "intro.fullTextureSec": 0,
+          "intro.bpm": 112,
+          "dynamics.velocitySd": 13,
+          "dynamics.velocityRange": 70,
+          "loudness.lufs": -16,
+          "truePeak.truePeakDb": -1.2,
+          "truePeak.samplePeakDb": -1.2,
+          "lowBand.lowBandShare": 0.341,
+          "lowBand.subShare": 0.011,
+          "brightness.centroidHz": 1097,
+          "brightness.presenceShare": 0.008,
+          "brightness.airShare": 0
+        }
+      },
+      "changed": [
+        {
+          "metric": "project.notes",
+          "before": 1838,
+          "after": 1871
+        },
+        {
+          "metric": "midi.notes",
+          "before": 1838,
+          "after": 1871
+        },
+        {
+          "metric": "register.pctNoteTimeAtOrAboveC5",
+          "before": 0.2,
+          "after": 0
+        },
+        {
+          "metric": "register.pctNoteTimeBelowC3",
+          "before": 30.2,
+          "after": 33
+        },
+        {
+          "metric": "register.medianPitch",
+          "before": 54,
+          "after": 53
+        },
+        {
+          "metric": "register.maxPitch",
+          "before": 74,
+          "after": 71
+        },
+        {
+          "metric": "thematicReturn.unrelatedShare",
+          "before": 0.54,
+          "after": 0.58
+        },
+        {
+          "metric": "motif.variedShare",
+          "before": 0.38,
+          "after": 0.33
+        },
+        {
+          "metric": "motif.unrelatedShare",
+          "before": 0.54,
+          "after": 0.58
+        },
+        {
+          "metric": "texture.densityContrast",
+          "before": 0.56,
+          "after": 0.55
+        },
+        {
+          "metric": "texture.activeTrackRange",
+          "before": 5,
+          "after": 4
+        },
+        {
+          "metric": "lowBand.lowBandShare",
+          "before": 0.305,
+          "after": 0.341
+        },
+        {
+          "metric": "lowBand.subShare",
+          "before": 0.008,
+          "after": 0.011
+        },
+        {
+          "metric": "brightness.centroidHz",
+          "before": 1133,
+          "after": 1097
+        },
+        {
+          "metric": "brightness.presenceShare",
+          "before": 0.009,
+          "after": 0.008
+        }
+      ]
+    }
+  ]
+}
