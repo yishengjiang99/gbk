@@ -1,0 +1,343 @@
+{
+  "ok": true,
+  "score": 100,
+  "hardFails": [],
+  "warnings": [],
+  "artist": "maestroaria",
+  "genre": "classical",
+  "targets": {
+    "hardChecks": [
+      "project",
+      "midi",
+      "audio",
+      "emptyTracks",
+      "length",
+      "register",
+      "thematicReturn",
+      "loudness",
+      "truePeak",
+      "lowBand",
+      "brightness"
+    ],
+    "lengthMinSec": 90,
+    "introMaxSec": 8,
+    "registerPctAtOrAboveC5Max": 10,
+    "thematicReturn": {
+      "unrelatedShareFailAt": 0.9,
+      "motif3RecurrenceFailBelow": 0.15
+    },
+    "motif": {
+      "motif3RecurrenceMin": 0.3,
+      "variedShareMin": 0.2,
+      "literalShareMax": 0.6,
+      "unrelatedShareMax": 0.6
+    },
+    "texture": {
+      "densityContrastMin": 0.4,
+      "activeTrackRangeMin": 2
+    },
+    "dynamics": {
+      "leadVelocitySdMin": 6
+    },
+    "lufs": {
+      "min": -16.5,
+      "max": -14.5
+    },
+    "truePeakMaxDb": -1,
+    "lowBandShareMin": 0.3,
+    "centroidHzMax": 1200
+  },
+  "checks": [
+    {
+      "id": "project",
+      "hard": true,
+      "status": "pass",
+      "value": {
+        "tracks": 12,
+        "notes": 2624
+      },
+      "target": "gbk project JSON with tracks[] and notes[]",
+      "score": 1
+    },
+    {
+      "id": "midi",
+      "hard": true,
+      "status": "pass",
+      "value": {
+        "notes": 2624,
+        "tracks": 12
+      },
+      "target": "parses and has notes",
+      "score": 1
+    },
+    {
+      "id": "audio",
+      "hard": true,
+      "status": "pass",
+      "value": {
+        "durationSec": 107.3,
+        "sampleRate": 44100
+      },
+      "target": "the final gbk render (MP3 or WAV)",
+      "score": 1
+    },
+    {
+      "id": "emptyTracks",
+      "hard": true,
+      "status": "pass",
+      "value": [],
+      "target": "no tracks without notes",
+      "score": 1
+    },
+    {
+      "id": "length",
+      "hard": true,
+      "status": "pass",
+      "value": {
+        "durationSec": 107.3,
+        "from": "render"
+      },
+      "target": {
+        "minSec": 90
+      },
+      "score": 1
+    },
+    {
+      "id": "register",
+      "hard": true,
+      "status": "pass",
+      "value": {
+        "pctNoteTimeAtOrAboveC5": 0,
+        "pctNoteTimeBelowC3": 29.2,
+        "medianPitch": 52,
+        "maxPitch": 70
+      },
+      "target": {
+        "pctNoteTimeAtOrAboveC5Max": 10
+      },
+      "score": 1
+    },
+    {
+      "id": "thematicReturn",
+      "hard": true,
+      "status": "pass",
+      "value": {
+        "motif3Recurrence": 0.35,
+        "unrelatedShare": 0.31,
+        "lead": "composite top voice"
+      },
+      "target": {
+        "failWhen": "unrelatedShare >= 0.9 and motif3Recurrence < 0.15"
+      },
+      "score": 1
+    },
+    {
+      "id": "motif",
+      "hard": false,
+      "status": "pass",
+      "value": {
+        "motif3Recurrence": 0.35,
+        "literalShare": 0.1,
+        "variedShare": 0.59,
+        "unrelatedShare": 0.31,
+        "phrases2bar": 39
+      },
+      "target": {
+        "motif3RecurrenceMin": 0.3,
+        "variedShareMin": 0.2,
+        "literalShareMax": 0.6,
+        "unrelatedShareMax": 0.6
+      },
+      "score": 1
+    },
+    {
+      "id": "texture",
+      "hard": false,
+      "status": "pass",
+      "value": {
+        "densityContrast": 0.62,
+        "activeTrackRange": 4,
+        "velocityContrast": 35.6,
+        "sections": 6,
+        "sectionSource": "project.meta.sections"
+      },
+      "target": {
+        "passWhen": "densityContrast >= 0.4 or activeTrackRange >= 2"
+      },
+      "score": 1
+    },
+    {
+      "id": "intro",
+      "hard": false,
+      "status": "pass",
+      "value": {
+        "introSec": 2.6,
+        "leadEntrySec": null,
+        "fullTextureSec": 2.6,
+        "bpm": 138
+      },
+      "target": {
+        "introMaxSec": 8
+      },
+      "score": 1
+    },
+    {
+      "id": "dynamics",
+      "hard": false,
+      "status": "pass",
+      "value": {
+        "lead": "composite top voice",
+        "velocitySd": 15.3,
+        "velocityRange": 58
+      },
+      "target": {
+        "leadVelocitySdMin": 6
+      },
+      "score": 1
+    },
+    {
+      "id": "loudness",
+      "hard": true,
+      "status": "pass",
+      "value": {
+        "lufs": -16
+      },
+      "target": {
+        "min": -16.5,
+        "max": -14.5
+      },
+      "score": 1
+    },
+    {
+      "id": "truePeak",
+      "hard": true,
+      "status": "pass",
+      "value": {
+        "truePeakDb": -1.2,
+        "samplePeakDb": -1.2
+      },
+      "target": {
+        "maxDb": -1
+      },
+      "score": 1
+    },
+    {
+      "id": "lowBand",
+      "hard": true,
+      "status": "pass",
+      "value": {
+        "lowBandShare": 0.474,
+        "subShare": 0.034
+      },
+      "target": {
+        "min": 0.3
+      },
+      "score": 1
+    },
+    {
+      "id": "brightness",
+      "hard": true,
+      "status": "pass",
+      "value": {
+        "centroidHz": 957,
+        "presenceShare": 0.005,
+        "airShare": 0
+      },
+      "target": {
+        "centroidHzMax": 1200
+      },
+      "score": 1
+    }
+  ],
+  "measured": {
+    "audio": {
+      "durationSec": 107.3,
+      "sampleRate": 44100,
+      "lufs": -16,
+      "samplePeakDb": -1.2,
+      "truePeakDb": -1.2,
+      "lowBandShare": 0.474,
+      "subShare": 0.034,
+      "presenceShare": 0.005,
+      "airShare": 0,
+      "centroidHz": 957
+    },
+    "register": {
+      "pctNoteTimeAtOrAboveC5": 0,
+      "pctNoteTimeBelowC3": 29.2,
+      "medianPitch": 52,
+      "maxPitch": 70,
+      "highTracks": []
+    },
+    "motif": {
+      "lead": "composite top voice",
+      "leadNotes": 256,
+      "leadMedianPitch": 65,
+      "motif3Recurrence": 0.35,
+      "phrases2bar": 39,
+      "literalShare": 0.1,
+      "variedShare": 0.59,
+      "unrelatedShare": 0.31
+    },
+    "texture": {
+      "sectionSource": "project.meta.sections",
+      "sections": [
+        {
+          "name": "Intro",
+          "notesPerBeat": 9.33,
+          "activeTracks": 8,
+          "meanVelocity": 91.1
+        },
+        {
+          "name": "A (cellos, bassoons)",
+          "notesPerBeat": 10.1,
+          "activeTracks": 9,
+          "meanVelocity": 87.8
+        },
+        {
+          "name": "A2 (horns, filled)",
+          "notesPerBeat": 11.44,
+          "activeTracks": 10,
+          "meanVelocity": 97.7
+        },
+        {
+          "name": "B (F major trio)",
+          "notesPerBeat": 8.1,
+          "activeTracks": 9,
+          "meanVelocity": 69.5
+        },
+        {
+          "name": "A3 (low tutti, hemiola)",
+          "notesPerBeat": 14.6,
+          "activeTracks": 12,
+          "meanVelocity": 105.1
+        },
+        {
+          "name": "Coda (D major)",
+          "notesPerBeat": 8.91,
+          "activeTracks": 10,
+          "meanVelocity": 98.6
+        }
+      ],
+      "densityContrast": 0.62,
+      "activeTrackRange": 4,
+      "velocityContrast": 35.6
+    },
+    "intro": {
+      "fullTextureSec": 2.6,
+      "introSec": 2.6,
+      "bpm": 138
+    },
+    "dynamics": {
+      "lead": "composite top voice",
+      "leadNotes": 256,
+      "velocitySd": 15.3,
+      "velocityRange": 58
+    }
+  },
+  "inputs": {
+    "project": "artists/maestroaria/2026-12-19-fandango-of-the-copper-courtyard/project.json",
+    "midi": "artists/maestroaria/2026-12-19-fandango-of-the-copper-courtyard/fandango-of-the-copper-courtyard.mid",
+    "audio": "artists/maestroaria/2026-12-19-fandango-of-the-copper-courtyard/fandango-of-the-copper-courtyard.mp3"
+  }
+}
