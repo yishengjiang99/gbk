@@ -1,0 +1,506 @@
+{
+  "artist": "clarakeys",
+  "genre": "classical",
+  "chosen": "d3",
+  "revised": "rev",
+  "drafts": [
+    {
+      "name": "d1",
+      "ok": true,
+      "score": 99.04,
+      "hardFails": [],
+      "warnings": [
+        "motif"
+      ],
+      "checks": {
+        "project": {
+          "status": "pass",
+          "value": {
+            "tracks": 3,
+            "notes": 356
+          }
+        },
+        "midi": {
+          "status": "pass",
+          "value": {
+            "notes": 356,
+            "tracks": 3
+          }
+        },
+        "audio": {
+          "status": "pass",
+          "value": {
+            "durationSec": 92.2,
+            "sampleRate": 44100
+          }
+        },
+        "emptyTracks": {
+          "status": "pass",
+          "value": []
+        },
+        "length": {
+          "status": "pass",
+          "value": {
+            "durationSec": 92.2,
+            "from": "render"
+          }
+        },
+        "register": {
+          "status": "pass",
+          "value": {
+            "pctNoteTimeAtOrAboveC5": 0.3,
+            "pctNoteTimeBelowC3": 48.5,
+            "medianPitch": 48,
+            "maxPitch": 72
+          }
+        },
+        "thematicReturn": {
+          "status": "pass",
+          "value": {
+            "motif3Recurrence": 0.23,
+            "unrelatedShare": 0.57,
+            "lead": "Clarinet"
+          }
+        },
+        "motif": {
+          "status": "warn",
+          "value": {
+            "motif3Recurrence": 0.23,
+            "literalShare": 0,
+            "variedShare": 0.43,
+            "unrelatedShare": 0.57,
+            "phrases2bar": 14
+          }
+        },
+        "texture": {
+          "status": "pass",
+          "value": {
+            "densityContrast": 0.8,
+            "activeTrackRange": 0,
+            "velocityContrast": 21.8,
+            "sections": 5,
+            "sectionSource": "project.meta.sections"
+          }
+        },
+        "intro": {
+          "status": "pass",
+          "value": {
+            "introSec": 0,
+            "leadEntrySec": 0,
+            "fullTextureSec": 0,
+            "bpm": 64
+          }
+        },
+        "dynamics": {
+          "status": "pass",
+          "value": {
+            "lead": "Clarinet",
+            "velocitySd": 7,
+            "velocityRange": 37
+          }
+        },
+        "loudness": {
+          "status": "pass",
+          "value": {
+            "lufs": -16.3
+          }
+        },
+        "truePeak": {
+          "status": "pass",
+          "value": {
+            "truePeakDb": -1.5,
+            "samplePeakDb": -1.5
+          }
+        },
+        "lowBand": {
+          "status": "pass",
+          "value": {
+            "lowBandShare": 0.314,
+            "subShare": 0.003
+          }
+        },
+        "brightness": {
+          "status": "pass",
+          "value": {
+            "centroidHz": 948,
+            "presenceShare": 0.012,
+            "airShare": 0
+          }
+        }
+      }
+    },
+    {
+      "name": "d2",
+      "ok": true,
+      "score": 98.08,
+      "hardFails": [],
+      "warnings": [
+        "motif"
+      ],
+      "checks": {
+        "project": {
+          "status": "pass",
+          "value": {
+            "tracks": 2,
+            "notes": 384
+          }
+        },
+        "midi": {
+          "status": "pass",
+          "value": {
+            "notes": 384,
+            "tracks": 2
+          }
+        },
+        "audio": {
+          "status": "pass",
+          "value": {
+            "durationSec": 85.5,
+            "sampleRate": 44100
+          }
+        },
+        "emptyTracks": {
+          "status": "pass",
+          "value": []
+        },
+        "length": {
+          "status": "pass",
+          "value": {
+            "durationSec": 85.5,
+            "from": "render"
+          }
+        },
+        "register": {
+          "status": "pass",
+          "value": {
+            "pctNoteTimeAtOrAboveC5": 0,
+            "pctNoteTimeBelowC3": 47.6,
+            "medianPitch": 48,
+            "maxPitch": 64
+          }
+        },
+        "thematicReturn": {
+          "status": "pass",
+          "value": {
+            "motif3Recurrence": 0.13,
+            "unrelatedShare": 0.64,
+            "lead": "Bassoon"
+          }
+        },
+        "motif": {
+          "status": "warn",
+          "value": {
+            "motif3Recurrence": 0.13,
+            "literalShare": 0,
+            "variedShare": 0.36,
+            "unrelatedShare": 0.64,
+            "phrases2bar": 22
+          }
+        },
+        "texture": {
+          "status": "pass",
+          "value": {
+            "densityContrast": 0.82,
+            "activeTrackRange": 0,
+            "velocityContrast": 23,
+            "sections": 6,
+            "sectionSource": "project.meta.sections"
+          }
+        },
+        "intro": {
+          "status": "pass",
+          "value": {
+            "introSec": 0,
+            "leadEntrySec": 0,
+            "fullTextureSec": 0,
+            "bpm": 72
+          }
+        },
+        "dynamics": {
+          "status": "pass",
+          "value": {
+            "lead": "Bassoon",
+            "velocitySd": 7.9,
+            "velocityRange": 40
+          }
+        },
+        "loudness": {
+          "status": "pass",
+          "value": {
+            "lufs": -16.3
+          }
+        },
+        "truePeak": {
+          "status": "pass",
+          "value": {
+            "truePeakDb": -1.9,
+            "samplePeakDb": -1.9
+          }
+        },
+        "lowBand": {
+          "status": "pass",
+          "value": {
+            "lowBandShare": 0.361,
+            "subShare": 0.005
+          }
+        },
+        "brightness": {
+          "status": "pass",
+          "value": {
+            "centroidHz": 871,
+            "presenceShare": 0.007,
+            "airShare": 0
+          }
+        }
+      }
+    },
+    {
+      "name": "d3",
+      "ok": true,
+      "score": 99.04,
+      "hardFails": [],
+      "warnings": [
+        "motif"
+      ],
+      "checks": {
+        "project": {
+          "status": "pass",
+          "value": {
+            "tracks": 3,
+            "notes": 517
+          }
+        },
+        "midi": {
+          "status": "pass",
+          "value": {
+            "notes": 517,
+            "tracks": 3
+          }
+        },
+        "audio": {
+          "status": "pass",
+          "value": {
+            "durationSec": 91.3,
+            "sampleRate": 44100
+          }
+        },
+        "emptyTracks": {
+          "status": "pass",
+          "value": []
+        },
+        "length": {
+          "status": "pass",
+          "value": {
+            "durationSec": 91.3,
+            "from": "render"
+          }
+        },
+        "register": {
+          "status": "pass",
+          "value": {
+            "pctNoteTimeAtOrAboveC5": 0.2,
+            "pctNoteTimeBelowC3": 33.1,
+            "medianPitch": 52,
+            "maxPitch": 72
+          }
+        },
+        "thematicReturn": {
+          "status": "pass",
+          "value": {
+            "motif3Recurrence": 0.16,
+            "unrelatedShare": 0.4,
+            "lead": "French Horn"
+          }
+        },
+        "motif": {
+          "status": "warn",
+          "value": {
+            "motif3Recurrence": 0.16,
+            "literalShare": 0,
+            "variedShare": 0.6,
+            "unrelatedShare": 0.4,
+            "phrases2bar": 20
+          }
+        },
+        "texture": {
+          "status": "pass",
+          "value": {
+            "densityContrast": 0.72,
+            "activeTrackRange": 0,
+            "velocityContrast": 18.7,
+            "sections": 6,
+            "sectionSource": "project.meta.sections"
+          }
+        },
+        "intro": {
+          "status": "pass",
+          "value": {
+            "introSec": 0,
+            "leadEntrySec": 0,
+            "fullTextureSec": 0,
+            "bpm": 92
+          }
+        },
+        "dynamics": {
+          "status": "pass",
+          "value": {
+            "lead": "French Horn",
+            "velocitySd": 7.8,
+            "velocityRange": 38
+          }
+        },
+        "loudness": {
+          "status": "pass",
+          "value": {
+            "lufs": -16.3
+          }
+        },
+        "truePeak": {
+          "status": "pass",
+          "value": {
+            "truePeakDb": -1.4,
+            "samplePeakDb": -1.4
+          }
+        },
+        "lowBand": {
+          "status": "pass",
+          "value": {
+            "lowBandShare": 0.389,
+            "subShare": 0.006
+          }
+        },
+        "brightness": {
+          "status": "pass",
+          "value": {
+            "centroidHz": 884,
+            "presenceShare": 0.01,
+            "airShare": 0
+          }
+        }
+      }
+    },
+    {
+      "name": "rev",
+      "ok": true,
+      "score": 100,
+      "hardFails": [],
+      "warnings": [],
+      "checks": {
+        "project": {
+          "status": "pass",
+          "value": {
+            "tracks": 3,
+            "notes": 556
+          }
+        },
+        "midi": {
+          "status": "pass",
+          "value": {
+            "notes": 556,
+            "tracks": 3
+          }
+        },
+        "audio": {
+          "status": "pass",
+          "value": {
+            "durationSec": 91.3,
+            "sampleRate": 44100
+          }
+        },
+        "emptyTracks": {
+          "status": "pass",
+          "value": []
+        },
+        "length": {
+          "status": "pass",
+          "value": {
+            "durationSec": 91.3,
+            "from": "render"
+          }
+        },
+        "register": {
+          "status": "pass",
+          "value": {
+            "pctNoteTimeAtOrAboveC5": 0.2,
+            "pctNoteTimeBelowC3": 33.8,
+            "medianPitch": 52,
+            "maxPitch": 72
+          }
+        },
+        "thematicReturn": {
+          "status": "pass",
+          "value": {
+            "motif3Recurrence": 0.32,
+            "unrelatedShare": 0.25,
+            "lead": "French Horn"
+          }
+        },
+        "motif": {
+          "status": "pass",
+          "value": {
+            "motif3Recurrence": 0.32,
+            "literalShare": 0.1,
+            "variedShare": 0.65,
+            "unrelatedShare": 0.25,
+            "phrases2bar": 20
+          }
+        },
+        "texture": {
+          "status": "pass",
+          "value": {
+            "densityContrast": 0.77,
+            "activeTrackRange": 0,
+            "velocityContrast": 18.9,
+            "sections": 6,
+            "sectionSource": "project.meta.sections"
+          }
+        },
+        "intro": {
+          "status": "pass",
+          "value": {
+            "introSec": 0,
+            "leadEntrySec": 0,
+            "fullTextureSec": 0,
+            "bpm": 92
+          }
+        },
+        "dynamics": {
+          "status": "pass",
+          "value": {
+            "lead": "French Horn",
+            "velocitySd": 7.7,
+            "velocityRange": 38
+          }
+        },
+        "loudness": {
+          "status": "pass",
+          "value": {
+            "lufs": -16.3
+          }
+        },
+        "truePeak": {
+          "status": "pass",
+          "value": {
+            "truePeakDb": -1.4,
+            "samplePeakDb": -1.4
+          }
+        },
+        "lowBand": {
+          "status": "pass",
+          "value": {
+            "lowBandShare": 0.386,
+            "subShare": 0.005
+          }
+        },
+        "brightness": {
+          "status": "pass",
+          "value": {
+            "centroidHz": 878,
+            "presenceShare": 0.01,
+            "airShare": 0
+          }
+        }
+      }
+    }
+  ]
+}
