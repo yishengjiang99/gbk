@@ -1,0 +1,368 @@
+{
+  "ok": true,
+  "score": 100,
+  "hardFails": [],
+  "warnings": [],
+  "artist": "juniperblue",
+  "genre": "jazz",
+  "targets": {
+    "hardChecks": [
+      "project",
+      "midi",
+      "audio",
+      "emptyTracks",
+      "length",
+      "register",
+      "thematicReturn",
+      "loudness",
+      "truePeak",
+      "lowBand",
+      "brightness"
+    ],
+    "lengthMinSec": 90,
+    "introMaxSec": 8,
+    "registerPctAtOrAboveC5Max": 12,
+    "thematicReturn": {
+      "unrelatedShareFailAt": 0.9,
+      "motif3RecurrenceFailBelow": 0.15
+    },
+    "motif": {
+      "motif3RecurrenceMin": 0.3,
+      "variedShareMin": 0.2,
+      "literalShareMax": 0.6,
+      "unrelatedShareMax": 0.6
+    },
+    "texture": {
+      "densityContrastMin": 0.5,
+      "activeTrackRangeMin": 2
+    },
+    "dynamics": {
+      "leadVelocitySdMin": 6
+    },
+    "lufs": {
+      "min": -17,
+      "max": -15
+    },
+    "truePeakMaxDb": -1,
+    "lowBandShareMin": 0.4,
+    "centroidHzMax": 1650
+  },
+  "checks": [
+    {
+      "id": "project",
+      "hard": true,
+      "status": "pass",
+      "value": {
+        "tracks": 5,
+        "notes": 1885
+      },
+      "target": "gbk project JSON with tracks[] and notes[]",
+      "score": 1
+    },
+    {
+      "id": "midi",
+      "hard": true,
+      "status": "pass",
+      "value": {
+        "notes": 1885,
+        "tracks": 5
+      },
+      "target": "parses and has notes",
+      "score": 1
+    },
+    {
+      "id": "audio",
+      "hard": true,
+      "status": "pass",
+      "value": {
+        "durationSec": 142.1,
+        "sampleRate": 44100
+      },
+      "target": "the final gbk render (MP3 or WAV)",
+      "score": 1
+    },
+    {
+      "id": "emptyTracks",
+      "hard": true,
+      "status": "pass",
+      "value": [],
+      "target": "no tracks without notes",
+      "score": 1
+    },
+    {
+      "id": "length",
+      "hard": true,
+      "status": "pass",
+      "value": {
+        "durationSec": 142.1,
+        "from": "render"
+      },
+      "target": {
+        "minSec": 90
+      },
+      "score": 1
+    },
+    {
+      "id": "register",
+      "hard": true,
+      "status": "pass",
+      "value": {
+        "pctNoteTimeAtOrAboveC5": 0,
+        "pctNoteTimeBelowC3": 22.1,
+        "medianPitch": 55,
+        "maxPitch": 70
+      },
+      "target": {
+        "pctNoteTimeAtOrAboveC5Max": 12
+      },
+      "score": 1
+    },
+    {
+      "id": "thematicReturn",
+      "hard": true,
+      "status": "pass",
+      "value": {
+        "motif3Recurrence": 0.51,
+        "unrelatedShare": 0.43,
+        "lead": "Clarinet"
+      },
+      "target": {
+        "failWhen": "unrelatedShare >= 0.9 and motif3Recurrence < 0.15"
+      },
+      "score": 1
+    },
+    {
+      "id": "motif",
+      "hard": false,
+      "status": "pass",
+      "value": {
+        "motif3Recurrence": 0.51,
+        "literalShare": 0.1,
+        "variedShare": 0.48,
+        "unrelatedShare": 0.43,
+        "phrases2bar": 21
+      },
+      "target": {
+        "motif3RecurrenceMin": 0.3,
+        "variedShareMin": 0.2,
+        "literalShareMax": 0.6,
+        "unrelatedShareMax": 0.6
+      },
+      "score": 1
+    },
+    {
+      "id": "texture",
+      "hard": false,
+      "status": "pass",
+      "value": {
+        "densityContrast": 0.77,
+        "activeTrackRange": 1,
+        "velocityContrast": 12.4,
+        "sections": 10,
+        "sectionSource": "project.meta.sections"
+      },
+      "target": {
+        "passWhen": "densityContrast >= 0.5 or activeTrackRange >= 2"
+      },
+      "score": 1
+    },
+    {
+      "id": "intro",
+      "hard": false,
+      "status": "pass",
+      "value": {
+        "introSec": 0,
+        "leadEntrySec": 4.1,
+        "fullTextureSec": 0,
+        "bpm": 118
+      },
+      "target": {
+        "introMaxSec": 8
+      },
+      "score": 1
+    },
+    {
+      "id": "dynamics",
+      "hard": false,
+      "status": "pass",
+      "value": {
+        "lead": "Clarinet",
+        "velocitySd": 11.2,
+        "velocityRange": 52
+      },
+      "target": {
+        "leadVelocitySdMin": 6
+      },
+      "score": 1
+    },
+    {
+      "id": "loudness",
+      "hard": true,
+      "status": "pass",
+      "value": {
+        "lufs": -16
+      },
+      "target": {
+        "min": -17,
+        "max": -15
+      },
+      "score": 1
+    },
+    {
+      "id": "truePeak",
+      "hard": true,
+      "status": "pass",
+      "value": {
+        "truePeakDb": -1.2,
+        "samplePeakDb": -1.2
+      },
+      "target": {
+        "maxDb": -1
+      },
+      "score": 1
+    },
+    {
+      "id": "lowBand",
+      "hard": true,
+      "status": "pass",
+      "value": {
+        "lowBandShare": 0.684,
+        "subShare": 0.227
+      },
+      "target": {
+        "min": 0.4
+      },
+      "score": 1
+    },
+    {
+      "id": "brightness",
+      "hard": true,
+      "status": "pass",
+      "value": {
+        "centroidHz": 1033,
+        "presenceShare": 0.002,
+        "airShare": 0
+      },
+      "target": {
+        "centroidHzMax": 1650
+      },
+      "score": 1
+    }
+  ],
+  "measured": {
+    "audio": {
+      "durationSec": 142.1,
+      "sampleRate": 44100,
+      "lufs": -16,
+      "samplePeakDb": -1.2,
+      "truePeakDb": -1.2,
+      "lowBandShare": 0.684,
+      "subShare": 0.227,
+      "presenceShare": 0.002,
+      "airShare": 0,
+      "centroidHz": 1033
+    },
+    "register": {
+      "pctNoteTimeAtOrAboveC5": 0,
+      "pctNoteTimeBelowC3": 22.1,
+      "medianPitch": 55,
+      "maxPitch": 70,
+      "highTracks": []
+    },
+    "motif": {
+      "lead": "Clarinet",
+      "leadNotes": 143,
+      "leadMedianPitch": 65,
+      "motif3Recurrence": 0.51,
+      "phrases2bar": 21,
+      "literalShare": 0.1,
+      "variedShare": 0.48,
+      "unrelatedShare": 0.43
+    },
+    "texture": {
+      "sectionSource": "project.meta.sections",
+      "sections": [
+        {
+          "name": "Intro",
+          "notesPerBeat": 3.38,
+          "activeTracks": 4,
+          "meanVelocity": 63.9
+        },
+        {
+          "name": "Head A1",
+          "notesPerBeat": 7.69,
+          "activeTracks": 4,
+          "meanVelocity": 65.3
+        },
+        {
+          "name": "Head A2",
+          "notesPerBeat": 7.63,
+          "activeTracks": 5,
+          "meanVelocity": 65.6
+        },
+        {
+          "name": "Bridge B",
+          "notesPerBeat": 5.97,
+          "activeTracks": 5,
+          "meanVelocity": 68.2
+        },
+        {
+          "name": "Head A3",
+          "notesPerBeat": 7.69,
+          "activeTracks": 4,
+          "meanVelocity": 65.7
+        },
+        {
+          "name": "Guitar Solo A",
+          "notesPerBeat": 7.84,
+          "activeTracks": 4,
+          "meanVelocity": 66.9
+        },
+        {
+          "name": "Guitar Solo B",
+          "notesPerBeat": 7.78,
+          "activeTracks": 4,
+          "meanVelocity": 74.3
+        },
+        {
+          "name": "Pocket Breakdown",
+          "notesPerBeat": 4.88,
+          "activeTracks": 4,
+          "meanVelocity": 69.4
+        },
+        {
+          "name": "Out Head A4",
+          "notesPerBeat": 8.38,
+          "activeTracks": 5,
+          "meanVelocity": 73
+        },
+        {
+          "name": "Coda",
+          "notesPerBeat": 3.6,
+          "activeTracks": 5,
+          "meanVelocity": 61.9
+        }
+      ],
+      "densityContrast": 0.77,
+      "activeTrackRange": 1,
+      "velocityContrast": 12.4
+    },
+    "intro": {
+      "fullTextureSec": 0,
+      "leadEntrySec": 4.1,
+      "introSec": 0,
+      "bpm": 118
+    },
+    "dynamics": {
+      "lead": "Clarinet",
+      "leadNotes": 143,
+      "velocitySd": 11.2,
+      "velocityRange": 52
+    }
+  },
+  "inputs": {
+    "project": "/workspace/gbk/artists/juniperblue/2026-12-19-velvet-quay/project.json",
+    "midi": "/workspace/gbk/artists/juniperblue/2026-12-19-velvet-quay/velvet_quay.mid",
+    "audio": "/workspace/gbk/artists/juniperblue/2026-12-19-velvet-quay/song.wav"
+  }
+}

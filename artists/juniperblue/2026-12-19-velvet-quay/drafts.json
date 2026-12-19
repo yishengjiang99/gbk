@@ -1,0 +1,623 @@
+{
+  "artist": "juniperblue",
+  "genre": "jazz",
+  "rule": "pick the draft with no hard gate fails and the highest gate score (scripts/artist-gate.mjs); ties go to fewer warnings, then the earlier draft",
+  "drafts": [
+    {
+      "name": "d1",
+      "ok": true,
+      "score": 99,
+      "hardFails": [],
+      "warnings": [
+        "motif"
+      ],
+      "inputs": {
+        "project": "/workspace/juniper-2026-12-19/d1/project.json",
+        "midi": "/workspace/juniper-2026-12-19/d1/clover_and_brass.mid",
+        "audio": "/workspace/juniper-2026-12-19/d1/song.wav"
+      },
+      "values": {
+        "project": {
+          "status": "pass",
+          "value": {
+            "tracks": 5,
+            "notes": 1995
+          }
+        },
+        "midi": {
+          "status": "pass",
+          "value": {
+            "notes": 1995,
+            "tracks": 5
+          }
+        },
+        "audio": {
+          "status": "pass",
+          "value": {
+            "durationSec": 141.1,
+            "sampleRate": 44100
+          }
+        },
+        "emptyTracks": {
+          "status": "pass",
+          "value": []
+        },
+        "length": {
+          "status": "pass",
+          "value": {
+            "durationSec": 141.1,
+            "from": "render"
+          }
+        },
+        "register": {
+          "status": "pass",
+          "value": {
+            "pctNoteTimeAtOrAboveC5": 0,
+            "pctNoteTimeBelowC3": 20.6,
+            "medianPitch": 59,
+            "maxPitch": 71
+          }
+        },
+        "thematicReturn": {
+          "status": "pass",
+          "value": {
+            "motif3Recurrence": 0.48,
+            "unrelatedShare": 0.55,
+            "lead": "Tenor Sax"
+          }
+        },
+        "motif": {
+          "status": "warn",
+          "value": {
+            "motif3Recurrence": 0.48,
+            "literalShare": 0.32,
+            "variedShare": 0.13,
+            "unrelatedShare": 0.55,
+            "phrases2bar": 31
+          }
+        },
+        "texture": {
+          "status": "pass",
+          "value": {
+            "densityContrast": 0.58,
+            "activeTrackRange": 1,
+            "velocityContrast": 9.2,
+            "sections": 9,
+            "sectionSource": "project.meta.sections"
+          }
+        },
+        "intro": {
+          "status": "pass",
+          "value": {
+            "introSec": 0,
+            "leadEntrySec": 4.6,
+            "fullTextureSec": 0,
+            "bpm": 152
+          }
+        },
+        "dynamics": {
+          "status": "pass",
+          "value": {
+            "lead": "Tenor Sax",
+            "velocitySd": 6.8,
+            "velocityRange": 30
+          }
+        },
+        "loudness": {
+          "status": "pass",
+          "value": {
+            "lufs": -16
+          }
+        },
+        "truePeak": {
+          "status": "pass",
+          "value": {
+            "truePeakDb": -1.2,
+            "samplePeakDb": -1.2
+          }
+        },
+        "lowBand": {
+          "status": "pass",
+          "value": {
+            "lowBandShare": 0.848,
+            "subShare": 0.084
+          }
+        },
+        "brightness": {
+          "status": "pass",
+          "value": {
+            "centroidHz": 911,
+            "presenceShare": 0.002,
+            "airShare": 0
+          }
+        }
+      },
+      "feedback": {
+        "baseScore": 99.04,
+        "term": 0,
+        "nearestTop": {
+          "slug": "indigo-lantern-walk-bntd6ccx",
+          "distance": 1.747,
+          "shared": 4
+        },
+        "nearestBottom": {
+          "slug": "ironwood-run-4qwxbgtf",
+          "distance": 1.785,
+          "shared": 4
+        },
+        "nearestRejected": null
+      }
+    },
+    {
+      "name": "d2",
+      "ok": true,
+      "score": 98.5,
+      "hardFails": [],
+      "warnings": [
+        "motif",
+        "texture"
+      ],
+      "inputs": {
+        "project": "/workspace/juniper-2026-12-19/d2/project.json",
+        "midi": "/workspace/juniper-2026-12-19/d2/copperline_stride.mid",
+        "audio": "/workspace/juniper-2026-12-19/d2/song.wav"
+      },
+      "values": {
+        "project": {
+          "status": "pass",
+          "value": {
+            "tracks": 5,
+            "notes": 2374
+          }
+        },
+        "midi": {
+          "status": "pass",
+          "value": {
+            "notes": 2374,
+            "tracks": 5
+          }
+        },
+        "audio": {
+          "status": "pass",
+          "value": {
+            "durationSec": 141.5,
+            "sampleRate": 44100
+          }
+        },
+        "emptyTracks": {
+          "status": "pass",
+          "value": []
+        },
+        "length": {
+          "status": "pass",
+          "value": {
+            "durationSec": 141.5,
+            "from": "render"
+          }
+        },
+        "register": {
+          "status": "pass",
+          "value": {
+            "pctNoteTimeAtOrAboveC5": 0,
+            "pctNoteTimeBelowC3": 26.5,
+            "medianPitch": 55,
+            "maxPitch": 69
+          }
+        },
+        "thematicReturn": {
+          "status": "pass",
+          "value": {
+            "motif3Recurrence": 0.31,
+            "unrelatedShare": 0.71,
+            "lead": "Trombone"
+          }
+        },
+        "motif": {
+          "status": "warn",
+          "value": {
+            "motif3Recurrence": 0.31,
+            "literalShare": 0.08,
+            "variedShare": 0.21,
+            "unrelatedShare": 0.71,
+            "phrases2bar": 24
+          }
+        },
+        "texture": {
+          "status": "warn",
+          "value": {
+            "densityContrast": 0.43,
+            "activeTrackRange": 1,
+            "velocityContrast": 13,
+            "sections": 12,
+            "sectionSource": "project.meta.sections"
+          }
+        },
+        "intro": {
+          "status": "pass",
+          "value": {
+            "introSec": 0,
+            "leadEntrySec": 5.4,
+            "fullTextureSec": 0,
+            "bpm": 174
+          }
+        },
+        "dynamics": {
+          "status": "pass",
+          "value": {
+            "lead": "Trombone",
+            "velocitySd": 7.2,
+            "velocityRange": 40
+          }
+        },
+        "loudness": {
+          "status": "pass",
+          "value": {
+            "lufs": -16
+          }
+        },
+        "truePeak": {
+          "status": "pass",
+          "value": {
+            "truePeakDb": -2.3,
+            "samplePeakDb": -2.3
+          }
+        },
+        "lowBand": {
+          "status": "pass",
+          "value": {
+            "lowBandShare": 0.789,
+            "subShare": 0.13
+          }
+        },
+        "brightness": {
+          "status": "pass",
+          "value": {
+            "centroidHz": 1166,
+            "presenceShare": 0.005,
+            "airShare": 0
+          }
+        }
+      },
+      "feedback": {
+        "baseScore": 98.5,
+        "term": 0,
+        "nearestTop": {
+          "slug": "flintlock-alley-zbni4uxd",
+          "distance": 1.655,
+          "shared": 4
+        },
+        "nearestBottom": {
+          "slug": "ironwood-run-4qwxbgtf",
+          "distance": 1.713,
+          "shared": 4
+        },
+        "nearestRejected": null
+      }
+    },
+    {
+      "name": "d3",
+      "ok": true,
+      "score": 100,
+      "hardFails": [],
+      "warnings": [],
+      "inputs": {
+        "project": "/workspace/juniper-2026-12-19/d3/project.json",
+        "midi": "/workspace/juniper-2026-12-19/d3/velvet_quay.mid",
+        "audio": "/workspace/juniper-2026-12-19/d3/song.wav"
+      },
+      "values": {
+        "project": {
+          "status": "pass",
+          "value": {
+            "tracks": 5,
+            "notes": 2022
+          }
+        },
+        "midi": {
+          "status": "pass",
+          "value": {
+            "notes": 2022,
+            "tracks": 5
+          }
+        },
+        "audio": {
+          "status": "pass",
+          "value": {
+            "durationSec": 142.1,
+            "sampleRate": 44100
+          }
+        },
+        "emptyTracks": {
+          "status": "pass",
+          "value": []
+        },
+        "length": {
+          "status": "pass",
+          "value": {
+            "durationSec": 142.1,
+            "from": "render"
+          }
+        },
+        "register": {
+          "status": "pass",
+          "value": {
+            "pctNoteTimeAtOrAboveC5": 0,
+            "pctNoteTimeBelowC3": 22.1,
+            "medianPitch": 55,
+            "maxPitch": 70
+          }
+        },
+        "thematicReturn": {
+          "status": "pass",
+          "value": {
+            "motif3Recurrence": 0.51,
+            "unrelatedShare": 0.55,
+            "lead": "Clarinet"
+          }
+        },
+        "motif": {
+          "status": "pass",
+          "value": {
+            "motif3Recurrence": 0.51,
+            "literalShare": 0,
+            "variedShare": 0.45,
+            "unrelatedShare": 0.55,
+            "phrases2bar": 22
+          }
+        },
+        "texture": {
+          "status": "pass",
+          "value": {
+            "densityContrast": 0.45,
+            "activeTrackRange": 2,
+            "velocityContrast": 2.7,
+            "sections": 10,
+            "sectionSource": "project.meta.sections"
+          }
+        },
+        "intro": {
+          "status": "pass",
+          "value": {
+            "introSec": 0,
+            "leadEntrySec": 4.1,
+            "fullTextureSec": 0,
+            "bpm": 118
+          }
+        },
+        "dynamics": {
+          "status": "pass",
+          "value": {
+            "lead": "Clarinet",
+            "velocitySd": 6,
+            "velocityRange": 28
+          }
+        },
+        "loudness": {
+          "status": "pass",
+          "value": {
+            "lufs": -16
+          }
+        },
+        "truePeak": {
+          "status": "pass",
+          "value": {
+            "truePeakDb": -1.2,
+            "samplePeakDb": -1.2
+          }
+        },
+        "lowBand": {
+          "status": "pass",
+          "value": {
+            "lowBandShare": 0.541,
+            "subShare": 0.389
+          }
+        },
+        "brightness": {
+          "status": "pass",
+          "value": {
+            "centroidHz": 917,
+            "presenceShare": 0.002,
+            "airShare": 0
+          }
+        }
+      },
+      "feedback": {
+        "baseScore": 100,
+        "term": 0,
+        "nearestTop": {
+          "slug": "indigo-lantern-walk-bntd6ccx",
+          "distance": 2.36,
+          "shared": 4
+        },
+        "nearestBottom": {
+          "slug": "cedar-switch-7ad53589",
+          "distance": 1.165,
+          "shared": 4
+        },
+        "nearestRejected": null
+      }
+    }
+  ],
+  "picked": "d3",
+  "revisions": [
+    {
+      "name": "r1",
+      "note": "Lifted sub-60Hz Ab1/Gb1 bass roots into warm 60-250Hz pocket, widened clarinet phrasing dynamics (vel 58-112), stripped breakdown to true bass+drums duo with melodic bass line, added sustained Rhodes bridge pads and richer guitar solo/countermelody",
+      "before": {
+        "ok": true,
+        "score": 100,
+        "hardFails": [],
+        "inputs": {
+          "project": "/workspace/juniper-2026-12-19/d3/project.json",
+          "midi": "/workspace/juniper-2026-12-19/d3/velvet_quay.mid",
+          "audio": "/workspace/juniper-2026-12-19/d3/song.wav"
+        },
+        "values": {
+          "project.tracks": 5,
+          "project.notes": 2022,
+          "midi.notes": 2022,
+          "midi.tracks": 5,
+          "audio.durationSec": 142.1,
+          "audio.sampleRate": 44100,
+          "emptyTracks.count": 0,
+          "length.durationSec": 142.1,
+          "register.pctNoteTimeAtOrAboveC5": 0,
+          "register.pctNoteTimeBelowC3": 22.1,
+          "register.medianPitch": 55,
+          "register.maxPitch": 70,
+          "thematicReturn.motif3Recurrence": 0.51,
+          "thematicReturn.unrelatedShare": 0.55,
+          "motif.motif3Recurrence": 0.51,
+          "motif.literalShare": 0,
+          "motif.variedShare": 0.45,
+          "motif.unrelatedShare": 0.55,
+          "motif.phrases2bar": 22,
+          "texture.densityContrast": 0.45,
+          "texture.activeTrackRange": 2,
+          "texture.velocityContrast": 2.7,
+          "texture.sections": 10,
+          "intro.introSec": 0,
+          "intro.leadEntrySec": 4.1,
+          "intro.fullTextureSec": 0,
+          "intro.bpm": 118,
+          "dynamics.velocitySd": 6,
+          "dynamics.velocityRange": 28,
+          "loudness.lufs": -16,
+          "truePeak.truePeakDb": -1.2,
+          "truePeak.samplePeakDb": -1.2,
+          "lowBand.lowBandShare": 0.541,
+          "lowBand.subShare": 0.389,
+          "brightness.centroidHz": 917,
+          "brightness.presenceShare": 0.002,
+          "brightness.airShare": 0
+        }
+      },
+      "after": {
+        "ok": true,
+        "score": 100,
+        "hardFails": [],
+        "inputs": {
+          "project": "/workspace/juniper-2026-12-19/r1/project.json",
+          "midi": "/workspace/juniper-2026-12-19/r1/velvet_quay.mid",
+          "audio": "/workspace/juniper-2026-12-19/r1/song.wav"
+        },
+        "values": {
+          "project.tracks": 5,
+          "project.notes": 1885,
+          "midi.notes": 1885,
+          "midi.tracks": 5,
+          "audio.durationSec": 142.1,
+          "audio.sampleRate": 44100,
+          "emptyTracks.count": 0,
+          "length.durationSec": 142.1,
+          "register.pctNoteTimeAtOrAboveC5": 0,
+          "register.pctNoteTimeBelowC3": 22.1,
+          "register.medianPitch": 55,
+          "register.maxPitch": 70,
+          "thematicReturn.motif3Recurrence": 0.51,
+          "thematicReturn.unrelatedShare": 0.43,
+          "motif.motif3Recurrence": 0.51,
+          "motif.literalShare": 0.1,
+          "motif.variedShare": 0.48,
+          "motif.unrelatedShare": 0.43,
+          "motif.phrases2bar": 21,
+          "texture.densityContrast": 0.77,
+          "texture.activeTrackRange": 1,
+          "texture.velocityContrast": 12.4,
+          "texture.sections": 10,
+          "intro.introSec": 0,
+          "intro.leadEntrySec": 4.1,
+          "intro.fullTextureSec": 0,
+          "intro.bpm": 118,
+          "dynamics.velocitySd": 11.2,
+          "dynamics.velocityRange": 52,
+          "loudness.lufs": -16,
+          "truePeak.truePeakDb": -1.2,
+          "truePeak.samplePeakDb": -1.2,
+          "lowBand.lowBandShare": 0.684,
+          "lowBand.subShare": 0.227,
+          "brightness.centroidHz": 1033,
+          "brightness.presenceShare": 0.002,
+          "brightness.airShare": 0
+        }
+      },
+      "changed": [
+        {
+          "metric": "project.notes",
+          "before": 2022,
+          "after": 1885
+        },
+        {
+          "metric": "midi.notes",
+          "before": 2022,
+          "after": 1885
+        },
+        {
+          "metric": "thematicReturn.unrelatedShare",
+          "before": 0.55,
+          "after": 0.43
+        },
+        {
+          "metric": "motif.literalShare",
+          "before": 0,
+          "after": 0.1
+        },
+        {
+          "metric": "motif.variedShare",
+          "before": 0.45,
+          "after": 0.48
+        },
+        {
+          "metric": "motif.unrelatedShare",
+          "before": 0.55,
+          "after": 0.43
+        },
+        {
+          "metric": "motif.phrases2bar",
+          "before": 22,
+          "after": 21
+        },
+        {
+          "metric": "texture.densityContrast",
+          "before": 0.45,
+          "after": 0.77
+        },
+        {
+          "metric": "texture.activeTrackRange",
+          "before": 2,
+          "after": 1
+        },
+        {
+          "metric": "texture.velocityContrast",
+          "before": 2.7,
+          "after": 12.4
+        },
+        {
+          "metric": "dynamics.velocitySd",
+          "before": 6,
+          "after": 11.2
+        },
+        {
+          "metric": "dynamics.velocityRange",
+          "before": 28,
+          "after": 52
+        },
+        {
+          "metric": "lowBand.lowBandShare",
+          "before": 0.541,
+          "after": 0.684
+        },
+        {
+          "metric": "lowBand.subShare",
+          "before": 0.389,
+          "after": 0.227
+        },
+        {
+          "metric": "brightness.centroidHz",
+          "before": 917,
+          "after": 1033
+        }
+      ]
+    }
+  ]
+}
