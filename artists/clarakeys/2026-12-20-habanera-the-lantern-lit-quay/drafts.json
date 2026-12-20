@@ -1,0 +1,606 @@
+{
+  "artist": "clarakeys",
+  "genre": "classical",
+  "rule": "pick the draft with no hard gate fails and the highest gate score (scripts/artist-gate.mjs); ties go to fewer warnings, then the earlier draft",
+  "drafts": [
+    {
+      "name": "d1",
+      "ok": false,
+      "score": 99.97,
+      "hardFails": [
+        "lowBand"
+      ],
+      "warnings": [],
+      "inputs": {
+        "project": "/workspace/clara41/g_d1/project.json",
+        "midi": "/workspace/clara41/g_d1/d1.mid",
+        "audio": "/workspace/clara41/g_d1/d1.mp3"
+      },
+      "values": {
+        "project": {
+          "status": "pass",
+          "value": {
+            "tracks": 1,
+            "notes": 378
+          }
+        },
+        "midi": {
+          "status": "pass",
+          "value": {
+            "notes": 378,
+            "tracks": 1
+          }
+        },
+        "audio": {
+          "status": "pass",
+          "value": {
+            "durationSec": 81.2,
+            "sampleRate": 44100
+          }
+        },
+        "emptyTracks": {
+          "status": "pass",
+          "value": []
+        },
+        "length": {
+          "status": "pass",
+          "value": {
+            "durationSec": 81.2,
+            "from": "render"
+          }
+        },
+        "register": {
+          "status": "pass",
+          "value": {
+            "pctNoteTimeAtOrAboveC5": 0,
+            "pctNoteTimeBelowC3": 41.2,
+            "medianPitch": 50,
+            "maxPitch": 67
+          }
+        },
+        "thematicReturn": {
+          "status": "pass",
+          "value": {
+            "motif3Recurrence": 0.31,
+            "unrelatedShare": 0.35,
+            "lead": "Piano"
+          }
+        },
+        "motif": {
+          "status": "pass",
+          "value": {
+            "motif3Recurrence": 0.31,
+            "literalShare": 0,
+            "variedShare": 0.65,
+            "unrelatedShare": 0.35,
+            "phrases2bar": 20
+          }
+        },
+        "texture": {
+          "status": "pass",
+          "value": {
+            "densityContrast": 0.55,
+            "activeTrackRange": 0,
+            "velocityContrast": 28.3,
+            "sections": 5,
+            "sectionSource": "project.meta.sections"
+          }
+        },
+        "intro": {
+          "status": "pass",
+          "value": {
+            "introSec": 0,
+            "leadEntrySec": 0,
+            "fullTextureSec": 0,
+            "bpm": 58
+          }
+        },
+        "dynamics": {
+          "status": "pass",
+          "value": {
+            "lead": "Piano",
+            "velocitySd": 15.8,
+            "velocityRange": 75
+          }
+        },
+        "loudness": {
+          "status": "pass",
+          "value": {
+            "lufs": -16.3
+          }
+        },
+        "truePeak": {
+          "status": "pass",
+          "value": {
+            "truePeakDb": -1.4,
+            "samplePeakDb": -1.4
+          }
+        },
+        "lowBand": {
+          "status": "fail",
+          "value": {
+            "lowBandShare": 0.249,
+            "subShare": 0.001
+          }
+        },
+        "brightness": {
+          "status": "pass",
+          "value": {
+            "centroidHz": 745,
+            "presenceShare": 0.005,
+            "airShare": 0
+          }
+        }
+      }
+    },
+    {
+      "name": "d2",
+      "ok": false,
+      "score": 95.37,
+      "hardFails": [
+        "lowBand"
+      ],
+      "warnings": [
+        "motif"
+      ],
+      "inputs": {
+        "project": "/workspace/clara41/g_d2/project.json",
+        "midi": "/workspace/clara41/g_d2/d2.mid",
+        "audio": "/workspace/clara41/g_d2/d2.mp3"
+      },
+      "values": {
+        "project": {
+          "status": "pass",
+          "value": {
+            "tracks": 2,
+            "notes": 506
+          }
+        },
+        "midi": {
+          "status": "pass",
+          "value": {
+            "notes": 506,
+            "tracks": 2
+          }
+        },
+        "audio": {
+          "status": "pass",
+          "value": {
+            "durationSec": 99.1,
+            "sampleRate": 44100
+          }
+        },
+        "emptyTracks": {
+          "status": "pass",
+          "value": []
+        },
+        "length": {
+          "status": "pass",
+          "value": {
+            "durationSec": 99.1,
+            "from": "render"
+          }
+        },
+        "register": {
+          "status": "pass",
+          "value": {
+            "pctNoteTimeAtOrAboveC5": 0,
+            "pctNoteTimeBelowC3": 51.8,
+            "medianPitch": 46,
+            "maxPitch": 69
+          }
+        },
+        "thematicReturn": {
+          "status": "pass",
+          "value": {
+            "motif3Recurrence": 0.3,
+            "unrelatedShare": 0.86,
+            "lead": "Bassoon"
+          }
+        },
+        "motif": {
+          "status": "warn",
+          "value": {
+            "motif3Recurrence": 0.3,
+            "literalShare": 0,
+            "variedShare": 0.14,
+            "unrelatedShare": 0.86,
+            "phrases2bar": 14
+          }
+        },
+        "texture": {
+          "status": "pass",
+          "value": {
+            "densityContrast": 1.06,
+            "activeTrackRange": 0,
+            "velocityContrast": 20,
+            "sections": 5,
+            "sectionSource": "project.meta.sections"
+          }
+        },
+        "intro": {
+          "status": "pass",
+          "value": {
+            "introSec": 0,
+            "leadEntrySec": 0,
+            "fullTextureSec": 0,
+            "bpm": 80
+          }
+        },
+        "dynamics": {
+          "status": "pass",
+          "value": {
+            "lead": "Bassoon",
+            "velocitySd": 6.8,
+            "velocityRange": 39
+          }
+        },
+        "loudness": {
+          "status": "pass",
+          "value": {
+            "lufs": -16.3
+          }
+        },
+        "truePeak": {
+          "status": "pass",
+          "value": {
+            "truePeakDb": -3.3,
+            "samplePeakDb": -3.3
+          }
+        },
+        "lowBand": {
+          "status": "fail",
+          "value": {
+            "lowBandShare": 0.162,
+            "subShare": 0.003
+          }
+        },
+        "brightness": {
+          "status": "pass",
+          "value": {
+            "centroidHz": 828,
+            "presenceShare": 0.007,
+            "airShare": 0
+          }
+        }
+      }
+    },
+    {
+      "name": "d3",
+      "ok": true,
+      "score": 99.04,
+      "hardFails": [],
+      "warnings": [
+        "motif"
+      ],
+      "inputs": {
+        "project": "/workspace/clara41/g_d3/project.json",
+        "midi": "/workspace/clara41/g_d3/d3.mid",
+        "audio": "/workspace/clara41/g_d3/d3.mp3"
+      },
+      "values": {
+        "project": {
+          "status": "pass",
+          "value": {
+            "tracks": 3,
+            "notes": 539
+          }
+        },
+        "midi": {
+          "status": "pass",
+          "value": {
+            "notes": 539,
+            "tracks": 3
+          }
+        },
+        "audio": {
+          "status": "pass",
+          "value": {
+            "durationSec": 84.6,
+            "sampleRate": 44100
+          }
+        },
+        "emptyTracks": {
+          "status": "pass",
+          "value": []
+        },
+        "length": {
+          "status": "pass",
+          "value": {
+            "durationSec": 84.6,
+            "from": "render"
+          }
+        },
+        "register": {
+          "status": "pass",
+          "value": {
+            "pctNoteTimeAtOrAboveC5": 0,
+            "pctNoteTimeBelowC3": 55.2,
+            "medianPitch": 46,
+            "maxPitch": 65
+          }
+        },
+        "thematicReturn": {
+          "status": "pass",
+          "value": {
+            "motif3Recurrence": 0.23,
+            "unrelatedShare": 0.43,
+            "lead": "Clarinet"
+          }
+        },
+        "motif": {
+          "status": "warn",
+          "value": {
+            "motif3Recurrence": 0.23,
+            "literalShare": 0.09,
+            "variedShare": 0.48,
+            "unrelatedShare": 0.43,
+            "phrases2bar": 23
+          }
+        },
+        "texture": {
+          "status": "pass",
+          "value": {
+            "densityContrast": 0.78,
+            "activeTrackRange": 0,
+            "velocityContrast": 22.5,
+            "sections": 6,
+            "sectionSource": "project.meta.sections"
+          }
+        },
+        "intro": {
+          "status": "pass",
+          "value": {
+            "introSec": 0,
+            "leadEntrySec": 0,
+            "fullTextureSec": 0,
+            "bpm": 76
+          }
+        },
+        "dynamics": {
+          "status": "pass",
+          "value": {
+            "lead": "Clarinet",
+            "velocitySd": 7.6,
+            "velocityRange": 40
+          }
+        },
+        "loudness": {
+          "status": "pass",
+          "value": {
+            "lufs": -16.3
+          }
+        },
+        "truePeak": {
+          "status": "pass",
+          "value": {
+            "truePeakDb": -2.6,
+            "samplePeakDb": -2.6
+          }
+        },
+        "lowBand": {
+          "status": "pass",
+          "value": {
+            "lowBandShare": 0.494,
+            "subShare": 0.006
+          }
+        },
+        "brightness": {
+          "status": "pass",
+          "value": {
+            "centroidHz": 897,
+            "presenceShare": 0.012,
+            "airShare": 0
+          }
+        }
+      }
+    }
+  ],
+  "picked": "d3",
+  "revisions": [
+    {
+      "name": "rev",
+      "note": "hook cell repeated with identical rhythm/interval across A, A1, B (F major), A2, coda; low habanera piano pattern; rhythmic variants in connecting bars",
+      "before": {
+        "ok": true,
+        "score": 99.04,
+        "hardFails": [],
+        "inputs": {
+          "project": "/workspace/clara41/g_d3/project.json",
+          "midi": "/workspace/clara41/g_d3/d3.mid",
+          "audio": "/workspace/clara41/g_d3/d3.mp3"
+        },
+        "values": {
+          "project.tracks": 3,
+          "project.notes": 539,
+          "midi.notes": 539,
+          "midi.tracks": 3,
+          "audio.durationSec": 84.6,
+          "audio.sampleRate": 44100,
+          "emptyTracks.count": 0,
+          "length.durationSec": 84.6,
+          "register.pctNoteTimeAtOrAboveC5": 0,
+          "register.pctNoteTimeBelowC3": 55.2,
+          "register.medianPitch": 46,
+          "register.maxPitch": 65,
+          "thematicReturn.motif3Recurrence": 0.23,
+          "thematicReturn.unrelatedShare": 0.43,
+          "motif.motif3Recurrence": 0.23,
+          "motif.literalShare": 0.09,
+          "motif.variedShare": 0.48,
+          "motif.unrelatedShare": 0.43,
+          "motif.phrases2bar": 23,
+          "texture.densityContrast": 0.78,
+          "texture.activeTrackRange": 0,
+          "texture.velocityContrast": 22.5,
+          "texture.sections": 6,
+          "intro.introSec": 0,
+          "intro.leadEntrySec": 0,
+          "intro.fullTextureSec": 0,
+          "intro.bpm": 76,
+          "dynamics.velocitySd": 7.6,
+          "dynamics.velocityRange": 40,
+          "loudness.lufs": -16.3,
+          "truePeak.truePeakDb": -2.6,
+          "truePeak.samplePeakDb": -2.6,
+          "lowBand.lowBandShare": 0.494,
+          "lowBand.subShare": 0.006,
+          "brightness.centroidHz": 897,
+          "brightness.presenceShare": 0.012,
+          "brightness.airShare": 0
+        }
+      },
+      "after": {
+        "ok": true,
+        "score": 100,
+        "hardFails": [],
+        "inputs": {
+          "project": "/workspace/clara41/g_rev/project.json",
+          "midi": "/workspace/clara41/g_rev/rev.mid",
+          "audio": "/workspace/clara41/g_rev/rev.mp3"
+        },
+        "values": {
+          "project.tracks": 3,
+          "project.notes": 644,
+          "midi.notes": 644,
+          "midi.tracks": 3,
+          "audio.durationSec": 84.6,
+          "audio.sampleRate": 44100,
+          "emptyTracks.count": 0,
+          "length.durationSec": 84.6,
+          "register.pctNoteTimeAtOrAboveC5": 0,
+          "register.pctNoteTimeBelowC3": 58.5,
+          "register.medianPitch": 45,
+          "register.maxPitch": 65,
+          "thematicReturn.motif3Recurrence": 0.4,
+          "thematicReturn.unrelatedShare": 0.29,
+          "motif.motif3Recurrence": 0.4,
+          "motif.literalShare": 0.17,
+          "motif.variedShare": 0.54,
+          "motif.unrelatedShare": 0.29,
+          "motif.phrases2bar": 24,
+          "texture.densityContrast": 0.83,
+          "texture.activeTrackRange": 0,
+          "texture.velocityContrast": 27.6,
+          "texture.sections": 6,
+          "intro.introSec": 0,
+          "intro.leadEntrySec": 0,
+          "intro.fullTextureSec": 0,
+          "intro.bpm": 76,
+          "dynamics.velocitySd": 7.8,
+          "dynamics.velocityRange": 40,
+          "loudness.lufs": -16.3,
+          "truePeak.truePeakDb": -2.1,
+          "truePeak.samplePeakDb": -2.1,
+          "lowBand.lowBandShare": 0.489,
+          "lowBand.subShare": 0.007,
+          "brightness.centroidHz": 903,
+          "brightness.presenceShare": 0.013,
+          "brightness.airShare": 0
+        }
+      },
+      "changed": [
+        {
+          "metric": "project.notes",
+          "before": 539,
+          "after": 644
+        },
+        {
+          "metric": "midi.notes",
+          "before": 539,
+          "after": 644
+        },
+        {
+          "metric": "register.pctNoteTimeBelowC3",
+          "before": 55.2,
+          "after": 58.5
+        },
+        {
+          "metric": "register.medianPitch",
+          "before": 46,
+          "after": 45
+        },
+        {
+          "metric": "thematicReturn.motif3Recurrence",
+          "before": 0.23,
+          "after": 0.4
+        },
+        {
+          "metric": "thematicReturn.unrelatedShare",
+          "before": 0.43,
+          "after": 0.29
+        },
+        {
+          "metric": "motif.motif3Recurrence",
+          "before": 0.23,
+          "after": 0.4
+        },
+        {
+          "metric": "motif.literalShare",
+          "before": 0.09,
+          "after": 0.17
+        },
+        {
+          "metric": "motif.variedShare",
+          "before": 0.48,
+          "after": 0.54
+        },
+        {
+          "metric": "motif.unrelatedShare",
+          "before": 0.43,
+          "after": 0.29
+        },
+        {
+          "metric": "motif.phrases2bar",
+          "before": 23,
+          "after": 24
+        },
+        {
+          "metric": "texture.densityContrast",
+          "before": 0.78,
+          "after": 0.83
+        },
+        {
+          "metric": "texture.velocityContrast",
+          "before": 22.5,
+          "after": 27.6
+        },
+        {
+          "metric": "dynamics.velocitySd",
+          "before": 7.6,
+          "after": 7.8
+        },
+        {
+          "metric": "truePeak.truePeakDb",
+          "before": -2.6,
+          "after": -2.1
+        },
+        {
+          "metric": "truePeak.samplePeakDb",
+          "before": -2.6,
+          "after": -2.1
+        },
+        {
+          "metric": "lowBand.lowBandShare",
+          "before": 0.494,
+          "after": 0.489
+        },
+        {
+          "metric": "lowBand.subShare",
+          "before": 0.006,
+          "after": 0.007
+        },
+        {
+          "metric": "brightness.centroidHz",
+          "before": 897,
+          "after": 903
+        },
+        {
+          "metric": "brightness.presenceShare",
+          "before": 0.012,
+          "after": 0.013
+        }
+      ]
+    }
+  ]
+}

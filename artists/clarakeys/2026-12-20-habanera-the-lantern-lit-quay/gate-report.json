@@ -1,0 +1,344 @@
+{
+  "ok": true,
+  "score": 100,
+  "hardFails": [],
+  "warnings": [],
+  "artist": "clarakeys",
+  "genre": "classical",
+  "targets": {
+    "hardChecks": [
+      "project",
+      "midi",
+      "audio",
+      "emptyTracks",
+      "length",
+      "register",
+      "thematicReturn",
+      "loudness",
+      "truePeak",
+      "lowBand",
+      "brightness"
+    ],
+    "lengthMinSec": 60,
+    "introMaxSec": 8,
+    "registerPctAtOrAboveC5Max": 10,
+    "thematicReturn": {
+      "unrelatedShareFailAt": 0.9,
+      "motif3RecurrenceFailBelow": 0.15
+    },
+    "motif": {
+      "motif3RecurrenceMin": 0.3,
+      "variedShareMin": 0.2,
+      "literalShareMax": 0.6,
+      "unrelatedShareMax": 0.6
+    },
+    "texture": {
+      "densityContrastMin": 0.4,
+      "activeTrackRangeMin": 2
+    },
+    "dynamics": {
+      "leadVelocitySdMin": 6
+    },
+    "lufs": {
+      "min": -17,
+      "max": -15
+    },
+    "truePeakMaxDb": -1,
+    "lowBandShareMin": 0.25,
+    "centroidHzMax": 1300
+  },
+  "checks": [
+    {
+      "id": "project",
+      "hard": true,
+      "status": "pass",
+      "value": {
+        "tracks": 3,
+        "notes": 644
+      },
+      "target": "gbk project JSON with tracks[] and notes[]",
+      "score": 1
+    },
+    {
+      "id": "midi",
+      "hard": true,
+      "status": "pass",
+      "value": {
+        "notes": 644,
+        "tracks": 3
+      },
+      "target": "parses and has notes",
+      "score": 1
+    },
+    {
+      "id": "audio",
+      "hard": true,
+      "status": "pass",
+      "value": {
+        "durationSec": 84.6,
+        "sampleRate": 44100
+      },
+      "target": "the final gbk render (MP3 or WAV)",
+      "score": 1
+    },
+    {
+      "id": "emptyTracks",
+      "hard": true,
+      "status": "pass",
+      "value": [],
+      "target": "no tracks without notes",
+      "score": 1
+    },
+    {
+      "id": "length",
+      "hard": true,
+      "status": "pass",
+      "value": {
+        "durationSec": 84.6,
+        "from": "render"
+      },
+      "target": {
+        "minSec": 60
+      },
+      "score": 1
+    },
+    {
+      "id": "register",
+      "hard": true,
+      "status": "pass",
+      "value": {
+        "pctNoteTimeAtOrAboveC5": 0,
+        "pctNoteTimeBelowC3": 58.5,
+        "medianPitch": 45,
+        "maxPitch": 65
+      },
+      "target": {
+        "pctNoteTimeAtOrAboveC5Max": 10
+      },
+      "score": 1
+    },
+    {
+      "id": "thematicReturn",
+      "hard": true,
+      "status": "pass",
+      "value": {
+        "motif3Recurrence": 0.4,
+        "unrelatedShare": 0.29,
+        "lead": "Clarinet"
+      },
+      "target": {
+        "failWhen": "unrelatedShare >= 0.9 and motif3Recurrence < 0.15"
+      },
+      "score": 1
+    },
+    {
+      "id": "motif",
+      "hard": false,
+      "status": "pass",
+      "value": {
+        "motif3Recurrence": 0.4,
+        "literalShare": 0.17,
+        "variedShare": 0.54,
+        "unrelatedShare": 0.29,
+        "phrases2bar": 24
+      },
+      "target": {
+        "motif3RecurrenceMin": 0.3,
+        "variedShareMin": 0.2,
+        "literalShareMax": 0.6,
+        "unrelatedShareMax": 0.6
+      },
+      "score": 1
+    },
+    {
+      "id": "texture",
+      "hard": false,
+      "status": "pass",
+      "value": {
+        "densityContrast": 0.83,
+        "activeTrackRange": 0,
+        "velocityContrast": 27.6,
+        "sections": 6,
+        "sectionSource": "project.meta.sections"
+      },
+      "target": {
+        "passWhen": "densityContrast >= 0.4 or activeTrackRange >= 2"
+      },
+      "score": 1
+    },
+    {
+      "id": "intro",
+      "hard": false,
+      "status": "pass",
+      "value": {
+        "introSec": 0,
+        "leadEntrySec": 0,
+        "fullTextureSec": 0,
+        "bpm": 76
+      },
+      "target": {
+        "introMaxSec": 8
+      },
+      "score": 1
+    },
+    {
+      "id": "dynamics",
+      "hard": false,
+      "status": "pass",
+      "value": {
+        "lead": "Clarinet",
+        "velocitySd": 7.8,
+        "velocityRange": 40
+      },
+      "target": {
+        "leadVelocitySdMin": 6
+      },
+      "score": 1
+    },
+    {
+      "id": "loudness",
+      "hard": true,
+      "status": "pass",
+      "value": {
+        "lufs": -16.3
+      },
+      "target": {
+        "min": -17,
+        "max": -15
+      },
+      "score": 1
+    },
+    {
+      "id": "truePeak",
+      "hard": true,
+      "status": "pass",
+      "value": {
+        "truePeakDb": -2.1,
+        "samplePeakDb": -2.1
+      },
+      "target": {
+        "maxDb": -1
+      },
+      "score": 1
+    },
+    {
+      "id": "lowBand",
+      "hard": true,
+      "status": "pass",
+      "value": {
+        "lowBandShare": 0.489,
+        "subShare": 0.007
+      },
+      "target": {
+        "min": 0.25
+      },
+      "score": 1
+    },
+    {
+      "id": "brightness",
+      "hard": true,
+      "status": "pass",
+      "value": {
+        "centroidHz": 903,
+        "presenceShare": 0.013,
+        "airShare": 0
+      },
+      "target": {
+        "centroidHzMax": 1300
+      },
+      "score": 1
+    }
+  ],
+  "measured": {
+    "audio": {
+      "durationSec": 84.6,
+      "sampleRate": 44100,
+      "lufs": -16.3,
+      "samplePeakDb": -2.1,
+      "truePeakDb": -2.1,
+      "lowBandShare": 0.489,
+      "subShare": 0.007,
+      "presenceShare": 0.013,
+      "airShare": 0,
+      "centroidHz": 903
+    },
+    "register": {
+      "pctNoteTimeAtOrAboveC5": 0,
+      "pctNoteTimeBelowC3": 58.5,
+      "medianPitch": 45,
+      "maxPitch": 65,
+      "highTracks": []
+    },
+    "motif": {
+      "lead": "Clarinet",
+      "leadNotes": 154,
+      "leadMedianPitch": 57,
+      "motif3Recurrence": 0.4,
+      "phrases2bar": 24,
+      "literalShare": 0.17,
+      "variedShare": 0.54,
+      "unrelatedShare": 0.29
+    },
+    "texture": {
+      "sectionSource": "project.meta.sections",
+      "sections": [
+        {
+          "name": "A, D minor",
+          "notesPerBeat": 6.56,
+          "activeTracks": 3,
+          "meanVelocity": 65.7
+        },
+        {
+          "name": "A1, answer",
+          "notesPerBeat": 6.81,
+          "activeTracks": 3,
+          "meanVelocity": 70.9
+        },
+        {
+          "name": "B, F major",
+          "notesPerBeat": 6.97,
+          "activeTracks": 3,
+          "meanVelocity": 75.4
+        },
+        {
+          "name": "A2, return",
+          "notesPerBeat": 6.69,
+          "activeTracks": 3,
+          "meanVelocity": 71.2
+        },
+        {
+          "name": "Coda",
+          "notesPerBeat": 6.86,
+          "activeTracks": 3,
+          "meanVelocity": 51.3
+        },
+        {
+          "name": "end",
+          "notesPerBeat": 2,
+          "activeTracks": 3,
+          "meanVelocity": 47.8
+        }
+      ],
+      "densityContrast": 0.83,
+      "activeTrackRange": 0,
+      "velocityContrast": 27.6
+    },
+    "intro": {
+      "fullTextureSec": 0,
+      "leadEntrySec": 0,
+      "introSec": 0,
+      "bpm": 76
+    },
+    "dynamics": {
+      "lead": "Clarinet",
+      "leadNotes": 154,
+      "velocitySd": 7.8,
+      "velocityRange": 40
+    }
+  },
+  "inputs": {
+    "project": "/workspace/clara41/final/project.json",
+    "midi": "/workspace/clara41/final/habanera-the-lantern-lit-quay.mid",
+    "audio": "/workspace/clara41/final/habanera-the-lantern-lit-quay.mp3"
+  }
+}
