@@ -1,0 +1,631 @@
+{
+  "artist": "maestroaria",
+  "genre": "classical",
+  "rule": "pick the draft with no hard gate fails and the highest gate score (scripts/artist-gate.mjs); ties go to fewer warnings, then the earlier draft",
+  "drafts": [
+    {
+      "name": "d1",
+      "ok": true,
+      "score": 100,
+      "hardFails": [],
+      "warnings": [],
+      "inputs": {
+        "project": "/workspace/maestroaria-2026-12-20/d1/project.json",
+        "midi": "/workspace/maestroaria-2026-12-20/d1/saltarello-of-the-lantern-quarry.mid",
+        "audio": "/workspace/maestroaria-2026-12-20/d1/song.wav"
+      },
+      "values": {
+        "project": {
+          "status": "pass",
+          "value": {
+            "tracks": 13,
+            "notes": 2472
+          }
+        },
+        "midi": {
+          "status": "pass",
+          "value": {
+            "notes": 2472,
+            "tracks": 13
+          }
+        },
+        "audio": {
+          "status": "pass",
+          "value": {
+            "durationSec": 108,
+            "sampleRate": 44100
+          }
+        },
+        "emptyTracks": {
+          "status": "pass",
+          "value": []
+        },
+        "length": {
+          "status": "pass",
+          "value": {
+            "durationSec": 108,
+            "from": "render"
+          }
+        },
+        "register": {
+          "status": "pass",
+          "value": {
+            "pctNoteTimeAtOrAboveC5": 0,
+            "pctNoteTimeBelowC3": 47.3,
+            "medianPitch": 48,
+            "maxPitch": 71
+          }
+        },
+        "thematicReturn": {
+          "status": "pass",
+          "value": {
+            "motif3Recurrence": 0.77,
+            "unrelatedShare": 0.13,
+            "lead": "composite top voice"
+          }
+        },
+        "motif": {
+          "status": "pass",
+          "value": {
+            "motif3Recurrence": 0.77,
+            "literalShare": 0.53,
+            "variedShare": 0.35,
+            "unrelatedShare": 0.13,
+            "phrases2bar": 40
+          }
+        },
+        "texture": {
+          "status": "pass",
+          "value": {
+            "densityContrast": 0.79,
+            "activeTrackRange": 5,
+            "velocityContrast": 15.3,
+            "sections": 6,
+            "sectionSource": "project.meta.sections"
+          }
+        },
+        "intro": {
+          "status": "pass",
+          "value": {
+            "introSec": 2.5,
+            "leadEntrySec": null,
+            "fullTextureSec": 2.5,
+            "bpm": 144
+          }
+        },
+        "dynamics": {
+          "status": "pass",
+          "value": {
+            "lead": "composite top voice",
+            "velocitySd": 10.6,
+            "velocityRange": 56
+          }
+        },
+        "loudness": {
+          "status": "pass",
+          "value": {
+            "lufs": -16
+          }
+        },
+        "truePeak": {
+          "status": "pass",
+          "value": {
+            "truePeakDb": -1.8,
+            "samplePeakDb": -1.8
+          }
+        },
+        "lowBand": {
+          "status": "pass",
+          "value": {
+            "lowBandShare": 0.514,
+            "subShare": 0.025
+          }
+        },
+        "brightness": {
+          "status": "pass",
+          "value": {
+            "centroidHz": 928,
+            "presenceShare": 0.006,
+            "airShare": 0
+          }
+        }
+      },
+      "feedback": {
+        "baseScore": 100,
+        "term": 0,
+        "nearestTop": {
+          "slug": "intrada-of-the-ironclad-harbour-c5r4qvi7",
+          "distance": 1.995,
+          "shared": 4
+        },
+        "nearestBottom": {
+          "slug": "legend-of-the-cinder-fjord-jgrzwzvy",
+          "distance": 1.743,
+          "shared": 4
+        },
+        "nearestRejected": null
+      }
+    },
+    {
+      "name": "d2",
+      "ok": true,
+      "score": 100,
+      "hardFails": [],
+      "warnings": [],
+      "inputs": {
+        "project": "/workspace/maestroaria-2026-12-20/d2/project.json",
+        "midi": "/workspace/maestroaria-2026-12-20/d2/krakowiak-of-the-amber-bridge.mid",
+        "audio": "/workspace/maestroaria-2026-12-20/d2/song.wav"
+      },
+      "values": {
+        "project": {
+          "status": "pass",
+          "value": {
+            "tracks": 13,
+            "notes": 2299
+          }
+        },
+        "midi": {
+          "status": "pass",
+          "value": {
+            "notes": 2299,
+            "tracks": 13
+          }
+        },
+        "audio": {
+          "status": "pass",
+          "value": {
+            "durationSec": 105.9,
+            "sampleRate": 44100
+          }
+        },
+        "emptyTracks": {
+          "status": "pass",
+          "value": []
+        },
+        "length": {
+          "status": "pass",
+          "value": {
+            "durationSec": 105.9,
+            "from": "render"
+          }
+        },
+        "register": {
+          "status": "pass",
+          "value": {
+            "pctNoteTimeAtOrAboveC5": 0,
+            "pctNoteTimeBelowC3": 43.9,
+            "medianPitch": 48,
+            "maxPitch": 70
+          }
+        },
+        "thematicReturn": {
+          "status": "pass",
+          "value": {
+            "motif3Recurrence": 0.65,
+            "unrelatedShare": 0.15,
+            "lead": "composite top voice"
+          }
+        },
+        "motif": {
+          "status": "pass",
+          "value": {
+            "motif3Recurrence": 0.65,
+            "literalShare": 0.39,
+            "variedShare": 0.46,
+            "unrelatedShare": 0.15,
+            "phrases2bar": 46
+          }
+        },
+        "texture": {
+          "status": "pass",
+          "value": {
+            "densityContrast": 0.86,
+            "activeTrackRange": 6,
+            "velocityContrast": 15,
+            "sections": 6,
+            "sectionSource": "project.meta.sections"
+          }
+        },
+        "intro": {
+          "status": "pass",
+          "value": {
+            "introSec": 4.3,
+            "leadEntrySec": null,
+            "fullTextureSec": 4.3,
+            "bpm": 112
+          }
+        },
+        "dynamics": {
+          "status": "pass",
+          "value": {
+            "lead": "composite top voice",
+            "velocitySd": 12.5,
+            "velocityRange": 50
+          }
+        },
+        "loudness": {
+          "status": "pass",
+          "value": {
+            "lufs": -16
+          }
+        },
+        "truePeak": {
+          "status": "pass",
+          "value": {
+            "truePeakDb": -1.4,
+            "samplePeakDb": -1.4
+          }
+        },
+        "lowBand": {
+          "status": "pass",
+          "value": {
+            "lowBandShare": 0.431,
+            "subShare": 0.026
+          }
+        },
+        "brightness": {
+          "status": "pass",
+          "value": {
+            "centroidHz": 888,
+            "presenceShare": 0.005,
+            "airShare": 0
+          }
+        }
+      },
+      "feedback": {
+        "baseScore": 100,
+        "term": 0.3,
+        "nearestTop": {
+          "slug": "pavane-of-the-ironwood-pilgrims-mq8i4h37",
+          "distance": 0.96,
+          "shared": 4
+        },
+        "nearestBottom": {
+          "slug": "legend-of-the-cinder-fjord-jgrzwzvy",
+          "distance": 1.063,
+          "shared": 4
+        },
+        "nearestRejected": null
+      }
+    },
+    {
+      "name": "d3",
+      "ok": true,
+      "score": 100,
+      "hardFails": [],
+      "warnings": [],
+      "inputs": {
+        "project": "/workspace/maestroaria-2026-12-20/d3/project.json",
+        "midi": "/workspace/maestroaria-2026-12-20/d3/rigaudon-of-the-timber-foundry.mid",
+        "audio": "/workspace/maestroaria-2026-12-20/d3/song.wav"
+      },
+      "values": {
+        "project": {
+          "status": "pass",
+          "value": {
+            "tracks": 13,
+            "notes": 1732
+          }
+        },
+        "midi": {
+          "status": "pass",
+          "value": {
+            "notes": 1732,
+            "tracks": 13
+          }
+        },
+        "audio": {
+          "status": "pass",
+          "value": {
+            "durationSec": 111.4,
+            "sampleRate": 44100
+          }
+        },
+        "emptyTracks": {
+          "status": "pass",
+          "value": []
+        },
+        "length": {
+          "status": "pass",
+          "value": {
+            "durationSec": 111.4,
+            "from": "render"
+          }
+        },
+        "register": {
+          "status": "pass",
+          "value": {
+            "pctNoteTimeAtOrAboveC5": 0,
+            "pctNoteTimeBelowC3": 51.6,
+            "medianPitch": 47,
+            "maxPitch": 69
+          }
+        },
+        "thematicReturn": {
+          "status": "pass",
+          "value": {
+            "motif3Recurrence": 0.63,
+            "unrelatedShare": 0.18,
+            "lead": "composite top voice"
+          }
+        },
+        "motif": {
+          "status": "pass",
+          "value": {
+            "motif3Recurrence": 0.63,
+            "literalShare": 0.54,
+            "variedShare": 0.29,
+            "unrelatedShare": 0.18,
+            "phrases2bar": 28
+          }
+        },
+        "texture": {
+          "status": "pass",
+          "value": {
+            "densityContrast": 0.78,
+            "activeTrackRange": 5,
+            "velocityContrast": 23.5,
+            "sections": 6,
+            "sectionSource": "project.meta.sections"
+          }
+        },
+        "intro": {
+          "status": "pass",
+          "value": {
+            "introSec": 1.9,
+            "leadEntrySec": null,
+            "fullTextureSec": 1.9,
+            "bpm": 124
+          }
+        },
+        "dynamics": {
+          "status": "pass",
+          "value": {
+            "lead": "composite top voice",
+            "velocitySd": 9.3,
+            "velocityRange": 42
+          }
+        },
+        "loudness": {
+          "status": "pass",
+          "value": {
+            "lufs": -16
+          }
+        },
+        "truePeak": {
+          "status": "pass",
+          "value": {
+            "truePeakDb": -2.4,
+            "samplePeakDb": -2.4
+          }
+        },
+        "lowBand": {
+          "status": "pass",
+          "value": {
+            "lowBandShare": 0.522,
+            "subShare": 0.053
+          }
+        },
+        "brightness": {
+          "status": "pass",
+          "value": {
+            "centroidHz": 900,
+            "presenceShare": 0.005,
+            "airShare": 0
+          }
+        }
+      },
+      "feedback": {
+        "baseScore": 100,
+        "term": 0,
+        "nearestTop": {
+          "slug": "pavane-of-the-ironwood-pilgrims-mq8i4h37",
+          "distance": 1.416,
+          "shared": 4
+        },
+        "nearestBottom": {
+          "slug": "legend-of-the-cinder-fjord-jgrzwzvy",
+          "distance": 1.312,
+          "shared": 4
+        },
+        "nearestRejected": null
+      }
+    }
+  ],
+  "picked": "d1",
+  "revisions": [
+    {
+      "name": "r1",
+      "note": "Added displaced/inverted/embellished hook returns, 1-bar A3 stretto, stepwise B-section bass, wider dynamic arc, and woodwind call-and-response replies",
+      "before": {
+        "ok": true,
+        "score": 100,
+        "hardFails": [],
+        "inputs": {
+          "project": "/workspace/maestroaria-2026-12-20/d1/project.json",
+          "midi": "/workspace/maestroaria-2026-12-20/d1/saltarello-of-the-lantern-quarry.mid",
+          "audio": "/workspace/maestroaria-2026-12-20/d1/song.wav"
+        },
+        "values": {
+          "project.tracks": 13,
+          "project.notes": 2472,
+          "midi.notes": 2472,
+          "midi.tracks": 13,
+          "audio.durationSec": 108,
+          "audio.sampleRate": 44100,
+          "emptyTracks.count": 0,
+          "length.durationSec": 108,
+          "register.pctNoteTimeAtOrAboveC5": 0,
+          "register.pctNoteTimeBelowC3": 47.3,
+          "register.medianPitch": 48,
+          "register.maxPitch": 71,
+          "thematicReturn.motif3Recurrence": 0.77,
+          "thematicReturn.unrelatedShare": 0.13,
+          "motif.motif3Recurrence": 0.77,
+          "motif.literalShare": 0.53,
+          "motif.variedShare": 0.35,
+          "motif.unrelatedShare": 0.13,
+          "motif.phrases2bar": 40,
+          "texture.densityContrast": 0.79,
+          "texture.activeTrackRange": 5,
+          "texture.velocityContrast": 15.3,
+          "texture.sections": 6,
+          "intro.introSec": 2.5,
+          "intro.fullTextureSec": 2.5,
+          "intro.bpm": 144,
+          "dynamics.velocitySd": 10.6,
+          "dynamics.velocityRange": 56,
+          "loudness.lufs": -16,
+          "truePeak.truePeakDb": -1.8,
+          "truePeak.samplePeakDb": -1.8,
+          "lowBand.lowBandShare": 0.514,
+          "lowBand.subShare": 0.025,
+          "brightness.centroidHz": 928,
+          "brightness.presenceShare": 0.006,
+          "brightness.airShare": 0
+        }
+      },
+      "after": {
+        "ok": true,
+        "score": 100,
+        "hardFails": [],
+        "inputs": {
+          "project": "/workspace/maestroaria-2026-12-20/r1/project.json",
+          "midi": "/workspace/maestroaria-2026-12-20/r1/saltarello-of-the-lantern-quarry.mid",
+          "audio": "/workspace/maestroaria-2026-12-20/r1/song.wav"
+        },
+        "values": {
+          "project.tracks": 13,
+          "project.notes": 2462,
+          "midi.notes": 2462,
+          "midi.tracks": 13,
+          "audio.durationSec": 108,
+          "audio.sampleRate": 44100,
+          "emptyTracks.count": 0,
+          "length.durationSec": 108,
+          "register.pctNoteTimeAtOrAboveC5": 0,
+          "register.pctNoteTimeBelowC3": 47.8,
+          "register.medianPitch": 48,
+          "register.maxPitch": 71,
+          "thematicReturn.motif3Recurrence": 0.57,
+          "thematicReturn.unrelatedShare": 0.23,
+          "motif.motif3Recurrence": 0.57,
+          "motif.literalShare": 0.35,
+          "motif.variedShare": 0.43,
+          "motif.unrelatedShare": 0.23,
+          "motif.phrases2bar": 40,
+          "texture.densityContrast": 0.75,
+          "texture.activeTrackRange": 5,
+          "texture.velocityContrast": 23.2,
+          "texture.sections": 6,
+          "intro.introSec": 2.5,
+          "intro.fullTextureSec": 2.5,
+          "intro.bpm": 144,
+          "dynamics.velocitySd": 14.1,
+          "dynamics.velocityRange": 70,
+          "loudness.lufs": -16,
+          "truePeak.truePeakDb": -2.1,
+          "truePeak.samplePeakDb": -2.1,
+          "lowBand.lowBandShare": 0.505,
+          "lowBand.subShare": 0.028,
+          "brightness.centroidHz": 922,
+          "brightness.presenceShare": 0.006,
+          "brightness.airShare": 0
+        }
+      },
+      "changed": [
+        {
+          "metric": "project.notes",
+          "before": 2472,
+          "after": 2462
+        },
+        {
+          "metric": "midi.notes",
+          "before": 2472,
+          "after": 2462
+        },
+        {
+          "metric": "register.pctNoteTimeBelowC3",
+          "before": 47.3,
+          "after": 47.8
+        },
+        {
+          "metric": "thematicReturn.motif3Recurrence",
+          "before": 0.77,
+          "after": 0.57
+        },
+        {
+          "metric": "thematicReturn.unrelatedShare",
+          "before": 0.13,
+          "after": 0.23
+        },
+        {
+          "metric": "motif.motif3Recurrence",
+          "before": 0.77,
+          "after": 0.57
+        },
+        {
+          "metric": "motif.literalShare",
+          "before": 0.53,
+          "after": 0.35
+        },
+        {
+          "metric": "motif.variedShare",
+          "before": 0.35,
+          "after": 0.43
+        },
+        {
+          "metric": "motif.unrelatedShare",
+          "before": 0.13,
+          "after": 0.23
+        },
+        {
+          "metric": "texture.densityContrast",
+          "before": 0.79,
+          "after": 0.75
+        },
+        {
+          "metric": "texture.velocityContrast",
+          "before": 15.3,
+          "after": 23.2
+        },
+        {
+          "metric": "dynamics.velocitySd",
+          "before": 10.6,
+          "after": 14.1
+        },
+        {
+          "metric": "dynamics.velocityRange",
+          "before": 56,
+          "after": 70
+        },
+        {
+          "metric": "truePeak.truePeakDb",
+          "before": -1.8,
+          "after": -2.1
+        },
+        {
+          "metric": "truePeak.samplePeakDb",
+          "before": -1.8,
+          "after": -2.1
+        },
+        {
+          "metric": "lowBand.lowBandShare",
+          "before": 0.514,
+          "after": 0.505
+        },
+        {
+          "metric": "lowBand.subShare",
+          "before": 0.025,
+          "after": 0.028
+        },
+        {
+          "metric": "brightness.centroidHz",
+          "before": 928,
+          "after": 922
+        }
+      ]
+    }
+  ]
+}
