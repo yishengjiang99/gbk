@@ -20,7 +20,7 @@ function load(path) {
   return existsSync(path) ? JSON.parse(readFileSync(path, "utf8")) : null;
 }
 
-const summary = (name, report) => ({ name, ok: report.ok, score: report.score, hardFails: report.hardFails, warnings: report.warnings, inputs: report.inputs, values: checkValues(report), ...(report.feedback ? { feedback: report.feedback } : {}) });
+const summary = (name, report) => ({ name, ok: report.ok, score: report.score, hardFails: report.hardFails, warnings: report.warnings, inputs: report.inputs, values: checkValues(report), ...(report.feedback ? { feedback: report.feedback } : {}), ...(report.precheck ? { precheck: report.precheck } : {}) });
 
 /**
  * Score every draft and pick the best: drafts with no hard fails first, then the highest score, then fewer warnings, then the earliest.
