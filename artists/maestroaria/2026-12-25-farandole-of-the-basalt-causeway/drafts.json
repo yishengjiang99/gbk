@@ -1,0 +1,1233 @@
+{
+  "artist": "maestroaria",
+  "genre": "classical",
+  "rule": "pick the draft with no hard gate fails and the highest gate score (scripts/artist-gate.mjs); ties go to fewer warnings, then the earlier draft",
+  "drafts": [
+    {
+      "name": "d1",
+      "ok": true,
+      "score": 100,
+      "hardFails": [],
+      "warnings": [],
+      "inputs": {
+        "project": "/workspace/maestro-wip/drafts/d1/project.json",
+        "midi": "/workspace/maestro-wip/drafts/d1/farandole-of-the-basalt-causeway.mid",
+        "audio": "/workspace/maestro-wip/drafts/d1/song.wav"
+      },
+      "values": {
+        "project": {
+          "status": "pass",
+          "value": {
+            "tracks": 13,
+            "notes": 2332
+          }
+        },
+        "midi": {
+          "status": "pass",
+          "value": {
+            "notes": 2332,
+            "tracks": 13
+          }
+        },
+        "audio": {
+          "status": "pass",
+          "value": {
+            "durationSec": 111,
+            "sampleRate": 44100
+          }
+        },
+        "emptyTracks": {
+          "status": "pass",
+          "value": []
+        },
+        "length": {
+          "status": "pass",
+          "value": {
+            "durationSec": 111,
+            "from": "render"
+          }
+        },
+        "register": {
+          "status": "pass",
+          "value": {
+            "pctNoteTimeAtOrAboveC5": 0,
+            "pctNoteTimeBelowC3": 57.5,
+            "medianPitch": 46,
+            "maxPitch": 68
+          }
+        },
+        "thematicReturn": {
+          "status": "pass",
+          "value": {
+            "motif3Recurrence": 0.5,
+            "unrelatedShare": 0.28,
+            "lead": "composite top voice"
+          }
+        },
+        "motif": {
+          "status": "pass",
+          "value": {
+            "motif3Recurrence": 0.5,
+            "literalShare": 0.26,
+            "variedShare": 0.45,
+            "unrelatedShare": 0.28,
+            "phrases2bar": 53
+          }
+        },
+        "texture": {
+          "status": "pass",
+          "value": {
+            "densityContrast": 0.92,
+            "activeTrackRange": 5,
+            "velocityContrast": 21.8,
+            "sections": 7,
+            "sectionSource": "project.meta.sections"
+          }
+        },
+        "intro": {
+          "status": "pass",
+          "value": {
+            "introSec": 2,
+            "leadEntrySec": null,
+            "fullTextureSec": 2,
+            "bpm": 120
+          }
+        },
+        "dynamics": {
+          "status": "pass",
+          "value": {
+            "lead": "composite top voice",
+            "velocitySd": 11.7,
+            "velocityRange": 60
+          }
+        },
+        "loudness": {
+          "status": "pass",
+          "value": {
+            "lufs": -15.5
+          }
+        },
+        "truePeak": {
+          "status": "pass",
+          "value": {
+            "truePeakDb": -1.2,
+            "samplePeakDb": -1.2
+          }
+        },
+        "lowBand": {
+          "status": "pass",
+          "value": {
+            "lowBandShare": 0.457,
+            "subShare": 0.029
+          }
+        },
+        "brightness": {
+          "status": "pass",
+          "value": {
+            "centroidHz": 812,
+            "presenceShare": 0.005,
+            "airShare": 0
+          }
+        }
+      },
+      "feedback": {
+        "baseScore": 100,
+        "term": 0,
+        "nearestTop": {
+          "slug": "pavane-of-the-ironwood-pilgrims-mq8i4h37",
+          "distance": 1.287,
+          "shared": 4
+        },
+        "nearestBottom": {
+          "slug": "legend-of-the-cinder-fjord-jgrzwzvy",
+          "distance": 1.246,
+          "shared": 4
+        },
+        "nearestRejected": null
+      },
+      "precheck": {
+        "ok": true,
+        "hardFails": [],
+        "warnings": [],
+        "checks": [
+          {
+            "id": "register",
+            "hard": true,
+            "status": "pass",
+            "value": {
+              "pctNoteTimeAtOrAboveC5": 0,
+              "pctNoteTimeBelowC3": 57.5,
+              "medianPitch": 46,
+              "maxPitch": 68
+            },
+            "target": {
+              "pctNoteTimeAtOrAboveC5Max": 10
+            }
+          },
+          {
+            "id": "length",
+            "hard": true,
+            "status": "pass",
+            "value": {
+              "durationSec": 108,
+              "from": "notes"
+            },
+            "target": {
+              "minSec": 90
+            }
+          },
+          {
+            "id": "hookVariation",
+            "hard": false,
+            "status": "pass",
+            "value": {
+              "motif3Recurrence": 0.5,
+              "literalShare": 0.26,
+              "variedShare": 0.45,
+              "unrelatedShare": 0.28,
+              "phrases2bar": 53,
+              "lead": "composite top voice"
+            },
+            "target": {
+              "motif3RecurrenceMin": 0.3,
+              "variedShareMin": 0.2,
+              "literalShareMax": 0.6,
+              "unrelatedShareMax": 0.6
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "d2",
+      "ok": true,
+      "score": 100,
+      "hardFails": [],
+      "warnings": [],
+      "inputs": {
+        "project": "/workspace/maestro-wip/drafts/d2/project.json",
+        "midi": "/workspace/maestro-wip/drafts/d2/gopak-of-the-frost-watchtowers.mid",
+        "audio": "/workspace/maestro-wip/drafts/d2/song.wav"
+      },
+      "values": {
+        "project": {
+          "status": "pass",
+          "value": {
+            "tracks": 13,
+            "notes": 2846
+          }
+        },
+        "midi": {
+          "status": "pass",
+          "value": {
+            "notes": 2846,
+            "tracks": 13
+          }
+        },
+        "audio": {
+          "status": "pass",
+          "value": {
+            "durationSec": 112.6,
+            "sampleRate": 44100
+          }
+        },
+        "emptyTracks": {
+          "status": "pass",
+          "value": []
+        },
+        "length": {
+          "status": "pass",
+          "value": {
+            "durationSec": 112.6,
+            "from": "render"
+          }
+        },
+        "register": {
+          "status": "pass",
+          "value": {
+            "pctNoteTimeAtOrAboveC5": 0,
+            "pctNoteTimeBelowC3": 59,
+            "medianPitch": 45,
+            "maxPitch": 70
+          }
+        },
+        "thematicReturn": {
+          "status": "pass",
+          "value": {
+            "motif3Recurrence": 0.68,
+            "unrelatedShare": 0.11,
+            "lead": "composite top voice"
+          }
+        },
+        "motif": {
+          "status": "pass",
+          "value": {
+            "motif3Recurrence": 0.68,
+            "literalShare": 0.52,
+            "variedShare": 0.36,
+            "unrelatedShare": 0.11,
+            "phrases2bar": 61
+          }
+        },
+        "texture": {
+          "status": "pass",
+          "value": {
+            "densityContrast": 0.78,
+            "activeTrackRange": 4,
+            "velocityContrast": 26.9,
+            "sections": 7,
+            "sectionSource": "project.meta.sections"
+          }
+        },
+        "intro": {
+          "status": "pass",
+          "value": {
+            "introSec": 1.7,
+            "leadEntrySec": null,
+            "fullTextureSec": 1.7,
+            "bpm": 138
+          }
+        },
+        "dynamics": {
+          "status": "pass",
+          "value": {
+            "lead": "composite top voice",
+            "velocitySd": 9.8,
+            "velocityRange": 58
+          }
+        },
+        "loudness": {
+          "status": "pass",
+          "value": {
+            "lufs": -15.5
+          }
+        },
+        "truePeak": {
+          "status": "pass",
+          "value": {
+            "truePeakDb": -1.2,
+            "samplePeakDb": -1.2
+          }
+        },
+        "lowBand": {
+          "status": "pass",
+          "value": {
+            "lowBandShare": 0.465,
+            "subShare": 0.028
+          }
+        },
+        "brightness": {
+          "status": "pass",
+          "value": {
+            "centroidHz": 826,
+            "presenceShare": 0.005,
+            "airShare": 0
+          }
+        }
+      },
+      "feedback": {
+        "baseScore": 100,
+        "term": 0,
+        "nearestTop": {
+          "slug": "pavane-of-the-ironwood-pilgrims-mq8i4h37",
+          "distance": 1.868,
+          "shared": 4
+        },
+        "nearestBottom": {
+          "slug": "legend-of-the-cinder-fjord-jgrzwzvy",
+          "distance": 1.602,
+          "shared": 4
+        },
+        "nearestRejected": null
+      },
+      "precheck": {
+        "ok": true,
+        "hardFails": [],
+        "warnings": [],
+        "checks": [
+          {
+            "id": "register",
+            "hard": true,
+            "status": "pass",
+            "value": {
+              "pctNoteTimeAtOrAboveC5": 0,
+              "pctNoteTimeBelowC3": 59,
+              "medianPitch": 45,
+              "maxPitch": 70
+            },
+            "target": {
+              "pctNoteTimeAtOrAboveC5Max": 10
+            }
+          },
+          {
+            "id": "length",
+            "hard": true,
+            "status": "pass",
+            "value": {
+              "durationSec": 109.5,
+              "from": "notes"
+            },
+            "target": {
+              "minSec": 90
+            }
+          },
+          {
+            "id": "hookVariation",
+            "hard": false,
+            "status": "pass",
+            "value": {
+              "motif3Recurrence": 0.68,
+              "literalShare": 0.52,
+              "variedShare": 0.36,
+              "unrelatedShare": 0.11,
+              "phrases2bar": 61,
+              "lead": "composite top voice"
+            },
+            "target": {
+              "motif3RecurrenceMin": 0.3,
+              "variedShareMin": 0.2,
+              "literalShareMax": 0.6,
+              "unrelatedShareMax": 0.6
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "d3",
+      "ok": true,
+      "score": 100,
+      "hardFails": [],
+      "warnings": [],
+      "inputs": {
+        "project": "/workspace/maestro-wip/drafts/d3/project.json",
+        "midi": "/workspace/maestro-wip/drafts/d3/dumka-of-the-amber-highlands.mid",
+        "audio": "/workspace/maestro-wip/drafts/d3/song.wav"
+      },
+      "values": {
+        "project": {
+          "status": "pass",
+          "value": {
+            "tracks": 13,
+            "notes": 1119
+          }
+        },
+        "midi": {
+          "status": "pass",
+          "value": {
+            "notes": 1119,
+            "tracks": 13
+          }
+        },
+        "audio": {
+          "status": "pass",
+          "value": {
+            "durationSec": 116.9,
+            "sampleRate": 44100
+          }
+        },
+        "emptyTracks": {
+          "status": "pass",
+          "value": []
+        },
+        "length": {
+          "status": "pass",
+          "value": {
+            "durationSec": 116.9,
+            "from": "render"
+          }
+        },
+        "register": {
+          "status": "pass",
+          "value": {
+            "pctNoteTimeAtOrAboveC5": 0,
+            "pctNoteTimeBelowC3": 66.6,
+            "medianPitch": 46,
+            "maxPitch": 71
+          }
+        },
+        "thematicReturn": {
+          "status": "pass",
+          "value": {
+            "motif3Recurrence": 0.37,
+            "unrelatedShare": 0.22,
+            "lead": "composite top voice"
+          }
+        },
+        "motif": {
+          "status": "pass",
+          "value": {
+            "motif3Recurrence": 0.37,
+            "literalShare": 0.11,
+            "variedShare": 0.67,
+            "unrelatedShare": 0.22,
+            "phrases2bar": 18
+          }
+        },
+        "texture": {
+          "status": "pass",
+          "value": {
+            "densityContrast": 0.73,
+            "activeTrackRange": 4,
+            "velocityContrast": 16.6,
+            "sections": 6,
+            "sectionSource": "project.meta.sections"
+          }
+        },
+        "intro": {
+          "status": "pass",
+          "value": {
+            "introSec": 0,
+            "leadEntrySec": null,
+            "fullTextureSec": 0,
+            "bpm": 76
+          }
+        },
+        "dynamics": {
+          "status": "pass",
+          "value": {
+            "lead": "composite top voice",
+            "velocitySd": 8.4,
+            "velocityRange": 42
+          }
+        },
+        "loudness": {
+          "status": "pass",
+          "value": {
+            "lufs": -15.5
+          }
+        },
+        "truePeak": {
+          "status": "pass",
+          "value": {
+            "truePeakDb": -1.8,
+            "samplePeakDb": -1.8
+          }
+        },
+        "lowBand": {
+          "status": "pass",
+          "value": {
+            "lowBandShare": 0.429,
+            "subShare": 0.04
+          }
+        },
+        "brightness": {
+          "status": "pass",
+          "value": {
+            "centroidHz": 827,
+            "presenceShare": 0.004,
+            "airShare": 0
+          }
+        }
+      },
+      "feedback": {
+        "baseScore": 100,
+        "term": 1.9,
+        "nearestTop": {
+          "slug": "pavane-of-the-ironwood-pilgrims-mq8i4h37",
+          "distance": 0.762,
+          "shared": 4
+        },
+        "nearestBottom": {
+          "slug": "legend-of-the-cinder-fjord-jgrzwzvy",
+          "distance": 1.559,
+          "shared": 4
+        },
+        "nearestRejected": null
+      },
+      "precheck": {
+        "ok": true,
+        "hardFails": [],
+        "warnings": [],
+        "checks": [
+          {
+            "id": "register",
+            "hard": true,
+            "status": "pass",
+            "value": {
+              "pctNoteTimeAtOrAboveC5": 0,
+              "pctNoteTimeBelowC3": 66.6,
+              "medianPitch": 46,
+              "maxPitch": 71
+            },
+            "target": {
+              "pctNoteTimeAtOrAboveC5Max": 10
+            }
+          },
+          {
+            "id": "length",
+            "hard": true,
+            "status": "pass",
+            "value": {
+              "durationSec": 113.9,
+              "from": "notes"
+            },
+            "target": {
+              "minSec": 90
+            }
+          },
+          {
+            "id": "hookVariation",
+            "hard": false,
+            "status": "pass",
+            "value": {
+              "motif3Recurrence": 0.37,
+              "literalShare": 0.11,
+              "variedShare": 0.67,
+              "unrelatedShare": 0.22,
+              "phrases2bar": 18,
+              "lead": "composite top voice"
+            },
+            "target": {
+              "motif3RecurrenceMin": 0.3,
+              "variedShareMin": 0.2,
+              "literalShareMax": 0.6,
+              "unrelatedShareMax": 0.6
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "picked": "d1",
+  "revisions": [
+    {
+      "name": "r1",
+      "note": "Iter 2: diversified hook returns & half-cadence answers (literalShare 0.26->0.11); replaced chromatic A2 viola line with diatonic contrary-motion countermelody; added independent B trio clarinet countermelody & fixed Edim->F7 retransition; grounded C minore clarinet/bassoon call-and-response on chord tones; split A3 stretto into two distinct waves + composed viola countermelody; added antiphonal coda trades & bassoon counterline",
+      "before": {
+        "ok": true,
+        "score": 100,
+        "hardFails": [],
+        "inputs": {
+          "project": "/workspace/maestro-wip/farandole-of-the-basalt-causeway/drafts/d1/project.json",
+          "midi": "/workspace/maestro-wip/farandole-of-the-basalt-causeway/drafts/d1/farandole-of-the-basalt-causeway.mid",
+          "audio": "/workspace/maestro-wip/farandole-of-the-basalt-causeway/drafts/d1/song.wav"
+        },
+        "values": {
+          "project.tracks": 13,
+          "project.notes": 2332,
+          "midi.notes": 2332,
+          "midi.tracks": 13,
+          "audio.durationSec": 111,
+          "audio.sampleRate": 44100,
+          "emptyTracks.count": 0,
+          "length.durationSec": 111,
+          "register.pctNoteTimeAtOrAboveC5": 0,
+          "register.pctNoteTimeBelowC3": 57.5,
+          "register.medianPitch": 46,
+          "register.maxPitch": 68,
+          "thematicReturn.motif3Recurrence": 0.5,
+          "thematicReturn.unrelatedShare": 0.28,
+          "motif.motif3Recurrence": 0.5,
+          "motif.literalShare": 0.26,
+          "motif.variedShare": 0.45,
+          "motif.unrelatedShare": 0.28,
+          "motif.phrases2bar": 53,
+          "texture.densityContrast": 0.92,
+          "texture.activeTrackRange": 5,
+          "texture.velocityContrast": 21.8,
+          "texture.sections": 7,
+          "intro.introSec": 2,
+          "intro.fullTextureSec": 2,
+          "intro.bpm": 120,
+          "dynamics.velocitySd": 11.7,
+          "dynamics.velocityRange": 60,
+          "loudness.lufs": -15.5,
+          "truePeak.truePeakDb": -1.2,
+          "truePeak.samplePeakDb": -1.2,
+          "lowBand.lowBandShare": 0.457,
+          "lowBand.subShare": 0.029,
+          "brightness.centroidHz": 812,
+          "brightness.presenceShare": 0.005,
+          "brightness.airShare": 0
+        }
+      },
+      "after": {
+        "ok": true,
+        "score": 100,
+        "hardFails": [],
+        "inputs": {
+          "project": "/workspace/maestro-wip/farandole-of-the-basalt-causeway/project.json",
+          "midi": "/workspace/maestro-wip/farandole-of-the-basalt-causeway/farandole-of-the-basalt-causeway.mid",
+          "audio": "/workspace/maestro-wip/farandole-of-the-basalt-causeway/song.wav"
+        },
+        "values": {
+          "project.tracks": 13,
+          "project.notes": 2379,
+          "midi.notes": 2379,
+          "midi.tracks": 13,
+          "audio.durationSec": 111,
+          "audio.sampleRate": 44100,
+          "emptyTracks.count": 0,
+          "length.durationSec": 111,
+          "register.pctNoteTimeAtOrAboveC5": 0,
+          "register.pctNoteTimeBelowC3": 56.4,
+          "register.medianPitch": 46,
+          "register.maxPitch": 68,
+          "thematicReturn.motif3Recurrence": 0.38,
+          "thematicReturn.unrelatedShare": 0.45,
+          "motif.motif3Recurrence": 0.38,
+          "motif.literalShare": 0.11,
+          "motif.variedShare": 0.43,
+          "motif.unrelatedShare": 0.45,
+          "motif.phrases2bar": 53,
+          "texture.densityContrast": 0.91,
+          "texture.activeTrackRange": 5,
+          "texture.velocityContrast": 21.8,
+          "texture.sections": 7,
+          "intro.introSec": 2,
+          "intro.fullTextureSec": 2,
+          "intro.bpm": 120,
+          "dynamics.velocitySd": 11,
+          "dynamics.velocityRange": 58,
+          "loudness.lufs": -15.5,
+          "truePeak.truePeakDb": -1.2,
+          "truePeak.samplePeakDb": -1.2,
+          "lowBand.lowBandShare": 0.449,
+          "lowBand.subShare": 0.028,
+          "brightness.centroidHz": 811,
+          "brightness.presenceShare": 0.005,
+          "brightness.airShare": 0
+        }
+      },
+      "changed": [
+        {
+          "metric": "project.notes",
+          "before": 2332,
+          "after": 2379
+        },
+        {
+          "metric": "midi.notes",
+          "before": 2332,
+          "after": 2379
+        },
+        {
+          "metric": "register.pctNoteTimeBelowC3",
+          "before": 57.5,
+          "after": 56.4
+        },
+        {
+          "metric": "thematicReturn.motif3Recurrence",
+          "before": 0.5,
+          "after": 0.38
+        },
+        {
+          "metric": "thematicReturn.unrelatedShare",
+          "before": 0.28,
+          "after": 0.45
+        },
+        {
+          "metric": "motif.motif3Recurrence",
+          "before": 0.5,
+          "after": 0.38
+        },
+        {
+          "metric": "motif.literalShare",
+          "before": 0.26,
+          "after": 0.11
+        },
+        {
+          "metric": "motif.variedShare",
+          "before": 0.45,
+          "after": 0.43
+        },
+        {
+          "metric": "motif.unrelatedShare",
+          "before": 0.28,
+          "after": 0.45
+        },
+        {
+          "metric": "texture.densityContrast",
+          "before": 0.92,
+          "after": 0.91
+        },
+        {
+          "metric": "dynamics.velocitySd",
+          "before": 11.7,
+          "after": 11
+        },
+        {
+          "metric": "dynamics.velocityRange",
+          "before": 60,
+          "after": 58
+        },
+        {
+          "metric": "lowBand.lowBandShare",
+          "before": 0.457,
+          "after": 0.449
+        },
+        {
+          "metric": "lowBand.subShare",
+          "before": 0.029,
+          "after": 0.028
+        },
+        {
+          "metric": "brightness.centroidHz",
+          "before": 812,
+          "after": 811
+        }
+      ]
+    },
+    {
+      "name": "r2",
+      "note": "Iter 3: harmony, voice leading, countermelodies & call-and-response. Fixed Ab7 voicing (D3->Eb3, bar 50 horn clash); Cb-aware answers at bars 15, 31, 79, 99; voice-led Slow Strings/Trombones pads (avg motion 3.73->2.93 / 2.54->1.93 semitones); added A clarinet/viola replies + bassoon replies, A2 cello answers to horns, trio clarinet continuation in retransition, C minore independent bassoon counterline + replies both ways, A3 viola countermelody (69-76) + clarinet replies, moving A3 clarinet/English horn counterlines (85-92), coda viola/clarinet replies and bassoon counterline to 104.",
+      "before": {
+        "ok": true,
+        "score": 100,
+        "hardFails": [],
+        "inputs": {
+          "project": "/workspace/maestro-iter3-backup/farandole-of-the-basalt-causeway/project.json",
+          "midi": "/workspace/maestro-iter3-backup/farandole-of-the-basalt-causeway/farandole-of-the-basalt-causeway.mid",
+          "audio": "/workspace/maestro-iter3-backup/farandole-of-the-basalt-causeway/song.wav"
+        },
+        "values": {
+          "project.tracks": 13,
+          "project.notes": 2379,
+          "midi.notes": 2379,
+          "midi.tracks": 13,
+          "audio.durationSec": 111,
+          "audio.sampleRate": 44100,
+          "emptyTracks.count": 0,
+          "length.durationSec": 111,
+          "register.pctNoteTimeAtOrAboveC5": 0,
+          "register.pctNoteTimeBelowC3": 56.4,
+          "register.medianPitch": 46,
+          "register.maxPitch": 68,
+          "thematicReturn.motif3Recurrence": 0.38,
+          "thematicReturn.unrelatedShare": 0.45,
+          "motif.motif3Recurrence": 0.38,
+          "motif.literalShare": 0.11,
+          "motif.variedShare": 0.43,
+          "motif.unrelatedShare": 0.45,
+          "motif.phrases2bar": 53,
+          "texture.densityContrast": 0.91,
+          "texture.activeTrackRange": 5,
+          "texture.velocityContrast": 21.8,
+          "texture.sections": 7,
+          "intro.introSec": 2,
+          "intro.fullTextureSec": 2,
+          "intro.bpm": 120,
+          "dynamics.velocitySd": 11,
+          "dynamics.velocityRange": 58,
+          "loudness.lufs": -15.5,
+          "truePeak.truePeakDb": -1.2,
+          "truePeak.samplePeakDb": -1.2,
+          "lowBand.lowBandShare": 0.449,
+          "lowBand.subShare": 0.028,
+          "brightness.centroidHz": 811,
+          "brightness.presenceShare": 0.005,
+          "brightness.airShare": 0
+        }
+      },
+      "after": {
+        "ok": true,
+        "score": 100,
+        "hardFails": [],
+        "inputs": {
+          "project": "/workspace/maestro-wip/farandole-of-the-basalt-causeway/project.json",
+          "midi": "/workspace/maestro-wip/farandole-of-the-basalt-causeway/farandole-of-the-basalt-causeway.mid",
+          "audio": "/workspace/maestro-wip/farandole-of-the-basalt-causeway/song.wav"
+        },
+        "values": {
+          "project.tracks": 13,
+          "project.notes": 2495,
+          "midi.notes": 2495,
+          "midi.tracks": 13,
+          "audio.durationSec": 111,
+          "audio.sampleRate": 44100,
+          "emptyTracks.count": 0,
+          "length.durationSec": 111,
+          "register.pctNoteTimeAtOrAboveC5": 0,
+          "register.pctNoteTimeBelowC3": 49.4,
+          "register.medianPitch": 48,
+          "register.maxPitch": 68,
+          "thematicReturn.motif3Recurrence": 0.36,
+          "thematicReturn.unrelatedShare": 0.45,
+          "motif.motif3Recurrence": 0.36,
+          "motif.literalShare": 0.11,
+          "motif.variedShare": 0.43,
+          "motif.unrelatedShare": 0.45,
+          "motif.phrases2bar": 53,
+          "texture.densityContrast": 0.9,
+          "texture.activeTrackRange": 5,
+          "texture.velocityContrast": 21.3,
+          "texture.sections": 7,
+          "intro.introSec": 2,
+          "intro.fullTextureSec": 2,
+          "intro.bpm": 120,
+          "dynamics.velocitySd": 11.1,
+          "dynamics.velocityRange": 58,
+          "loudness.lufs": -15.5,
+          "truePeak.truePeakDb": -1.2,
+          "truePeak.samplePeakDb": -1.2,
+          "lowBand.lowBandShare": 0.445,
+          "lowBand.subShare": 0.027,
+          "brightness.centroidHz": 820,
+          "brightness.presenceShare": 0.005,
+          "brightness.airShare": 0
+        }
+      },
+      "changed": [
+        {
+          "metric": "project.notes",
+          "before": 2379,
+          "after": 2495
+        },
+        {
+          "metric": "midi.notes",
+          "before": 2379,
+          "after": 2495
+        },
+        {
+          "metric": "register.pctNoteTimeBelowC3",
+          "before": 56.4,
+          "after": 49.4
+        },
+        {
+          "metric": "register.medianPitch",
+          "before": 46,
+          "after": 48
+        },
+        {
+          "metric": "thematicReturn.motif3Recurrence",
+          "before": 0.38,
+          "after": 0.36
+        },
+        {
+          "metric": "motif.motif3Recurrence",
+          "before": 0.38,
+          "after": 0.36
+        },
+        {
+          "metric": "texture.densityContrast",
+          "before": 0.91,
+          "after": 0.9
+        },
+        {
+          "metric": "texture.velocityContrast",
+          "before": 21.8,
+          "after": 21.3
+        },
+        {
+          "metric": "dynamics.velocitySd",
+          "before": 11,
+          "after": 11.1
+        },
+        {
+          "metric": "lowBand.lowBandShare",
+          "before": 0.449,
+          "after": 0.445
+        },
+        {
+          "metric": "lowBand.subShare",
+          "before": 0.028,
+          "after": 0.027
+        },
+        {
+          "metric": "brightness.centroidHz",
+          "before": 811,
+          "after": 820
+        }
+      ]
+    },
+    {
+      "name": "r3",
+      "note": "Iter 4: orchestration variety, section texture contrast, register/low-end weight. B trio thinned to chamber texture (viola doubling of EH answer dropped bars 43-44, harp running eighths -> two-note chords on beats bars 37-48, retransition climb 51-52 returned to English horn; B 9->8 active tracks); C minore darker/quieter (pizzicato down an octave, timpani silent 53-66 with soft roll pickup 67-68, accompaniment -6 / winds -4 velocity in 53-66; meanVel 71.4->67.0); timpani/low-string/low-brass pickups at bars 20, 36, 92 (52 already rolled); Slow Strings top pad voice dropped an octave (darker low pad); contrabass+tuba +8 velocity in Intro/A/A2/A3/Coda to hold lowBandShare 0.445; C bar 60 clarinet held A3 -> pickup into hook head A3-Bb3-Db4-Eb4 (motif3Recurrence 0.36->0.38).",
+      "before": {
+        "ok": true,
+        "score": 100,
+        "hardFails": [],
+        "inputs": {
+          "project": "/workspace/maestro-iter4-backup/project.json",
+          "midi": "/workspace/maestro-iter4-backup/farandole-of-the-basalt-causeway.mid",
+          "audio": "/workspace/maestro-iter4-backup/song.wav"
+        },
+        "values": {
+          "project.tracks": 13,
+          "project.notes": 2495,
+          "midi.notes": 2495,
+          "midi.tracks": 13,
+          "audio.durationSec": 111,
+          "audio.sampleRate": 44100,
+          "emptyTracks.count": 0,
+          "length.durationSec": 111,
+          "register.pctNoteTimeAtOrAboveC5": 0,
+          "register.pctNoteTimeBelowC3": 49.4,
+          "register.medianPitch": 48,
+          "register.maxPitch": 68,
+          "thematicReturn.motif3Recurrence": 0.36,
+          "thematicReturn.unrelatedShare": 0.45,
+          "motif.motif3Recurrence": 0.36,
+          "motif.literalShare": 0.11,
+          "motif.variedShare": 0.43,
+          "motif.unrelatedShare": 0.45,
+          "motif.phrases2bar": 53,
+          "texture.densityContrast": 0.9,
+          "texture.activeTrackRange": 5,
+          "texture.velocityContrast": 21.3,
+          "texture.sections": 7,
+          "intro.introSec": 2,
+          "intro.fullTextureSec": 2,
+          "intro.bpm": 120,
+          "dynamics.velocitySd": 11.1,
+          "dynamics.velocityRange": 58,
+          "loudness.lufs": -15.5,
+          "truePeak.truePeakDb": -1.2,
+          "truePeak.samplePeakDb": -1.2,
+          "lowBand.lowBandShare": 0.445,
+          "lowBand.subShare": 0.027,
+          "brightness.centroidHz": 820,
+          "brightness.presenceShare": 0.005,
+          "brightness.airShare": 0
+        }
+      },
+      "after": {
+        "ok": true,
+        "score": 100,
+        "hardFails": [],
+        "inputs": {
+          "project": "/workspace/maestro-wip/farandole-of-the-basalt-causeway/project.json",
+          "midi": "/workspace/maestro-wip/farandole-of-the-basalt-causeway/farandole-of-the-basalt-causeway.mid",
+          "audio": "/workspace/maestro-wip/farandole-of-the-basalt-causeway/song.wav"
+        },
+        "values": {
+          "project.tracks": 13,
+          "project.notes": 2489,
+          "midi.notes": 2489,
+          "midi.tracks": 13,
+          "audio.durationSec": 111,
+          "audio.sampleRate": 44100,
+          "emptyTracks.count": 0,
+          "length.durationSec": 111,
+          "register.pctNoteTimeAtOrAboveC5": 0,
+          "register.pctNoteTimeBelowC3": 55.8,
+          "register.medianPitch": 46,
+          "register.maxPitch": 68,
+          "thematicReturn.motif3Recurrence": 0.38,
+          "thematicReturn.unrelatedShare": 0.45,
+          "motif.motif3Recurrence": 0.38,
+          "motif.literalShare": 0.11,
+          "motif.variedShare": 0.43,
+          "motif.unrelatedShare": 0.45,
+          "motif.phrases2bar": 53,
+          "texture.densityContrast": 0.92,
+          "texture.activeTrackRange": 5,
+          "texture.velocityContrast": 22.5,
+          "texture.sections": 7,
+          "intro.introSec": 2,
+          "intro.fullTextureSec": 2,
+          "intro.bpm": 120,
+          "dynamics.velocitySd": 11.5,
+          "dynamics.velocityRange": 58,
+          "loudness.lufs": -15.5,
+          "truePeak.truePeakDb": -1.2,
+          "truePeak.samplePeakDb": -1.2,
+          "lowBand.lowBandShare": 0.445,
+          "lowBand.subShare": 0.036,
+          "brightness.centroidHz": 812,
+          "brightness.presenceShare": 0.005,
+          "brightness.airShare": 0
+        }
+      },
+      "changed": [
+        {
+          "metric": "project.notes",
+          "before": 2495,
+          "after": 2489
+        },
+        {
+          "metric": "midi.notes",
+          "before": 2495,
+          "after": 2489
+        },
+        {
+          "metric": "register.pctNoteTimeBelowC3",
+          "before": 49.4,
+          "after": 55.8
+        },
+        {
+          "metric": "register.medianPitch",
+          "before": 48,
+          "after": 46
+        },
+        {
+          "metric": "thematicReturn.motif3Recurrence",
+          "before": 0.36,
+          "after": 0.38
+        },
+        {
+          "metric": "motif.motif3Recurrence",
+          "before": 0.36,
+          "after": 0.38
+        },
+        {
+          "metric": "texture.densityContrast",
+          "before": 0.9,
+          "after": 0.92
+        },
+        {
+          "metric": "texture.velocityContrast",
+          "before": 21.3,
+          "after": 22.5
+        },
+        {
+          "metric": "dynamics.velocitySd",
+          "before": 11.1,
+          "after": 11.5
+        },
+        {
+          "metric": "lowBand.subShare",
+          "before": 0.027,
+          "after": 0.036
+        },
+        {
+          "metric": "brightness.centroidHz",
+          "before": 820,
+          "after": 812
+        }
+      ]
+    },
+    {
+      "name": "r4",
+      "note": "Iteration 5 (final polish): 4-bar phrase-level dynamic arches on lead voices across A, A2, B trio, C minore, A3 tutti, and Coda, plus A3 climax lift (bars 85-92) and warm B-flat major cadence bloom (bars 105-108).",
+      "before": {
+        "ok": true,
+        "score": 100,
+        "hardFails": [],
+        "inputs": {
+          "project": "/workspace/maestro-wip/farandole-of-the-basalt-causeway/project.json",
+          "midi": "/workspace/maestro-wip/farandole-of-the-basalt-causeway/farandole-of-the-basalt-causeway.mid",
+          "audio": "/workspace/maestro-wip/farandole-of-the-basalt-causeway/song.wav"
+        },
+        "values": {
+          "project.tracks": 13,
+          "project.notes": 2489,
+          "midi.notes": 2489,
+          "midi.tracks": 13,
+          "audio.durationSec": 111,
+          "audio.sampleRate": 44100,
+          "emptyTracks.count": 0,
+          "length.durationSec": 111,
+          "register.pctNoteTimeAtOrAboveC5": 0,
+          "register.pctNoteTimeBelowC3": 55.8,
+          "register.medianPitch": 46,
+          "register.maxPitch": 68,
+          "thematicReturn.motif3Recurrence": 0.38,
+          "thematicReturn.unrelatedShare": 0.45,
+          "motif.motif3Recurrence": 0.38,
+          "motif.literalShare": 0.11,
+          "motif.variedShare": 0.43,
+          "motif.unrelatedShare": 0.45,
+          "motif.phrases2bar": 53,
+          "texture.densityContrast": 0.92,
+          "texture.activeTrackRange": 5,
+          "texture.velocityContrast": 22.5,
+          "texture.sections": 7,
+          "intro.introSec": 2,
+          "intro.fullTextureSec": 2,
+          "intro.bpm": 120,
+          "dynamics.velocitySd": 11.5,
+          "dynamics.velocityRange": 58,
+          "loudness.lufs": -15.5,
+          "truePeak.truePeakDb": -1.2,
+          "truePeak.samplePeakDb": -1.2,
+          "lowBand.lowBandShare": 0.445,
+          "lowBand.subShare": 0.036,
+          "brightness.centroidHz": 812,
+          "brightness.presenceShare": 0.005,
+          "brightness.airShare": 0
+        }
+      },
+      "after": {
+        "ok": true,
+        "score": 100,
+        "hardFails": [],
+        "inputs": {
+          "project": "/workspace/maestro-wip/farandole-of-the-basalt-causeway/project.json",
+          "midi": "/workspace/maestro-wip/farandole-of-the-basalt-causeway/farandole-of-the-basalt-causeway.mid",
+          "audio": "/workspace/maestro-wip/farandole-of-the-basalt-causeway/farandole-of-the-basalt-causeway.mp3"
+        },
+        "values": {
+          "project.tracks": 13,
+          "project.notes": 2489,
+          "midi.notes": 2489,
+          "midi.tracks": 13,
+          "audio.durationSec": 111,
+          "audio.sampleRate": 44100,
+          "emptyTracks.count": 0,
+          "length.durationSec": 111,
+          "register.pctNoteTimeAtOrAboveC5": 0,
+          "register.pctNoteTimeBelowC3": 55.8,
+          "register.medianPitch": 46,
+          "register.maxPitch": 68,
+          "thematicReturn.motif3Recurrence": 0.38,
+          "thematicReturn.unrelatedShare": 0.45,
+          "motif.motif3Recurrence": 0.38,
+          "motif.literalShare": 0.11,
+          "motif.variedShare": 0.43,
+          "motif.unrelatedShare": 0.45,
+          "motif.phrases2bar": 53,
+          "texture.densityContrast": 0.92,
+          "texture.activeTrackRange": 5,
+          "texture.velocityContrast": 23.4,
+          "texture.sections": 7,
+          "intro.introSec": 2,
+          "intro.fullTextureSec": 2,
+          "intro.bpm": 120,
+          "dynamics.velocitySd": 12.2,
+          "dynamics.velocityRange": 64,
+          "loudness.lufs": -15.8,
+          "truePeak.truePeakDb": -1.4,
+          "truePeak.samplePeakDb": -1.4,
+          "lowBand.lowBandShare": 0.436,
+          "lowBand.subShare": 0.036,
+          "brightness.centroidHz": 780,
+          "brightness.presenceShare": 0.005,
+          "brightness.airShare": 0
+        }
+      },
+      "changed": [
+        {
+          "metric": "texture.velocityContrast",
+          "before": 22.5,
+          "after": 23.4
+        },
+        {
+          "metric": "dynamics.velocitySd",
+          "before": 11.5,
+          "after": 12.2
+        },
+        {
+          "metric": "dynamics.velocityRange",
+          "before": 58,
+          "after": 64
+        },
+        {
+          "metric": "loudness.lufs",
+          "before": -15.5,
+          "after": -15.8
+        },
+        {
+          "metric": "truePeak.truePeakDb",
+          "before": -1.2,
+          "after": -1.4
+        },
+        {
+          "metric": "truePeak.samplePeakDb",
+          "before": -1.2,
+          "after": -1.4
+        },
+        {
+          "metric": "lowBand.lowBandShare",
+          "before": 0.445,
+          "after": 0.436
+        },
+        {
+          "metric": "brightness.centroidHz",
+          "before": 812,
+          "after": 780
+        }
+      ]
+    }
+  ]
+}
