@@ -1,0 +1,344 @@
+{
+  "ok": true,
+  "score": 100,
+  "hardFails": [],
+  "warnings": [],
+  "artist": "clarakeys",
+  "genre": "classical",
+  "targets": {
+    "hardChecks": [
+      "project",
+      "midi",
+      "audio",
+      "emptyTracks",
+      "length",
+      "register",
+      "thematicReturn",
+      "loudness",
+      "truePeak",
+      "lowBand",
+      "brightness"
+    ],
+    "lengthMinSec": 60,
+    "introMaxSec": 8,
+    "registerPctAtOrAboveC5Max": 10,
+    "thematicReturn": {
+      "unrelatedShareFailAt": 0.9,
+      "motif3RecurrenceFailBelow": 0.15
+    },
+    "motif": {
+      "motif3RecurrenceMin": 0.3,
+      "variedShareMin": 0.2,
+      "literalShareMax": 0.6,
+      "unrelatedShareMax": 0.6
+    },
+    "texture": {
+      "densityContrastMin": 0.4,
+      "activeTrackRangeMin": 2
+    },
+    "dynamics": {
+      "leadVelocitySdMin": 6
+    },
+    "lufs": {
+      "min": -17,
+      "max": -15
+    },
+    "truePeakMaxDb": -1,
+    "lowBandShareMin": 0.25,
+    "centroidHzMax": 1300
+  },
+  "checks": [
+    {
+      "id": "project",
+      "hard": true,
+      "status": "pass",
+      "value": {
+        "tracks": 3,
+        "notes": 352
+      },
+      "target": "gbk project JSON with tracks[] and notes[]",
+      "score": 1
+    },
+    {
+      "id": "midi",
+      "hard": true,
+      "status": "pass",
+      "value": {
+        "notes": 352,
+        "tracks": 3
+      },
+      "target": "parses and has notes",
+      "score": 1
+    },
+    {
+      "id": "audio",
+      "hard": true,
+      "status": "pass",
+      "value": {
+        "durationSec": 90.6,
+        "sampleRate": 44100
+      },
+      "target": "the final gbk render (MP3 or WAV)",
+      "score": 1
+    },
+    {
+      "id": "emptyTracks",
+      "hard": true,
+      "status": "pass",
+      "value": [],
+      "target": "no tracks without notes",
+      "score": 1
+    },
+    {
+      "id": "length",
+      "hard": true,
+      "status": "pass",
+      "value": {
+        "durationSec": 90.6,
+        "from": "render"
+      },
+      "target": {
+        "minSec": 60
+      },
+      "score": 1
+    },
+    {
+      "id": "register",
+      "hard": true,
+      "status": "pass",
+      "value": {
+        "pctNoteTimeAtOrAboveC5": 0.3,
+        "pctNoteTimeBelowC3": 48.3,
+        "medianPitch": 48,
+        "maxPitch": 72
+      },
+      "target": {
+        "pctNoteTimeAtOrAboveC5Max": 10
+      },
+      "score": 1
+    },
+    {
+      "id": "thematicReturn",
+      "hard": true,
+      "status": "pass",
+      "value": {
+        "motif3Recurrence": 0.35,
+        "unrelatedShare": 0.5,
+        "lead": "Viola"
+      },
+      "target": {
+        "failWhen": "unrelatedShare >= 0.9 and motif3Recurrence < 0.15"
+      },
+      "score": 1
+    },
+    {
+      "id": "motif",
+      "hard": false,
+      "status": "pass",
+      "value": {
+        "motif3Recurrence": 0.35,
+        "literalShare": 0,
+        "variedShare": 0.5,
+        "unrelatedShare": 0.5,
+        "phrases2bar": 12
+      },
+      "target": {
+        "motif3RecurrenceMin": 0.3,
+        "variedShareMin": 0.2,
+        "literalShareMax": 0.6,
+        "unrelatedShareMax": 0.6
+      },
+      "score": 1
+    },
+    {
+      "id": "texture",
+      "hard": false,
+      "status": "pass",
+      "value": {
+        "densityContrast": 0.98,
+        "activeTrackRange": 1,
+        "velocityContrast": 33.2,
+        "sections": 6,
+        "sectionSource": "project.meta.sections"
+      },
+      "target": {
+        "passWhen": "densityContrast >= 0.4 or activeTrackRange >= 2"
+      },
+      "score": 1
+    },
+    {
+      "id": "intro",
+      "hard": false,
+      "status": "pass",
+      "value": {
+        "introSec": 0,
+        "leadEntrySec": 0,
+        "fullTextureSec": 0,
+        "bpm": 80
+      },
+      "target": {
+        "introMaxSec": 8
+      },
+      "score": 1
+    },
+    {
+      "id": "dynamics",
+      "hard": false,
+      "status": "pass",
+      "value": {
+        "lead": "Viola",
+        "velocitySd": 11.5,
+        "velocityRange": 60
+      },
+      "target": {
+        "leadVelocitySdMin": 6
+      },
+      "score": 1
+    },
+    {
+      "id": "loudness",
+      "hard": true,
+      "status": "pass",
+      "value": {
+        "lufs": -16
+      },
+      "target": {
+        "min": -17,
+        "max": -15
+      },
+      "score": 1
+    },
+    {
+      "id": "truePeak",
+      "hard": true,
+      "status": "pass",
+      "value": {
+        "truePeakDb": -1.9,
+        "samplePeakDb": -1.9
+      },
+      "target": {
+        "maxDb": -1
+      },
+      "score": 1
+    },
+    {
+      "id": "lowBand",
+      "hard": true,
+      "status": "pass",
+      "value": {
+        "lowBandShare": 0.389,
+        "subShare": 0.002
+      },
+      "target": {
+        "min": 0.25
+      },
+      "score": 1
+    },
+    {
+      "id": "brightness",
+      "hard": true,
+      "status": "pass",
+      "value": {
+        "centroidHz": 1050,
+        "presenceShare": 0.008,
+        "airShare": 0
+      },
+      "target": {
+        "centroidHzMax": 1300
+      },
+      "score": 1
+    }
+  ],
+  "measured": {
+    "audio": {
+      "durationSec": 90.6,
+      "sampleRate": 44100,
+      "lufs": -16,
+      "samplePeakDb": -1.9,
+      "truePeakDb": -1.9,
+      "lowBandShare": 0.389,
+      "subShare": 0.002,
+      "presenceShare": 0.008,
+      "airShare": 0,
+      "centroidHz": 1050
+    },
+    "register": {
+      "pctNoteTimeAtOrAboveC5": 0.3,
+      "pctNoteTimeBelowC3": 48.3,
+      "medianPitch": 48,
+      "maxPitch": 72,
+      "highTracks": []
+    },
+    "motif": {
+      "lead": "Viola",
+      "leadNotes": 89,
+      "leadMedianPitch": 62,
+      "motif3Recurrence": 0.35,
+      "phrases2bar": 12,
+      "literalShare": 0,
+      "variedShare": 0.5,
+      "unrelatedShare": 0.5
+    },
+    "texture": {
+      "sectionSource": "project.meta.sections",
+      "sections": [
+        {
+          "name": "A, G minor",
+          "notesPerBeat": 2.64,
+          "activeTracks": 2,
+          "meanVelocity": 66.6
+        },
+        {
+          "name": "A1, cello enters",
+          "notesPerBeat": 4.33,
+          "activeTracks": 3,
+          "meanVelocity": 68.2
+        },
+        {
+          "name": "B, Bb major",
+          "notesPerBeat": 3.69,
+          "activeTracks": 3,
+          "meanVelocity": 57.7
+        },
+        {
+          "name": "A2, full return",
+          "notesPerBeat": 4.25,
+          "activeTracks": 3,
+          "meanVelocity": 76.8
+        },
+        {
+          "name": "Coda",
+          "notesPerBeat": 2.63,
+          "activeTracks": 3,
+          "meanVelocity": 55.2
+        },
+        {
+          "name": "end",
+          "notesPerBeat": 1.25,
+          "activeTracks": 2,
+          "meanVelocity": 43.6
+        }
+      ],
+      "densityContrast": 0.98,
+      "activeTrackRange": 1,
+      "velocityContrast": 33.2
+    },
+    "intro": {
+      "fullTextureSec": 0,
+      "leadEntrySec": 0,
+      "introSec": 0,
+      "bpm": 80
+    },
+    "dynamics": {
+      "lead": "Viola",
+      "leadNotes": 89,
+      "velocitySd": 11.5,
+      "velocityRange": 60
+    }
+  },
+  "inputs": {
+    "project": "/workspace/clara-weekly/current/d1/project.json",
+    "midi": "/workspace/clara-weekly/current/d1/d1.mid",
+    "audio": "/workspace/clara-weekly/current/d1/song.wav"
+  }
+}

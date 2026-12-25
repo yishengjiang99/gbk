@@ -1,0 +1,598 @@
+{
+  "artist": "clarakeys",
+  "genre": "classical",
+  "rule": "pick the draft with no hard gate fails and the highest gate score (scripts/artist-gate.mjs); ties go to fewer warnings, then the earlier draft",
+  "drafts": [
+    {
+      "name": "d1",
+      "ok": true,
+      "score": 97,
+      "hardFails": [],
+      "warnings": [],
+      "inputs": {
+        "project": "/workspace/clara-weekly/current/d1/project.json",
+        "midi": "/workspace/clara-weekly/current/d1/d1.mid",
+        "audio": "/workspace/clara-weekly/current/d1/d1.mp3"
+      },
+      "values": {
+        "project": {
+          "status": "pass",
+          "value": {
+            "tracks": 3,
+            "notes": 352
+          }
+        },
+        "midi": {
+          "status": "pass",
+          "value": {
+            "notes": 352,
+            "tracks": 3
+          }
+        },
+        "audio": {
+          "status": "pass",
+          "value": {
+            "durationSec": 90.6,
+            "sampleRate": 44100
+          }
+        },
+        "emptyTracks": {
+          "status": "pass",
+          "value": []
+        },
+        "length": {
+          "status": "pass",
+          "value": {
+            "durationSec": 90.6,
+            "from": "render"
+          }
+        },
+        "register": {
+          "status": "pass",
+          "value": {
+            "pctNoteTimeAtOrAboveC5": 0.3,
+            "pctNoteTimeBelowC3": 48.3,
+            "medianPitch": 48,
+            "maxPitch": 72
+          }
+        },
+        "thematicReturn": {
+          "status": "pass",
+          "value": {
+            "motif3Recurrence": 0.35,
+            "unrelatedShare": 0.5,
+            "lead": "Viola"
+          }
+        },
+        "motif": {
+          "status": "pass",
+          "value": {
+            "motif3Recurrence": 0.35,
+            "literalShare": 0,
+            "variedShare": 0.5,
+            "unrelatedShare": 0.5,
+            "phrases2bar": 12
+          }
+        },
+        "texture": {
+          "status": "pass",
+          "value": {
+            "densityContrast": 0.98,
+            "activeTrackRange": 1,
+            "velocityContrast": 33.2,
+            "sections": 6,
+            "sectionSource": "project.meta.sections"
+          }
+        },
+        "intro": {
+          "status": "pass",
+          "value": {
+            "introSec": 0,
+            "leadEntrySec": 0,
+            "fullTextureSec": 0,
+            "bpm": 80
+          }
+        },
+        "dynamics": {
+          "status": "pass",
+          "value": {
+            "lead": "Viola",
+            "velocitySd": 11.5,
+            "velocityRange": 60
+          }
+        },
+        "loudness": {
+          "status": "pass",
+          "value": {
+            "lufs": -16.3
+          }
+        },
+        "truePeak": {
+          "status": "pass",
+          "value": {
+            "truePeakDb": -2.1,
+            "samplePeakDb": -2.1
+          }
+        },
+        "lowBand": {
+          "status": "pass",
+          "value": {
+            "lowBandShare": 0.389,
+            "subShare": 0.002
+          }
+        },
+        "brightness": {
+          "status": "pass",
+          "value": {
+            "centroidHz": 1028,
+            "presenceShare": 0.008,
+            "airShare": 0
+          }
+        }
+      },
+      "feedback": {
+        "baseScore": 100,
+        "term": -3,
+        "nearestTop": {
+          "slug": "landler-in-a-major-the-hedgerow-path-v2r8b2sf",
+          "distance": 0.585,
+          "shared": 14
+        },
+        "nearestBottom": {
+          "slug": "pavane-in-b-flat-minor-rooks-over-the-abbey-2uejnxa5",
+          "distance": 0.214,
+          "shared": 4
+        },
+        "nearestRejected": null
+      },
+      "precheck": {
+        "ok": true,
+        "hardFails": [],
+        "warnings": [],
+        "checks": [
+          {
+            "id": "register",
+            "hard": true,
+            "status": "pass",
+            "value": {
+              "pctNoteTimeAtOrAboveC5": 0.3,
+              "pctNoteTimeBelowC3": 48.3,
+              "medianPitch": 48,
+              "maxPitch": 72
+            },
+            "target": {
+              "pctNoteTimeAtOrAboveC5Max": 10
+            }
+          },
+          {
+            "id": "length",
+            "hard": true,
+            "status": "pass",
+            "value": {
+              "durationSec": 86.7,
+              "from": "notes"
+            },
+            "target": {
+              "minSec": 60
+            }
+          },
+          {
+            "id": "hookVariation",
+            "hard": false,
+            "status": "pass",
+            "value": {
+              "motif3Recurrence": 0.35,
+              "literalShare": 0,
+              "variedShare": 0.5,
+              "unrelatedShare": 0.5,
+              "phrases2bar": 12,
+              "lead": "Viola"
+            },
+            "target": {
+              "motif3RecurrenceMin": 0.3,
+              "variedShareMin": 0.2,
+              "literalShareMax": 0.6,
+              "unrelatedShareMax": 0.6
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "d2",
+      "ok": true,
+      "score": 96.2,
+      "hardFails": [],
+      "warnings": [],
+      "inputs": {
+        "project": "/workspace/clara-weekly/current/d2/project.json",
+        "midi": "/workspace/clara-weekly/current/d2/d2.mid",
+        "audio": "/workspace/clara-weekly/current/d2/d2.mp3"
+      },
+      "values": {
+        "project": {
+          "status": "pass",
+          "value": {
+            "tracks": 3,
+            "notes": 398
+          }
+        },
+        "midi": {
+          "status": "pass",
+          "value": {
+            "notes": 398,
+            "tracks": 3
+          }
+        },
+        "audio": {
+          "status": "pass",
+          "value": {
+            "durationSec": 88.9,
+            "sampleRate": 44100
+          }
+        },
+        "emptyTracks": {
+          "status": "pass",
+          "value": []
+        },
+        "length": {
+          "status": "pass",
+          "value": {
+            "durationSec": 88.9,
+            "from": "render"
+          }
+        },
+        "register": {
+          "status": "pass",
+          "value": {
+            "pctNoteTimeAtOrAboveC5": 0,
+            "pctNoteTimeBelowC3": 63.4,
+            "medianPitch": 44,
+            "maxPitch": 60
+          }
+        },
+        "thematicReturn": {
+          "status": "pass",
+          "value": {
+            "motif3Recurrence": 0.34,
+            "unrelatedShare": 0.38,
+            "lead": "Bassoon"
+          }
+        },
+        "motif": {
+          "status": "pass",
+          "value": {
+            "motif3Recurrence": 0.34,
+            "literalShare": 0.25,
+            "variedShare": 0.38,
+            "unrelatedShare": 0.38,
+            "phrases2bar": 16
+          }
+        },
+        "texture": {
+          "status": "pass",
+          "value": {
+            "densityContrast": 0.81,
+            "activeTrackRange": 1,
+            "velocityContrast": 34.9,
+            "sections": 6,
+            "sectionSource": "project.meta.sections"
+          }
+        },
+        "intro": {
+          "status": "pass",
+          "value": {
+            "introSec": 0,
+            "leadEntrySec": 0,
+            "fullTextureSec": 0,
+            "bpm": 76
+          }
+        },
+        "dynamics": {
+          "status": "pass",
+          "value": {
+            "lead": "Bassoon",
+            "velocitySd": 11,
+            "velocityRange": 59
+          }
+        },
+        "loudness": {
+          "status": "pass",
+          "value": {
+            "lufs": -16.3
+          }
+        },
+        "truePeak": {
+          "status": "pass",
+          "value": {
+            "truePeakDb": -1.5,
+            "samplePeakDb": -1.5
+          }
+        },
+        "lowBand": {
+          "status": "pass",
+          "value": {
+            "lowBandShare": 0.324,
+            "subShare": 0.001
+          }
+        },
+        "brightness": {
+          "status": "pass",
+          "value": {
+            "centroidHz": 823,
+            "presenceShare": 0.004,
+            "airShare": 0
+          }
+        }
+      },
+      "feedback": {
+        "baseScore": 100,
+        "term": -3.8,
+        "nearestTop": {
+          "slug": "landler-in-a-major-the-hedgerow-path-v2r8b2sf",
+          "distance": 0.603,
+          "shared": 14
+        },
+        "nearestBottom": {
+          "slug": "pavane-in-b-flat-minor-rooks-over-the-abbey-2uejnxa5",
+          "distance": 0.123,
+          "shared": 4
+        },
+        "nearestRejected": null
+      },
+      "precheck": {
+        "ok": true,
+        "hardFails": [],
+        "warnings": [],
+        "checks": [
+          {
+            "id": "register",
+            "hard": true,
+            "status": "pass",
+            "value": {
+              "pctNoteTimeAtOrAboveC5": 0,
+              "pctNoteTimeBelowC3": 63.4,
+              "medianPitch": 44,
+              "maxPitch": 60
+            },
+            "target": {
+              "pctNoteTimeAtOrAboveC5Max": 10
+            }
+          },
+          {
+            "id": "length",
+            "hard": true,
+            "status": "pass",
+            "value": {
+              "durationSec": 84.9,
+              "from": "notes"
+            },
+            "target": {
+              "minSec": 60
+            }
+          },
+          {
+            "id": "hookVariation",
+            "hard": false,
+            "status": "pass",
+            "value": {
+              "motif3Recurrence": 0.34,
+              "literalShare": 0.25,
+              "variedShare": 0.38,
+              "unrelatedShare": 0.38,
+              "phrases2bar": 16,
+              "lead": "Bassoon"
+            },
+            "target": {
+              "motif3RecurrenceMin": 0.3,
+              "variedShareMin": 0.2,
+              "literalShareMax": 0.6,
+              "unrelatedShareMax": 0.6
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "d3",
+      "ok": true,
+      "score": 93.1,
+      "hardFails": [],
+      "warnings": [
+        "motif"
+      ],
+      "inputs": {
+        "project": "/workspace/clara-weekly/current/d3/project.json",
+        "midi": "/workspace/clara-weekly/current/d3/d3.mid",
+        "audio": "/workspace/clara-weekly/current/d3/d3.mp3"
+      },
+      "values": {
+        "project": {
+          "status": "pass",
+          "value": {
+            "tracks": 1,
+            "notes": 345
+          }
+        },
+        "midi": {
+          "status": "pass",
+          "value": {
+            "notes": 345,
+            "tracks": 1
+          }
+        },
+        "audio": {
+          "status": "pass",
+          "value": {
+            "durationSec": 94.4,
+            "sampleRate": 44100
+          }
+        },
+        "emptyTracks": {
+          "status": "pass",
+          "value": []
+        },
+        "length": {
+          "status": "pass",
+          "value": {
+            "durationSec": 94.4,
+            "from": "render"
+          }
+        },
+        "register": {
+          "status": "pass",
+          "value": {
+            "pctNoteTimeAtOrAboveC5": 0,
+            "pctNoteTimeBelowC3": 49.5,
+            "medianPitch": 48,
+            "maxPitch": 65
+          }
+        },
+        "thematicReturn": {
+          "status": "pass",
+          "value": {
+            "motif3Recurrence": 0.21,
+            "unrelatedShare": 1,
+            "lead": "Piano"
+          }
+        },
+        "motif": {
+          "status": "warn",
+          "value": {
+            "motif3Recurrence": 0.21,
+            "literalShare": 0,
+            "variedShare": 0,
+            "unrelatedShare": 1,
+            "phrases2bar": 12
+          }
+        },
+        "texture": {
+          "status": "pass",
+          "value": {
+            "densityContrast": 1.11,
+            "activeTrackRange": 0,
+            "velocityContrast": 31.9,
+            "sections": 6,
+            "sectionSource": "project.meta.sections"
+          }
+        },
+        "intro": {
+          "status": "pass",
+          "value": {
+            "introSec": 0,
+            "leadEntrySec": 0,
+            "fullTextureSec": 0,
+            "bpm": 102
+          }
+        },
+        "dynamics": {
+          "status": "pass",
+          "value": {
+            "lead": "Piano",
+            "velocitySd": 24,
+            "velocityRange": 98
+          }
+        },
+        "loudness": {
+          "status": "pass",
+          "value": {
+            "lufs": -16.3
+          }
+        },
+        "truePeak": {
+          "status": "pass",
+          "value": {
+            "truePeakDb": -1.8,
+            "samplePeakDb": -1.9
+          }
+        },
+        "lowBand": {
+          "status": "pass",
+          "value": {
+            "lowBandShare": 0.337,
+            "subShare": 0.002
+          }
+        },
+        "brightness": {
+          "status": "pass",
+          "value": {
+            "centroidHz": 718,
+            "presenceShare": 0.005,
+            "airShare": 0
+          }
+        }
+      },
+      "feedback": {
+        "baseScore": 97.12,
+        "term": -4,
+        "nearestTop": {
+          "slug": "sicilienne-in-e-minor-the-ferryman-s-lantern-fyvvuj8q",
+          "distance": 1.262,
+          "shared": 4
+        },
+        "nearestBottom": {
+          "slug": "gavotte-and-musette-in-b-flat-major-the-weatherv-ifbrkyj9",
+          "distance": 0.494,
+          "shared": 4
+        },
+        "nearestRejected": null
+      },
+      "precheck": {
+        "ok": true,
+        "hardFails": [],
+        "warnings": [
+          "hookVariation"
+        ],
+        "checks": [
+          {
+            "id": "register",
+            "hard": true,
+            "status": "pass",
+            "value": {
+              "pctNoteTimeAtOrAboveC5": 0,
+              "pctNoteTimeBelowC3": 49.5,
+              "medianPitch": 48,
+              "maxPitch": 65
+            },
+            "target": {
+              "pctNoteTimeAtOrAboveC5Max": 10
+            }
+          },
+          {
+            "id": "length",
+            "hard": true,
+            "status": "pass",
+            "value": {
+              "durationSec": 90.7,
+              "from": "notes"
+            },
+            "target": {
+              "minSec": 60
+            }
+          },
+          {
+            "id": "hookVariation",
+            "hard": false,
+            "status": "warn",
+            "value": {
+              "motif3Recurrence": 0.21,
+              "literalShare": 0,
+              "variedShare": 0,
+              "unrelatedShare": 1,
+              "phrases2bar": 12,
+              "lead": "Piano"
+            },
+            "target": {
+              "motif3RecurrenceMin": 0.3,
+              "variedShareMin": 0.2,
+              "literalShareMax": 0.6,
+              "unrelatedShareMax": 0.6
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "picked": "d1",
+  "revisions": []
+}
