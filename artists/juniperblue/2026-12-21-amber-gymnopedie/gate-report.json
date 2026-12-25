@@ -1,0 +1,380 @@
+{
+  "ok": true,
+  "score": 100,
+  "hardFails": [],
+  "warnings": [],
+  "artist": "juniperblue",
+  "genre": "jazz",
+  "targets": {
+    "hardChecks": [
+      "project",
+      "midi",
+      "audio",
+      "emptyTracks",
+      "length",
+      "register",
+      "thematicReturn",
+      "loudness",
+      "truePeak",
+      "lowBand",
+      "brightness"
+    ],
+    "lengthMinSec": 90,
+    "introMaxSec": 8,
+    "registerPctAtOrAboveC5Max": 12,
+    "thematicReturn": {
+      "unrelatedShareFailAt": 0.9,
+      "motif3RecurrenceFailBelow": 0.15
+    },
+    "motif": {
+      "motif3RecurrenceMin": 0.3,
+      "variedShareMin": 0.2,
+      "literalShareMax": 0.6,
+      "unrelatedShareMax": 0.6
+    },
+    "texture": {
+      "densityContrastMin": 0.5,
+      "activeTrackRangeMin": 2
+    },
+    "dynamics": {
+      "leadVelocitySdMin": 6
+    },
+    "lufs": {
+      "min": -17,
+      "max": -15
+    },
+    "truePeakMaxDb": -1,
+    "lowBandShareMin": 0.4,
+    "centroidHzMax": 1650
+  },
+  "checks": [
+    {
+      "id": "project",
+      "hard": true,
+      "status": "pass",
+      "value": {
+        "tracks": 5,
+        "notes": 2018
+      },
+      "target": "gbk project JSON with tracks[] and notes[]",
+      "score": 1
+    },
+    {
+      "id": "midi",
+      "hard": true,
+      "status": "pass",
+      "value": {
+        "notes": 2018,
+        "tracks": 5
+      },
+      "target": "parses and has notes",
+      "score": 1
+    },
+    {
+      "id": "audio",
+      "hard": true,
+      "status": "pass",
+      "value": {
+        "durationSec": 123.3,
+        "sampleRate": 44100
+      },
+      "target": "the final gbk render (MP3 or WAV)",
+      "score": 1
+    },
+    {
+      "id": "emptyTracks",
+      "hard": true,
+      "status": "pass",
+      "value": [],
+      "target": "no tracks without notes",
+      "score": 1
+    },
+    {
+      "id": "length",
+      "hard": true,
+      "status": "pass",
+      "value": {
+        "durationSec": 123.3,
+        "from": "render"
+      },
+      "target": {
+        "minSec": 90
+      },
+      "score": 1
+    },
+    {
+      "id": "register",
+      "hard": true,
+      "status": "pass",
+      "value": {
+        "pctNoteTimeAtOrAboveC5": 0,
+        "pctNoteTimeBelowC3": 10.7,
+        "medianPitch": 55,
+        "maxPitch": 70
+      },
+      "target": {
+        "pctNoteTimeAtOrAboveC5Max": 12
+      },
+      "score": 1
+    },
+    {
+      "id": "thematicReturn",
+      "hard": true,
+      "status": "pass",
+      "value": {
+        "motif3Recurrence": 0.31,
+        "unrelatedShare": 0.34,
+        "lead": "Trombone"
+      },
+      "target": {
+        "failWhen": "unrelatedShare >= 0.9 and motif3Recurrence < 0.15"
+      },
+      "score": 1
+    },
+    {
+      "id": "motif",
+      "hard": false,
+      "status": "pass",
+      "value": {
+        "motif3Recurrence": 0.31,
+        "literalShare": 0.17,
+        "variedShare": 0.48,
+        "unrelatedShare": 0.34,
+        "phrases2bar": 29
+      },
+      "target": {
+        "motif3RecurrenceMin": 0.3,
+        "variedShareMin": 0.2,
+        "literalShareMax": 0.6,
+        "unrelatedShareMax": 0.6
+      },
+      "score": 1
+    },
+    {
+      "id": "texture",
+      "hard": false,
+      "status": "pass",
+      "value": {
+        "densityContrast": 0.82,
+        "activeTrackRange": 2,
+        "velocityContrast": 15,
+        "sections": 12,
+        "sectionSource": "project.meta.sections"
+      },
+      "target": {
+        "passWhen": "densityContrast >= 0.5 or activeTrackRange >= 2"
+      },
+      "score": 1
+    },
+    {
+      "id": "intro",
+      "hard": false,
+      "status": "pass",
+      "value": {
+        "introSec": 0,
+        "leadEntrySec": 2.5,
+        "fullTextureSec": 0,
+        "bpm": 168
+      },
+      "target": {
+        "introMaxSec": 8
+      },
+      "score": 1
+    },
+    {
+      "id": "dynamics",
+      "hard": false,
+      "status": "pass",
+      "value": {
+        "lead": "Trombone",
+        "velocitySd": 14.4,
+        "velocityRange": 62
+      },
+      "target": {
+        "leadVelocitySdMin": 6
+      },
+      "score": 1
+    },
+    {
+      "id": "loudness",
+      "hard": true,
+      "status": "pass",
+      "value": {
+        "lufs": -16
+      },
+      "target": {
+        "min": -17,
+        "max": -15
+      },
+      "score": 1
+    },
+    {
+      "id": "truePeak",
+      "hard": true,
+      "status": "pass",
+      "value": {
+        "truePeakDb": -2.4,
+        "samplePeakDb": -2.4
+      },
+      "target": {
+        "maxDb": -1
+      },
+      "score": 1
+    },
+    {
+      "id": "lowBand",
+      "hard": true,
+      "status": "pass",
+      "value": {
+        "lowBandShare": 0.826,
+        "subShare": 0.028
+      },
+      "target": {
+        "min": 0.4
+      },
+      "score": 1
+    },
+    {
+      "id": "brightness",
+      "hard": true,
+      "status": "pass",
+      "value": {
+        "centroidHz": 821,
+        "presenceShare": 0.003,
+        "airShare": 0
+      },
+      "target": {
+        "centroidHzMax": 1650
+      },
+      "score": 1
+    }
+  ],
+  "measured": {
+    "audio": {
+      "durationSec": 123.3,
+      "sampleRate": 44100,
+      "lufs": -16,
+      "samplePeakDb": -2.4,
+      "truePeakDb": -2.4,
+      "lowBandShare": 0.826,
+      "subShare": 0.028,
+      "presenceShare": 0.003,
+      "airShare": 0,
+      "centroidHz": 821
+    },
+    "register": {
+      "pctNoteTimeAtOrAboveC5": 0,
+      "pctNoteTimeBelowC3": 10.7,
+      "medianPitch": 55,
+      "maxPitch": 70,
+      "highTracks": []
+    },
+    "motif": {
+      "lead": "Trombone",
+      "leadNotes": 194,
+      "leadMedianPitch": 61,
+      "motif3Recurrence": 0.31,
+      "phrases2bar": 29,
+      "literalShare": 0.17,
+      "variedShare": 0.48,
+      "unrelatedShare": 0.34
+    },
+    "texture": {
+      "sectionSource": "project.meta.sections",
+      "sections": [
+        {
+          "name": "Intro",
+          "notesPerBeat": 4.88,
+          "activeTracks": 4,
+          "meanVelocity": 53.9
+        },
+        {
+          "name": "Head A1",
+          "notesPerBeat": 6.25,
+          "activeTracks": 5,
+          "meanVelocity": 58.4
+        },
+        {
+          "name": "Head A2",
+          "notesPerBeat": 7.03,
+          "activeTracks": 5,
+          "meanVelocity": 63.2
+        },
+        {
+          "name": "Bridge B",
+          "notesPerBeat": 7.31,
+          "activeTracks": 5,
+          "meanVelocity": 64.2
+        },
+        {
+          "name": "Head A3",
+          "notesPerBeat": 6.91,
+          "activeTracks": 5,
+          "meanVelocity": 61.6
+        },
+        {
+          "name": "Guitar Solo A",
+          "notesPerBeat": 5.72,
+          "activeTracks": 4,
+          "meanVelocity": 60.3
+        },
+        {
+          "name": "Guitar Solo B",
+          "notesPerBeat": 7.59,
+          "activeTracks": 5,
+          "meanVelocity": 66.9
+        },
+        {
+          "name": "Trombone Solo",
+          "notesPerBeat": 5.69,
+          "activeTracks": 4,
+          "meanVelocity": 68.9
+        },
+        {
+          "name": "Bass & Drums Pocket",
+          "notesPerBeat": 2.78,
+          "activeTracks": 4,
+          "meanVelocity": 61
+        },
+        {
+          "name": "Out Head A4",
+          "notesPerBeat": 7.25,
+          "activeTracks": 5,
+          "meanVelocity": 68.3
+        },
+        {
+          "name": "Out Tag",
+          "notesPerBeat": 6.38,
+          "activeTracks": 5,
+          "meanVelocity": 61.9
+        },
+        {
+          "name": "Coda",
+          "notesPerBeat": 2.85,
+          "activeTracks": 3,
+          "meanVelocity": 57.3
+        }
+      ],
+      "densityContrast": 0.82,
+      "activeTrackRange": 2,
+      "velocityContrast": 15
+    },
+    "intro": {
+      "fullTextureSec": 0,
+      "leadEntrySec": 2.5,
+      "introSec": 0,
+      "bpm": 168
+    },
+    "dynamics": {
+      "lead": "Trombone",
+      "leadNotes": 194,
+      "velocitySd": 14.4,
+      "velocityRange": 62
+    }
+  },
+  "inputs": {
+    "project": "/workspace/juniper-weekly/2026-12-21-amber-gymnopedie/project.json",
+    "midi": "/workspace/juniper-weekly/2026-12-21-amber-gymnopedie/amber_gymnopedie.mid",
+    "audio": "/workspace/juniper-weekly/2026-12-21-amber-gymnopedie/song.wav"
+  }
+}

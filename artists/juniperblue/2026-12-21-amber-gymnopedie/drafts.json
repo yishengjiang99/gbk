@@ -1,0 +1,596 @@
+{
+  "artist": "juniperblue",
+  "genre": "jazz",
+  "rule": "pick the draft with no hard gate fails and the highest gate score (scripts/artist-gate.mjs); ties go to fewer warnings, then the earlier draft",
+  "drafts": [
+    {
+      "name": "draft-a",
+      "ok": true,
+      "score": 99,
+      "hardFails": [],
+      "warnings": [
+        "motif"
+      ],
+      "inputs": {
+        "project": "/workspace/juniper-weekly/2026-12-21-amber-gymnopedie/draft-a/project.json",
+        "midi": "/workspace/juniper-weekly/2026-12-21-amber-gymnopedie/draft-a/amber_gymnopedie_a.mid",
+        "audio": "/workspace/juniper-weekly/2026-12-21-amber-gymnopedie/draft-a/song.wav"
+      },
+      "values": {
+        "project": {
+          "status": "pass",
+          "value": {
+            "tracks": 5,
+            "notes": 1986
+          }
+        },
+        "midi": {
+          "status": "pass",
+          "value": {
+            "notes": 1986,
+            "tracks": 5
+          }
+        },
+        "audio": {
+          "status": "pass",
+          "value": {
+            "durationSec": 127.9,
+            "sampleRate": 44100
+          }
+        },
+        "emptyTracks": {
+          "status": "pass",
+          "value": []
+        },
+        "length": {
+          "status": "pass",
+          "value": {
+            "durationSec": 127.9,
+            "from": "render"
+          }
+        },
+        "register": {
+          "status": "pass",
+          "value": {
+            "pctNoteTimeAtOrAboveC5": 0,
+            "pctNoteTimeBelowC3": 10.9,
+            "medianPitch": 59,
+            "maxPitch": 71
+          }
+        },
+        "thematicReturn": {
+          "status": "pass",
+          "value": {
+            "motif3Recurrence": 0.25,
+            "unrelatedShare": 0.46,
+            "lead": "Tenor Sax"
+          }
+        },
+        "motif": {
+          "status": "warn",
+          "value": {
+            "motif3Recurrence": 0.25,
+            "literalShare": 0.08,
+            "variedShare": 0.46,
+            "unrelatedShare": 0.46,
+            "phrases2bar": 48
+          }
+        },
+        "texture": {
+          "status": "pass",
+          "value": {
+            "densityContrast": 0.98,
+            "activeTrackRange": 2,
+            "velocityContrast": 11.5,
+            "sections": 8,
+            "sectionSource": "project.meta.sections"
+          }
+        },
+        "intro": {
+          "status": "pass",
+          "value": {
+            "introSec": 0,
+            "leadEntrySec": 2.7,
+            "fullTextureSec": 0,
+            "bpm": 156
+          }
+        },
+        "dynamics": {
+          "status": "pass",
+          "value": {
+            "lead": "Tenor Sax",
+            "velocitySd": 9.3,
+            "velocityRange": 50
+          }
+        },
+        "loudness": {
+          "status": "pass",
+          "value": {
+            "lufs": -16
+          }
+        },
+        "truePeak": {
+          "status": "pass",
+          "value": {
+            "truePeakDb": -2.9,
+            "samplePeakDb": -2.9
+          }
+        },
+        "lowBand": {
+          "status": "pass",
+          "value": {
+            "lowBandShare": 0.875,
+            "subShare": 0.027
+          }
+        },
+        "brightness": {
+          "status": "pass",
+          "value": {
+            "centroidHz": 856,
+            "presenceShare": 0.002,
+            "airShare": 0
+          }
+        }
+      },
+      "feedback": {
+        "baseScore": 99.04,
+        "term": 0,
+        "nearestTop": {
+          "slug": "indigo-lantern-walk-bntd6ccx",
+          "distance": 1.629,
+          "shared": 4
+        },
+        "nearestBottom": {
+          "slug": "ironwood-run-4qwxbgtf",
+          "distance": 1.826,
+          "shared": 4
+        },
+        "nearestRejected": null
+      },
+      "precheck": {
+        "ok": true,
+        "hardFails": [],
+        "warnings": [],
+        "checks": [
+          {
+            "id": "register",
+            "hard": true,
+            "status": "pass",
+            "value": {
+              "pctNoteTimeAtOrAboveC5": 0,
+              "pctNoteTimeBelowC3": 10.9,
+              "medianPitch": 59,
+              "maxPitch": 71
+            },
+            "target": {
+              "pctNoteTimeAtOrAboveC5Max": 12
+            }
+          },
+          {
+            "id": "length",
+            "hard": true,
+            "status": "pass",
+            "value": {
+              "durationSec": 124.5,
+              "from": "notes"
+            },
+            "target": {
+              "minSec": 90
+            }
+          },
+          {
+            "id": "hookVariation",
+            "hard": false,
+            "status": "pass",
+            "value": {
+              "motif3Recurrence": 0.25,
+              "literalShare": 0.08,
+              "variedShare": 0.46,
+              "unrelatedShare": 0.46,
+              "phrases2bar": 48,
+              "lead": "Tenor Sax"
+            },
+            "target": {
+              "motif3RecurrenceMin": 0.3,
+              "variedShareMin": 0.2,
+              "literalShareMax": 0.6,
+              "unrelatedShareMax": 0.6
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "draft-b",
+      "ok": true,
+      "score": 100,
+      "hardFails": [],
+      "warnings": [],
+      "inputs": {
+        "project": "/workspace/juniper-weekly/2026-12-21-amber-gymnopedie/draft-b/project.json",
+        "midi": "/workspace/juniper-weekly/2026-12-21-amber-gymnopedie/draft-b/amber_gymnopedie_b.mid",
+        "audio": "/workspace/juniper-weekly/2026-12-21-amber-gymnopedie/draft-b/song.wav"
+      },
+      "values": {
+        "project": {
+          "status": "pass",
+          "value": {
+            "tracks": 5,
+            "notes": 2153
+          }
+        },
+        "midi": {
+          "status": "pass",
+          "value": {
+            "notes": 2153,
+            "tracks": 5
+          }
+        },
+        "audio": {
+          "status": "pass",
+          "value": {
+            "durationSec": 129,
+            "sampleRate": 44100
+          }
+        },
+        "emptyTracks": {
+          "status": "pass",
+          "value": []
+        },
+        "length": {
+          "status": "pass",
+          "value": {
+            "durationSec": 129,
+            "from": "render"
+          }
+        },
+        "register": {
+          "status": "pass",
+          "value": {
+            "pctNoteTimeAtOrAboveC5": 0,
+            "pctNoteTimeBelowC3": 10.5,
+            "medianPitch": 57,
+            "maxPitch": 69
+          }
+        },
+        "thematicReturn": {
+          "status": "pass",
+          "value": {
+            "motif3Recurrence": 0.32,
+            "unrelatedShare": 0.37,
+            "lead": "Trombone"
+          }
+        },
+        "motif": {
+          "status": "pass",
+          "value": {
+            "motif3Recurrence": 0.32,
+            "literalShare": 0.3,
+            "variedShare": 0.33,
+            "unrelatedShare": 0.37,
+            "phrases2bar": 30
+          }
+        },
+        "texture": {
+          "status": "pass",
+          "value": {
+            "densityContrast": 0.85,
+            "activeTrackRange": 2,
+            "velocityContrast": 14.5,
+            "sections": 12,
+            "sectionSource": "project.meta.sections"
+          }
+        },
+        "intro": {
+          "status": "pass",
+          "value": {
+            "introSec": 0,
+            "leadEntrySec": 3.1,
+            "fullTextureSec": 0,
+            "bpm": 168
+          }
+        },
+        "dynamics": {
+          "status": "pass",
+          "value": {
+            "lead": "Trombone",
+            "velocitySd": 8.6,
+            "velocityRange": 46
+          }
+        },
+        "loudness": {
+          "status": "pass",
+          "value": {
+            "lufs": -16
+          }
+        },
+        "truePeak": {
+          "status": "pass",
+          "value": {
+            "truePeakDb": -1.8,
+            "samplePeakDb": -1.8
+          }
+        },
+        "lowBand": {
+          "status": "pass",
+          "value": {
+            "lowBandShare": 0.821,
+            "subShare": 0.033
+          }
+        },
+        "brightness": {
+          "status": "pass",
+          "value": {
+            "centroidHz": 816,
+            "presenceShare": 0.003,
+            "airShare": 0
+          }
+        }
+      },
+      "feedback": {
+        "baseScore": 100,
+        "term": 0,
+        "nearestTop": {
+          "slug": "indigo-lantern-walk-bntd6ccx",
+          "distance": 1.586,
+          "shared": 4
+        },
+        "nearestBottom": {
+          "slug": "ironwood-run-4qwxbgtf",
+          "distance": 1.775,
+          "shared": 4
+        },
+        "nearestRejected": null
+      },
+      "precheck": {
+        "ok": true,
+        "hardFails": [],
+        "warnings": [],
+        "checks": [
+          {
+            "id": "register",
+            "hard": true,
+            "status": "pass",
+            "value": {
+              "pctNoteTimeAtOrAboveC5": 0,
+              "pctNoteTimeBelowC3": 10.5,
+              "medianPitch": 57,
+              "maxPitch": 69
+            },
+            "target": {
+              "pctNoteTimeAtOrAboveC5Max": 12
+            }
+          },
+          {
+            "id": "length",
+            "hard": true,
+            "status": "pass",
+            "value": {
+              "durationSec": 125.7,
+              "from": "notes"
+            },
+            "target": {
+              "minSec": 90
+            }
+          },
+          {
+            "id": "hookVariation",
+            "hard": false,
+            "status": "pass",
+            "value": {
+              "motif3Recurrence": 0.32,
+              "literalShare": 0.3,
+              "variedShare": 0.33,
+              "unrelatedShare": 0.37,
+              "phrases2bar": 30,
+              "lead": "Trombone"
+            },
+            "target": {
+              "motif3RecurrenceMin": 0.3,
+              "variedShareMin": 0.2,
+              "literalShareMax": 0.6,
+              "unrelatedShareMax": 0.6
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "draft-c",
+      "ok": true,
+      "score": 100,
+      "hardFails": [],
+      "warnings": [],
+      "inputs": {
+        "project": "/workspace/juniper-weekly/2026-12-21-amber-gymnopedie/draft-c/project.json",
+        "midi": "/workspace/juniper-weekly/2026-12-21-amber-gymnopedie/draft-c/amber_gymnopedie_c.mid",
+        "audio": "/workspace/juniper-weekly/2026-12-21-amber-gymnopedie/draft-c/song.wav"
+      },
+      "values": {
+        "project": {
+          "status": "pass",
+          "value": {
+            "tracks": 5,
+            "notes": 1947
+          }
+        },
+        "midi": {
+          "status": "pass",
+          "value": {
+            "notes": 1947,
+            "tracks": 5
+          }
+        },
+        "audio": {
+          "status": "pass",
+          "value": {
+            "durationSec": 130.9,
+            "sampleRate": 44100
+          }
+        },
+        "emptyTracks": {
+          "status": "pass",
+          "value": []
+        },
+        "length": {
+          "status": "pass",
+          "value": {
+            "durationSec": 130.9,
+            "from": "render"
+          }
+        },
+        "register": {
+          "status": "pass",
+          "value": {
+            "pctNoteTimeAtOrAboveC5": 0,
+            "pctNoteTimeBelowC3": 10.7,
+            "medianPitch": 55,
+            "maxPitch": 69
+          }
+        },
+        "thematicReturn": {
+          "status": "pass",
+          "value": {
+            "motif3Recurrence": 0.33,
+            "unrelatedShare": 0.4,
+            "lead": "French Horn"
+          }
+        },
+        "motif": {
+          "status": "pass",
+          "value": {
+            "motif3Recurrence": 0.33,
+            "literalShare": 0.25,
+            "variedShare": 0.35,
+            "unrelatedShare": 0.4,
+            "phrases2bar": 20
+          }
+        },
+        "texture": {
+          "status": "pass",
+          "value": {
+            "densityContrast": 0.78,
+            "activeTrackRange": 3,
+            "velocityContrast": 11,
+            "sections": 8,
+            "sectionSource": "project.meta.sections"
+          }
+        },
+        "intro": {
+          "status": "pass",
+          "value": {
+            "introSec": 0,
+            "leadEntrySec": 4,
+            "fullTextureSec": 0,
+            "bpm": 128
+          }
+        },
+        "dynamics": {
+          "status": "pass",
+          "value": {
+            "lead": "French Horn",
+            "velocitySd": 9.2,
+            "velocityRange": 43
+          }
+        },
+        "loudness": {
+          "status": "pass",
+          "value": {
+            "lufs": -16
+          }
+        },
+        "truePeak": {
+          "status": "pass",
+          "value": {
+            "truePeakDb": -2.2,
+            "samplePeakDb": -2.2
+          }
+        },
+        "lowBand": {
+          "status": "pass",
+          "value": {
+            "lowBandShare": 0.849,
+            "subShare": 0.049
+          }
+        },
+        "brightness": {
+          "status": "pass",
+          "value": {
+            "centroidHz": 844,
+            "presenceShare": 0.003,
+            "airShare": 0
+          }
+        }
+      },
+      "feedback": {
+        "baseScore": 100,
+        "term": 0,
+        "nearestTop": {
+          "slug": "indigo-lantern-walk-bntd6ccx",
+          "distance": 2.08,
+          "shared": 4
+        },
+        "nearestBottom": {
+          "slug": "cedar-switch-7ad53589",
+          "distance": 1.361,
+          "shared": 4
+        },
+        "nearestRejected": null
+      },
+      "precheck": {
+        "ok": true,
+        "hardFails": [],
+        "warnings": [],
+        "checks": [
+          {
+            "id": "register",
+            "hard": true,
+            "status": "pass",
+            "value": {
+              "pctNoteTimeAtOrAboveC5": 0,
+              "pctNoteTimeBelowC3": 10.7,
+              "medianPitch": 55,
+              "maxPitch": 69
+            },
+            "target": {
+              "pctNoteTimeAtOrAboveC5Max": 12
+            }
+          },
+          {
+            "id": "length",
+            "hard": true,
+            "status": "pass",
+            "value": {
+              "durationSec": 127.5,
+              "from": "notes"
+            },
+            "target": {
+              "minSec": 90
+            }
+          },
+          {
+            "id": "hookVariation",
+            "hard": false,
+            "status": "pass",
+            "value": {
+              "motif3Recurrence": 0.33,
+              "literalShare": 0.25,
+              "variedShare": 0.35,
+              "unrelatedShare": 0.4,
+              "phrases2bar": 20,
+              "lead": "French Horn"
+            },
+            "target": {
+              "motif3RecurrenceMin": 0.3,
+              "variedShareMin": 0.2,
+              "literalShareMax": 0.6,
+              "unrelatedShareMax": 0.6
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "picked": "draft-b",
+  "revisions": []
+}
