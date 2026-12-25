@@ -1,0 +1,1101 @@
+{
+  "artist": "lofiluna",
+  "genre": "lofi",
+  "rule": "pick the draft with no hard gate fails and the highest gate score (scripts/artist-gate.mjs); ties go to fewer warnings, then the earlier draft",
+  "drafts": [
+    {
+      "name": "d1",
+      "ok": true,
+      "score": 100,
+      "hardFails": [],
+      "warnings": [
+        "motif"
+      ],
+      "inputs": {
+        "project": "/workspace/lofiluna/2026-12-21-work/d1/project.json",
+        "midi": "/workspace/lofiluna/2026-12-21-work/d1/warm_mug.mid",
+        "audio": "/workspace/lofiluna/2026-12-21-work/d1/song.wav"
+      },
+      "values": {
+        "project": {
+          "status": "pass",
+          "value": {
+            "tracks": 6,
+            "notes": 1507
+          }
+        },
+        "midi": {
+          "status": "pass",
+          "value": {
+            "notes": 1507,
+            "tracks": 6
+          }
+        },
+        "audio": {
+          "status": "pass",
+          "value": {
+            "durationSec": 163,
+            "sampleRate": 44100
+          }
+        },
+        "emptyTracks": {
+          "status": "pass",
+          "value": []
+        },
+        "length": {
+          "status": "pass",
+          "value": {
+            "durationSec": 163,
+            "from": "render"
+          }
+        },
+        "register": {
+          "status": "pass",
+          "value": {
+            "pctNoteTimeAtOrAboveC5": 0,
+            "pctNoteTimeBelowC3": 20.6,
+            "medianPitch": 53,
+            "maxPitch": 70
+          }
+        },
+        "thematicReturn": {
+          "status": "pass",
+          "value": {
+            "motif3Recurrence": 0.24,
+            "unrelatedShare": 0.56,
+            "lead": "Clarinet Lead"
+          }
+        },
+        "motif": {
+          "status": "warn",
+          "value": {
+            "motif3Recurrence": 0.24,
+            "literalShare": 0.13,
+            "variedShare": 0.31,
+            "unrelatedShare": 0.56,
+            "phrases2bar": 16
+          }
+        },
+        "texture": {
+          "status": "pass",
+          "value": {
+            "densityContrast": 1.02,
+            "activeTrackRange": 2,
+            "velocityContrast": 14,
+            "sections": 5,
+            "sectionSource": "project.meta.sections"
+          }
+        },
+        "intro": {
+          "status": "pass",
+          "value": {
+            "introSec": 2.9,
+            "leadEntrySec": 3.2,
+            "fullTextureSec": 2.9,
+            "bpm": 84
+          }
+        },
+        "dynamics": {
+          "status": "pass",
+          "value": {
+            "lead": "Clarinet Lead",
+            "velocitySd": 9.1,
+            "velocityRange": 44
+          }
+        },
+        "loudness": {
+          "status": "pass",
+          "value": {
+            "lufs": -16
+          }
+        },
+        "truePeak": {
+          "status": "pass",
+          "value": {
+            "truePeakDb": -1.4,
+            "samplePeakDb": -1.4
+          }
+        },
+        "lowBand": {
+          "status": "pass",
+          "value": {
+            "lowBandShare": 0.881,
+            "subShare": 0.047
+          }
+        },
+        "brightness": {
+          "status": "pass",
+          "value": {
+            "centroidHz": 755,
+            "presenceShare": 0.002,
+            "airShare": 0
+          }
+        }
+      },
+      "feedback": {
+        "baseScore": 99.04,
+        "term": 1,
+        "nearestTop": {
+          "slug": "radiator-glow-rtu6sfk7",
+          "distance": 0.432,
+          "shared": 4
+        },
+        "nearestBottom": {
+          "slug": "lamp-on-wfsch9kt",
+          "distance": 0.563,
+          "shared": 4
+        },
+        "nearestRejected": null
+      },
+      "precheck": {
+        "ok": true,
+        "hardFails": [],
+        "warnings": [],
+        "checks": [
+          {
+            "id": "register",
+            "hard": true,
+            "status": "pass",
+            "value": {
+              "pctNoteTimeAtOrAboveC5": 0,
+              "pctNoteTimeBelowC3": 20.6,
+              "medianPitch": 53,
+              "maxPitch": 70
+            },
+            "target": {
+              "pctNoteTimeAtOrAboveC5Max": 12
+            }
+          },
+          {
+            "id": "length",
+            "hard": true,
+            "status": "pass",
+            "value": {
+              "durationSec": 159.9,
+              "from": "notes"
+            },
+            "target": {
+              "minSec": 90
+            }
+          },
+          {
+            "id": "hookVariation",
+            "hard": false,
+            "status": "pass",
+            "value": {
+              "motif3Recurrence": 0.24,
+              "literalShare": 0.13,
+              "variedShare": 0.31,
+              "unrelatedShare": 0.56,
+              "phrases2bar": 16,
+              "lead": "Clarinet Lead"
+            },
+            "target": {
+              "motif3RecurrenceMin": 0.3,
+              "variedShareMin": 0.2,
+              "literalShareMax": 0.6,
+              "unrelatedShareMax": 0.6
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "d2",
+      "ok": true,
+      "score": 97.4,
+      "hardFails": [],
+      "warnings": [
+        "motif"
+      ],
+      "inputs": {
+        "project": "/workspace/lofiluna/2026-12-21-work/d2/project.json",
+        "midi": "/workspace/lofiluna/2026-12-21-work/d2/side_street.mid",
+        "audio": "/workspace/lofiluna/2026-12-21-work/d2/song.wav"
+      },
+      "values": {
+        "project": {
+          "status": "pass",
+          "value": {
+            "tracks": 6,
+            "notes": 1507
+          }
+        },
+        "midi": {
+          "status": "pass",
+          "value": {
+            "notes": 1507,
+            "tracks": 6
+          }
+        },
+        "audio": {
+          "status": "pass",
+          "value": {
+            "durationSec": 175.3,
+            "sampleRate": 44100
+          }
+        },
+        "emptyTracks": {
+          "status": "pass",
+          "value": []
+        },
+        "length": {
+          "status": "pass",
+          "value": {
+            "durationSec": 175.3,
+            "from": "render"
+          }
+        },
+        "register": {
+          "status": "pass",
+          "value": {
+            "pctNoteTimeAtOrAboveC5": 0,
+            "pctNoteTimeBelowC3": 16.8,
+            "medianPitch": 52,
+            "maxPitch": 69
+          }
+        },
+        "thematicReturn": {
+          "status": "pass",
+          "value": {
+            "motif3Recurrence": 0.22,
+            "unrelatedShare": 0.31,
+            "lead": "French Horn Lead"
+          }
+        },
+        "motif": {
+          "status": "warn",
+          "value": {
+            "motif3Recurrence": 0.22,
+            "literalShare": 0.13,
+            "variedShare": 0.56,
+            "unrelatedShare": 0.31,
+            "phrases2bar": 16
+          }
+        },
+        "texture": {
+          "status": "pass",
+          "value": {
+            "densityContrast": 1.12,
+            "activeTrackRange": 2,
+            "velocityContrast": 12.3,
+            "sections": 5,
+            "sectionSource": "project.meta.sections"
+          }
+        },
+        "intro": {
+          "status": "pass",
+          "value": {
+            "introSec": 3.1,
+            "leadEntrySec": 3.5,
+            "fullTextureSec": 3.1,
+            "bpm": 78
+          }
+        },
+        "dynamics": {
+          "status": "pass",
+          "value": {
+            "lead": "French Horn Lead",
+            "velocitySd": 9.9,
+            "velocityRange": 46
+          }
+        },
+        "loudness": {
+          "status": "pass",
+          "value": {
+            "lufs": -16
+          }
+        },
+        "truePeak": {
+          "status": "pass",
+          "value": {
+            "truePeakDb": -2.9,
+            "samplePeakDb": -2.9
+          }
+        },
+        "lowBand": {
+          "status": "pass",
+          "value": {
+            "lowBandShare": 0.879,
+            "subShare": 0.036
+          }
+        },
+        "brightness": {
+          "status": "pass",
+          "value": {
+            "centroidHz": 552,
+            "presenceShare": 0.001,
+            "airShare": 0
+          }
+        }
+      },
+      "feedback": {
+        "baseScore": 99.04,
+        "term": -1.6,
+        "nearestTop": {
+          "slug": "radiator-glow-rtu6sfk7",
+          "distance": 0.479,
+          "shared": 4
+        },
+        "nearestBottom": {
+          "slug": "lamp-on-wfsch9kt",
+          "distance": 0.277,
+          "shared": 4
+        },
+        "nearestRejected": null
+      },
+      "precheck": {
+        "ok": true,
+        "hardFails": [],
+        "warnings": [],
+        "checks": [
+          {
+            "id": "register",
+            "hard": true,
+            "status": "pass",
+            "value": {
+              "pctNoteTimeAtOrAboveC5": 0,
+              "pctNoteTimeBelowC3": 16.8,
+              "medianPitch": 52,
+              "maxPitch": 69
+            },
+            "target": {
+              "pctNoteTimeAtOrAboveC5Max": 12
+            }
+          },
+          {
+            "id": "length",
+            "hard": true,
+            "status": "pass",
+            "value": {
+              "durationSec": 172.2,
+              "from": "notes"
+            },
+            "target": {
+              "minSec": 90
+            }
+          },
+          {
+            "id": "hookVariation",
+            "hard": false,
+            "status": "pass",
+            "value": {
+              "motif3Recurrence": 0.22,
+              "literalShare": 0.13,
+              "variedShare": 0.56,
+              "unrelatedShare": 0.31,
+              "phrases2bar": 16,
+              "lead": "French Horn Lead"
+            },
+            "target": {
+              "motif3RecurrenceMin": 0.3,
+              "variedShareMin": 0.2,
+              "literalShareMax": 0.6,
+              "unrelatedShareMax": 0.6
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "d3",
+      "ok": true,
+      "score": 100,
+      "hardFails": [],
+      "warnings": [],
+      "inputs": {
+        "project": "/workspace/lofiluna/2026-12-21-work/d3/project.json",
+        "midi": "/workspace/lofiluna/2026-12-21-work/d3/coat_pocket.mid",
+        "audio": "/workspace/lofiluna/2026-12-21-work/d3/song.wav"
+      },
+      "values": {
+        "project": {
+          "status": "pass",
+          "value": {
+            "tracks": 6,
+            "notes": 1557
+          }
+        },
+        "midi": {
+          "status": "pass",
+          "value": {
+            "notes": 1557,
+            "tracks": 6
+          }
+        },
+        "audio": {
+          "status": "pass",
+          "value": {
+            "durationSec": 159.3,
+            "sampleRate": 44100
+          }
+        },
+        "emptyTracks": {
+          "status": "pass",
+          "value": []
+        },
+        "length": {
+          "status": "pass",
+          "value": {
+            "durationSec": 159.3,
+            "from": "render"
+          }
+        },
+        "register": {
+          "status": "pass",
+          "value": {
+            "pctNoteTimeAtOrAboveC5": 0,
+            "pctNoteTimeBelowC3": 21.5,
+            "medianPitch": 51,
+            "maxPitch": 70
+          }
+        },
+        "thematicReturn": {
+          "status": "pass",
+          "value": {
+            "motif3Recurrence": 0.31,
+            "unrelatedShare": 0.56,
+            "lead": "Alto Sax Lead"
+          }
+        },
+        "motif": {
+          "status": "pass",
+          "value": {
+            "motif3Recurrence": 0.31,
+            "literalShare": 0.13,
+            "variedShare": 0.31,
+            "unrelatedShare": 0.56,
+            "phrases2bar": 16
+          }
+        },
+        "texture": {
+          "status": "pass",
+          "value": {
+            "densityContrast": 1.04,
+            "activeTrackRange": 2,
+            "velocityContrast": 13.4,
+            "sections": 5,
+            "sectionSource": "project.meta.sections"
+          }
+        },
+        "intro": {
+          "status": "pass",
+          "value": {
+            "introSec": 2.8,
+            "leadEntrySec": 3.1,
+            "fullTextureSec": 2.8,
+            "bpm": 86
+          }
+        },
+        "dynamics": {
+          "status": "pass",
+          "value": {
+            "lead": "Alto Sax Lead",
+            "velocitySd": 9.6,
+            "velocityRange": 46
+          }
+        },
+        "loudness": {
+          "status": "pass",
+          "value": {
+            "lufs": -16
+          }
+        },
+        "truePeak": {
+          "status": "pass",
+          "value": {
+            "truePeakDb": -1.2,
+            "samplePeakDb": -1.2
+          }
+        },
+        "lowBand": {
+          "status": "pass",
+          "value": {
+            "lowBandShare": 0.848,
+            "subShare": 0.048
+          }
+        },
+        "brightness": {
+          "status": "pass",
+          "value": {
+            "centroidHz": 680,
+            "presenceShare": 0.001,
+            "airShare": 0
+          }
+        }
+      },
+      "feedback": {
+        "baseScore": 100,
+        "term": 1.6,
+        "nearestTop": {
+          "slug": "radiator-glow-rtu6sfk7",
+          "distance": 0.454,
+          "shared": 4
+        },
+        "nearestBottom": {
+          "slug": "lamp-on-wfsch9kt",
+          "distance": 0.655,
+          "shared": 4
+        },
+        "nearestRejected": null
+      },
+      "precheck": {
+        "ok": true,
+        "hardFails": [],
+        "warnings": [],
+        "checks": [
+          {
+            "id": "register",
+            "hard": true,
+            "status": "pass",
+            "value": {
+              "pctNoteTimeAtOrAboveC5": 0,
+              "pctNoteTimeBelowC3": 21.5,
+              "medianPitch": 51,
+              "maxPitch": 70
+            },
+            "target": {
+              "pctNoteTimeAtOrAboveC5Max": 12
+            }
+          },
+          {
+            "id": "length",
+            "hard": true,
+            "status": "pass",
+            "value": {
+              "durationSec": 156.2,
+              "from": "notes"
+            },
+            "target": {
+              "minSec": 90
+            }
+          },
+          {
+            "id": "hookVariation",
+            "hard": false,
+            "status": "pass",
+            "value": {
+              "motif3Recurrence": 0.31,
+              "literalShare": 0.13,
+              "variedShare": 0.31,
+              "unrelatedShare": 0.56,
+              "phrases2bar": 16,
+              "lead": "Alto Sax Lead"
+            },
+            "target": {
+              "motif3RecurrenceMin": 0.3,
+              "variedShareMin": 0.2,
+              "literalShareMax": 0.6,
+              "unrelatedShareMax": 0.6
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "picked": "d3",
+  "revisions": [
+    {
+      "name": "r1",
+      "note": "Iter 2: hook cohesion (quote rising +3,+2 cell in cadences & B peak, zero literal repeats), wider sax dynamics, gentler midrange filter openings (EP2 2800Hz, Sax 3200Hz, Guitar 2600Hz)",
+      "before": {
+        "ok": true,
+        "score": 100,
+        "hardFails": [],
+        "inputs": {
+          "project": "/workspace/lofiluna/2026-12-21-coat-pocket/project.json",
+          "midi": "/workspace/lofiluna/2026-12-21-coat-pocket/coat_pocket.mid",
+          "audio": "/workspace/lofiluna/2026-12-21-coat-pocket/coat_pocket.mp3"
+        },
+        "values": {
+          "project.tracks": 6,
+          "project.notes": 1557,
+          "midi.notes": 1557,
+          "midi.tracks": 6,
+          "audio.durationSec": 159.3,
+          "audio.sampleRate": 44100,
+          "emptyTracks.count": 0,
+          "length.durationSec": 159.3,
+          "register.pctNoteTimeAtOrAboveC5": 0,
+          "register.pctNoteTimeBelowC3": 21.5,
+          "register.medianPitch": 51,
+          "register.maxPitch": 70,
+          "thematicReturn.motif3Recurrence": 0.31,
+          "thematicReturn.unrelatedShare": 0.56,
+          "motif.motif3Recurrence": 0.31,
+          "motif.literalShare": 0.13,
+          "motif.variedShare": 0.31,
+          "motif.unrelatedShare": 0.56,
+          "motif.phrases2bar": 16,
+          "texture.densityContrast": 1.04,
+          "texture.activeTrackRange": 2,
+          "texture.velocityContrast": 13.4,
+          "texture.sections": 5,
+          "intro.introSec": 2.8,
+          "intro.leadEntrySec": 3.1,
+          "intro.fullTextureSec": 2.8,
+          "intro.bpm": 86,
+          "dynamics.velocitySd": 9.6,
+          "dynamics.velocityRange": 46,
+          "loudness.lufs": -16.3,
+          "truePeak.truePeakDb": -1.5,
+          "truePeak.samplePeakDb": -1.5,
+          "lowBand.lowBandShare": 0.848,
+          "lowBand.subShare": 0.048,
+          "brightness.centroidHz": 665,
+          "brightness.presenceShare": 0.001,
+          "brightness.airShare": 0
+        }
+      },
+      "after": {
+        "ok": true,
+        "score": 100,
+        "hardFails": [],
+        "inputs": {
+          "project": "/workspace/lofiluna/2026-12-21-work/r1/project.json",
+          "midi": "/workspace/lofiluna/2026-12-21-work/r1/coat_pocket.mid",
+          "audio": "/workspace/lofiluna/2026-12-21-work/r1/coat_pocket.mp3"
+        },
+        "values": {
+          "project.tracks": 6,
+          "project.notes": 1559,
+          "midi.notes": 1559,
+          "midi.tracks": 6,
+          "audio.durationSec": 159.3,
+          "audio.sampleRate": 44100,
+          "emptyTracks.count": 0,
+          "length.durationSec": 159.3,
+          "register.pctNoteTimeAtOrAboveC5": 0,
+          "register.pctNoteTimeBelowC3": 21.4,
+          "register.medianPitch": 51,
+          "register.maxPitch": 70,
+          "thematicReturn.motif3Recurrence": 0.3,
+          "thematicReturn.unrelatedShare": 0.25,
+          "motif.motif3Recurrence": 0.3,
+          "motif.literalShare": 0,
+          "motif.variedShare": 0.75,
+          "motif.unrelatedShare": 0.25,
+          "motif.phrases2bar": 16,
+          "texture.densityContrast": 1.03,
+          "texture.activeTrackRange": 2,
+          "texture.velocityContrast": 13.8,
+          "texture.sections": 5,
+          "intro.introSec": 2.8,
+          "intro.leadEntrySec": 3.1,
+          "intro.fullTextureSec": 2.8,
+          "intro.bpm": 86,
+          "dynamics.velocitySd": 12.9,
+          "dynamics.velocityRange": 62,
+          "loudness.lufs": -16,
+          "truePeak.truePeakDb": -1.2,
+          "truePeak.samplePeakDb": -1.2,
+          "lowBand.lowBandShare": 0.843,
+          "lowBand.subShare": 0.048,
+          "brightness.centroidHz": 723,
+          "brightness.presenceShare": 0.003,
+          "brightness.airShare": 0
+        }
+      },
+      "changed": [
+        {
+          "metric": "project.notes",
+          "before": 1557,
+          "after": 1559
+        },
+        {
+          "metric": "midi.notes",
+          "before": 1557,
+          "after": 1559
+        },
+        {
+          "metric": "register.pctNoteTimeBelowC3",
+          "before": 21.5,
+          "after": 21.4
+        },
+        {
+          "metric": "thematicReturn.motif3Recurrence",
+          "before": 0.31,
+          "after": 0.3
+        },
+        {
+          "metric": "thematicReturn.unrelatedShare",
+          "before": 0.56,
+          "after": 0.25
+        },
+        {
+          "metric": "motif.motif3Recurrence",
+          "before": 0.31,
+          "after": 0.3
+        },
+        {
+          "metric": "motif.literalShare",
+          "before": 0.13,
+          "after": 0
+        },
+        {
+          "metric": "motif.variedShare",
+          "before": 0.31,
+          "after": 0.75
+        },
+        {
+          "metric": "motif.unrelatedShare",
+          "before": 0.56,
+          "after": 0.25
+        },
+        {
+          "metric": "texture.densityContrast",
+          "before": 1.04,
+          "after": 1.03
+        },
+        {
+          "metric": "texture.velocityContrast",
+          "before": 13.4,
+          "after": 13.8
+        },
+        {
+          "metric": "dynamics.velocitySd",
+          "before": 9.6,
+          "after": 12.9
+        },
+        {
+          "metric": "dynamics.velocityRange",
+          "before": 46,
+          "after": 62
+        },
+        {
+          "metric": "loudness.lufs",
+          "before": -16.3,
+          "after": -16
+        },
+        {
+          "metric": "truePeak.truePeakDb",
+          "before": -1.5,
+          "after": -1.2
+        },
+        {
+          "metric": "truePeak.samplePeakDb",
+          "before": -1.5,
+          "after": -1.2
+        },
+        {
+          "metric": "lowBand.lowBandShare",
+          "before": 0.848,
+          "after": 0.843
+        },
+        {
+          "metric": "brightness.centroidHz",
+          "before": 665,
+          "after": 723
+        },
+        {
+          "metric": "brightness.presenceShare",
+          "before": 0.001,
+          "after": 0.003
+        }
+      ]
+    },
+    {
+      "name": "r2",
+      "note": "Iter 3: 8 bespoke chord-accurate Clean Guitar countermelody phrases in B/A2, brush-kit section boundary fills (bars 20/36/38/52) & hat phrasing, humanized Warm EP2 roll spread, melodic bass turnarounds (bars 4/12/20/36/52)",
+      "before": {
+        "ok": true,
+        "score": 100,
+        "hardFails": [],
+        "inputs": {
+          "project": "/workspace/lofiluna/2026-12-21-coat-pocket/project.json",
+          "midi": "/workspace/lofiluna/2026-12-21-coat-pocket/coat_pocket.mid",
+          "audio": "/workspace/lofiluna/2026-12-21-coat-pocket/coat_pocket.mp3"
+        },
+        "values": {
+          "project.tracks": 6,
+          "project.notes": 1559,
+          "midi.notes": 1559,
+          "midi.tracks": 6,
+          "audio.durationSec": 159.3,
+          "audio.sampleRate": 44100,
+          "emptyTracks.count": 0,
+          "length.durationSec": 159.3,
+          "register.pctNoteTimeAtOrAboveC5": 0,
+          "register.pctNoteTimeBelowC3": 21.4,
+          "register.medianPitch": 51,
+          "register.maxPitch": 70,
+          "thematicReturn.motif3Recurrence": 0.3,
+          "thematicReturn.unrelatedShare": 0.25,
+          "motif.motif3Recurrence": 0.3,
+          "motif.literalShare": 0,
+          "motif.variedShare": 0.75,
+          "motif.unrelatedShare": 0.25,
+          "motif.phrases2bar": 16,
+          "texture.densityContrast": 1.03,
+          "texture.activeTrackRange": 2,
+          "texture.velocityContrast": 13.8,
+          "texture.sections": 5,
+          "intro.introSec": 2.8,
+          "intro.leadEntrySec": 3.1,
+          "intro.fullTextureSec": 2.8,
+          "intro.bpm": 86,
+          "dynamics.velocitySd": 12.9,
+          "dynamics.velocityRange": 62,
+          "loudness.lufs": -16.3,
+          "truePeak.truePeakDb": -1.5,
+          "truePeak.samplePeakDb": -1.5,
+          "lowBand.lowBandShare": 0.843,
+          "lowBand.subShare": 0.048,
+          "brightness.centroidHz": 709,
+          "brightness.presenceShare": 0.003,
+          "brightness.airShare": 0
+        }
+      },
+      "after": {
+        "ok": true,
+        "score": 100,
+        "hardFails": [],
+        "inputs": {
+          "project": "/workspace/lofiluna/2026-12-21-work/r2/project.json",
+          "midi": "/workspace/lofiluna/2026-12-21-work/r2/coat_pocket.mid",
+          "audio": "/workspace/lofiluna/2026-12-21-work/r2/coat_pocket.mp3"
+        },
+        "values": {
+          "project.tracks": 6,
+          "project.notes": 1630,
+          "midi.notes": 1630,
+          "midi.tracks": 6,
+          "audio.durationSec": 159.3,
+          "audio.sampleRate": 44100,
+          "emptyTracks.count": 0,
+          "length.durationSec": 159.3,
+          "register.pctNoteTimeAtOrAboveC5": 0,
+          "register.pctNoteTimeBelowC3": 21,
+          "register.medianPitch": 51,
+          "register.maxPitch": 70,
+          "thematicReturn.motif3Recurrence": 0.3,
+          "thematicReturn.unrelatedShare": 0.25,
+          "motif.motif3Recurrence": 0.3,
+          "motif.literalShare": 0,
+          "motif.variedShare": 0.75,
+          "motif.unrelatedShare": 0.25,
+          "motif.phrases2bar": 16,
+          "texture.densityContrast": 1,
+          "texture.activeTrackRange": 2,
+          "texture.velocityContrast": 12.7,
+          "texture.sections": 5,
+          "intro.introSec": 2.8,
+          "intro.leadEntrySec": 3.1,
+          "intro.fullTextureSec": 2.8,
+          "intro.bpm": 86,
+          "dynamics.velocitySd": 12.9,
+          "dynamics.velocityRange": 62,
+          "loudness.lufs": -16.3,
+          "truePeak.truePeakDb": -1.5,
+          "truePeak.samplePeakDb": -1.5,
+          "lowBand.lowBandShare": 0.839,
+          "lowBand.subShare": 0.049,
+          "brightness.centroidHz": 722,
+          "brightness.presenceShare": 0.003,
+          "brightness.airShare": 0
+        }
+      },
+      "changed": [
+        {
+          "metric": "project.notes",
+          "before": 1559,
+          "after": 1630
+        },
+        {
+          "metric": "midi.notes",
+          "before": 1559,
+          "after": 1630
+        },
+        {
+          "metric": "register.pctNoteTimeBelowC3",
+          "before": 21.4,
+          "after": 21
+        },
+        {
+          "metric": "texture.densityContrast",
+          "before": 1.03,
+          "after": 1
+        },
+        {
+          "metric": "texture.velocityContrast",
+          "before": 13.8,
+          "after": 12.7
+        },
+        {
+          "metric": "lowBand.lowBandShare",
+          "before": 0.843,
+          "after": 0.839
+        },
+        {
+          "metric": "lowBand.subShare",
+          "before": 0.048,
+          "after": 0.049
+        },
+        {
+          "metric": "brightness.centroidHz",
+          "before": 709,
+          "after": 722
+        }
+      ]
+    },
+    {
+      "name": "r3",
+      "note": "Iter 4: section-aware Warm EP2 & Voice Oohs voice leading (B-section 9th/13th color & 3-note pad, late-A2 inversion lift, beat-4 sus4->3rd & b9->root guide-tone resolutions), wider section dynamic arc (velocityContrast 12.7->25.3, lead velocitySd 12.9->13.8), laid-back Alto Sax micro-phrasing & breath nuance",
+      "before": {
+        "ok": true,
+        "score": 100,
+        "hardFails": [],
+        "inputs": {
+          "project": "/workspace/lofiluna/2026-12-21-coat-pocket/project.json",
+          "midi": "/workspace/lofiluna/2026-12-21-coat-pocket/coat_pocket.mid",
+          "audio": "/workspace/lofiluna/2026-12-21-coat-pocket/coat_pocket.mp3"
+        },
+        "values": {
+          "project.tracks": 6,
+          "project.notes": 1630,
+          "midi.notes": 1630,
+          "midi.tracks": 6,
+          "audio.durationSec": 159.3,
+          "audio.sampleRate": 44100,
+          "emptyTracks.count": 0,
+          "length.durationSec": 159.3,
+          "register.pctNoteTimeAtOrAboveC5": 0,
+          "register.pctNoteTimeBelowC3": 21,
+          "register.medianPitch": 51,
+          "register.maxPitch": 70,
+          "thematicReturn.motif3Recurrence": 0.3,
+          "thematicReturn.unrelatedShare": 0.25,
+          "motif.motif3Recurrence": 0.3,
+          "motif.literalShare": 0,
+          "motif.variedShare": 0.75,
+          "motif.unrelatedShare": 0.25,
+          "motif.phrases2bar": 16,
+          "texture.densityContrast": 1,
+          "texture.activeTrackRange": 2,
+          "texture.velocityContrast": 12.7,
+          "texture.sections": 5,
+          "intro.introSec": 2.8,
+          "intro.leadEntrySec": 3.1,
+          "intro.fullTextureSec": 2.8,
+          "intro.bpm": 86,
+          "dynamics.velocitySd": 12.9,
+          "dynamics.velocityRange": 62,
+          "loudness.lufs": -16.3,
+          "truePeak.truePeakDb": -1.5,
+          "truePeak.samplePeakDb": -1.5,
+          "lowBand.lowBandShare": 0.839,
+          "lowBand.subShare": 0.049,
+          "brightness.centroidHz": 722,
+          "brightness.presenceShare": 0.003,
+          "brightness.airShare": 0
+        }
+      },
+      "after": {
+        "ok": true,
+        "score": 100,
+        "hardFails": [],
+        "inputs": {
+          "project": "/workspace/lofiluna/2026-12-21-work/r3/project.json",
+          "midi": "/workspace/lofiluna/2026-12-21-work/r3/coat_pocket.mid",
+          "audio": "/workspace/lofiluna/2026-12-21-work/r3/coat_pocket.mp3"
+        },
+        "values": {
+          "project.tracks": 6,
+          "project.notes": 1646,
+          "midi.notes": 1646,
+          "midi.tracks": 6,
+          "audio.durationSec": 159.3,
+          "audio.sampleRate": 44100,
+          "emptyTracks.count": 0,
+          "length.durationSec": 159.3,
+          "register.pctNoteTimeAtOrAboveC5": 0,
+          "register.pctNoteTimeBelowC3": 16.1,
+          "register.medianPitch": 53,
+          "register.maxPitch": 70,
+          "thematicReturn.motif3Recurrence": 0.3,
+          "thematicReturn.unrelatedShare": 0.25,
+          "motif.motif3Recurrence": 0.3,
+          "motif.literalShare": 0,
+          "motif.variedShare": 0.75,
+          "motif.unrelatedShare": 0.25,
+          "motif.phrases2bar": 16,
+          "texture.densityContrast": 1.01,
+          "texture.activeTrackRange": 2,
+          "texture.velocityContrast": 25.3,
+          "texture.sections": 5,
+          "intro.introSec": 2.8,
+          "intro.leadEntrySec": 3.2,
+          "intro.fullTextureSec": 2.8,
+          "intro.bpm": 86,
+          "dynamics.velocitySd": 13.8,
+          "dynamics.velocityRange": 70,
+          "loudness.lufs": -16.3,
+          "truePeak.truePeakDb": -1.5,
+          "truePeak.samplePeakDb": -1.5,
+          "lowBand.lowBandShare": 0.837,
+          "lowBand.subShare": 0.049,
+          "brightness.centroidHz": 739,
+          "brightness.presenceShare": 0.003,
+          "brightness.airShare": 0
+        }
+      },
+      "changed": [
+        {
+          "metric": "project.notes",
+          "before": 1630,
+          "after": 1646
+        },
+        {
+          "metric": "midi.notes",
+          "before": 1630,
+          "after": 1646
+        },
+        {
+          "metric": "register.pctNoteTimeBelowC3",
+          "before": 21,
+          "after": 16.1
+        },
+        {
+          "metric": "register.medianPitch",
+          "before": 51,
+          "after": 53
+        },
+        {
+          "metric": "texture.densityContrast",
+          "before": 1,
+          "after": 1.01
+        },
+        {
+          "metric": "texture.velocityContrast",
+          "before": 12.7,
+          "after": 25.3
+        },
+        {
+          "metric": "intro.leadEntrySec",
+          "before": 3.1,
+          "after": 3.2
+        },
+        {
+          "metric": "dynamics.velocitySd",
+          "before": 12.9,
+          "after": 13.8
+        },
+        {
+          "metric": "dynamics.velocityRange",
+          "before": 62,
+          "after": 70
+        },
+        {
+          "metric": "lowBand.lowBandShare",
+          "before": 0.839,
+          "after": 0.837
+        },
+        {
+          "metric": "brightness.centroidHz",
+          "before": 722,
+          "after": 739
+        }
+      ]
+    }
+  ]
+}
