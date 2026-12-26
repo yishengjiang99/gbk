@@ -1,0 +1,338 @@
+{
+  "ok": true,
+  "score": 100,
+  "hardFails": [],
+  "warnings": [],
+  "artist": "lofiluna",
+  "genre": "lofi",
+  "targets": {
+    "hardChecks": [
+      "project",
+      "midi",
+      "audio",
+      "emptyTracks",
+      "length",
+      "register",
+      "thematicReturn",
+      "loudness",
+      "truePeak",
+      "lowBand",
+      "brightness"
+    ],
+    "lengthMinSec": 90,
+    "introMaxSec": 8,
+    "registerPctAtOrAboveC5Max": 12,
+    "thematicReturn": {
+      "unrelatedShareFailAt": 0.9,
+      "motif3RecurrenceFailBelow": 0.15
+    },
+    "motif": {
+      "motif3RecurrenceMin": 0.3,
+      "variedShareMin": 0.2,
+      "literalShareMax": 0.6,
+      "unrelatedShareMax": 0.6
+    },
+    "texture": {
+      "densityContrastMin": 0.5,
+      "activeTrackRangeMin": 2
+    },
+    "dynamics": {
+      "leadVelocitySdMin": 6
+    },
+    "lufs": {
+      "min": -17,
+      "max": -15
+    },
+    "truePeakMaxDb": -1,
+    "lowBandShareMin": 0.6,
+    "centroidHzMax": 1550
+  },
+  "checks": [
+    {
+      "id": "project",
+      "hard": true,
+      "status": "pass",
+      "value": {
+        "tracks": 6,
+        "notes": 1636
+      },
+      "target": "gbk project JSON with tracks[] and notes[]",
+      "score": 1
+    },
+    {
+      "id": "midi",
+      "hard": true,
+      "status": "pass",
+      "value": {
+        "notes": 1636,
+        "tracks": 6
+      },
+      "target": "parses and has notes",
+      "score": 1
+    },
+    {
+      "id": "audio",
+      "hard": true,
+      "status": "pass",
+      "value": {
+        "durationSec": 163,
+        "sampleRate": 44100
+      },
+      "target": "the final gbk render (MP3 or WAV)",
+      "score": 1
+    },
+    {
+      "id": "emptyTracks",
+      "hard": true,
+      "status": "pass",
+      "value": [],
+      "target": "no tracks without notes",
+      "score": 1
+    },
+    {
+      "id": "length",
+      "hard": true,
+      "status": "pass",
+      "value": {
+        "durationSec": 163,
+        "from": "render"
+      },
+      "target": {
+        "minSec": 90
+      },
+      "score": 1
+    },
+    {
+      "id": "register",
+      "hard": true,
+      "status": "pass",
+      "value": {
+        "pctNoteTimeAtOrAboveC5": 0,
+        "pctNoteTimeBelowC3": 20.3,
+        "medianPitch": 51,
+        "maxPitch": 70
+      },
+      "target": {
+        "pctNoteTimeAtOrAboveC5Max": 12
+      },
+      "score": 1
+    },
+    {
+      "id": "thematicReturn",
+      "hard": true,
+      "status": "pass",
+      "value": {
+        "motif3Recurrence": 0.32,
+        "unrelatedShare": 0.5,
+        "lead": "Nylon Lead"
+      },
+      "target": {
+        "failWhen": "unrelatedShare >= 0.9 and motif3Recurrence < 0.15"
+      },
+      "score": 1
+    },
+    {
+      "id": "motif",
+      "hard": false,
+      "status": "pass",
+      "value": {
+        "motif3Recurrence": 0.32,
+        "literalShare": 0.29,
+        "variedShare": 0.21,
+        "unrelatedShare": 0.5,
+        "phrases2bar": 14
+      },
+      "target": {
+        "motif3RecurrenceMin": 0.3,
+        "variedShareMin": 0.2,
+        "literalShareMax": 0.6,
+        "unrelatedShareMax": 0.6
+      },
+      "score": 1
+    },
+    {
+      "id": "texture",
+      "hard": false,
+      "status": "pass",
+      "value": {
+        "densityContrast": 0.94,
+        "activeTrackRange": 2,
+        "velocityContrast": 14.9,
+        "sections": 5,
+        "sectionSource": "project.meta.sections"
+      },
+      "target": {
+        "passWhen": "densityContrast >= 0.5 or activeTrackRange >= 2"
+      },
+      "score": 1
+    },
+    {
+      "id": "intro",
+      "hard": false,
+      "status": "pass",
+      "value": {
+        "introSec": 2.9,
+        "leadEntrySec": 3.2,
+        "fullTextureSec": 2.9,
+        "bpm": 84
+      },
+      "target": {
+        "introMaxSec": 8
+      },
+      "score": 1
+    },
+    {
+      "id": "dynamics",
+      "hard": false,
+      "status": "pass",
+      "value": {
+        "lead": "Nylon Lead",
+        "velocitySd": 10.6,
+        "velocityRange": 50
+      },
+      "target": {
+        "leadVelocitySdMin": 6
+      },
+      "score": 1
+    },
+    {
+      "id": "loudness",
+      "hard": true,
+      "status": "pass",
+      "value": {
+        "lufs": -16.3
+      },
+      "target": {
+        "min": -17,
+        "max": -15
+      },
+      "score": 1
+    },
+    {
+      "id": "truePeak",
+      "hard": true,
+      "status": "pass",
+      "value": {
+        "truePeakDb": -1.5,
+        "samplePeakDb": -1.5
+      },
+      "target": {
+        "maxDb": -1
+      },
+      "score": 1
+    },
+    {
+      "id": "lowBand",
+      "hard": true,
+      "status": "pass",
+      "value": {
+        "lowBandShare": 0.814,
+        "subShare": 0.106
+      },
+      "target": {
+        "min": 0.6
+      },
+      "score": 1
+    },
+    {
+      "id": "brightness",
+      "hard": true,
+      "status": "pass",
+      "value": {
+        "centroidHz": 422,
+        "presenceShare": 0,
+        "airShare": 0
+      },
+      "target": {
+        "centroidHzMax": 1550
+      },
+      "score": 1
+    }
+  ],
+  "measured": {
+    "audio": {
+      "durationSec": 163,
+      "sampleRate": 44100,
+      "lufs": -16.3,
+      "samplePeakDb": -1.5,
+      "truePeakDb": -1.5,
+      "lowBandShare": 0.814,
+      "subShare": 0.106,
+      "presenceShare": 0,
+      "airShare": 0,
+      "centroidHz": 422
+    },
+    "register": {
+      "pctNoteTimeAtOrAboveC5": 0,
+      "pctNoteTimeBelowC3": 20.3,
+      "medianPitch": 51,
+      "maxPitch": 70,
+      "highTracks": []
+    },
+    "motif": {
+      "lead": "Nylon Lead",
+      "leadNotes": 116,
+      "leadMedianPitch": 65,
+      "motif3Recurrence": 0.32,
+      "phrases2bar": 14,
+      "literalShare": 0.29,
+      "variedShare": 0.21,
+      "unrelatedShare": 0.5
+    },
+    "texture": {
+      "sectionSource": "project.meta.sections",
+      "sections": [
+        {
+          "name": "Intro",
+          "notesPerBeat": 2.63,
+          "activeTracks": 4,
+          "meanVelocity": 56.2
+        },
+        {
+          "name": "A",
+          "notesPerBeat": 7.94,
+          "activeTracks": 5,
+          "meanVelocity": 56.1
+        },
+        {
+          "name": "B",
+          "notesPerBeat": 8.3,
+          "activeTracks": 6,
+          "meanVelocity": 62.3
+        },
+        {
+          "name": "A2",
+          "notesPerBeat": 7.84,
+          "activeTracks": 6,
+          "meanVelocity": 55.5
+        },
+        {
+          "name": "Outro",
+          "notesPerBeat": 3.31,
+          "activeTracks": 5,
+          "meanVelocity": 47.4
+        }
+      ],
+      "densityContrast": 0.94,
+      "activeTrackRange": 2,
+      "velocityContrast": 14.9
+    },
+    "intro": {
+      "fullTextureSec": 2.9,
+      "leadEntrySec": 3.2,
+      "introSec": 2.9,
+      "bpm": 84
+    },
+    "dynamics": {
+      "lead": "Nylon Lead",
+      "leadNotes": 116,
+      "velocitySd": 10.6,
+      "velocityRange": 50
+    }
+  },
+  "inputs": {
+    "project": "/workspace/lofiluna/2026-12-26-front-steps/project.json",
+    "midi": "/workspace/lofiluna/2026-12-26-front-steps/front_steps.mid",
+    "audio": "/workspace/lofiluna/2026-12-26-front-steps/front_steps.mp3"
+  }
+}

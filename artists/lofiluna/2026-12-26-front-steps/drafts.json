@@ -1,0 +1,594 @@
+{
+  "artist": "lofiluna",
+  "genre": "lofi",
+  "rule": "pick the draft with no hard gate fails and the highest gate score (scripts/artist-gate.mjs); ties go to fewer warnings, then the earlier draft",
+  "drafts": [
+    {
+      "name": "d1",
+      "ok": true,
+      "score": 99.5,
+      "hardFails": [],
+      "warnings": [],
+      "inputs": {
+        "project": "/workspace/lofiluna/drafts-2026-12-26/d1/project.json",
+        "midi": "/workspace/lofiluna/drafts-2026-12-26/d1/corner_booth.mid",
+        "audio": "/workspace/lofiluna/drafts-2026-12-26/d1/corner_booth.wav"
+      },
+      "values": {
+        "project": {
+          "status": "pass",
+          "value": {
+            "tracks": 6,
+            "notes": 1569
+          }
+        },
+        "midi": {
+          "status": "pass",
+          "value": {
+            "notes": 1569,
+            "tracks": 6
+          }
+        },
+        "audio": {
+          "status": "pass",
+          "value": {
+            "durationSec": 171,
+            "sampleRate": 44100
+          }
+        },
+        "emptyTracks": {
+          "status": "pass",
+          "value": []
+        },
+        "length": {
+          "status": "pass",
+          "value": {
+            "durationSec": 171,
+            "from": "render"
+          }
+        },
+        "register": {
+          "status": "pass",
+          "value": {
+            "pctNoteTimeAtOrAboveC5": 0,
+            "pctNoteTimeBelowC3": 18.8,
+            "medianPitch": 51,
+            "maxPitch": 70
+          }
+        },
+        "thematicReturn": {
+          "status": "pass",
+          "value": {
+            "motif3Recurrence": 0.35,
+            "unrelatedShare": 0.5,
+            "lead": "Clarinet Lead"
+          }
+        },
+        "motif": {
+          "status": "pass",
+          "value": {
+            "motif3Recurrence": 0.35,
+            "literalShare": 0.29,
+            "variedShare": 0.21,
+            "unrelatedShare": 0.5,
+            "phrases2bar": 14
+          }
+        },
+        "texture": {
+          "status": "pass",
+          "value": {
+            "densityContrast": 0.94,
+            "activeTrackRange": 2,
+            "velocityContrast": 13.9,
+            "sections": 5,
+            "sectionSource": "project.meta.sections"
+          }
+        },
+        "intro": {
+          "status": "pass",
+          "value": {
+            "introSec": 3,
+            "leadEntrySec": 3.4,
+            "fullTextureSec": 3,
+            "bpm": 80
+          }
+        },
+        "dynamics": {
+          "status": "pass",
+          "value": {
+            "lead": "Clarinet Lead",
+            "velocitySd": 10.5,
+            "velocityRange": 49
+          }
+        },
+        "loudness": {
+          "status": "pass",
+          "value": {
+            "lufs": -16
+          }
+        },
+        "truePeak": {
+          "status": "pass",
+          "value": {
+            "truePeakDb": -2.7,
+            "samplePeakDb": -2.7
+          }
+        },
+        "lowBand": {
+          "status": "pass",
+          "value": {
+            "lowBandShare": 0.858,
+            "subShare": 0.056
+          }
+        },
+        "brightness": {
+          "status": "pass",
+          "value": {
+            "centroidHz": 501,
+            "presenceShare": 0.001,
+            "airShare": 0
+          }
+        }
+      },
+      "feedback": {
+        "baseScore": 100,
+        "term": -0.5,
+        "nearestTop": {
+          "slug": "radiator-glow-rtu6sfk7",
+          "distance": 0.439,
+          "shared": 4
+        },
+        "nearestBottom": {
+          "slug": "lamp-on-wfsch9kt",
+          "distance": 0.375,
+          "shared": 4
+        },
+        "nearestRejected": null
+      },
+      "precheck": {
+        "ok": true,
+        "hardFails": [],
+        "warnings": [],
+        "checks": [
+          {
+            "id": "register",
+            "hard": true,
+            "status": "pass",
+            "value": {
+              "pctNoteTimeAtOrAboveC5": 0,
+              "pctNoteTimeBelowC3": 18.8,
+              "medianPitch": 51,
+              "maxPitch": 70
+            },
+            "target": {
+              "pctNoteTimeAtOrAboveC5Max": 12
+            }
+          },
+          {
+            "id": "length",
+            "hard": true,
+            "status": "pass",
+            "value": {
+              "durationSec": 168,
+              "from": "notes"
+            },
+            "target": {
+              "minSec": 90
+            }
+          },
+          {
+            "id": "hookVariation",
+            "hard": false,
+            "status": "pass",
+            "value": {
+              "motif3Recurrence": 0.35,
+              "literalShare": 0.29,
+              "variedShare": 0.21,
+              "unrelatedShare": 0.5,
+              "phrases2bar": 14,
+              "lead": "Clarinet Lead"
+            },
+            "target": {
+              "motif3RecurrenceMin": 0.3,
+              "variedShareMin": 0.2,
+              "literalShareMax": 0.6,
+              "unrelatedShareMax": 0.6
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "d2",
+      "ok": true,
+      "score": 100,
+      "hardFails": [],
+      "warnings": [],
+      "inputs": {
+        "project": "/workspace/lofiluna/drafts-2026-12-26/d2/project.json",
+        "midi": "/workspace/lofiluna/drafts-2026-12-26/d2/front_steps.mid",
+        "audio": "/workspace/lofiluna/drafts-2026-12-26/d2/front_steps.wav"
+      },
+      "values": {
+        "project": {
+          "status": "pass",
+          "value": {
+            "tracks": 6,
+            "notes": 1636
+          }
+        },
+        "midi": {
+          "status": "pass",
+          "value": {
+            "notes": 1636,
+            "tracks": 6
+          }
+        },
+        "audio": {
+          "status": "pass",
+          "value": {
+            "durationSec": 163,
+            "sampleRate": 44100
+          }
+        },
+        "emptyTracks": {
+          "status": "pass",
+          "value": []
+        },
+        "length": {
+          "status": "pass",
+          "value": {
+            "durationSec": 163,
+            "from": "render"
+          }
+        },
+        "register": {
+          "status": "pass",
+          "value": {
+            "pctNoteTimeAtOrAboveC5": 0,
+            "pctNoteTimeBelowC3": 20.3,
+            "medianPitch": 51,
+            "maxPitch": 70
+          }
+        },
+        "thematicReturn": {
+          "status": "pass",
+          "value": {
+            "motif3Recurrence": 0.32,
+            "unrelatedShare": 0.5,
+            "lead": "Nylon Lead"
+          }
+        },
+        "motif": {
+          "status": "pass",
+          "value": {
+            "motif3Recurrence": 0.32,
+            "literalShare": 0.29,
+            "variedShare": 0.21,
+            "unrelatedShare": 0.5,
+            "phrases2bar": 14
+          }
+        },
+        "texture": {
+          "status": "pass",
+          "value": {
+            "densityContrast": 0.94,
+            "activeTrackRange": 2,
+            "velocityContrast": 14.9,
+            "sections": 5,
+            "sectionSource": "project.meta.sections"
+          }
+        },
+        "intro": {
+          "status": "pass",
+          "value": {
+            "introSec": 2.9,
+            "leadEntrySec": 3.2,
+            "fullTextureSec": 2.9,
+            "bpm": 84
+          }
+        },
+        "dynamics": {
+          "status": "pass",
+          "value": {
+            "lead": "Nylon Lead",
+            "velocitySd": 10.6,
+            "velocityRange": 50
+          }
+        },
+        "loudness": {
+          "status": "pass",
+          "value": {
+            "lufs": -16
+          }
+        },
+        "truePeak": {
+          "status": "pass",
+          "value": {
+            "truePeakDb": -1.2,
+            "samplePeakDb": -1.2
+          }
+        },
+        "lowBand": {
+          "status": "pass",
+          "value": {
+            "lowBandShare": 0.814,
+            "subShare": 0.106
+          }
+        },
+        "brightness": {
+          "status": "pass",
+          "value": {
+            "centroidHz": 442,
+            "presenceShare": 0,
+            "airShare": 0
+          }
+        }
+      },
+      "feedback": {
+        "baseScore": 100,
+        "term": 1,
+        "nearestTop": {
+          "slug": "radiator-glow-rtu6sfk7",
+          "distance": 0.432,
+          "shared": 4
+        },
+        "nearestBottom": {
+          "slug": "lamp-on-wfsch9kt",
+          "distance": 0.563,
+          "shared": 4
+        },
+        "nearestRejected": null
+      },
+      "precheck": {
+        "ok": true,
+        "hardFails": [],
+        "warnings": [],
+        "checks": [
+          {
+            "id": "register",
+            "hard": true,
+            "status": "pass",
+            "value": {
+              "pctNoteTimeAtOrAboveC5": 0,
+              "pctNoteTimeBelowC3": 20.3,
+              "medianPitch": 51,
+              "maxPitch": 70
+            },
+            "target": {
+              "pctNoteTimeAtOrAboveC5Max": 12
+            }
+          },
+          {
+            "id": "length",
+            "hard": true,
+            "status": "pass",
+            "value": {
+              "durationSec": 160,
+              "from": "notes"
+            },
+            "target": {
+              "minSec": 90
+            }
+          },
+          {
+            "id": "hookVariation",
+            "hard": false,
+            "status": "pass",
+            "value": {
+              "motif3Recurrence": 0.32,
+              "literalShare": 0.29,
+              "variedShare": 0.21,
+              "unrelatedShare": 0.5,
+              "phrases2bar": 14,
+              "lead": "Nylon Lead"
+            },
+            "target": {
+              "motif3RecurrenceMin": 0.3,
+              "variedShareMin": 0.2,
+              "literalShareMax": 0.6,
+              "unrelatedShareMax": 0.6
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "d3",
+      "ok": true,
+      "score": 100,
+      "hardFails": [],
+      "warnings": [],
+      "inputs": {
+        "project": "/workspace/lofiluna/drafts-2026-12-26/d3/project.json",
+        "midi": "/workspace/lofiluna/drafts-2026-12-26/d3/window_seat.mid",
+        "audio": "/workspace/lofiluna/drafts-2026-12-26/d3/window_seat.wav"
+      },
+      "values": {
+        "project": {
+          "status": "pass",
+          "value": {
+            "tracks": 6,
+            "notes": 1666
+          }
+        },
+        "midi": {
+          "status": "pass",
+          "value": {
+            "notes": 1666,
+            "tracks": 6
+          }
+        },
+        "audio": {
+          "status": "pass",
+          "value": {
+            "durationSec": 166.9,
+            "sampleRate": 44100
+          }
+        },
+        "emptyTracks": {
+          "status": "pass",
+          "value": []
+        },
+        "length": {
+          "status": "pass",
+          "value": {
+            "durationSec": 166.9,
+            "from": "render"
+          }
+        },
+        "register": {
+          "status": "pass",
+          "value": {
+            "pctNoteTimeAtOrAboveC5": 0,
+            "pctNoteTimeBelowC3": 22.8,
+            "medianPitch": 52,
+            "maxPitch": 69
+          }
+        },
+        "thematicReturn": {
+          "status": "pass",
+          "value": {
+            "motif3Recurrence": 0.35,
+            "unrelatedShare": 0.43,
+            "lead": "Tenor Sax Lead"
+          }
+        },
+        "motif": {
+          "status": "pass",
+          "value": {
+            "motif3Recurrence": 0.35,
+            "literalShare": 0.29,
+            "variedShare": 0.29,
+            "unrelatedShare": 0.43,
+            "phrases2bar": 14
+          }
+        },
+        "texture": {
+          "status": "pass",
+          "value": {
+            "densityContrast": 0.93,
+            "activeTrackRange": 2,
+            "velocityContrast": 13.8,
+            "sections": 5,
+            "sectionSource": "project.meta.sections"
+          }
+        },
+        "intro": {
+          "status": "pass",
+          "value": {
+            "introSec": 2.9,
+            "leadEntrySec": 3.3,
+            "fullTextureSec": 2.9,
+            "bpm": 82
+          }
+        },
+        "dynamics": {
+          "status": "pass",
+          "value": {
+            "lead": "Tenor Sax Lead",
+            "velocitySd": 10.8,
+            "velocityRange": 49
+          }
+        },
+        "loudness": {
+          "status": "pass",
+          "value": {
+            "lufs": -16
+          }
+        },
+        "truePeak": {
+          "status": "pass",
+          "value": {
+            "truePeakDb": -2.5,
+            "samplePeakDb": -2.5
+          }
+        },
+        "lowBand": {
+          "status": "pass",
+          "value": {
+            "lowBandShare": 0.854,
+            "subShare": 0.059
+          }
+        },
+        "brightness": {
+          "status": "pass",
+          "value": {
+            "centroidHz": 521,
+            "presenceShare": 0.001,
+            "airShare": 0
+          }
+        }
+      },
+      "feedback": {
+        "baseScore": 100,
+        "term": 0.4,
+        "nearestTop": {
+          "slug": "radiator-glow-rtu6sfk7",
+          "distance": 0.419,
+          "shared": 4
+        },
+        "nearestBottom": {
+          "slug": "lamp-on-wfsch9kt",
+          "distance": 0.471,
+          "shared": 4
+        },
+        "nearestRejected": null
+      },
+      "precheck": {
+        "ok": true,
+        "hardFails": [],
+        "warnings": [],
+        "checks": [
+          {
+            "id": "register",
+            "hard": true,
+            "status": "pass",
+            "value": {
+              "pctNoteTimeAtOrAboveC5": 0,
+              "pctNoteTimeBelowC3": 22.8,
+              "medianPitch": 52,
+              "maxPitch": 69
+            },
+            "target": {
+              "pctNoteTimeAtOrAboveC5Max": 12
+            }
+          },
+          {
+            "id": "length",
+            "hard": true,
+            "status": "pass",
+            "value": {
+              "durationSec": 163.9,
+              "from": "notes"
+            },
+            "target": {
+              "minSec": 90
+            }
+          },
+          {
+            "id": "hookVariation",
+            "hard": false,
+            "status": "pass",
+            "value": {
+              "motif3Recurrence": 0.35,
+              "literalShare": 0.29,
+              "variedShare": 0.29,
+              "unrelatedShare": 0.43,
+              "phrases2bar": 14,
+              "lead": "Tenor Sax Lead"
+            },
+            "target": {
+              "motif3RecurrenceMin": 0.3,
+              "variedShareMin": 0.2,
+              "literalShareMax": 0.6,
+              "unrelatedShareMax": 0.6
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "picked": "d2",
+  "revisions": []
+}
