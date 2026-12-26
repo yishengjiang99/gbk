@@ -1,0 +1,598 @@
+{
+  "artist": "maestroaria",
+  "genre": "classical",
+  "rule": "pick the draft with no hard gate fails and the highest gate score (scripts/artist-gate.mjs); ties go to fewer warnings, then the earlier draft",
+  "drafts": [
+    {
+      "name": "d1",
+      "ok": true,
+      "score": 96.9,
+      "hardFails": [],
+      "warnings": [
+        "intro"
+      ],
+      "inputs": {
+        "project": "/workspace/maestro-wip/capriccio-of-the-windmill-sails/drafts/d1/project.json",
+        "midi": "/workspace/maestro-wip/capriccio-of-the-windmill-sails/drafts/d1/capriccio-of-the-windmill-sails.mid",
+        "audio": "/workspace/maestro-wip/capriccio-of-the-windmill-sails/drafts/d1/song.wav"
+      },
+      "values": {
+        "project": {
+          "status": "pass",
+          "value": {
+            "tracks": 13,
+            "notes": 2695
+          }
+        },
+        "midi": {
+          "status": "pass",
+          "value": {
+            "notes": 2695,
+            "tracks": 13
+          }
+        },
+        "audio": {
+          "status": "pass",
+          "value": {
+            "durationSec": 123,
+            "sampleRate": 44100
+          }
+        },
+        "emptyTracks": {
+          "status": "pass",
+          "value": []
+        },
+        "length": {
+          "status": "pass",
+          "value": {
+            "durationSec": 123,
+            "from": "render"
+          }
+        },
+        "register": {
+          "status": "pass",
+          "value": {
+            "pctNoteTimeAtOrAboveC5": 0,
+            "pctNoteTimeBelowC3": 70.1,
+            "medianPitch": 43,
+            "maxPitch": 68
+          }
+        },
+        "thematicReturn": {
+          "status": "pass",
+          "value": {
+            "motif3Recurrence": 0.59,
+            "unrelatedShare": 0.26,
+            "lead": "composite top voice"
+          }
+        },
+        "motif": {
+          "status": "pass",
+          "value": {
+            "motif3Recurrence": 0.59,
+            "literalShare": 0.3,
+            "variedShare": 0.44,
+            "unrelatedShare": 0.26,
+            "phrases2bar": 27
+          }
+        },
+        "texture": {
+          "status": "pass",
+          "value": {
+            "densityContrast": 1.12,
+            "activeTrackRange": 8,
+            "velocityContrast": 29.7,
+            "sections": 7,
+            "sectionSource": "project.meta.sections"
+          }
+        },
+        "intro": {
+          "status": "warn",
+          "value": {
+            "introSec": 17.1,
+            "leadEntrySec": null,
+            "fullTextureSec": 17.1,
+            "bpm": 140
+          }
+        },
+        "dynamics": {
+          "status": "pass",
+          "value": {
+            "lead": "composite top voice",
+            "velocitySd": 17.5,
+            "velocityRange": 79
+          }
+        },
+        "loudness": {
+          "status": "pass",
+          "value": {
+            "lufs": -15.5
+          }
+        },
+        "truePeak": {
+          "status": "pass",
+          "value": {
+            "truePeakDb": -1.2,
+            "samplePeakDb": -1.2
+          }
+        },
+        "lowBand": {
+          "status": "pass",
+          "value": {
+            "lowBandShare": 0.475,
+            "subShare": 0.049
+          }
+        },
+        "brightness": {
+          "status": "pass",
+          "value": {
+            "centroidHz": 795,
+            "presenceShare": 0.006,
+            "airShare": 0
+          }
+        }
+      },
+      "feedback": {
+        "baseScore": 96.15,
+        "term": 0.7,
+        "nearestTop": {
+          "slug": "mazurka-of-the-frozen-ferry-becfz8w8",
+          "distance": 0.913,
+          "shared": 4
+        },
+        "nearestBottom": {
+          "slug": "legend-of-the-cinder-fjord-jgrzwzvy",
+          "distance": 1.761,
+          "shared": 4
+        },
+        "nearestRejected": null
+      },
+      "precheck": {
+        "ok": true,
+        "hardFails": [],
+        "warnings": [],
+        "checks": [
+          {
+            "id": "register",
+            "hard": true,
+            "status": "pass",
+            "value": {
+              "pctNoteTimeAtOrAboveC5": 0,
+              "pctNoteTimeBelowC3": 70.1,
+              "medianPitch": 43,
+              "maxPitch": 68
+            },
+            "target": {
+              "pctNoteTimeAtOrAboveC5Max": 10
+            }
+          },
+          {
+            "id": "length",
+            "hard": true,
+            "status": "pass",
+            "value": {
+              "durationSec": 119.9,
+              "from": "notes"
+            },
+            "target": {
+              "minSec": 90
+            }
+          },
+          {
+            "id": "hookVariation",
+            "hard": false,
+            "status": "pass",
+            "value": {
+              "motif3Recurrence": 0.59,
+              "literalShare": 0.3,
+              "variedShare": 0.44,
+              "unrelatedShare": 0.26,
+              "phrases2bar": 27,
+              "lead": "composite top voice"
+            },
+            "target": {
+              "motif3RecurrenceMin": 0.3,
+              "variedShareMin": 0.2,
+              "literalShareMax": 0.6,
+              "unrelatedShareMax": 0.6
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "d2",
+      "ok": true,
+      "score": 100,
+      "hardFails": [],
+      "warnings": [],
+      "inputs": {
+        "project": "/workspace/maestro-wip/capriccio-of-the-windmill-sails/drafts/d2/project.json",
+        "midi": "/workspace/maestro-wip/capriccio-of-the-windmill-sails/drafts/d2/capriccio-of-the-windmill-sails.mid",
+        "audio": "/workspace/maestro-wip/capriccio-of-the-windmill-sails/drafts/d2/song.wav"
+      },
+      "values": {
+        "project": {
+          "status": "pass",
+          "value": {
+            "tracks": 13,
+            "notes": 2735
+          }
+        },
+        "midi": {
+          "status": "pass",
+          "value": {
+            "notes": 2735,
+            "tracks": 13
+          }
+        },
+        "audio": {
+          "status": "pass",
+          "value": {
+            "durationSec": 126.5,
+            "sampleRate": 44100
+          }
+        },
+        "emptyTracks": {
+          "status": "pass",
+          "value": []
+        },
+        "length": {
+          "status": "pass",
+          "value": {
+            "durationSec": 126.5,
+            "from": "render"
+          }
+        },
+        "register": {
+          "status": "pass",
+          "value": {
+            "pctNoteTimeAtOrAboveC5": 0,
+            "pctNoteTimeBelowC3": 71.7,
+            "medianPitch": 43,
+            "maxPitch": 68
+          }
+        },
+        "thematicReturn": {
+          "status": "pass",
+          "value": {
+            "motif3Recurrence": 0.61,
+            "unrelatedShare": 0.19,
+            "lead": "composite top voice"
+          }
+        },
+        "motif": {
+          "status": "pass",
+          "value": {
+            "motif3Recurrence": 0.61,
+            "literalShare": 0.3,
+            "variedShare": 0.52,
+            "unrelatedShare": 0.19,
+            "phrases2bar": 27
+          }
+        },
+        "texture": {
+          "status": "pass",
+          "value": {
+            "densityContrast": 1.09,
+            "activeTrackRange": 7,
+            "velocityContrast": 29.7,
+            "sections": 7,
+            "sectionSource": "project.meta.sections"
+          }
+        },
+        "intro": {
+          "status": "pass",
+          "value": {
+            "introSec": 4.4,
+            "leadEntrySec": null,
+            "fullTextureSec": 4.4,
+            "bpm": 136
+          }
+        },
+        "dynamics": {
+          "status": "pass",
+          "value": {
+            "lead": "composite top voice",
+            "velocitySd": 17.5,
+            "velocityRange": 79
+          }
+        },
+        "loudness": {
+          "status": "pass",
+          "value": {
+            "lufs": -15.5
+          }
+        },
+        "truePeak": {
+          "status": "pass",
+          "value": {
+            "truePeakDb": -1.2,
+            "samplePeakDb": -1.2
+          }
+        },
+        "lowBand": {
+          "status": "pass",
+          "value": {
+            "lowBandShare": 0.449,
+            "subShare": 0.044
+          }
+        },
+        "brightness": {
+          "status": "pass",
+          "value": {
+            "centroidHz": 808,
+            "presenceShare": 0.004,
+            "airShare": 0
+          }
+        }
+      },
+      "feedback": {
+        "baseScore": 100,
+        "term": 0,
+        "nearestTop": {
+          "slug": "intrada-of-the-ironclad-harbour-c5r4qvi7",
+          "distance": 1.67,
+          "shared": 4
+        },
+        "nearestBottom": {
+          "slug": "legend-of-the-cinder-fjord-jgrzwzvy",
+          "distance": 1.295,
+          "shared": 4
+        },
+        "nearestRejected": null
+      },
+      "precheck": {
+        "ok": true,
+        "hardFails": [],
+        "warnings": [],
+        "checks": [
+          {
+            "id": "register",
+            "hard": true,
+            "status": "pass",
+            "value": {
+              "pctNoteTimeAtOrAboveC5": 0,
+              "pctNoteTimeBelowC3": 71.7,
+              "medianPitch": 43,
+              "maxPitch": 68
+            },
+            "target": {
+              "pctNoteTimeAtOrAboveC5Max": 10
+            }
+          },
+          {
+            "id": "length",
+            "hard": true,
+            "status": "pass",
+            "value": {
+              "durationSec": 123.4,
+              "from": "notes"
+            },
+            "target": {
+              "minSec": 90
+            }
+          },
+          {
+            "id": "hookVariation",
+            "hard": false,
+            "status": "pass",
+            "value": {
+              "motif3Recurrence": 0.61,
+              "literalShare": 0.3,
+              "variedShare": 0.52,
+              "unrelatedShare": 0.19,
+              "phrases2bar": 27,
+              "lead": "composite top voice"
+            },
+            "target": {
+              "motif3RecurrenceMin": 0.3,
+              "variedShareMin": 0.2,
+              "literalShareMax": 0.6,
+              "unrelatedShareMax": 0.6
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "d3",
+      "ok": true,
+      "score": 96.2,
+      "hardFails": [],
+      "warnings": [
+        "intro"
+      ],
+      "inputs": {
+        "project": "/workspace/maestro-wip/capriccio-of-the-windmill-sails/drafts/d3/project.json",
+        "midi": "/workspace/maestro-wip/capriccio-of-the-windmill-sails/drafts/d3/capriccio-of-the-windmill-sails.mid",
+        "audio": "/workspace/maestro-wip/capriccio-of-the-windmill-sails/drafts/d3/song.wav"
+      },
+      "values": {
+        "project": {
+          "status": "pass",
+          "value": {
+            "tracks": 13,
+            "notes": 2804
+          }
+        },
+        "midi": {
+          "status": "pass",
+          "value": {
+            "notes": 2804,
+            "tracks": 13
+          }
+        },
+        "audio": {
+          "status": "pass",
+          "value": {
+            "durationSec": 123.8,
+            "sampleRate": 44100
+          }
+        },
+        "emptyTracks": {
+          "status": "pass",
+          "value": []
+        },
+        "length": {
+          "status": "pass",
+          "value": {
+            "durationSec": 123.8,
+            "from": "render"
+          }
+        },
+        "register": {
+          "status": "pass",
+          "value": {
+            "pctNoteTimeAtOrAboveC5": 0,
+            "pctNoteTimeBelowC3": 70.2,
+            "medianPitch": 43,
+            "maxPitch": 68
+          }
+        },
+        "thematicReturn": {
+          "status": "pass",
+          "value": {
+            "motif3Recurrence": 0.59,
+            "unrelatedShare": 0.25,
+            "lead": "composite top voice"
+          }
+        },
+        "motif": {
+          "status": "pass",
+          "value": {
+            "motif3Recurrence": 0.59,
+            "literalShare": 0.29,
+            "variedShare": 0.46,
+            "unrelatedShare": 0.25,
+            "phrases2bar": 28
+          }
+        },
+        "texture": {
+          "status": "pass",
+          "value": {
+            "densityContrast": 1.15,
+            "activeTrackRange": 9,
+            "velocityContrast": 30.4,
+            "sections": 7,
+            "sectionSource": "project.meta.sections"
+          }
+        },
+        "intro": {
+          "status": "warn",
+          "value": {
+            "introSec": 16.7,
+            "leadEntrySec": null,
+            "fullTextureSec": 16.7,
+            "bpm": 144
+          }
+        },
+        "dynamics": {
+          "status": "pass",
+          "value": {
+            "lead": "composite top voice",
+            "velocitySd": 17.5,
+            "velocityRange": 79
+          }
+        },
+        "loudness": {
+          "status": "pass",
+          "value": {
+            "lufs": -15.5
+          }
+        },
+        "truePeak": {
+          "status": "pass",
+          "value": {
+            "truePeakDb": -1.2,
+            "samplePeakDb": -1.2
+          }
+        },
+        "lowBand": {
+          "status": "pass",
+          "value": {
+            "lowBandShare": 0.496,
+            "subShare": 0.047
+          }
+        },
+        "brightness": {
+          "status": "pass",
+          "value": {
+            "centroidHz": 798,
+            "presenceShare": 0.005,
+            "airShare": 0
+          }
+        }
+      },
+      "feedback": {
+        "baseScore": 96.15,
+        "term": 0,
+        "nearestTop": {
+          "slug": "mazurka-of-the-frozen-ferry-becfz8w8",
+          "distance": 1.047,
+          "shared": 4
+        },
+        "nearestBottom": {
+          "slug": "legend-of-the-cinder-fjord-jgrzwzvy",
+          "distance": 1.82,
+          "shared": 4
+        },
+        "nearestRejected": null
+      },
+      "precheck": {
+        "ok": true,
+        "hardFails": [],
+        "warnings": [],
+        "checks": [
+          {
+            "id": "register",
+            "hard": true,
+            "status": "pass",
+            "value": {
+              "pctNoteTimeAtOrAboveC5": 0,
+              "pctNoteTimeBelowC3": 70.2,
+              "medianPitch": 43,
+              "maxPitch": 68
+            },
+            "target": {
+              "pctNoteTimeAtOrAboveC5Max": 10
+            }
+          },
+          {
+            "id": "length",
+            "hard": true,
+            "status": "pass",
+            "value": {
+              "durationSec": 120.8,
+              "from": "notes"
+            },
+            "target": {
+              "minSec": 90
+            }
+          },
+          {
+            "id": "hookVariation",
+            "hard": false,
+            "status": "pass",
+            "value": {
+              "motif3Recurrence": 0.59,
+              "literalShare": 0.29,
+              "variedShare": 0.46,
+              "unrelatedShare": 0.25,
+              "phrases2bar": 28,
+              "lead": "composite top voice"
+            },
+            "target": {
+              "motif3RecurrenceMin": 0.3,
+              "variedShareMin": 0.2,
+              "literalShareMax": 0.6,
+              "unrelatedShareMax": 0.6
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "picked": "d2",
+  "revisions": []
+}
