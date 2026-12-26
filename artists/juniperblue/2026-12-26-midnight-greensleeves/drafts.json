@@ -1,0 +1,801 @@
+{
+  "artist": "juniperblue",
+  "genre": "jazz",
+  "rule": "pick the draft with no hard gate fails and the highest gate score (scripts/artist-gate.mjs); ties go to fewer warnings, then the earlier draft",
+  "drafts": [
+    {
+      "name": "d1",
+      "ok": true,
+      "score": 100,
+      "hardFails": [],
+      "warnings": [],
+      "inputs": {
+        "project": "/workspace/juniper-weekly/2026-12-26-midnight-greensleeves/d1/project.json",
+        "midi": "/workspace/juniper-weekly/2026-12-26-midnight-greensleeves/d1/midnight_greensleeves_d1.mid",
+        "audio": "/workspace/juniper-weekly/2026-12-26-midnight-greensleeves/d1/song.wav"
+      },
+      "values": {
+        "project": {
+          "status": "pass",
+          "value": {
+            "tracks": 5,
+            "notes": 1753
+          }
+        },
+        "midi": {
+          "status": "pass",
+          "value": {
+            "notes": 1753,
+            "tracks": 5
+          }
+        },
+        "audio": {
+          "status": "pass",
+          "value": {
+            "durationSec": 129.8,
+            "sampleRate": 44100
+          }
+        },
+        "emptyTracks": {
+          "status": "pass",
+          "value": []
+        },
+        "length": {
+          "status": "pass",
+          "value": {
+            "durationSec": 129.8,
+            "from": "render"
+          }
+        },
+        "register": {
+          "status": "pass",
+          "value": {
+            "pctNoteTimeAtOrAboveC5": 0.7,
+            "pctNoteTimeBelowC3": 16.2,
+            "medianPitch": 56,
+            "maxPitch": 77
+          }
+        },
+        "thematicReturn": {
+          "status": "pass",
+          "value": {
+            "motif3Recurrence": 0.37,
+            "unrelatedShare": 0.28,
+            "lead": "Tenor Sax"
+          }
+        },
+        "motif": {
+          "status": "pass",
+          "value": {
+            "motif3Recurrence": 0.37,
+            "literalShare": 0.13,
+            "variedShare": 0.59,
+            "unrelatedShare": 0.28,
+            "phrases2bar": 32
+          }
+        },
+        "texture": {
+          "status": "pass",
+          "value": {
+            "densityContrast": 0.96,
+            "activeTrackRange": 2,
+            "velocityContrast": 6.1,
+            "sections": 12,
+            "sectionSource": "project.meta.sections"
+          }
+        },
+        "intro": {
+          "status": "pass",
+          "value": {
+            "introSec": 1.4,
+            "leadEntrySec": 2.3,
+            "fullTextureSec": 1.4,
+            "bpm": 132
+          }
+        },
+        "dynamics": {
+          "status": "pass",
+          "value": {
+            "lead": "Tenor Sax",
+            "velocitySd": 10.2,
+            "velocityRange": 58
+          }
+        },
+        "loudness": {
+          "status": "pass",
+          "value": {
+            "lufs": -16
+          }
+        },
+        "truePeak": {
+          "status": "pass",
+          "value": {
+            "truePeakDb": -3.2,
+            "samplePeakDb": -3.2
+          }
+        },
+        "lowBand": {
+          "status": "pass",
+          "value": {
+            "lowBandShare": 0.915,
+            "subShare": 0.035
+          }
+        },
+        "brightness": {
+          "status": "pass",
+          "value": {
+            "centroidHz": 684,
+            "presenceShare": 0.002,
+            "airShare": 0
+          }
+        }
+      },
+      "feedback": {
+        "baseScore": 100,
+        "term": 0,
+        "nearestTop": {
+          "slug": "indigo-lantern-walk-bntd6ccx",
+          "distance": 1.967,
+          "shared": 4
+        },
+        "nearestBottom": {
+          "slug": "cedar-switch-7ad53589",
+          "distance": 1.426,
+          "shared": 4
+        },
+        "nearestRejected": null
+      },
+      "precheck": {
+        "ok": true,
+        "hardFails": [],
+        "warnings": [],
+        "checks": [
+          {
+            "id": "register",
+            "hard": true,
+            "status": "pass",
+            "value": {
+              "pctNoteTimeAtOrAboveC5": 0.7,
+              "pctNoteTimeBelowC3": 16.2,
+              "medianPitch": 56,
+              "maxPitch": 77
+            },
+            "target": {
+              "pctNoteTimeAtOrAboveC5Max": 12
+            }
+          },
+          {
+            "id": "length",
+            "hard": true,
+            "status": "pass",
+            "value": {
+              "durationSec": 125.4,
+              "from": "notes"
+            },
+            "target": {
+              "minSec": 90
+            }
+          },
+          {
+            "id": "hookVariation",
+            "hard": false,
+            "status": "pass",
+            "value": {
+              "motif3Recurrence": 0.37,
+              "literalShare": 0.13,
+              "variedShare": 0.59,
+              "unrelatedShare": 0.28,
+              "phrases2bar": 32,
+              "lead": "Tenor Sax"
+            },
+            "target": {
+              "motif3RecurrenceMin": 0.3,
+              "variedShareMin": 0.2,
+              "literalShareMax": 0.6,
+              "unrelatedShareMax": 0.6
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "d2",
+      "ok": true,
+      "score": 100,
+      "hardFails": [],
+      "warnings": [],
+      "inputs": {
+        "project": "/workspace/juniper-weekly/2026-12-26-midnight-greensleeves/d2/project.json",
+        "midi": "/workspace/juniper-weekly/2026-12-26-midnight-greensleeves/d2/midnight_greensleeves_d2.mid",
+        "audio": "/workspace/juniper-weekly/2026-12-26-midnight-greensleeves/d2/song.wav"
+      },
+      "values": {
+        "project": {
+          "status": "pass",
+          "value": {
+            "tracks": 5,
+            "notes": 1882
+          }
+        },
+        "midi": {
+          "status": "pass",
+          "value": {
+            "notes": 1882,
+            "tracks": 5
+          }
+        },
+        "audio": {
+          "status": "pass",
+          "value": {
+            "durationSec": 131.4,
+            "sampleRate": 44100
+          }
+        },
+        "emptyTracks": {
+          "status": "pass",
+          "value": []
+        },
+        "length": {
+          "status": "pass",
+          "value": {
+            "durationSec": 131.4,
+            "from": "render"
+          }
+        },
+        "register": {
+          "status": "pass",
+          "value": {
+            "pctNoteTimeAtOrAboveC5": 0,
+            "pctNoteTimeBelowC3": 14,
+            "medianPitch": 55,
+            "maxPitch": 70
+          }
+        },
+        "thematicReturn": {
+          "status": "pass",
+          "value": {
+            "motif3Recurrence": 0.42,
+            "unrelatedShare": 0.58,
+            "lead": "Clarinet"
+          }
+        },
+        "motif": {
+          "status": "pass",
+          "value": {
+            "motif3Recurrence": 0.42,
+            "literalShare": 0.15,
+            "variedShare": 0.27,
+            "unrelatedShare": 0.58,
+            "phrases2bar": 26
+          }
+        },
+        "texture": {
+          "status": "pass",
+          "value": {
+            "densityContrast": 1.13,
+            "activeTrackRange": 2,
+            "velocityContrast": 4.3,
+            "sections": 9,
+            "sectionSource": "project.meta.sections"
+          }
+        },
+        "intro": {
+          "status": "pass",
+          "value": {
+            "introSec": 2.1,
+            "leadEntrySec": 3.7,
+            "fullTextureSec": 2.1,
+            "bpm": 114
+          }
+        },
+        "dynamics": {
+          "status": "pass",
+          "value": {
+            "lead": "Clarinet",
+            "velocitySd": 9.5,
+            "velocityRange": 56
+          }
+        },
+        "loudness": {
+          "status": "pass",
+          "value": {
+            "lufs": -16
+          }
+        },
+        "truePeak": {
+          "status": "pass",
+          "value": {
+            "truePeakDb": -2.3,
+            "samplePeakDb": -2.3
+          }
+        },
+        "lowBand": {
+          "status": "pass",
+          "value": {
+            "lowBandShare": 0.84,
+            "subShare": 0.045
+          }
+        },
+        "brightness": {
+          "status": "pass",
+          "value": {
+            "centroidHz": 773,
+            "presenceShare": 0.003,
+            "airShare": 0
+          }
+        }
+      },
+      "feedback": {
+        "baseScore": 100,
+        "term": 0,
+        "nearestTop": {
+          "slug": "indigo-lantern-walk-bntd6ccx",
+          "distance": 2.422,
+          "shared": 4
+        },
+        "nearestBottom": {
+          "slug": "cedar-switch-7ad53589",
+          "distance": 1.178,
+          "shared": 4
+        },
+        "nearestRejected": null
+      },
+      "precheck": {
+        "ok": true,
+        "hardFails": [],
+        "warnings": [],
+        "checks": [
+          {
+            "id": "register",
+            "hard": true,
+            "status": "pass",
+            "value": {
+              "pctNoteTimeAtOrAboveC5": 0,
+              "pctNoteTimeBelowC3": 14,
+              "medianPitch": 55,
+              "maxPitch": 70
+            },
+            "target": {
+              "pctNoteTimeAtOrAboveC5Max": 12
+            }
+          },
+          {
+            "id": "length",
+            "hard": true,
+            "status": "pass",
+            "value": {
+              "durationSec": 126.3,
+              "from": "notes"
+            },
+            "target": {
+              "minSec": 90
+            }
+          },
+          {
+            "id": "hookVariation",
+            "hard": false,
+            "status": "pass",
+            "value": {
+              "motif3Recurrence": 0.42,
+              "literalShare": 0.15,
+              "variedShare": 0.27,
+              "unrelatedShare": 0.58,
+              "phrases2bar": 26,
+              "lead": "Clarinet"
+            },
+            "target": {
+              "motif3RecurrenceMin": 0.3,
+              "variedShareMin": 0.2,
+              "literalShareMax": 0.6,
+              "unrelatedShareMax": 0.6
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "d3",
+      "ok": true,
+      "score": 99,
+      "hardFails": [],
+      "warnings": [
+        "motif"
+      ],
+      "inputs": {
+        "project": "/workspace/juniper-weekly/2026-12-26-midnight-greensleeves/d3/project.json",
+        "midi": "/workspace/juniper-weekly/2026-12-26-midnight-greensleeves/d3/midnight_greensleeves_d3.mid",
+        "audio": "/workspace/juniper-weekly/2026-12-26-midnight-greensleeves/d3/song.wav"
+      },
+      "values": {
+        "project": {
+          "status": "pass",
+          "value": {
+            "tracks": 5,
+            "notes": 1941
+          }
+        },
+        "midi": {
+          "status": "pass",
+          "value": {
+            "notes": 1941,
+            "tracks": 5
+          }
+        },
+        "audio": {
+          "status": "pass",
+          "value": {
+            "durationSec": 127.4,
+            "sampleRate": 44100
+          }
+        },
+        "emptyTracks": {
+          "status": "pass",
+          "value": []
+        },
+        "length": {
+          "status": "pass",
+          "value": {
+            "durationSec": 127.4,
+            "from": "render"
+          }
+        },
+        "register": {
+          "status": "pass",
+          "value": {
+            "pctNoteTimeAtOrAboveC5": 0,
+            "pctNoteTimeBelowC3": 17.3,
+            "medianPitch": 55,
+            "maxPitch": 70
+          }
+        },
+        "thematicReturn": {
+          "status": "pass",
+          "value": {
+            "motif3Recurrence": 0.21,
+            "unrelatedShare": 0.43,
+            "lead": "Baritone Sax"
+          }
+        },
+        "motif": {
+          "status": "warn",
+          "value": {
+            "motif3Recurrence": 0.21,
+            "literalShare": 0.07,
+            "variedShare": 0.5,
+            "unrelatedShare": 0.43,
+            "phrases2bar": 30
+          }
+        },
+        "texture": {
+          "status": "pass",
+          "value": {
+            "densityContrast": 1.18,
+            "activeTrackRange": 2,
+            "velocityContrast": 9,
+            "sections": 11,
+            "sectionSource": "project.meta.sections"
+          }
+        },
+        "intro": {
+          "status": "pass",
+          "value": {
+            "introSec": 1.5,
+            "leadEntrySec": 2.5,
+            "fullTextureSec": 1.5,
+            "bpm": 120
+          }
+        },
+        "dynamics": {
+          "status": "pass",
+          "value": {
+            "lead": "Baritone Sax",
+            "velocitySd": 9.9,
+            "velocityRange": 57
+          }
+        },
+        "loudness": {
+          "status": "pass",
+          "value": {
+            "lufs": -16
+          }
+        },
+        "truePeak": {
+          "status": "pass",
+          "value": {
+            "truePeakDb": -2.3,
+            "samplePeakDb": -2.3
+          }
+        },
+        "lowBand": {
+          "status": "pass",
+          "value": {
+            "lowBandShare": 0.892,
+            "subShare": 0.028
+          }
+        },
+        "brightness": {
+          "status": "pass",
+          "value": {
+            "centroidHz": 930,
+            "presenceShare": 0.015,
+            "airShare": 0
+          }
+        }
+      },
+      "feedback": {
+        "baseScore": 99.04,
+        "term": 0,
+        "nearestTop": {
+          "slug": "indigo-lantern-walk-bntd6ccx",
+          "distance": 2.254,
+          "shared": 4
+        },
+        "nearestBottom": {
+          "slug": "cedar-switch-7ad53589",
+          "distance": 1.253,
+          "shared": 4
+        },
+        "nearestRejected": null
+      },
+      "precheck": {
+        "ok": true,
+        "hardFails": [],
+        "warnings": [],
+        "checks": [
+          {
+            "id": "register",
+            "hard": true,
+            "status": "pass",
+            "value": {
+              "pctNoteTimeAtOrAboveC5": 0,
+              "pctNoteTimeBelowC3": 17.3,
+              "medianPitch": 55,
+              "maxPitch": 70
+            },
+            "target": {
+              "pctNoteTimeAtOrAboveC5Max": 12
+            }
+          },
+          {
+            "id": "length",
+            "hard": true,
+            "status": "pass",
+            "value": {
+              "durationSec": 122.9,
+              "from": "notes"
+            },
+            "target": {
+              "minSec": 90
+            }
+          },
+          {
+            "id": "hookVariation",
+            "hard": false,
+            "status": "pass",
+            "value": {
+              "motif3Recurrence": 0.21,
+              "literalShare": 0.07,
+              "variedShare": 0.5,
+              "unrelatedShare": 0.43,
+              "phrases2bar": 30,
+              "lead": "Baritone Sax"
+            },
+            "target": {
+              "motif3RecurrenceMin": 0.3,
+              "variedShareMin": 0.2,
+              "literalShareMax": 0.6,
+              "unrelatedShareMax": 0.6
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "picked": "d1",
+  "revisions": [
+    {
+      "name": "r1",
+      "note": "Deepened 2-chord jazz turnarounds, piano answer fills, mid-register vibes countermelody (0% >= C5), wider section dynamic arc",
+      "before": {
+        "ok": true,
+        "score": 100,
+        "hardFails": [],
+        "inputs": {
+          "project": "/workspace/juniper-weekly/2026-12-26-midnight-greensleeves/d1/project.json",
+          "midi": "/workspace/juniper-weekly/2026-12-26-midnight-greensleeves/d1/midnight_greensleeves_d1.mid",
+          "audio": "/workspace/juniper-weekly/2026-12-26-midnight-greensleeves/d1/song.wav"
+        },
+        "values": {
+          "project.tracks": 5,
+          "project.notes": 1753,
+          "midi.notes": 1753,
+          "midi.tracks": 5,
+          "audio.durationSec": 129.8,
+          "audio.sampleRate": 44100,
+          "emptyTracks.count": 0,
+          "length.durationSec": 129.8,
+          "register.pctNoteTimeAtOrAboveC5": 0.7,
+          "register.pctNoteTimeBelowC3": 16.2,
+          "register.medianPitch": 56,
+          "register.maxPitch": 77,
+          "thematicReturn.motif3Recurrence": 0.37,
+          "thematicReturn.unrelatedShare": 0.28,
+          "motif.motif3Recurrence": 0.37,
+          "motif.literalShare": 0.13,
+          "motif.variedShare": 0.59,
+          "motif.unrelatedShare": 0.28,
+          "motif.phrases2bar": 32,
+          "texture.densityContrast": 0.96,
+          "texture.activeTrackRange": 2,
+          "texture.velocityContrast": 6.1,
+          "texture.sections": 12,
+          "intro.introSec": 1.4,
+          "intro.leadEntrySec": 2.3,
+          "intro.fullTextureSec": 1.4,
+          "intro.bpm": 132,
+          "dynamics.velocitySd": 10.2,
+          "dynamics.velocityRange": 58,
+          "loudness.lufs": -16,
+          "truePeak.truePeakDb": -3.2,
+          "truePeak.samplePeakDb": -3.2,
+          "lowBand.lowBandShare": 0.915,
+          "lowBand.subShare": 0.035,
+          "brightness.centroidHz": 684,
+          "brightness.presenceShare": 0.002,
+          "brightness.airShare": 0
+        }
+      },
+      "after": {
+        "ok": true,
+        "score": 100,
+        "hardFails": [],
+        "inputs": {
+          "project": "/workspace/juniper-weekly/2026-12-26-midnight-greensleeves/r1/project.json",
+          "midi": "/workspace/juniper-weekly/2026-12-26-midnight-greensleeves/r1/midnight_greensleeves.mid",
+          "audio": "/workspace/juniper-weekly/2026-12-26-midnight-greensleeves/r1/song.wav"
+        },
+        "values": {
+          "project.tracks": 5,
+          "project.notes": 1762,
+          "midi.notes": 1762,
+          "midi.tracks": 5,
+          "audio.durationSec": 129.8,
+          "audio.sampleRate": 44100,
+          "emptyTracks.count": 0,
+          "length.durationSec": 129.8,
+          "register.pctNoteTimeAtOrAboveC5": 0,
+          "register.pctNoteTimeBelowC3": 16,
+          "register.medianPitch": 57,
+          "register.maxPitch": 70,
+          "thematicReturn.motif3Recurrence": 0.31,
+          "thematicReturn.unrelatedShare": 0.34,
+          "motif.motif3Recurrence": 0.31,
+          "motif.literalShare": 0.06,
+          "motif.variedShare": 0.59,
+          "motif.unrelatedShare": 0.34,
+          "motif.phrases2bar": 32,
+          "texture.densityContrast": 1.03,
+          "texture.activeTrackRange": 2,
+          "texture.velocityContrast": 12.3,
+          "texture.sections": 12,
+          "intro.introSec": 1.4,
+          "intro.leadEntrySec": 2.3,
+          "intro.fullTextureSec": 1.4,
+          "intro.bpm": 132,
+          "dynamics.velocitySd": 15.1,
+          "dynamics.velocityRange": 82,
+          "loudness.lufs": -16,
+          "truePeak.truePeakDb": -1.8,
+          "truePeak.samplePeakDb": -1.8,
+          "lowBand.lowBandShare": 0.904,
+          "lowBand.subShare": 0.034,
+          "brightness.centroidHz": 716,
+          "brightness.presenceShare": 0.002,
+          "brightness.airShare": 0
+        }
+      },
+      "changed": [
+        {
+          "metric": "project.notes",
+          "before": 1753,
+          "after": 1762
+        },
+        {
+          "metric": "midi.notes",
+          "before": 1753,
+          "after": 1762
+        },
+        {
+          "metric": "register.pctNoteTimeAtOrAboveC5",
+          "before": 0.7,
+          "after": 0
+        },
+        {
+          "metric": "register.pctNoteTimeBelowC3",
+          "before": 16.2,
+          "after": 16
+        },
+        {
+          "metric": "register.medianPitch",
+          "before": 56,
+          "after": 57
+        },
+        {
+          "metric": "register.maxPitch",
+          "before": 77,
+          "after": 70
+        },
+        {
+          "metric": "thematicReturn.motif3Recurrence",
+          "before": 0.37,
+          "after": 0.31
+        },
+        {
+          "metric": "thematicReturn.unrelatedShare",
+          "before": 0.28,
+          "after": 0.34
+        },
+        {
+          "metric": "motif.motif3Recurrence",
+          "before": 0.37,
+          "after": 0.31
+        },
+        {
+          "metric": "motif.literalShare",
+          "before": 0.13,
+          "after": 0.06
+        },
+        {
+          "metric": "motif.unrelatedShare",
+          "before": 0.28,
+          "after": 0.34
+        },
+        {
+          "metric": "texture.densityContrast",
+          "before": 0.96,
+          "after": 1.03
+        },
+        {
+          "metric": "texture.velocityContrast",
+          "before": 6.1,
+          "after": 12.3
+        },
+        {
+          "metric": "dynamics.velocitySd",
+          "before": 10.2,
+          "after": 15.1
+        },
+        {
+          "metric": "dynamics.velocityRange",
+          "before": 58,
+          "after": 82
+        },
+        {
+          "metric": "truePeak.truePeakDb",
+          "before": -3.2,
+          "after": -1.8
+        },
+        {
+          "metric": "truePeak.samplePeakDb",
+          "before": -3.2,
+          "after": -1.8
+        },
+        {
+          "metric": "lowBand.lowBandShare",
+          "before": 0.915,
+          "after": 0.904
+        },
+        {
+          "metric": "lowBand.subShare",
+          "before": 0.035,
+          "after": 0.034
+        },
+        {
+          "metric": "brightness.centroidHz",
+          "before": 684,
+          "after": 716
+        }
+      ]
+    }
+  ]
+}
