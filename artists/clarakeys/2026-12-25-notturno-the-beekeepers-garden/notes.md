@@ -65,3 +65,40 @@ All drafts were rendered with `node --import tsx/esm scripts/artist-render.ts --
 4. **Brightness margin:** centroid 1050 Hz is safe but the highest of the drafts; keep piano tenor voices soft and avoid louder viola peaks.
 5. **Rubato:** add phrase-end breaths at bars 7, 13, 17 and 21 and a smoother coda ritardando, as was done for the Dec 24 piece.
 6. **Cello countermelody:** in A2 make the cello line more imitative of the hook (it currently walks roots and thirds) to strengthen motivic unity.
+
+---
+
+## Iteration 2 (2026-12-26) — Focused Musical & Structural Revision (`iter-2`)
+
+- **Generator script:** `iter2.py` (26 bars + closing bar, 4/4, base tempo 84 BPM, 90.7 s rendered)
+- **Render & Gate:** rendered with `node --import tsx/esm scripts/artist-render.ts --artist clarakeys`, gated with `scripts/artist-gate.mjs --artist clarakeys`, and logged as `iter-2` via `scripts/artist-drafts.mjs revise`.
+
+### Before / After Metrics (`d1` -> `iter-2`)
+| Metric | Iter 1 (`d1`) | Iter 2 (`iter-2`) | Change |
+|---|---:|---:|---|
+| Gate score / hard fails / warnings | 100 / 0 / 0 | **100 / 0 / 0** | PASS |
+| Rendered length | 90.6 s | **90.7 s** | within 60–95 s |
+| Register ≥ C5 | 0.3% | **0.0%** | completely below C5 |
+| Register < C3 | 48.3% | **53.1%** | fuller low register |
+| Median / max pitch | 48 / 72 | **46 / 67** | warmer overall tessitura |
+| Strong-beat NCTs (`lib.check`) | 14 | **5** | all 5 are brief 8th-note sigh appoggiaturas |
+| `variedShare` | 0.50 | **0.62** | +0.12 stronger varied returns |
+| `unrelatedShare` | 0.50 | **0.38** | −0.12 well below 0.60 edge |
+| `literalShare` | 0.00 | **0.00** | zero literal copies |
+| `motif3Recurrence` | 0.35 | **0.31** | passes ≥ 0.30 |
+| `densityContrast` / `velocityContrast` | 0.98 / 33.2 | **1.08 / 33.6** | wider section contrast |
+| `lowBandShare` | 0.389 | **0.453** | +0.064 richer low end |
+| `centroidHz` (MP3 / WAV) | 1028 / 1050 Hz | **977 / 1005 Hz** | warmer, under 1 kHz |
+| LUFS / true peak | −16.0 / −2.1 dBTP | **−16.0 / −1.6 dBTP** | on target |
+
+### Musical Changes Made
+1. **Even-bar section alignment (6 + 6 + 6 + 4 + 4 + 1):** Iteration 1's 7-bar `A` section shifted every subsequent 2-bar phrase boundary by one bar. Restructuring into even-bar sections aligns every 2-bar phrase with the musical cadence and dropped `unrelatedShare` from 0.50 to 0.38 while lifting `variedShare` from 0.50 to 0.62.
+2. **Singing *cantabile* rhythm:** Replaced Iteration 1's square quarter-note lines (`1, 1, 1, 1` in 12 of 25 bars) with dotted-quarter + eighth-note sigh phrasing (`D4:1 F4:0.5 Eb4:0.5 D4:1.5 Bb3:0.5`) and eliminated the literal bar-12 restatement.
+3. **Strong-beat harmonic cleanup:** Placed chord tones cleanly on beats 1 and 3 across the piece, cutting strong-beat NCTs from 14 to 5 (leaving only five brief eighth-note sigh appoggiaturas that resolve immediately by step).
+4. **6-bar B section chamber duet:** Instead of dropping the viola out for two bars while the cello sings the hook in B-flat major, the viola now enters softly on beat 2 with a tender inner-voice duet echo (`Bb3–D4–C4 | A3–C4–Bb3–A3–F3`), followed by a 2-bar lyrical expansion (`Gm -> Eb`) and a smooth 2-bar transition back to G minor (`Cm -> D7`).
+5. **Imitative cello countermelody in A2:** Replaced the cello's root-and-third walking bass in A2 with an imitative rising-third sigh countermelody echoing the viola's hook across `Gm -> Eb -> Cm -> D7`.
+6. **Rubato, phrase-end breaths & warmer balance:** Added subtle beat-4 phrase-end breaths at cadence bars 6, 12, 18, and 22, a graduated coda ritardando (75 -> 71 -> 67 -> 63 -> 62 BPM), softer piano inner voices (`inner_scale=0.56`), balanced viola/cello volumes (`84 / 98`), and stronger low-octave piano bass (`bass_boost=1.40`).
+
+### Critique & What Day 3 (Final Polish) Should Check
+- The piece is now substantially more expressive, unified, and warmer than Iteration 1 while keeping a 100/100 gate score with zero warnings.
+- For Day 3 (`iter-3`), consider gently lifting `motif3Recurrence` from 0.31 toward ~0.38+ (for extra margin above the 0.30 soft floor), checking the transition out of A2 into the Coda for maximum emotional release, and verifying a final clean render, gate pass, GitHub push, and publish to `compose.grepawk.com`.
