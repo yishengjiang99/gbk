@@ -54,7 +54,7 @@
       "status": "pass",
       "value": {
         "tracks": 13,
-        "notes": 2735
+        "notes": 2872
       },
       "target": "gbk project JSON with tracks[] and notes[]",
       "score": 1
@@ -64,7 +64,7 @@
       "hard": true,
       "status": "pass",
       "value": {
-        "notes": 2735,
+        "notes": 2872,
         "tracks": 13
       },
       "target": "parses and has notes",
@@ -108,7 +108,7 @@
       "status": "pass",
       "value": {
         "pctNoteTimeAtOrAboveC5": 0,
-        "pctNoteTimeBelowC3": 71.7,
+        "pctNoteTimeBelowC3": 69.9,
         "medianPitch": 43,
         "maxPitch": 68
       },
@@ -122,8 +122,8 @@
       "hard": true,
       "status": "pass",
       "value": {
-        "motif3Recurrence": 0.61,
-        "unrelatedShare": 0.19,
+        "motif3Recurrence": 0.38,
+        "unrelatedShare": 0.48,
         "lead": "composite top voice"
       },
       "target": {
@@ -136,10 +136,10 @@
       "hard": false,
       "status": "pass",
       "value": {
-        "motif3Recurrence": 0.61,
-        "literalShare": 0.3,
+        "motif3Recurrence": 0.38,
+        "literalShare": 0,
         "variedShare": 0.52,
-        "unrelatedShare": 0.19,
+        "unrelatedShare": 0.48,
         "phrases2bar": 27
       },
       "target": {
@@ -155,9 +155,9 @@
       "hard": false,
       "status": "pass",
       "value": {
-        "densityContrast": 1.09,
+        "densityContrast": 1.03,
         "activeTrackRange": 7,
-        "velocityContrast": 29.7,
+        "velocityContrast": 33.7,
         "sections": 7,
         "sectionSource": "project.meta.sections"
       },
@@ -187,8 +187,8 @@
       "status": "pass",
       "value": {
         "lead": "composite top voice",
-        "velocitySd": 17.5,
-        "velocityRange": 79
+        "velocitySd": 18.2,
+        "velocityRange": 83
       },
       "target": {
         "leadVelocitySdMin": 6
@@ -200,7 +200,7 @@
       "hard": true,
       "status": "pass",
       "value": {
-        "lufs": -15.8
+        "lufs": -16.3
       },
       "target": {
         "min": -16.5,
@@ -226,8 +226,8 @@
       "hard": true,
       "status": "pass",
       "value": {
-        "lowBandShare": 0.449,
-        "subShare": 0.044
+        "lowBandShare": 0.467,
+        "subShare": 0.04
       },
       "target": {
         "min": 0.3
@@ -239,7 +239,7 @@
       "hard": true,
       "status": "pass",
       "value": {
-        "centroidHz": 780,
+        "centroidHz": 789,
         "presenceShare": 0.004,
         "airShare": 0
       },
@@ -253,31 +253,31 @@
     "audio": {
       "durationSec": 126.5,
       "sampleRate": 44100,
-      "lufs": -15.8,
+      "lufs": -16.3,
       "samplePeakDb": -1.4,
       "truePeakDb": -1.4,
-      "lowBandShare": 0.449,
-      "subShare": 0.044,
+      "lowBandShare": 0.467,
+      "subShare": 0.04,
       "presenceShare": 0.004,
       "airShare": 0,
-      "centroidHz": 780
+      "centroidHz": 789
     },
     "register": {
       "pctNoteTimeAtOrAboveC5": 0,
-      "pctNoteTimeBelowC3": 71.7,
+      "pctNoteTimeBelowC3": 69.9,
       "medianPitch": 43,
       "maxPitch": 68,
       "highTracks": []
     },
     "motif": {
       "lead": "composite top voice",
-      "leadNotes": 346,
-      "leadMedianPitch": 57,
-      "motif3Recurrence": 0.61,
+      "leadNotes": 344,
+      "leadMedianPitch": 58,
+      "motif3Recurrence": 0.38,
       "phrases2bar": 27,
-      "literalShare": 0.3,
+      "literalShare": 0,
       "variedShare": 0.52,
-      "unrelatedShare": 0.19
+      "unrelatedShare": 0.48
     },
     "texture": {
       "sectionSource": "project.meta.sections",
@@ -286,48 +286,48 @@
           "name": "Intro (sail-churn pulse)",
           "notesPerBeat": 8.8,
           "activeTracks": 6,
-          "meanVelocity": 71.7
+          "meanVelocity": 72.3
         },
         {
           "name": "A (primary hook statement & variations)",
-          "notesPerBeat": 10.15,
-          "activeTracks": 9,
-          "meanVelocity": 80
+          "notesPerBeat": 10.58,
+          "activeTracks": 10,
+          "meanVelocity": 80.6
         },
         {
-          "name": "A2 (handoff, countermelody & brass cushions)",
-          "notesPerBeat": 12.5,
+          "name": "A2 (handoff, arching countermelody & brass cushions)",
+          "notesPerBeat": 12.82,
           "activeTracks": 13,
-          "meanVelocity": 79.8
+          "meanVelocity": 81
         },
         {
           "name": "B (pastoral A-flat major episode)",
-          "notesPerBeat": 4.7,
+          "notesPerBeat": 4.56,
           "activeTracks": 7,
-          "meanVelocity": 61.9
+          "meanVelocity": 60.2
         },
         {
-          "name": "C (gusts: D-flat Lydian / C minor)",
-          "notesPerBeat": 6.35,
-          "activeTracks": 11,
-          "meanVelocity": 76.3
+          "name": "C (crosswinds: D-flat Lydian / C minor)",
+          "notesPerBeat": 9.1,
+          "activeTracks": 12,
+          "meanVelocity": 79.3
         },
         {
-          "name": "A3 (full low tutti & stretto canon)",
-          "notesPerBeat": 15.35,
+          "name": "A3 (full low tutti, stretto canon & luftpause)",
+          "notesPerBeat": 15.05,
           "activeTracks": 13,
-          "meanVelocity": 91.6
+          "meanVelocity": 93.9
         },
         {
           "name": "Coda (F major resolution)",
-          "notesPerBeat": 10.4,
+          "notesPerBeat": 10.54,
           "activeTracks": 13,
-          "meanVelocity": 90.6
+          "meanVelocity": 91.2
         }
       ],
-      "densityContrast": 1.09,
+      "densityContrast": 1.03,
       "activeTrackRange": 7,
-      "velocityContrast": 29.7
+      "velocityContrast": 33.7
     },
     "intro": {
       "fullTextureSec": 4.4,
@@ -336,9 +336,9 @@
     },
     "dynamics": {
       "lead": "composite top voice",
-      "leadNotes": 346,
-      "velocitySd": 17.5,
-      "velocityRange": 79
+      "leadNotes": 344,
+      "velocitySd": 18.2,
+      "velocityRange": 83
     }
   },
   "inputs": {

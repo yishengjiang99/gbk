@@ -594,5 +594,198 @@
     }
   ],
   "picked": "d2",
-  "revisions": []
+  "revisions": [
+    {
+      "name": "r1",
+      "note": "Iter 2: continuous 4-bar contrary viola countermelodies in A2/A3, zero exact 2-bar repeats (literalShare 0.30->0.00), antiphonal woodwind replies, 2+3 crosswind cross-rhythms and chromatic bassoons in C, CC11 phrase expression swells, tighter pizzicato staccato, and dramatic eighth-note luftpause before F-major Coda.",
+      "before": {
+        "ok": true,
+        "score": 100,
+        "hardFails": [],
+        "inputs": {
+          "project": "/workspace/maestro-wip/capriccio-of-the-windmill-sails/drafts/d2/project.json",
+          "midi": "/workspace/maestro-wip/capriccio-of-the-windmill-sails/drafts/d2/capriccio-of-the-windmill-sails.mid",
+          "audio": "/workspace/maestro-wip/capriccio-of-the-windmill-sails/drafts/d2/song.wav"
+        },
+        "values": {
+          "project.tracks": 13,
+          "project.notes": 2735,
+          "midi.notes": 2735,
+          "midi.tracks": 13,
+          "audio.durationSec": 126.5,
+          "audio.sampleRate": 44100,
+          "emptyTracks.count": 0,
+          "length.durationSec": 126.5,
+          "register.pctNoteTimeAtOrAboveC5": 0,
+          "register.pctNoteTimeBelowC3": 71.7,
+          "register.medianPitch": 43,
+          "register.maxPitch": 68,
+          "thematicReturn.motif3Recurrence": 0.61,
+          "thematicReturn.unrelatedShare": 0.19,
+          "motif.motif3Recurrence": 0.61,
+          "motif.literalShare": 0.3,
+          "motif.variedShare": 0.52,
+          "motif.unrelatedShare": 0.19,
+          "motif.phrases2bar": 27,
+          "texture.densityContrast": 1.09,
+          "texture.activeTrackRange": 7,
+          "texture.velocityContrast": 29.7,
+          "texture.sections": 7,
+          "intro.introSec": 4.4,
+          "intro.fullTextureSec": 4.4,
+          "intro.bpm": 136,
+          "dynamics.velocitySd": 17.5,
+          "dynamics.velocityRange": 79,
+          "loudness.lufs": -15.5,
+          "truePeak.truePeakDb": -1.2,
+          "truePeak.samplePeakDb": -1.2,
+          "lowBand.lowBandShare": 0.449,
+          "lowBand.subShare": 0.044,
+          "brightness.centroidHz": 808,
+          "brightness.presenceShare": 0.004,
+          "brightness.airShare": 0
+        }
+      },
+      "after": {
+        "ok": true,
+        "score": 100,
+        "hardFails": [],
+        "inputs": {
+          "project": "/workspace/maestro-wip/capriccio-of-the-windmill-sails/drafts/r1/project.json",
+          "midi": "/workspace/maestro-wip/capriccio-of-the-windmill-sails/drafts/r1/capriccio-of-the-windmill-sails.mid",
+          "audio": "/workspace/maestro-wip/capriccio-of-the-windmill-sails/drafts/r1/capriccio-of-the-windmill-sails.mp3"
+        },
+        "values": {
+          "project.tracks": 13,
+          "project.notes": 2872,
+          "midi.notes": 2872,
+          "midi.tracks": 13,
+          "audio.durationSec": 126.5,
+          "audio.sampleRate": 44100,
+          "emptyTracks.count": 0,
+          "length.durationSec": 126.5,
+          "register.pctNoteTimeAtOrAboveC5": 0,
+          "register.pctNoteTimeBelowC3": 69.9,
+          "register.medianPitch": 43,
+          "register.maxPitch": 68,
+          "thematicReturn.motif3Recurrence": 0.38,
+          "thematicReturn.unrelatedShare": 0.48,
+          "motif.motif3Recurrence": 0.38,
+          "motif.literalShare": 0,
+          "motif.variedShare": 0.52,
+          "motif.unrelatedShare": 0.48,
+          "motif.phrases2bar": 27,
+          "texture.densityContrast": 1.03,
+          "texture.activeTrackRange": 7,
+          "texture.velocityContrast": 33.7,
+          "texture.sections": 7,
+          "intro.introSec": 4.4,
+          "intro.fullTextureSec": 4.4,
+          "intro.bpm": 136,
+          "dynamics.velocitySd": 18.2,
+          "dynamics.velocityRange": 83,
+          "loudness.lufs": -16.3,
+          "truePeak.truePeakDb": -1.4,
+          "truePeak.samplePeakDb": -1.4,
+          "lowBand.lowBandShare": 0.467,
+          "lowBand.subShare": 0.04,
+          "brightness.centroidHz": 789,
+          "brightness.presenceShare": 0.004,
+          "brightness.airShare": 0
+        }
+      },
+      "changed": [
+        {
+          "metric": "project.notes",
+          "before": 2735,
+          "after": 2872
+        },
+        {
+          "metric": "midi.notes",
+          "before": 2735,
+          "after": 2872
+        },
+        {
+          "metric": "register.pctNoteTimeBelowC3",
+          "before": 71.7,
+          "after": 69.9
+        },
+        {
+          "metric": "thematicReturn.motif3Recurrence",
+          "before": 0.61,
+          "after": 0.38
+        },
+        {
+          "metric": "thematicReturn.unrelatedShare",
+          "before": 0.19,
+          "after": 0.48
+        },
+        {
+          "metric": "motif.motif3Recurrence",
+          "before": 0.61,
+          "after": 0.38
+        },
+        {
+          "metric": "motif.literalShare",
+          "before": 0.3,
+          "after": 0
+        },
+        {
+          "metric": "motif.unrelatedShare",
+          "before": 0.19,
+          "after": 0.48
+        },
+        {
+          "metric": "texture.densityContrast",
+          "before": 1.09,
+          "after": 1.03
+        },
+        {
+          "metric": "texture.velocityContrast",
+          "before": 29.7,
+          "after": 33.7
+        },
+        {
+          "metric": "dynamics.velocitySd",
+          "before": 17.5,
+          "after": 18.2
+        },
+        {
+          "metric": "dynamics.velocityRange",
+          "before": 79,
+          "after": 83
+        },
+        {
+          "metric": "loudness.lufs",
+          "before": -15.5,
+          "after": -16.3
+        },
+        {
+          "metric": "truePeak.truePeakDb",
+          "before": -1.2,
+          "after": -1.4
+        },
+        {
+          "metric": "truePeak.samplePeakDb",
+          "before": -1.2,
+          "after": -1.4
+        },
+        {
+          "metric": "lowBand.lowBandShare",
+          "before": 0.449,
+          "after": 0.467
+        },
+        {
+          "metric": "lowBand.subShare",
+          "before": 0.044,
+          "after": 0.04
+        },
+        {
+          "metric": "brightness.centroidHz",
+          "before": 808,
+          "after": 789
+        }
+      ]
+    }
+  ]
 }

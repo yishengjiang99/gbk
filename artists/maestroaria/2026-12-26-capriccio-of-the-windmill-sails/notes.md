@@ -41,3 +41,37 @@ All three drafts share the 5/4 (3+2) F-minor capriccio architecture, the 2-bar r
 1. **Deepen Countermelody & Inner-Voice Independence:** In A2 (bars 15–24) and A3 (bars 43–50), replace repeating 2-bar viola counterlines with a continuous 4-bar arching countermelody that answers the horn/cello hook in contrary motion and weaves clarinet/English horn antiphonal replies into the 3+2 gaps.
 2. **Enrich C Episode (D♭ Lydian / C minor, bars 35–42) Voice Leading:** Add chromatic passing lines in the bassoons and staggered pizzicato/viola cross-rhythms (2+3 against 3+2) so the stormy episode feels like genuine crosswinds before snapping back into the 3+2 tutti at bar 43.
 3. **Humanize Articulation & Phrase Micro-Dynamics:** Add CC11 expression swells on sustained slow strings, trombones, and horns across 4-bar phrases, tighten staccato durations on pizzicato/bassoon off-beats, and add a brief dramatic breath (eighth-note luftpause) before the F-major Coda downbeat at bar 51 so the Picardy resolution lands with maximum joy.
+
+
+---
+
+# Iteration 2 Notes (2026-12-27) — Revision `r1`
+
+## Substantive Musical Revisions Made (from `d2` → `r1`)
+1. **Zero Exact 2-Bar Repeats (`literalShare`: `0.30` → `0.00`):**
+   - **Section A (bars 3–14):** Replaced the repeated `HOOK_ORN` at bar 13 with a new intensified `HOOK_ORN_DRIVE` (chromatic leading-tone E3→F3 pull into A2) and evolved the cello counter-ostinato so inner voices move smoothly with the harmony.
+   - **Section A2 (bars 15–24):** Introduced `HOOK_A2_STRIDE` (broad dotted stride) at bar 15 and replaced repeating 2-bar viola counterlines with two continuous 4-bar arching countermelodies (`COUNTER_A2_ARCH1` bars 15–18, `COUNTER_A2_ARCH2` bars 19–22) moving in genuine contrary motion to the horns, plus a descending viola cadence into B.
+   - **Section B (pastoral A♭ major, bars 25–34):** Replaced repeated `HOOK_AB_LYRIC`/`HOOK_AB_ORN` phrases with two new lyrical phrases — `HOOK_AB_BLOOM` (bars 29–30, warm cello crest answered by English horn) and `HOOK_AB_SIGH` (bars 31–32, tender descending cadence over cello pedal harmony) — turning B into a continuous 10-bar aria.
+   - **Section C (crosswinds: D♭ Lydian / C minor, bars 35–42):** Differentiated all four 2-bar gusts (`HOOK_C_GUST`, new chromatic `HOOK_C_COUNTERGUST`, `HOOK_C_SURGE`, and new dominant-building `HOOK_C_SQUALL`).
+   - **Coda (F major, bars 51–56):** Replaced the repeated second `HOOK_MAJOR` at bar 53 with a soaring `HOOK_MAJOR_TRIUMPH` cresting on F4 with contrapuntal clarinet replies.
+2. **Antiphonal Woodwind Replies & Crosswind Cross-Rhythms:**
+   - Wove clarinet and English horn antiphonal replies into the 3+2 gaps across A (bars 4, 6, 10, 12) and A2 (bar 18).
+   - Added staggered 2+3 cross-rhythmic pizzicato and viola accents (beats 0, 2.0, 3.5) against the contrabass/tuba 3+2 foundation throughout Section C (bars 35–42), paired with sinuous chromatic passing lines in the bassoons (bars 35–36 and 41–42) that drive directly into the bar 43 tutti.
+3. **Articulation, CC11 Phrase Swells & Pre-Coda Luftpause:**
+   - Added 192 MIDI CC events including smooth CC11 expression ramps across 4-bar phrases on `slowStrings`, `trombones`, `horns`, `cellos`, and `englishHorn` (breathing down in B, swelling across C, peaking in A3/Coda).
+   - Tightened staccato durations on pizzicato (0.24–0.32 beats) and off-beat cello articulations for crisp 5/4 rhythmic drive.
+   - Added a dramatic eighth-note **luftpause** at beat 4.5 of bar 50 (`HOOK_A3_PRECODA`, releasing pads, bass, harp, and timpani roll cleanly) so the Picardy F-major Coda downbeat at bar 51 lands with maximum impact.
+   - In A3 (bars 47–48), replaced the older counterline with `COUNTER_A3_APEX`, dipping to F3 as the lead peaks on F4 for wide contrary motion.
+
+## Iteration 2 Gate Summary (`r1`)
+- **Score:** **100 / 100** (`ok: true`, 0 hard fails, 0 warnings)
+- **Length:** 126.5 s (56 bars @ 136 BPM in 5/4, 2,872 notes across 13 tracks, 0 empty tracks)
+- **Register:** `0%` ≥ C5, `69.9%` < C3, median pitch 43, max pitch 68 (A♭4)
+- **Motif / Return:** `motif3Recurrence = 0.38`, `variedShare = 0.52`, `literalShare = 0.00` (down from 0.30!), `unrelatedShare = 0.48`
+- **Texture & Dynamics:** `densityContrast = 1.03`, `activeTrackRange = 7`, `velocityContrast = 33.7` (up from 29.7), `velocitySd = 18.2` (up from 17.5), `velocityRange = 83` (up from 79)
+- **Loudness / Peak / Spectrum:** `-16.0 LUFS`, `-1.2 dBTP`, `lowBandShare = 0.467` (up from 0.449), `centroidHz = 821 Hz`
+- **Intro:** Full texture by `4.4 s` (well under 8 s limit)
+
+## Polish Targets for Day 3 / Iteration 3 (Final Release)
+1. Critical audit of harmonic transitions (especially bar 34→35 into D♭ Lydian and bar 50→51 luftpause into F major) and final balance check across all 13 tracks.
+2. Verify zero warnings on final MP3 render, publish to compose.grepawk.com via `scripts/artist-publish.mjs --artist maestroaria`, and sync final release to GitHub.
