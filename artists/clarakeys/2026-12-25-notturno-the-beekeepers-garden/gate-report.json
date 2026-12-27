@@ -54,7 +54,7 @@
       "status": "pass",
       "value": {
         "tracks": 3,
-        "notes": 403
+        "notes": 409
       },
       "target": "gbk project JSON with tracks[] and notes[]",
       "score": 1
@@ -64,7 +64,7 @@
       "hard": true,
       "status": "pass",
       "value": {
-        "notes": 403,
+        "notes": 409,
         "tracks": 3
       },
       "target": "parses and has notes",
@@ -75,7 +75,7 @@
       "hard": true,
       "status": "pass",
       "value": {
-        "durationSec": 90.7,
+        "durationSec": 90.9,
         "sampleRate": 44100
       },
       "target": "the final gbk render (MP3 or WAV)",
@@ -94,7 +94,7 @@
       "hard": true,
       "status": "pass",
       "value": {
-        "durationSec": 90.7,
+        "durationSec": 90.9,
         "from": "render"
       },
       "target": {
@@ -108,7 +108,7 @@
       "status": "pass",
       "value": {
         "pctNoteTimeAtOrAboveC5": 0,
-        "pctNoteTimeBelowC3": 53.1,
+        "pctNoteTimeBelowC3": 53,
         "medianPitch": 46,
         "maxPitch": 67
       },
@@ -155,9 +155,9 @@
       "hard": false,
       "status": "pass",
       "value": {
-        "densityContrast": 1.08,
+        "densityContrast": 0.98,
         "activeTrackRange": 1,
-        "velocityContrast": 33.6,
+        "velocityContrast": 35,
         "sections": 6,
         "sectionSource": "project.meta.sections"
       },
@@ -187,7 +187,7 @@
       "status": "pass",
       "value": {
         "lead": "Viola",
-        "velocitySd": 10.6,
+        "velocitySd": 11.2,
         "velocityRange": 55
       },
       "target": {
@@ -200,7 +200,7 @@
       "hard": true,
       "status": "pass",
       "value": {
-        "lufs": -16
+        "lufs": -16.3
       },
       "target": {
         "min": -17,
@@ -213,8 +213,8 @@
       "hard": true,
       "status": "pass",
       "value": {
-        "truePeakDb": -1.4,
-        "samplePeakDb": -1.4
+        "truePeakDb": -1.5,
+        "samplePeakDb": -1.5
       },
       "target": {
         "maxDb": -1
@@ -226,7 +226,7 @@
       "hard": true,
       "status": "pass",
       "value": {
-        "lowBandShare": 0.453,
+        "lowBandShare": 0.451,
         "subShare": 0.001
       },
       "target": {
@@ -239,7 +239,7 @@
       "hard": true,
       "status": "pass",
       "value": {
-        "centroidHz": 1005,
+        "centroidHz": 974,
         "presenceShare": 0.006,
         "airShare": 0
       },
@@ -251,27 +251,27 @@
   ],
   "measured": {
     "audio": {
-      "durationSec": 90.7,
+      "durationSec": 90.9,
       "sampleRate": 44100,
-      "lufs": -16,
-      "samplePeakDb": -1.4,
-      "truePeakDb": -1.4,
-      "lowBandShare": 0.453,
+      "lufs": -16.3,
+      "samplePeakDb": -1.5,
+      "truePeakDb": -1.5,
+      "lowBandShare": 0.451,
       "subShare": 0.001,
       "presenceShare": 0.006,
       "airShare": 0,
-      "centroidHz": 1005
+      "centroidHz": 974
     },
     "register": {
       "pctNoteTimeAtOrAboveC5": 0,
-      "pctNoteTimeBelowC3": 53.1,
+      "pctNoteTimeBelowC3": 53,
       "medianPitch": 46,
       "maxPitch": 67,
       "highTracks": []
     },
     "motif": {
       "lead": "Viola",
-      "leadNotes": 127,
+      "leadNotes": 131,
       "leadMedianPitch": 60,
       "motif3Recurrence": 0.31,
       "phrases2bar": 13,
@@ -290,9 +290,9 @@
         },
         {
           "name": "A1, cello enters",
-          "notesPerBeat": 4.5,
+          "notesPerBeat": 4.54,
           "activeTracks": 3,
-          "meanVelocity": 68.8
+          "meanVelocity": 69
         },
         {
           "name": "B, Bb major duet",
@@ -308,20 +308,20 @@
         },
         {
           "name": "Coda",
-          "notesPerBeat": 2.88,
+          "notesPerBeat": 3.13,
           "activeTracks": 3,
-          "meanVelocity": 54.5
+          "meanVelocity": 54.2
         },
         {
           "name": "end",
-          "notesPerBeat": 1.25,
-          "activeTracks": 2,
-          "meanVelocity": 42.2
+          "notesPerBeat": 1.5,
+          "activeTracks": 3,
+          "meanVelocity": 40.8
         }
       ],
-      "densityContrast": 1.08,
+      "densityContrast": 0.98,
       "activeTrackRange": 1,
-      "velocityContrast": 33.6
+      "velocityContrast": 35
     },
     "intro": {
       "fullTextureSec": 0,
@@ -331,14 +331,14 @@
     },
     "dynamics": {
       "lead": "Viola",
-      "leadNotes": 127,
-      "velocitySd": 10.6,
+      "leadNotes": 131,
+      "velocitySd": 11.2,
       "velocityRange": 55
     }
   },
   "inputs": {
-    "project": "/workspace/clara-weekly/current/iter2/project.json",
-    "midi": "/workspace/clara-weekly/current/iter2/iter2.mid",
-    "audio": "/workspace/clara-weekly/current/iter2/song.wav"
+    "project": "/workspace/clara-weekly/current/project.json",
+    "midi": "/workspace/clara-weekly/current/notturno-the-beekeepers-garden.mid",
+    "audio": "/workspace/clara-weekly/current/notturno-the-beekeepers-garden.mp3"
   }
 }

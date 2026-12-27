@@ -823,6 +823,170 @@
           "after": 0.006
         }
       ]
+    },
+    {
+      "name": "iter-3",
+      "note": "Day 3 final polish: vocal F#3 leading-tone cadences in bars 2 and 12, closing coda sigh echo (G3-Bb3-A3-G3), sustained cello G2 on final tonic, 3-point cello CC11 bow shaping and morendo taper",
+      "before": {
+        "ok": true,
+        "score": 100,
+        "hardFails": [],
+        "inputs": {
+          "project": "/workspace/clara-weekly/current/iter2/project.json",
+          "midi": "/workspace/clara-weekly/current/iter2/iter2.mid",
+          "audio": "/workspace/clara-weekly/current/iter2/iter2.mp3"
+        },
+        "values": {
+          "project.tracks": 3,
+          "project.notes": 403,
+          "midi.notes": 403,
+          "midi.tracks": 3,
+          "audio.durationSec": 90.7,
+          "audio.sampleRate": 44100,
+          "emptyTracks.count": 0,
+          "length.durationSec": 90.7,
+          "register.pctNoteTimeAtOrAboveC5": 0,
+          "register.pctNoteTimeBelowC3": 53.1,
+          "register.medianPitch": 46,
+          "register.maxPitch": 67,
+          "thematicReturn.motif3Recurrence": 0.31,
+          "thematicReturn.unrelatedShare": 0.38,
+          "motif.motif3Recurrence": 0.31,
+          "motif.literalShare": 0,
+          "motif.variedShare": 0.62,
+          "motif.unrelatedShare": 0.38,
+          "motif.phrases2bar": 13,
+          "texture.densityContrast": 1.08,
+          "texture.activeTrackRange": 1,
+          "texture.velocityContrast": 33.6,
+          "texture.sections": 6,
+          "intro.introSec": 0,
+          "intro.leadEntrySec": 0,
+          "intro.fullTextureSec": 0,
+          "intro.bpm": 84,
+          "dynamics.velocitySd": 10.6,
+          "dynamics.velocityRange": 55,
+          "loudness.lufs": -16.3,
+          "truePeak.truePeakDb": -1.6,
+          "truePeak.samplePeakDb": -1.6,
+          "lowBand.lowBandShare": 0.453,
+          "lowBand.subShare": 0.001,
+          "brightness.centroidHz": 977,
+          "brightness.presenceShare": 0.006,
+          "brightness.airShare": 0
+        }
+      },
+      "after": {
+        "ok": true,
+        "score": 100,
+        "hardFails": [],
+        "inputs": {
+          "project": "/workspace/clara-weekly/current/iter3/project.json",
+          "midi": "/workspace/clara-weekly/current/iter3/iter3.mid",
+          "audio": "/workspace/clara-weekly/current/iter3/notturno-the-beekeepers-garden.mp3"
+        },
+        "values": {
+          "project.tracks": 3,
+          "project.notes": 409,
+          "midi.notes": 409,
+          "midi.tracks": 3,
+          "audio.durationSec": 90.9,
+          "audio.sampleRate": 44100,
+          "emptyTracks.count": 0,
+          "length.durationSec": 90.9,
+          "register.pctNoteTimeAtOrAboveC5": 0,
+          "register.pctNoteTimeBelowC3": 53,
+          "register.medianPitch": 46,
+          "register.maxPitch": 67,
+          "thematicReturn.motif3Recurrence": 0.31,
+          "thematicReturn.unrelatedShare": 0.38,
+          "motif.motif3Recurrence": 0.31,
+          "motif.literalShare": 0,
+          "motif.variedShare": 0.62,
+          "motif.unrelatedShare": 0.38,
+          "motif.phrases2bar": 13,
+          "texture.densityContrast": 0.98,
+          "texture.activeTrackRange": 1,
+          "texture.velocityContrast": 35,
+          "texture.sections": 6,
+          "intro.introSec": 0,
+          "intro.leadEntrySec": 0,
+          "intro.fullTextureSec": 0,
+          "intro.bpm": 84,
+          "dynamics.velocitySd": 11.2,
+          "dynamics.velocityRange": 55,
+          "loudness.lufs": -16.3,
+          "truePeak.truePeakDb": -1.5,
+          "truePeak.samplePeakDb": -1.5,
+          "lowBand.lowBandShare": 0.451,
+          "lowBand.subShare": 0.001,
+          "brightness.centroidHz": 974,
+          "brightness.presenceShare": 0.006,
+          "brightness.airShare": 0
+        }
+      },
+      "changed": [
+        {
+          "metric": "project.notes",
+          "before": 403,
+          "after": 409
+        },
+        {
+          "metric": "midi.notes",
+          "before": 403,
+          "after": 409
+        },
+        {
+          "metric": "audio.durationSec",
+          "before": 90.7,
+          "after": 90.9
+        },
+        {
+          "metric": "length.durationSec",
+          "before": 90.7,
+          "after": 90.9
+        },
+        {
+          "metric": "register.pctNoteTimeBelowC3",
+          "before": 53.1,
+          "after": 53
+        },
+        {
+          "metric": "texture.densityContrast",
+          "before": 1.08,
+          "after": 0.98
+        },
+        {
+          "metric": "texture.velocityContrast",
+          "before": 33.6,
+          "after": 35
+        },
+        {
+          "metric": "dynamics.velocitySd",
+          "before": 10.6,
+          "after": 11.2
+        },
+        {
+          "metric": "truePeak.truePeakDb",
+          "before": -1.6,
+          "after": -1.5
+        },
+        {
+          "metric": "truePeak.samplePeakDb",
+          "before": -1.6,
+          "after": -1.5
+        },
+        {
+          "metric": "lowBand.lowBandShare",
+          "before": 0.453,
+          "after": 0.451
+        },
+        {
+          "metric": "brightness.centroidHz",
+          "before": 977,
+          "after": 974
+        }
+      ]
     }
   ]
 }

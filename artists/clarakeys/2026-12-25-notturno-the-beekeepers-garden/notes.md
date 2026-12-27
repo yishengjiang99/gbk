@@ -102,3 +102,31 @@ All drafts were rendered with `node --import tsx/esm scripts/artist-render.ts --
 ### Critique & What Day 3 (Final Polish) Should Check
 - The piece is now substantially more expressive, unified, and warmer than Iteration 1 while keeping a 100/100 gate score with zero warnings.
 - For Day 3 (`iter-3`), consider gently lifting `motif3Recurrence` from 0.31 toward ~0.38+ (for extra margin above the 0.30 soft floor), checking the transition out of A2 into the Coda for maximum emotional release, and verifying a final clean render, gate pass, GitHub push, and publish to `compose.grepawk.com`.
+
+---
+
+## Iteration 3 (2026-12-27) — Final Polish & Publish (`iter-3`)
+
+- **Generator script:** `iter3.py` (26 bars + closing bar, 4/4, base tempo 84 BPM, 90.9 s rendered)
+- **Render & Gate:** rendered with `node --import tsx/esm scripts/artist-render.ts --artist clarakeys`, gated with `scripts/artist-gate.mjs --artist clarakeys`, and logged as `iter-3` via `scripts/artist-drafts.mjs revise`.
+- **Published:** https://compose.grepawk.com/s/notturno-in-g-minor-the-beekeeper-s-garden-pw34md3v (under `@clarakeys`, label `classical`, tags `chamber, nocturne, viola, cello, piano, g-minor`, `prompt_shared: true`).
+
+### Before / After Metrics (`iter-2` -> `iter-3`)
+| Metric | Iter 2 (`iter-2`) | Iter 3 (`iter-3`) | Change |
+|---|---:|---:|---|
+| Gate score / hard fails / warnings | 100 / 0 / 0 | **100 / 0 / 0** | PASS |
+| Rendered length | 90.7 s | **90.9 s** | within 60–95 s |
+| Register ≥ C5 / < C3 | 0.0% / 53.1% | **0.0% / 53.0%** | completely below C5, rich low end |
+| Median / max pitch | 46 / 67 | **46 / 67** | warm alto/bass tessitura |
+| `variedShare` / `unrelatedShare` / `literalShare` | 0.62 / 0.38 / 0.00 | **0.62 / 0.38 / 0.00** | strong varied returns, zero copies |
+| `motif3Recurrence` | 0.31 | **0.31** | passes ≥ 0.30 |
+| `velocityContrast` / lead `velocitySd` | 33.6 / 10.6 | **35.0 / 11.2** | wider expressive dynamic range |
+| `lowBandShare` | 0.453 | **0.451** | rich low end (floor 0.25) |
+| `centroidHz` | 977 Hz | **974 Hz** | even warmer, under 1 kHz |
+| LUFS / true peak | −16.0 / −1.6 dBTP | **−16.3 / −1.5 dBTP** | centered in −17…−15 LUFS window |
+
+### Final Polish Changes Made
+1. **Vocal cadence phrasing (bars 2 & 12):** Replaced static repeated `A3` stalls at the ends of bars 2 and 12 with expressive `F#3` leading-tone motion (`C4–Bb3–A3–F#3–G3` and `C4–Bb3–A3–F#3–A3`) for more natural *cantabile* breathing into the next phrase.
+2. **Closing coda motivic echo:** Replaced the plain held `G3:3 r:1` in bar 26 with a quiet final sigh echoing the piece's rising-third motif (`G3–Bb3–A3–G3`) over a warm cello `G2–D3` open fifth.
+3. **Resonant final tonic close:** Sustained the cello's low `G2` through the closing bar alongside the viola's `G3` and the piano's rolled low G-minor chord instead of dropping the cello out on the final measure.
+4. **Cello bow-shaping & *morendo* taper:** Upgraded the cello's CC11 expression curve from 2 points to 3 points per bar (matching the viola's swell-and-taper) and added a gentle *morendo* fade on both strings across the final bar, widening dynamic contrast (`velocityContrast` 33.6 -> 35.0, lead `velocitySd` 10.6 -> 11.2).
