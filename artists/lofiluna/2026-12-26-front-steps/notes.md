@@ -41,3 +41,33 @@
 - Deepen hook variations in A2 and B so `variedShare` rises from 0.21 toward ~0.30+ with natural nylon guitar micro-timing and subtle grace/slide phrasing.
 - Refine B-section Rhodes voicings (guide-tone inner-voice motion on Bb13sus4 -> Bb13 and C9 -> Fm9) and add tasteful bass turnarounds at bars 12, 20, 36, and 52.
 - Give the Tenor Sax countermelody more tailored chord-tone answers in B and A2 so it converses with the guitar rather than repeating two fixed cells.
+
+## Iteration 2 (2026-12-27) — Revision r1 (Musical Depth, Variation & Groove Polish)
+
+### Musical changes made
+1. **Hook & melody variations (zero literal repeats):**
+   - Replaced the duplicate `hookOrn` at bar 45 with a fresh varied return (`hookA2Lift` with a warm low `Bb3` pickup and `Ab4->G4` suspension) and replaced the duplicate `ans2` at bar 49 with a winding cadence (`ans2Final`).
+   - Refined `hookOrn`, `hookFill`, `a2Shift`, `hookA2`, and `outroHook` so the signature `Eb4->G4->Bb4->G4->F4` rhythmic-melodic fingerprint recurs organically while every return has a distinct tail or ornament.
+   - Connected `b2` as a melodic sequence a 3rd below `b1` for stronger thematic unity in the B section.
+   - Result: `variedShare` rose **0.21 -> 0.57**, `literalShare` dropped **0.29 -> 0.00**, `motif3Recurrence` rose **0.32 -> 0.34**, and `unrelatedShare` dropped **0.50 -> 0.43**.
+2. **Tenor Sax call-and-response (7 tailored answers):**
+   - Replaced the two repeated 5-note cells (`c1`/`c2`) with 7 distinct, chord-tailored smoky low-register answers (D3–C4, MIDI 50–60) across bars 23, 27, 31, 35, 43, 47, and 51 (e.g., landing on the 13th G3 over `Bb13`, soft descending sigh into the A2 breakdown at bar 35, and tender fading echo into the Outro at bar 51).
+3. **Harmony & Rhodes voice leading:**
+   - Differentiated `Ebmaj9`, `Bb13`, and `Gm7` (which previously shared identical voicings) into true jazz guide-tone voicings: `Bb13` now uses `Ab2+D3+F3+G3`, `Gm7` uses `Bb2+D3+F3+A3` (Gm9 color), `F9` uses `A2+C3+Eb3+G3`.
+   - Added `Bb13sus4 -> Bb13` inner-voice resolution on beat 3 (step 10) in A/A2 and subtle upper-voice pickups into the next chord in B.
+4. **Upright Bass & Soft Boom Kit groove:**
+   - Fixed the B-section walking bass to use each chord's true 3rd (major 3rd on `Abmaj9`/`Ebmaj9`/`Bb13`/`C9`/`F9`, minor 3rd on `Cm9`/`Fm9`/`Gm7`) instead of a generic +3 semitones, and added 4-note walking turnarounds at bars 12, 20, 36, and 52.
+   - Added subtle lo-fi ghost rim notes on odd 16ths (vel 29–36), natural micro-timing humanization on drums/comp/bass/sax, and soft tom/rim transition fills at bars 12, 20, 36, and 38.
+5. **Section texture & spectral warmth:**
+   - Dropped Warm Pad in Intro (bars 1–4) and Outro (bars 53–56) so the track opens and closes with an intimate 3-track acoustic pocket before expanding to 5 tracks in A and 6 tracks in B/A2 (`densityContrast` **0.94 -> 1.07**).
+   - Opened low-pass filters slightly (Nylon Lead 1.95 -> 2.40 kHz, Rhodes 1.75 -> 2.10 kHz, Tenor Sax 1.75 -> 2.05 kHz, Drums 1.60 -> 1.95 kHz, Bass 1.10 -> 1.15 kHz) for cleaner fingerstyle pluck and Rhodes warmth while keeping 0% of pitched notes >= C5.
+
+### Before / After Gate Metrics (`d2` -> `r1`)
+- **Gate:** PASS 100 -> **PASS 100** (0 hard fails, 0 warnings)
+- **Hook & motif:** `motif3Recurrence` 0.32 -> **0.34**, `variedShare` 0.21 -> **0.57**, `literalShare` 0.29 -> **0.00**, `unrelatedShare` 0.50 -> **0.43**
+- **Texture & dynamics:** `densityContrast` 0.94 -> **1.07**, `leadVelocitySd` 10.6 -> **11.1** (range 50 -> **54**)
+- **Register & low end:** `>=C5` 0% -> **0%**, `<C3` 20.3% -> **21.9%**, `lowBandShare` 0.814 -> **0.835**, `subShare` 0.106 -> **0.095**, `centroidHz` 422 -> **441 Hz**
+- **Loudness & peak:** `-16.3 LUFS`, `-1.5 dBTP`, duration **163.1 s**
+
+### Plan for Iteration 3 (2026-12-28 — Final Polish & Publish)
+- Final listening/metric check, minor mix or turnaround polish if needed, verify gate PASS, push final commit to `yishengjiang99/gbk`, and publish to `compose.grepawk.com` via `scripts/artist-publish.mjs`.
