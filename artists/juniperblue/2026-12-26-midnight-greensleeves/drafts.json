@@ -796,6 +796,215 @@
           "after": 716
         }
       ]
+    },
+    {
+      "name": "r2",
+      "note": "Day 2: phrasing breaths/sustains/anticipations, hand-written tenor & piano solos, trading twos, bass-feature breakdown, vibes countermelody on final B, warmer mid-forward balance",
+      "before": {
+        "ok": true,
+        "score": 100,
+        "hardFails": [],
+        "inputs": {
+          "project": "/workspace/juniper-weekly/2026-12-26-midnight-greensleeves/r1/project.json",
+          "midi": "/workspace/juniper-weekly/2026-12-26-midnight-greensleeves/r1/midnight_greensleeves.mid",
+          "audio": "/workspace/juniper-weekly/2026-12-26-midnight-greensleeves/r1/song.wav"
+        },
+        "values": {
+          "project.tracks": 5,
+          "project.notes": 1762,
+          "midi.notes": 1762,
+          "midi.tracks": 5,
+          "audio.durationSec": 129.8,
+          "audio.sampleRate": 44100,
+          "emptyTracks.count": 0,
+          "length.durationSec": 129.8,
+          "register.pctNoteTimeAtOrAboveC5": 0,
+          "register.pctNoteTimeBelowC3": 16,
+          "register.medianPitch": 57,
+          "register.maxPitch": 70,
+          "thematicReturn.motif3Recurrence": 0.31,
+          "thematicReturn.unrelatedShare": 0.34,
+          "motif.motif3Recurrence": 0.31,
+          "motif.literalShare": 0.06,
+          "motif.variedShare": 0.59,
+          "motif.unrelatedShare": 0.34,
+          "motif.phrases2bar": 32,
+          "texture.densityContrast": 1.03,
+          "texture.activeTrackRange": 2,
+          "texture.velocityContrast": 12.3,
+          "texture.sections": 12,
+          "intro.introSec": 1.4,
+          "intro.leadEntrySec": 2.3,
+          "intro.fullTextureSec": 1.4,
+          "intro.bpm": 132,
+          "dynamics.velocitySd": 15.1,
+          "dynamics.velocityRange": 82,
+          "loudness.lufs": -16,
+          "truePeak.truePeakDb": -1.8,
+          "truePeak.samplePeakDb": -1.8,
+          "lowBand.lowBandShare": 0.904,
+          "lowBand.subShare": 0.034,
+          "brightness.centroidHz": 716,
+          "brightness.presenceShare": 0.002,
+          "brightness.airShare": 0
+        }
+      },
+      "after": {
+        "ok": true,
+        "score": 100,
+        "hardFails": [],
+        "inputs": {
+          "project": "/workspace/juniper-weekly/2026-12-26-midnight-greensleeves/r2/project.json",
+          "midi": "/workspace/juniper-weekly/2026-12-26-midnight-greensleeves/r2/midnight_greensleeves.mid",
+          "audio": "/workspace/juniper-weekly/2026-12-26-midnight-greensleeves/r2/song.wav"
+        },
+        "values": {
+          "project.tracks": 5,
+          "project.notes": 1716,
+          "midi.notes": 1716,
+          "midi.tracks": 5,
+          "audio.durationSec": 129.8,
+          "audio.sampleRate": 44100,
+          "emptyTracks.count": 0,
+          "length.durationSec": 129.8,
+          "register.pctNoteTimeAtOrAboveC5": 0,
+          "register.pctNoteTimeBelowC3": 17,
+          "register.medianPitch": 56,
+          "register.maxPitch": 70,
+          "thematicReturn.motif3Recurrence": 0.3,
+          "thematicReturn.unrelatedShare": 0.52,
+          "motif.motif3Recurrence": 0.3,
+          "motif.literalShare": 0.13,
+          "motif.variedShare": 0.35,
+          "motif.unrelatedShare": 0.52,
+          "motif.phrases2bar": 31,
+          "texture.densityContrast": 0.97,
+          "texture.activeTrackRange": 2,
+          "texture.velocityContrast": 13.5,
+          "texture.sections": 13,
+          "intro.introSec": 1.4,
+          "intro.leadEntrySec": 2.3,
+          "intro.fullTextureSec": 1.4,
+          "intro.bpm": 132,
+          "dynamics.velocitySd": 14.1,
+          "dynamics.velocityRange": 82,
+          "loudness.lufs": -16,
+          "truePeak.truePeakDb": -1.2,
+          "truePeak.samplePeakDb": -1.2,
+          "lowBand.lowBandShare": 0.847,
+          "lowBand.subShare": 0.037,
+          "brightness.centroidHz": 833,
+          "brightness.presenceShare": 0.006,
+          "brightness.airShare": 0
+        }
+      },
+      "changed": [
+        {
+          "metric": "project.notes",
+          "before": 1762,
+          "after": 1716
+        },
+        {
+          "metric": "midi.notes",
+          "before": 1762,
+          "after": 1716
+        },
+        {
+          "metric": "register.pctNoteTimeBelowC3",
+          "before": 16,
+          "after": 17
+        },
+        {
+          "metric": "register.medianPitch",
+          "before": 57,
+          "after": 56
+        },
+        {
+          "metric": "thematicReturn.motif3Recurrence",
+          "before": 0.31,
+          "after": 0.3
+        },
+        {
+          "metric": "thematicReturn.unrelatedShare",
+          "before": 0.34,
+          "after": 0.52
+        },
+        {
+          "metric": "motif.motif3Recurrence",
+          "before": 0.31,
+          "after": 0.3
+        },
+        {
+          "metric": "motif.literalShare",
+          "before": 0.06,
+          "after": 0.13
+        },
+        {
+          "metric": "motif.variedShare",
+          "before": 0.59,
+          "after": 0.35
+        },
+        {
+          "metric": "motif.unrelatedShare",
+          "before": 0.34,
+          "after": 0.52
+        },
+        {
+          "metric": "motif.phrases2bar",
+          "before": 32,
+          "after": 31
+        },
+        {
+          "metric": "texture.densityContrast",
+          "before": 1.03,
+          "after": 0.97
+        },
+        {
+          "metric": "texture.velocityContrast",
+          "before": 12.3,
+          "after": 13.5
+        },
+        {
+          "metric": "texture.sections",
+          "before": 12,
+          "after": 13
+        },
+        {
+          "metric": "dynamics.velocitySd",
+          "before": 15.1,
+          "after": 14.1
+        },
+        {
+          "metric": "truePeak.truePeakDb",
+          "before": -1.8,
+          "after": -1.2
+        },
+        {
+          "metric": "truePeak.samplePeakDb",
+          "before": -1.8,
+          "after": -1.2
+        },
+        {
+          "metric": "lowBand.lowBandShare",
+          "before": 0.904,
+          "after": 0.847
+        },
+        {
+          "metric": "lowBand.subShare",
+          "before": 0.034,
+          "after": 0.037
+        },
+        {
+          "metric": "brightness.centroidHz",
+          "before": 716,
+          "after": 833
+        },
+        {
+          "metric": "brightness.presenceShare",
+          "before": 0.002,
+          "after": 0.006
+        }
+      ]
     }
   ]
 }

@@ -54,7 +54,7 @@
       "status": "pass",
       "value": {
         "tracks": 5,
-        "notes": 1762
+        "notes": 1716
       },
       "target": "gbk project JSON with tracks[] and notes[]",
       "score": 1
@@ -64,7 +64,7 @@
       "hard": true,
       "status": "pass",
       "value": {
-        "notes": 1762,
+        "notes": 1716,
         "tracks": 5
       },
       "target": "parses and has notes",
@@ -108,8 +108,8 @@
       "status": "pass",
       "value": {
         "pctNoteTimeAtOrAboveC5": 0,
-        "pctNoteTimeBelowC3": 16,
-        "medianPitch": 57,
+        "pctNoteTimeBelowC3": 17,
+        "medianPitch": 56,
         "maxPitch": 70
       },
       "target": {
@@ -122,8 +122,8 @@
       "hard": true,
       "status": "pass",
       "value": {
-        "motif3Recurrence": 0.31,
-        "unrelatedShare": 0.34,
+        "motif3Recurrence": 0.3,
+        "unrelatedShare": 0.52,
         "lead": "Tenor Sax"
       },
       "target": {
@@ -136,11 +136,11 @@
       "hard": false,
       "status": "pass",
       "value": {
-        "motif3Recurrence": 0.31,
-        "literalShare": 0.06,
-        "variedShare": 0.59,
-        "unrelatedShare": 0.34,
-        "phrases2bar": 32
+        "motif3Recurrence": 0.3,
+        "literalShare": 0.13,
+        "variedShare": 0.35,
+        "unrelatedShare": 0.52,
+        "phrases2bar": 31
       },
       "target": {
         "motif3RecurrenceMin": 0.3,
@@ -155,10 +155,10 @@
       "hard": false,
       "status": "pass",
       "value": {
-        "densityContrast": 1.03,
+        "densityContrast": 0.97,
         "activeTrackRange": 2,
-        "velocityContrast": 12.3,
-        "sections": 12,
+        "velocityContrast": 13.5,
+        "sections": 13,
         "sectionSource": "project.meta.sections"
       },
       "target": {
@@ -187,7 +187,7 @@
       "status": "pass",
       "value": {
         "lead": "Tenor Sax",
-        "velocitySd": 15.1,
+        "velocitySd": 14.1,
         "velocityRange": 82
       },
       "target": {
@@ -213,8 +213,8 @@
       "hard": true,
       "status": "pass",
       "value": {
-        "truePeakDb": -1.8,
-        "samplePeakDb": -1.8
+        "truePeakDb": -1.2,
+        "samplePeakDb": -1.2
       },
       "target": {
         "maxDb": -1
@@ -226,8 +226,8 @@
       "hard": true,
       "status": "pass",
       "value": {
-        "lowBandShare": 0.904,
-        "subShare": 0.034
+        "lowBandShare": 0.847,
+        "subShare": 0.037
       },
       "target": {
         "min": 0.4
@@ -239,8 +239,8 @@
       "hard": true,
       "status": "pass",
       "value": {
-        "centroidHz": 716,
-        "presenceShare": 0.002,
+        "centroidHz": 833,
+        "presenceShare": 0.006,
         "airShare": 0
       },
       "target": {
@@ -254,30 +254,30 @@
       "durationSec": 129.8,
       "sampleRate": 44100,
       "lufs": -16,
-      "samplePeakDb": -1.8,
-      "truePeakDb": -1.8,
-      "lowBandShare": 0.904,
-      "subShare": 0.034,
-      "presenceShare": 0.002,
+      "samplePeakDb": -1.2,
+      "truePeakDb": -1.2,
+      "lowBandShare": 0.847,
+      "subShare": 0.037,
+      "presenceShare": 0.006,
       "airShare": 0,
-      "centroidHz": 716
+      "centroidHz": 833
     },
     "register": {
       "pctNoteTimeAtOrAboveC5": 0,
-      "pctNoteTimeBelowC3": 16,
-      "medianPitch": 57,
+      "pctNoteTimeBelowC3": 17,
+      "medianPitch": 56,
       "maxPitch": 70,
       "highTracks": []
     },
     "motif": {
       "lead": "Tenor Sax",
-      "leadNotes": 195,
+      "leadNotes": 191,
       "leadMedianPitch": 62,
-      "motif3Recurrence": 0.31,
-      "phrases2bar": 32,
-      "literalShare": 0.06,
-      "variedShare": 0.59,
-      "unrelatedShare": 0.34
+      "motif3Recurrence": 0.3,
+      "phrases2bar": 31,
+      "literalShare": 0.13,
+      "variedShare": 0.35,
+      "unrelatedShare": 0.52
     },
     "texture": {
       "sectionSource": "project.meta.sections",
@@ -286,78 +286,84 @@
           "name": "Intro",
           "notesPerBeat": 2.5,
           "activeTracks": 4,
-          "meanVelocity": 52.8
+          "meanVelocity": 52
         },
         {
           "name": "Head A1",
           "notesPerBeat": 6.42,
           "activeTracks": 4,
-          "meanVelocity": 54.6
+          "meanVelocity": 53.9
         },
         {
           "name": "Head A2",
-          "notesPerBeat": 6.88,
+          "notesPerBeat": 6.58,
           "activeTracks": 4,
-          "meanVelocity": 57.2
-        },
-        {
-          "name": "Head B1",
-          "notesPerBeat": 8.04,
-          "activeTracks": 5,
-          "meanVelocity": 55.1
-        },
-        {
-          "name": "Head B2",
-          "notesPerBeat": 7.83,
-          "activeTracks": 5,
           "meanVelocity": 57.8
         },
         {
+          "name": "Head B1",
+          "notesPerBeat": 7.92,
+          "activeTracks": 5,
+          "meanVelocity": 53.9
+        },
+        {
+          "name": "Head B2",
+          "notesPerBeat": 8,
+          "activeTracks": 5,
+          "meanVelocity": 57.6
+        },
+        {
           "name": "Interlude",
-          "notesPerBeat": 3.17,
-          "activeTracks": 3,
-          "meanVelocity": 49
+          "notesPerBeat": 3.25,
+          "activeTracks": 4,
+          "meanVelocity": 49.3
         },
         {
           "name": "Tenor Solo",
-          "notesPerBeat": 6.94,
+          "notesPerBeat": 6.96,
           "activeTracks": 4,
-          "meanVelocity": 60.4
+          "meanVelocity": 59.6
         },
         {
           "name": "Piano Solo",
-          "notesPerBeat": 6.67,
-          "activeTracks": 5,
-          "meanVelocity": 53.3
+          "notesPerBeat": 5.13,
+          "activeTracks": 4,
+          "meanVelocity": 58.3
+        },
+        {
+          "name": "Trading Twos",
+          "notesPerBeat": 6.33,
+          "activeTracks": 4,
+          "meanVelocity": 56.8
         },
         {
           "name": "Breakdown",
-          "notesPerBeat": 2.17,
+          "notesPerBeat": 3.08,
           "activeTracks": 4,
-          "meanVelocity": 50
+          "meanVelocity": 53.2
         },
         {
           "name": "Out Head A3",
-          "notesPerBeat": 7.29,
+          "notesPerBeat": 7.25,
           "activeTracks": 5,
-          "meanVelocity": 61.3
+          "meanVelocity": 60.9
         },
         {
           "name": "Out Head B3",
-          "notesPerBeat": 7.79,
+          "notesPerBeat": 7.46,
           "activeTracks": 5,
-          "meanVelocity": 61
+          "meanVelocity": 62.8
         },
         {
           "name": "Coda",
-          "notesPerBeat": 2.68,
+          "notesPerBeat": 2.51,
           "activeTracks": 3,
-          "meanVelocity": 53.1
+          "meanVelocity": 51.2
         }
       ],
-      "densityContrast": 1.03,
+      "densityContrast": 0.97,
       "activeTrackRange": 2,
-      "velocityContrast": 12.3
+      "velocityContrast": 13.5
     },
     "intro": {
       "fullTextureSec": 1.4,
@@ -367,14 +373,14 @@
     },
     "dynamics": {
       "lead": "Tenor Sax",
-      "leadNotes": 195,
-      "velocitySd": 15.1,
+      "leadNotes": 191,
+      "velocitySd": 14.1,
       "velocityRange": 82
     }
   },
   "inputs": {
-    "project": "/workspace/juniper-weekly/2026-12-26-midnight-greensleeves/r1/project.json",
-    "midi": "/workspace/juniper-weekly/2026-12-26-midnight-greensleeves/r1/midnight_greensleeves.mid",
-    "audio": "/workspace/juniper-weekly/2026-12-26-midnight-greensleeves/r1/song.wav"
+    "project": "/workspace/juniper-weekly/2026-12-26-midnight-greensleeves/r2/project.json",
+    "midi": "/workspace/juniper-weekly/2026-12-26-midnight-greensleeves/r2/midnight_greensleeves.mid",
+    "audio": "/workspace/juniper-weekly/2026-12-26-midnight-greensleeves/r2/song.wav"
   }
 }

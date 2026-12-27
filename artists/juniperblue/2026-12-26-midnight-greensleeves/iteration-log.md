@@ -44,3 +44,63 @@ All three drafts passed `artist-precheck.mjs` and rendered cleanly through `scri
   1. **Low-end heaviness (`lowBandShare: 0.904`, `centroidHz: 716 Hz`):** It is *very* dark/bass-heavy right now. Bringing the Acoustic Piano and Tenor Sax mid-range presence slightly forward (and easing upright bass velocity/volume slightly so lowBand sits around ~0.72–0.82 and centroid around ~850–1050 Hz) will make the lead sing with more definition without losing warmth.
   2. **Solo depth & phrasing:** The 16-bar Tenor Solo and 12-bar Piano/Vibes Solo are solid Day 1 sketches, but on Day 2 they should get richer rhythmic variety (triplet pickups, syncopated anticipations across barlines, real bebop/Dorian enclosures, and an actual hand-written right-hand Acoustic Piano solo trading 4s with Vibraphone).
   3. **Drum & Bass interplay:** Add subtle waltz drum fills into major section boundaries (into B1, Tenor Solo, and Out Head A3) and more melodic walking bass voice-leading (chromatic approaches, double-stops/pedals in the Breakdown).
+
+## Day 2 (2026-12-27) — Iteration 2/3: Melody & Phrasing, Hand-Written Solos, Arrangement Contrast (r2)
+
+### Critique of Day 1 (r1)
+- **Strengths kept:** The Greensleeves theme was immediately recognizable in the C Dorian 3/4 waltz, the 2-chord turnarounds gave it jazz momentum, and the register was safely dark (0% >= C5, max Bb4).
+- **Mix was very bass-heavy:** lowBandShare 0.904, centroidHz 716. The tenor and piano sat behind the upright bass.
+- **Phrasing was mostly continuous:** the head lines ran phrase-to-phrase with few real breaths, and cadence notes were rarely allowed to ring.
+- **Solos were sketches:** the 16-bar tenor solo was competent but had little narrative shape. The section labelled "Piano Solo" was actually a **vibraphone** line, and the tenor came back in its last two bars, so there was no real piano solo and no trading.
+- **Breakdown was static:** a bass pedal plus piano shells, with no bass feature. The final B3 had vibes pads rather than a real countermelody.
+- **First r2 pass caught and fixed:** an early draft of r2 had bar-length errors in A2, the tenor solo and the piano solo, so those lines drifted across barlines and spilled into the next section. It also doubled the intro pickup and pushed motif recurrence down to 0.24. All phrase lengths were checked against their bar windows, the duplicate pickup was removed, and A2 went back to its Day 1 ornamented turn so the hook figures keep recurring.
+
+### Day 2 Changes (r2)
+1. **Melody & phrasing**
+   - **Head A1:** a breath (half-beat rest) after the first 4-bar phrase's D4, and the cadential D4 is held longer (2.5 beats) before the B3 turn.
+   - **Head B1:** the Bb4 peak is sustained for 2 beats, followed by a breath after D4. The cadence D4 rings for 2.5 beats.
+   - **Head B2 / Out heads:** syncopated pickups on the "and" of 3 and held final cadences. The coda's F4 is sustained through the phrase end, and the last two C4s are held for full bars.
+   - **Dynamics:** accent, ghost and tenuto markings plus the phrase arch keep the lead expressive. Tenor velocity SD is 14.1 (range 82), well above the minimum of 6.
+   - **Theme identity:** A2 keeps its Day 1 upper-neighbour turn, so the Greensleeves contour stays intact.
+2. **Hand-written tenor solo (16 bars, bars 39–54), with a narrative arc**
+   - **Bars 1–4, statement:** the rising Greensleeves cell C–Eb–F → G–A–G → F–D, sung in long values, then a sigh down to Bb3 and a held C4.
+   - **Bars 5–8, development:** a triplet pickup (D–Eb–F), a chromatic enclosure of D4 (E–F–Eb–D), and a half-cadence breath on D4.
+   - **Bars 9–12, tension:** an ascending pickup from G3, a stepwise climb F–G–A to the **Bb4 peak**, then a chromatic upper-neighbour turn (A–Bb–A) releasing downward.
+   - **Bars 13–16, release:** a descending line into the hook fragment G–B–D–F, settling on Eb4 → C4.
+   - The vibes lay out for the whole solo.
+3. **Hand-written piano solo (8 bars, bars 55–62, B changes)**
+   - Right hand only, with sparse left-hand shells (3rds/7ths) underneath. **The tenor lays out completely.**
+   - Bars 1–4 paraphrase the B theme lyrically (D–F–G → Bb peak → descent) and breathe on a held C4.
+   - Bars 5–8 develop it with a triplet enclosure (F–G–Ab–G), an enclosure of C4 (C–B), and a descending release Eb–D–C.
+   - The vibes give sparse conversational replies only in the piano's breaths (bars 58 and 62).
+4. **Trading twos (4 bars, bars 63–66):** a new section. The piano plays a 2-bar Greensleeves quote (Eb–F–G–A–G / F–Eb–D–C), and the vibes answer with 2 bars (G–Bb–A–G / F–Eb–D–B–D) while the piano comps. Drums switch from brushes to sticks, and a low-tom pickup leads into the breakdown.
+5. **Arrangement and section contrast**
+   - **Intro:** bass and piano only, on a G2 pedal (at or above E2). The tenor pickup of the hook arrives at about 2.3 s.
+   - **Heads:** A1/A2 are tenor, piano, bass and brushes. The vibes enter at B1, with a brush pickup into B1.
+   - **Interlude:** tenor and drums drop out.
+   - **Solos:** the tenor solo has no vibes. The piano solo has no tenor.
+   - **Breakdown (bars 67–70), bass feature:** a hand-written bass solo over piano shells with drums out. It goes from the G2 dominant pedal up through D3–F3–G3, sighs down Eb3–C3, rises Ab2–C3–Eb3–F3, and walks chromatically D3–B2–A2–G2. A low-tom/snare pickup leads into the out head.
+   - **Out head A3:** the vibes countermelody in the warm low-mid register.
+   - **Out head B3:** a **new vibes countermelody** in contrary/oblique motion under the final B theme (it replaces the Day 1 pad).
+   - **Coda:** drums out, a hushed hook echo, a G2 pedal, and a final low C2 root for weight.
+   - project.meta.sections now lists 13 sections, including "Trading Twos".
+6. **Sound balance (warm, dark, bass present)**
+   - Track volumes: Tenor 88 → 96, Piano 70 → 80, Bass 92 → 78, Vibes 58 → 56, Drums 88 → 84.
+   - Result: centroid 716 → **833 Hz**, lowBand 0.904 → **0.847**. The mids come forward while the low end stays strong.
+   - Register stays at 0% >= C5 (max Bb4 = 70).
+
+### Day 2 Gate Metrics (r2, rendered with artist-render.ts --artist juniperblue)
+- **Gate Result:** **PASS — Score 100 / 100** (0 hard fails, 0 warnings)
+- **Duration:** 129.8 s
+- **Intro / hook arrival:** introSec 1.4 s, leadEntrySec 2.3 s
+- **Register:** 0.0% >= C5, 17.0% < C3, medianPitch 56, maxPitch 70 (Bb4)
+- **Motif:** motif3Recurrence 0.30, variedShare 0.35, literalShare 0.13, unrelatedShare 0.52
+- **Texture:** densityContrast 0.97, activeTrackRange 2, velocityContrast 13.5, 13 sections
+- **Dynamics:** Tenor velocitySd 14.1, velocityRange 82
+- **Loudness / peak:** -16.0 LUFS, -1.2 dBTP
+- **Low end / brightness:** lowBandShare 0.847, centroidHz 833 Hz
+
+### Notes for Day 3
+- motif3Recurrence sits right at the 0.30 warning floor (it was 0.31 on Day 1), and unrelatedShare rose from 0.34 to 0.52. On Day 3, tie the solo and trading phrases more explicitly to Greensleeves 3-note figures so there is more margin.
+- The mix is still bass-forward (lowBand 0.847). Day 3 can check by ear whether the tenor reads clearly in front.
+- Day 3 is the final polish and publication day.

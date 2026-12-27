@@ -51,3 +51,10 @@ In C Dorian (3/4, starting on pickup beat 3 of the previous bar):
 - **Colour / Counter (Vibraphone / Rhodes EP):** E3 (52) – A4 (69), median ~C4 (60). Soft velocities (44–64) to keep centroid well under 1650 Hz.
 - **Bass (Upright Bass):** C2 (36) – G3 (55), mostly below C3 (48), walking lines strictly > A1 (33), pedals >= E2 (40) or tonic C2/G2. Strong presence in 60–250 Hz for lowBand >= 0.40.
 - **Drums (Jazz Kit, ch 9):** Warm ride (51), closed/pedal hi-hat (42/44), soft snare/rim (38/37), warm kick (36). Soft cymbal velocities (38–54) so spectral centroid stays dark and warm.
+
+## Day 2 (2026-12-27) Revision Plan — r2
+- **Focus:** melody phrasing (breaths, sustained cadences, syncopated pickups), hand-written solos with a narrative arc, and section texture contrast.
+- **Form (13 sections, 92 bars):** Intro (bass+piano) → A1 → A2 → B1 (vibes in) → B2 → Interlude (piano/vibes/bass) → Tenor Solo (16, vibes out) → **Piano Solo (8, hand-written RH + LH shells, tenor out, sparse vibes replies)** → **Trading Twos (4, piano 2 / vibes 2)** → **Breakdown (4, bass feature)** → Out A3 (vibes countermelody) → Out B3 (new vibes countermelody) → Coda.
+- **Register:** unchanged. Tenor G3–Bb4, piano/vibes below C5, bass C2–G3, pedals on G2 (at or above E2).
+- **Balance:** Tenor 96, Piano 80, Vibes 56, Bass 78, Drums 84.
+- **Script:** compose_r2.py (imports SongBuilder from compose_drafts.py).
