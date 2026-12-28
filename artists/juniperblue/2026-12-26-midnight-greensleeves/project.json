@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "juniper_20261226_midnight_greensleeves",
-  "revision": 2,
+  "revision": 3,
   "name": "Midnight Greensleeves",
   "ppq": 480,
   "format": 1,
@@ -13,7 +13,7 @@
       "color": "#4fc3f7",
       "visible": true,
       "mix": {
-        "volume": 96,
+        "volume": 124,
         "pan": 60,
         "expression": 127,
         "mute": false,
@@ -28,7 +28,7 @@
       "color": "#81c784",
       "visible": true,
       "mix": {
-        "volume": 80,
+        "volume": 70,
         "pan": 44,
         "expression": 127,
         "mute": false,
@@ -42,7 +42,7 @@
       "color": "#ffb74d",
       "visible": true,
       "mix": {
-        "volume": 56,
+        "volume": 48,
         "pan": 84,
         "expression": 127,
         "mute": false,
@@ -56,7 +56,7 @@
       "color": "#e57373",
       "visible": true,
       "mix": {
-        "volume": 78,
+        "volume": 62,
         "pan": 64,
         "expression": 127,
         "mute": false,
@@ -70,7 +70,7 @@
       "color": "#ba68c8",
       "visible": true,
       "mix": {
-        "volume": 84,
+        "volume": 82,
         "pan": 64,
         "expression": 127,
         "mute": false,
@@ -86,7 +86,7 @@
       "tick": 0,
       "duration": 1104,
       "pitch": 51,
-      "velocity": 40
+      "velocity": 42
     },
     {
       "id": "n_trk_bs_00000",
@@ -95,7 +95,7 @@
       "tick": 2,
       "duration": 888,
       "pitch": 43,
-      "velocity": 77
+      "velocity": 75
     },
     {
       "id": "n_trk_pn_00001",
@@ -104,7 +104,7 @@
       "tick": 7,
       "duration": 1104,
       "pitch": 55,
-      "velocity": 42
+      "velocity": 44
     },
     {
       "id": "n_trk_pn_00002",
@@ -113,7 +113,7 @@
       "tick": 17,
       "duration": 1104,
       "pitch": 58,
-      "velocity": 41
+      "velocity": 43
     },
     {
       "id": "n_trk_pn_00003",
@@ -122,7 +122,7 @@
       "tick": 17,
       "duration": 1104,
       "pitch": 65,
-      "velocity": 36
+      "velocity": 38
     },
     {
       "id": "n_trk_bs_00001",
@@ -131,7 +131,7 @@
       "tick": 956,
       "duration": 422,
       "pitch": 50,
-      "velocity": 66
+      "velocity": 64
     },
     {
       "id": "n_trk_bs_00002",
@@ -140,7 +140,7 @@
       "tick": 1436,
       "duration": 888,
       "pitch": 43,
-      "velocity": 77
+      "velocity": 75
     },
     {
       "id": "n_trk_pn_00004",
@@ -149,7 +149,7 @@
       "tick": 1443,
       "duration": 1104,
       "pitch": 51,
-      "velocity": 42
+      "velocity": 44
     },
     {
       "id": "n_trk_pn_00005",
@@ -158,7 +158,7 @@
       "tick": 1444,
       "duration": 1104,
       "pitch": 55,
-      "velocity": 37
+      "velocity": 39
     },
     {
       "id": "n_trk_pn_00006",
@@ -167,7 +167,7 @@
       "tick": 1449,
       "duration": 1104,
       "pitch": 57,
-      "velocity": 36
+      "velocity": 38
     },
     {
       "id": "n_trk_pn_00007",
@@ -176,7 +176,7 @@
       "tick": 1462,
       "duration": 1104,
       "pitch": 62,
-      "velocity": 34
+      "velocity": 36
     },
     {
       "id": "n_trk_bs_00003",
@@ -185,7 +185,7 @@
       "tick": 2400,
       "duration": 422,
       "pitch": 50,
-      "velocity": 66
+      "velocity": 64
     },
     {
       "id": "n_trk_ts_00000",
@@ -194,7 +194,7 @@
       "tick": 2408,
       "duration": 442,
       "pitch": 60,
-      "velocity": 52
+      "velocity": 58
     },
     {
       "id": "n_trk_bs_00004",
@@ -230,7 +230,7 @@
       "tick": 2885,
       "duration": 624,
       "pitch": 51,
-      "velocity": 51
+      "velocity": 53
     },
     {
       "id": "n_trk_ts_00001",
@@ -239,7 +239,7 @@
       "tick": 2889,
       "duration": 912,
       "pitch": 63,
-      "velocity": 94
+      "velocity": 100
     },
     {
       "id": "n_trk_pn_00009",
@@ -248,7 +248,7 @@
       "tick": 2892,
       "duration": 624,
       "pitch": 55,
-      "velocity": 53
+      "velocity": 55
     },
     {
       "id": "n_trk_pn_00010",
@@ -257,7 +257,7 @@
       "tick": 2892,
       "duration": 624,
       "pitch": 58,
-      "velocity": 46
+      "velocity": 48
     },
     {
       "id": "n_trk_pn_00011",
@@ -266,7 +266,7 @@
       "tick": 2895,
       "duration": 624,
       "pitch": 65,
-      "velocity": 43
+      "velocity": 45
     },
     {
       "id": "n_trk_dr_00002",
@@ -302,7 +302,7 @@
       "tick": 3658,
       "duration": 379,
       "pitch": 55,
-      "velocity": 43
+      "velocity": 45
     },
     {
       "id": "n_trk_pn_00013",
@@ -311,7 +311,7 @@
       "tick": 3660,
       "duration": 379,
       "pitch": 51,
-      "velocity": 41
+      "velocity": 43
     },
     {
       "id": "n_trk_pn_00014",
@@ -320,7 +320,7 @@
       "tick": 3664,
       "duration": 379,
       "pitch": 58,
-      "velocity": 37
+      "velocity": 39
     },
     {
       "id": "n_trk_pn_00015",
@@ -329,7 +329,7 @@
       "tick": 3675,
       "duration": 379,
       "pitch": 65,
-      "velocity": 38
+      "velocity": 40
     },
     {
       "id": "n_trk_dr_00004",
@@ -356,7 +356,7 @@
       "tick": 3851,
       "duration": 442,
       "pitch": 65,
-      "velocity": 81
+      "velocity": 87
     },
     {
       "id": "n_trk_dr_00005",
@@ -392,7 +392,7 @@
       "tick": 4332,
       "duration": 706,
       "pitch": 67,
-      "velocity": 90
+      "velocity": 96
     },
     {
       "id": "n_trk_pn_00016",
@@ -401,7 +401,7 @@
       "tick": 4616,
       "duration": 379,
       "pitch": 51,
-      "velocity": 47
+      "velocity": 49
     },
     {
       "id": "n_trk_pn_00017",
@@ -410,7 +410,7 @@
       "tick": 4622,
       "duration": 379,
       "pitch": 55,
-      "velocity": 42
+      "velocity": 44
     },
     {
       "id": "n_trk_pn_00018",
@@ -419,7 +419,7 @@
       "tick": 4622,
       "duration": 379,
       "pitch": 57,
-      "velocity": 46
+      "velocity": 48
     },
     {
       "id": "n_trk_pn_00019",
@@ -428,7 +428,7 @@
       "tick": 4634,
       "duration": 379,
       "pitch": 62,
-      "velocity": 40
+      "velocity": 42
     },
     {
       "id": "n_trk_dr_00007",
@@ -464,7 +464,7 @@
       "tick": 5106,
       "duration": 168,
       "pitch": 69,
-      "velocity": 72
+      "velocity": 78
     },
     {
       "id": "n_trk_pn_00020",
@@ -473,7 +473,7 @@
       "tick": 5280,
       "duration": 384,
       "pitch": 51,
-      "velocity": 51
+      "velocity": 53
     },
     {
       "id": "n_trk_bs_00009",
@@ -500,7 +500,7 @@
       "tick": 5284,
       "duration": 384,
       "pitch": 55,
-      "velocity": 49
+      "velocity": 51
     },
     {
       "id": "n_trk_pn_00022",
@@ -509,7 +509,7 @@
       "tick": 5290,
       "duration": 384,
       "pitch": 57,
-      "velocity": 45
+      "velocity": 47
     },
     {
       "id": "n_trk_ts_00005",
@@ -518,7 +518,7 @@
       "tick": 5292,
       "duration": 442,
       "pitch": 67,
-      "velocity": 84
+      "velocity": 90
     },
     {
       "id": "n_trk_pn_00023",
@@ -527,7 +527,7 @@
       "tick": 5301,
       "duration": 384,
       "pitch": 62,
-      "velocity": 42
+      "velocity": 44
     },
     {
       "id": "n_trk_dr_00010",
@@ -572,7 +572,7 @@
       "tick": 5761,
       "duration": 624,
       "pitch": 50,
-      "velocity": 52
+      "velocity": 54
     },
     {
       "id": "n_trk_pn_00025",
@@ -581,7 +581,7 @@
       "tick": 5764,
       "duration": 624,
       "pitch": 53,
-      "velocity": 52
+      "velocity": 54
     },
     {
       "id": "n_trk_ts_00006",
@@ -590,7 +590,7 @@
       "tick": 5774,
       "duration": 912,
       "pitch": 65,
-      "velocity": 88
+      "velocity": 94
     },
     {
       "id": "n_trk_pn_00026",
@@ -599,7 +599,7 @@
       "tick": 5775,
       "duration": 624,
       "pitch": 60,
-      "velocity": 47
+      "velocity": 49
     },
     {
       "id": "n_trk_pn_00027",
@@ -608,7 +608,7 @@
       "tick": 5776,
       "duration": 624,
       "pitch": 57,
-      "velocity": 51
+      "velocity": 53
     },
     {
       "id": "n_trk_dr_00013",
@@ -644,7 +644,7 @@
       "tick": 6539,
       "duration": 379,
       "pitch": 50,
-      "velocity": 39
+      "velocity": 41
     },
     {
       "id": "n_trk_pn_00029",
@@ -653,7 +653,7 @@
       "tick": 6546,
       "duration": 379,
       "pitch": 53,
-      "velocity": 44
+      "velocity": 46
     },
     {
       "id": "n_trk_pn_00030",
@@ -662,7 +662,7 @@
       "tick": 6548,
       "duration": 379,
       "pitch": 57,
-      "velocity": 37
+      "velocity": 39
     },
     {
       "id": "n_trk_pn_00031",
@@ -671,7 +671,7 @@
       "tick": 6549,
       "duration": 379,
       "pitch": 60,
-      "velocity": 39
+      "velocity": 41
     },
     {
       "id": "n_trk_bs_00012",
@@ -698,7 +698,7 @@
       "tick": 6736,
       "duration": 221,
       "pitch": 62,
-      "velocity": 63
+      "velocity": 69
     },
     {
       "id": "n_trk_bs_00013",
@@ -725,7 +725,7 @@
       "tick": 7199,
       "duration": 816,
       "pitch": 53,
-      "velocity": 47
+      "velocity": 49
     },
     {
       "id": "n_trk_dr_00017",
@@ -743,7 +743,7 @@
       "tick": 7206,
       "duration": 816,
       "pitch": 57,
-      "velocity": 48
+      "velocity": 50
     },
     {
       "id": "n_trk_pn_00034",
@@ -752,7 +752,7 @@
       "tick": 7212,
       "duration": 816,
       "pitch": 58,
-      "velocity": 46
+      "velocity": 48
     },
     {
       "id": "n_trk_ts_00008",
@@ -761,7 +761,7 @@
       "tick": 7216,
       "duration": 672,
       "pitch": 58,
-      "velocity": 78
+      "velocity": 84
     },
     {
       "id": "n_trk_pn_00035",
@@ -770,7 +770,7 @@
       "tick": 7217,
       "duration": 816,
       "pitch": 62,
-      "velocity": 43
+      "velocity": 45
     },
     {
       "id": "n_trk_dr_00018",
@@ -797,7 +797,7 @@
       "tick": 7986,
       "duration": 168,
       "pitch": 60,
-      "velocity": 62
+      "velocity": 68
     },
     {
       "id": "n_trk_dr_00020",
@@ -824,7 +824,7 @@
       "tick": 8159,
       "duration": 408,
       "pitch": 52,
-      "velocity": 50
+      "velocity": 52
     },
     {
       "id": "n_trk_dr_00021",
@@ -842,7 +842,7 @@
       "tick": 8166,
       "duration": 408,
       "pitch": 57,
-      "velocity": 44
+      "velocity": 46
     },
     {
       "id": "n_trk_pn_00038",
@@ -851,7 +851,7 @@
       "tick": 8172,
       "duration": 408,
       "pitch": 58,
-      "velocity": 42
+      "velocity": 44
     },
     {
       "id": "n_trk_ts_00010",
@@ -860,7 +860,7 @@
       "tick": 8172,
       "duration": 442,
       "pitch": 62,
-      "velocity": 81
+      "velocity": 87
     },
     {
       "id": "n_trk_pn_00039",
@@ -869,7 +869,7 @@
       "tick": 8185,
       "duration": 408,
       "pitch": 62,
-      "velocity": 47
+      "velocity": 49
     },
     {
       "id": "n_trk_dr_00022",
@@ -896,7 +896,7 @@
       "tick": 8637,
       "duration": 624,
       "pitch": 55,
-      "velocity": 51
+      "velocity": 53
     },
     {
       "id": "n_trk_bs_00015",
@@ -923,7 +923,7 @@
       "tick": 8646,
       "duration": 624,
       "pitch": 58,
-      "velocity": 50
+      "velocity": 52
     },
     {
       "id": "n_trk_ts_00011",
@@ -932,7 +932,7 @@
       "tick": 8654,
       "duration": 912,
       "pitch": 63,
-      "velocity": 102
+      "velocity": 108
     },
     {
       "id": "n_trk_pn_00042",
@@ -941,7 +941,7 @@
       "tick": 8657,
       "duration": 624,
       "pitch": 60,
-      "velocity": 49
+      "velocity": 51
     },
     {
       "id": "n_trk_pn_00043",
@@ -950,7 +950,7 @@
       "tick": 8665,
       "duration": 624,
       "pitch": 62,
-      "velocity": 48
+      "velocity": 50
     },
     {
       "id": "n_trk_bs_00016",
@@ -986,7 +986,7 @@
       "tick": 9414,
       "duration": 379,
       "pitch": 55,
-      "velocity": 45
+      "velocity": 47
     },
     {
       "id": "n_trk_pn_00045",
@@ -995,7 +995,7 @@
       "tick": 9425,
       "duration": 379,
       "pitch": 58,
-      "velocity": 41
+      "velocity": 43
     },
     {
       "id": "n_trk_pn_00046",
@@ -1004,7 +1004,7 @@
       "tick": 9429,
       "duration": 379,
       "pitch": 60,
-      "velocity": 43
+      "velocity": 45
     },
     {
       "id": "n_trk_pn_00047",
@@ -1013,7 +1013,7 @@
       "tick": 9435,
       "duration": 379,
       "pitch": 62,
-      "velocity": 42
+      "velocity": 44
     },
     {
       "id": "n_trk_dr_00027",
@@ -1040,7 +1040,7 @@
       "tick": 9604,
       "duration": 442,
       "pitch": 60,
-      "velocity": 77
+      "velocity": 83
     },
     {
       "id": "n_trk_bs_00018",
@@ -1076,7 +1076,7 @@
       "tick": 10096,
       "duration": 672,
       "pitch": 60,
-      "velocity": 80
+      "velocity": 86
     },
     {
       "id": "n_trk_pn_00048",
@@ -1085,7 +1085,7 @@
       "tick": 10370,
       "duration": 379,
       "pitch": 56,
-      "velocity": 44
+      "velocity": 46
     },
     {
       "id": "n_trk_pn_00049",
@@ -1094,7 +1094,7 @@
       "tick": 10385,
       "duration": 379,
       "pitch": 60,
-      "velocity": 45
+      "velocity": 47
     },
     {
       "id": "n_trk_pn_00050",
@@ -1103,7 +1103,7 @@
       "tick": 10389,
       "duration": 379,
       "pitch": 63,
-      "velocity": 43
+      "velocity": 45
     },
     {
       "id": "n_trk_pn_00051",
@@ -1112,7 +1112,7 @@
       "tick": 10393,
       "duration": 379,
       "pitch": 67,
-      "velocity": 41
+      "velocity": 43
     },
     {
       "id": "n_trk_bs_00019",
@@ -1148,7 +1148,7 @@
       "tick": 10866,
       "duration": 168,
       "pitch": 59,
-      "velocity": 58
+      "velocity": 64
     },
     {
       "id": "n_trk_bs_00020",
@@ -1166,7 +1166,7 @@
       "tick": 11043,
       "duration": 384,
       "pitch": 60,
-      "velocity": 47
+      "velocity": 49
     },
     {
       "id": "n_trk_dr_00032",
@@ -1184,7 +1184,7 @@
       "tick": 11045,
       "duration": 384,
       "pitch": 56,
-      "velocity": 44
+      "velocity": 46
     },
     {
       "id": "n_trk_ts_00015",
@@ -1193,7 +1193,7 @@
       "tick": 11047,
       "duration": 442,
       "pitch": 60,
-      "velocity": 73
+      "velocity": 79
     },
     {
       "id": "n_trk_pn_00054",
@@ -1202,7 +1202,7 @@
       "tick": 11050,
       "duration": 384,
       "pitch": 63,
-      "velocity": 45
+      "velocity": 47
     },
     {
       "id": "n_trk_pn_00055",
@@ -1211,7 +1211,7 @@
       "tick": 11065,
       "duration": 384,
       "pitch": 67,
-      "velocity": 48
+      "velocity": 50
     },
     {
       "id": "n_trk_dr_00033",
@@ -1256,7 +1256,7 @@
       "tick": 11524,
       "duration": 624,
       "pitch": 56,
-      "velocity": 48
+      "velocity": 50
     },
     {
       "id": "n_trk_pn_00057",
@@ -1265,7 +1265,7 @@
       "tick": 11526,
       "duration": 624,
       "pitch": 53,
-      "velocity": 49
+      "velocity": 51
     },
     {
       "id": "n_trk_ts_00016",
@@ -1274,7 +1274,7 @@
       "tick": 11527,
       "duration": 1176,
       "pitch": 62,
-      "velocity": 83
+      "velocity": 89
     },
     {
       "id": "n_trk_pn_00058",
@@ -1283,7 +1283,7 @@
       "tick": 11532,
       "duration": 624,
       "pitch": 60,
-      "velocity": 45
+      "velocity": 47
     },
     {
       "id": "n_trk_pn_00059",
@@ -1292,7 +1292,7 @@
       "tick": 11537,
       "duration": 624,
       "pitch": 64,
-      "velocity": 44
+      "velocity": 46
     },
     {
       "id": "n_trk_bs_00022",
@@ -1328,7 +1328,7 @@
       "tick": 12292,
       "duration": 379,
       "pitch": 53,
-      "velocity": 42
+      "velocity": 44
     },
     {
       "id": "n_trk_pn_00061",
@@ -1337,7 +1337,7 @@
       "tick": 12306,
       "duration": 379,
       "pitch": 56,
-      "velocity": 40
+      "velocity": 42
     },
     {
       "id": "n_trk_pn_00062",
@@ -1346,7 +1346,7 @@
       "tick": 12308,
       "duration": 379,
       "pitch": 60,
-      "velocity": 38
+      "velocity": 40
     },
     {
       "id": "n_trk_pn_00063",
@@ -1355,7 +1355,7 @@
       "tick": 12313,
       "duration": 379,
       "pitch": 64,
-      "velocity": 38
+      "velocity": 40
     },
     {
       "id": "n_trk_dr_00038",
@@ -1382,7 +1382,7 @@
       "tick": 12780,
       "duration": 168,
       "pitch": 59,
-      "velocity": 55
+      "velocity": 61
     },
     {
       "id": "n_trk_bs_00024",
@@ -1418,7 +1418,7 @@
       "tick": 12967,
       "duration": 912,
       "pitch": 55,
-      "velocity": 68
+      "velocity": 74
     },
     {
       "id": "n_trk_pn_00064",
@@ -1427,7 +1427,7 @@
       "tick": 13255,
       "duration": 379,
       "pitch": 53,
-      "velocity": 48
+      "velocity": 50
     },
     {
       "id": "n_trk_pn_00065",
@@ -1436,7 +1436,7 @@
       "tick": 13262,
       "duration": 379,
       "pitch": 56,
-      "velocity": 43
+      "velocity": 45
     },
     {
       "id": "n_trk_pn_00066",
@@ -1445,7 +1445,7 @@
       "tick": 13272,
       "duration": 379,
       "pitch": 59,
-      "velocity": 43
+      "velocity": 45
     },
     {
       "id": "n_trk_pn_00067",
@@ -1454,7 +1454,7 @@
       "tick": 13275,
       "duration": 379,
       "pitch": 63,
-      "velocity": 43
+      "velocity": 45
     },
     {
       "id": "n_trk_dr_00041",
@@ -1499,7 +1499,7 @@
       "tick": 13918,
       "duration": 221,
       "pitch": 59,
-      "velocity": 32
+      "velocity": 34
     },
     {
       "id": "n_trk_dr_00043",
@@ -1526,7 +1526,7 @@
       "tick": 13925,
       "duration": 384,
       "pitch": 53,
-      "velocity": 44
+      "velocity": 46
     },
     {
       "id": "n_trk_pn_00070",
@@ -1535,7 +1535,7 @@
       "tick": 13925,
       "duration": 384,
       "pitch": 56,
-      "velocity": 46
+      "velocity": 48
     },
     {
       "id": "n_trk_pn_00071",
@@ -1544,7 +1544,7 @@
       "tick": 13931,
       "duration": 384,
       "pitch": 59,
-      "velocity": 43
+      "velocity": 45
     },
     {
       "id": "n_trk_ts_00019",
@@ -1553,7 +1553,7 @@
       "tick": 13933,
       "duration": 442,
       "pitch": 60,
-      "velocity": 55
+      "velocity": 61
     },
     {
       "id": "n_trk_pn_00072",
@@ -1562,7 +1562,7 @@
       "tick": 13938,
       "duration": 384,
       "pitch": 63,
-      "velocity": 41
+      "velocity": 43
     },
     {
       "id": "n_trk_dr_00045",
@@ -1580,7 +1580,7 @@
       "tick": 14212,
       "duration": 168,
       "pitch": 62,
-      "velocity": 55
+      "velocity": 57
     },
     {
       "id": "n_trk_dr_00046",
@@ -1607,7 +1607,7 @@
       "tick": 14402,
       "duration": 442,
       "pitch": 65,
-      "velocity": 55
+      "velocity": 57
     },
     {
       "id": "n_trk_bs_00027",
@@ -1625,7 +1625,7 @@
       "tick": 14405,
       "duration": 624,
       "pitch": 55,
-      "velocity": 56
+      "velocity": 57
     },
     {
       "id": "n_trk_pn_00076",
@@ -1634,7 +1634,7 @@
       "tick": 14406,
       "duration": 624,
       "pitch": 51,
-      "velocity": 57
+      "velocity": 58
     },
     {
       "id": "n_trk_ts_00020",
@@ -1643,7 +1643,7 @@
       "tick": 14410,
       "duration": 672,
       "pitch": 63,
-      "velocity": 97
+      "velocity": 103
     },
     {
       "id": "n_trk_pn_00077",
@@ -1652,7 +1652,7 @@
       "tick": 14418,
       "duration": 624,
       "pitch": 58,
-      "velocity": 54
+      "velocity": 55
     },
     {
       "id": "n_trk_pn_00078",
@@ -1661,7 +1661,7 @@
       "tick": 14418,
       "duration": 624,
       "pitch": 62,
-      "velocity": 50
+      "velocity": 51
     },
     {
       "id": "n_trk_dr_00048",
@@ -1697,7 +1697,7 @@
       "tick": 15177,
       "duration": 168,
       "pitch": 65,
-      "velocity": 83
+      "velocity": 89
     },
     {
       "id": "n_trk_pn_00079",
@@ -1706,7 +1706,7 @@
       "tick": 15179,
       "duration": 379,
       "pitch": 51,
-      "velocity": 51
+      "velocity": 52
     },
     {
       "id": "n_trk_pn_00080",
@@ -1715,7 +1715,7 @@
       "tick": 15179,
       "duration": 379,
       "pitch": 55,
-      "velocity": 48
+      "velocity": 49
     },
     {
       "id": "n_trk_pn_00081",
@@ -1724,7 +1724,7 @@
       "tick": 15188,
       "duration": 379,
       "pitch": 58,
-      "velocity": 41
+      "velocity": 42
     },
     {
       "id": "n_trk_pn_00082",
@@ -1733,7 +1733,7 @@
       "tick": 15192,
       "duration": 379,
       "pitch": 62,
-      "velocity": 43
+      "velocity": 44
     },
     {
       "id": "n_trk_dr_00050",
@@ -1760,7 +1760,7 @@
       "tick": 15373,
       "duration": 442,
       "pitch": 67,
-      "velocity": 85
+      "velocity": 91
     },
     {
       "id": "n_trk_bs_00030",
@@ -1796,7 +1796,7 @@
       "tick": 15845,
       "duration": 235,
       "pitch": 69,
-      "velocity": 92
+      "velocity": 98
     },
     {
       "id": "n_trk_pn_00083",
@@ -1805,7 +1805,7 @@
       "tick": 16133,
       "duration": 379,
       "pitch": 51,
-      "velocity": 47
+      "velocity": 48
     },
     {
       "id": "n_trk_pn_00084",
@@ -1814,7 +1814,7 @@
       "tick": 16144,
       "duration": 379,
       "pitch": 57,
-      "velocity": 47
+      "velocity": 48
     },
     {
       "id": "n_trk_pn_00085",
@@ -1823,7 +1823,7 @@
       "tick": 16146,
       "duration": 379,
       "pitch": 55,
-      "velocity": 48
+      "velocity": 49
     },
     {
       "id": "n_trk_ts_00024",
@@ -1832,7 +1832,7 @@
       "tick": 16147,
       "duration": 389,
       "pitch": 67,
-      "velocity": 87
+      "velocity": 93
     },
     {
       "id": "n_trk_pn_00086",
@@ -1841,7 +1841,7 @@
       "tick": 16157,
       "duration": 379,
       "pitch": 62,
-      "velocity": 48
+      "velocity": 49
     },
     {
       "id": "n_trk_bs_00031",
@@ -1877,7 +1877,7 @@
       "tick": 16621,
       "duration": 168,
       "pitch": 65,
-      "velocity": 70
+      "velocity": 76
     },
     {
       "id": "n_trk_dr_00055",
@@ -1904,7 +1904,7 @@
       "tick": 16803,
       "duration": 384,
       "pitch": 51,
-      "velocity": 49
+      "velocity": 50
     },
     {
       "id": "n_trk_ts_00026",
@@ -1913,7 +1913,7 @@
       "tick": 16805,
       "duration": 442,
       "pitch": 67,
-      "velocity": 92
+      "velocity": 98
     },
     {
       "id": "n_trk_pn_00088",
@@ -1922,7 +1922,7 @@
       "tick": 16809,
       "duration": 384,
       "pitch": 55,
-      "velocity": 46
+      "velocity": 47
     },
     {
       "id": "n_trk_pn_00089",
@@ -1931,7 +1931,7 @@
       "tick": 16812,
       "duration": 384,
       "pitch": 57,
-      "velocity": 50
+      "velocity": 51
     },
     {
       "id": "n_trk_pn_00090",
@@ -1940,7 +1940,7 @@
       "tick": 16824,
       "duration": 384,
       "pitch": 62,
-      "velocity": 46
+      "velocity": 47
     },
     {
       "id": "n_trk_dr_00056",
@@ -1985,7 +1985,7 @@
       "tick": 17283,
       "duration": 816,
       "pitch": 50,
-      "velocity": 50
+      "velocity": 51
     },
     {
       "id": "n_trk_pn_00092",
@@ -1994,7 +1994,7 @@
       "tick": 17289,
       "duration": 816,
       "pitch": 53,
-      "velocity": 49
+      "velocity": 50
     },
     {
       "id": "n_trk_ts_00027",
@@ -2003,7 +2003,7 @@
       "tick": 17293,
       "duration": 672,
       "pitch": 65,
-      "velocity": 92
+      "velocity": 98
     },
     {
       "id": "n_trk_pn_00093",
@@ -2012,7 +2012,7 @@
       "tick": 17298,
       "duration": 816,
       "pitch": 57,
-      "velocity": 48
+      "velocity": 49
     },
     {
       "id": "n_trk_pn_00094",
@@ -2021,7 +2021,7 @@
       "tick": 17303,
       "duration": 816,
       "pitch": 60,
-      "velocity": 50
+      "velocity": 51
     },
     {
       "id": "n_trk_dr_00059",
@@ -2048,7 +2048,7 @@
       "tick": 18069,
       "duration": 168,
       "pitch": 63,
-      "velocity": 64
+      "velocity": 70
     },
     {
       "id": "n_trk_bs_00034",
@@ -2066,7 +2066,7 @@
       "tick": 18238,
       "duration": 408,
       "pitch": 48,
-      "velocity": 53
+      "velocity": 54
     },
     {
       "id": "n_trk_dr_00061",
@@ -2084,7 +2084,7 @@
       "tick": 18247,
       "duration": 408,
       "pitch": 51,
-      "velocity": 54
+      "velocity": 55
     },
     {
       "id": "n_trk_ts_00029",
@@ -2093,7 +2093,7 @@
       "tick": 18247,
       "duration": 442,
       "pitch": 62,
-      "velocity": 81
+      "velocity": 87
     },
     {
       "id": "n_trk_pn_00097",
@@ -2102,7 +2102,7 @@
       "tick": 18254,
       "duration": 408,
       "pitch": 55,
-      "velocity": 46
+      "velocity": 47
     },
     {
       "id": "n_trk_pn_00098",
@@ -2111,7 +2111,7 @@
       "tick": 18256,
       "duration": 408,
       "pitch": 59,
-      "velocity": 46
+      "velocity": 47
     },
     {
       "id": "n_trk_dr_00062",
@@ -2147,7 +2147,7 @@
       "tick": 18725,
       "duration": 442,
       "pitch": 58,
-      "velocity": 75
+      "velocity": 81
     },
     {
       "id": "n_trk_pn_00099",
@@ -2156,7 +2156,7 @@
       "tick": 19012,
       "duration": 379,
       "pitch": 50,
-      "velocity": 51
+      "velocity": 52
     },
     {
       "id": "n_trk_pn_00100",
@@ -2165,7 +2165,7 @@
       "tick": 19025,
       "duration": 379,
       "pitch": 53,
-      "velocity": 49
+      "velocity": 50
     },
     {
       "id": "n_trk_pn_00101",
@@ -2174,7 +2174,7 @@
       "tick": 19027,
       "duration": 379,
       "pitch": 55,
-      "velocity": 50
+      "velocity": 51
     },
     {
       "id": "n_trk_pn_00102",
@@ -2183,7 +2183,7 @@
       "tick": 19034,
       "duration": 379,
       "pitch": 58,
-      "velocity": 46
+      "velocity": 47
     },
     {
       "id": "n_trk_bs_00036",
@@ -2219,7 +2219,7 @@
       "tick": 19206,
       "duration": 442,
       "pitch": 60,
-      "velocity": 64
+      "velocity": 70
     },
     {
       "id": "n_trk_dr_00066",
@@ -2246,7 +2246,7 @@
       "tick": 19679,
       "duration": 384,
       "pitch": 50,
-      "velocity": 54
+      "velocity": 55
     },
     {
       "id": "n_trk_dr_00067",
@@ -2264,7 +2264,7 @@
       "tick": 19690,
       "duration": 384,
       "pitch": 55,
-      "velocity": 50
+      "velocity": 51
     },
     {
       "id": "n_trk_pn_00105",
@@ -2273,7 +2273,7 @@
       "tick": 19691,
       "duration": 384,
       "pitch": 53,
-      "velocity": 51
+      "velocity": 52
     },
     {
       "id": "n_trk_ts_00032",
@@ -2282,7 +2282,7 @@
       "tick": 19696,
       "duration": 442,
       "pitch": 62,
-      "velocity": 80
+      "velocity": 86
     },
     {
       "id": "n_trk_pn_00106",
@@ -2291,7 +2291,7 @@
       "tick": 19705,
       "duration": 384,
       "pitch": 58,
-      "velocity": 50
+      "velocity": 51
     },
     {
       "id": "n_trk_dr_00068",
@@ -2336,7 +2336,7 @@
       "tick": 20166,
       "duration": 624,
       "pitch": 50,
-      "velocity": 55
+      "velocity": 56
     },
     {
       "id": "n_trk_pn_00108",
@@ -2345,7 +2345,7 @@
       "tick": 20167,
       "duration": 624,
       "pitch": 48,
-      "velocity": 57
+      "velocity": 58
     },
     {
       "id": "n_trk_ts_00033",
@@ -2354,7 +2354,7 @@
       "tick": 20169,
       "duration": 672,
       "pitch": 63,
-      "velocity": 106
+      "velocity": 112
     },
     {
       "id": "n_trk_pn_00109",
@@ -2363,7 +2363,7 @@
       "tick": 20170,
       "duration": 624,
       "pitch": 55,
-      "velocity": 53
+      "velocity": 54
     },
     {
       "id": "n_trk_pn_00110",
@@ -2372,7 +2372,7 @@
       "tick": 20182,
       "duration": 624,
       "pitch": 58,
-      "velocity": 54
+      "velocity": 55
     },
     {
       "id": "n_trk_dr_00071",
@@ -2408,7 +2408,7 @@
       "tick": 20934,
       "duration": 379,
       "pitch": 48,
-      "velocity": 43
+      "velocity": 44
     },
     {
       "id": "n_trk_pn_00112",
@@ -2417,7 +2417,7 @@
       "tick": 20937,
       "duration": 379,
       "pitch": 50,
-      "velocity": 47
+      "velocity": 48
     },
     {
       "id": "n_trk_ts_00034",
@@ -2426,7 +2426,7 @@
       "tick": 20940,
       "duration": 168,
       "pitch": 62,
-      "velocity": 82
+      "velocity": 88
     },
     {
       "id": "n_trk_pn_00113",
@@ -2435,7 +2435,7 @@
       "tick": 20945,
       "duration": 379,
       "pitch": 55,
-      "velocity": 48
+      "velocity": 49
     },
     {
       "id": "n_trk_pn_00114",
@@ -2444,7 +2444,7 @@
       "tick": 20956,
       "duration": 379,
       "pitch": 58,
-      "velocity": 47
+      "velocity": 48
     },
     {
       "id": "n_trk_dr_00073",
@@ -2471,7 +2471,7 @@
       "tick": 21131,
       "duration": 442,
       "pitch": 60,
-      "velocity": 80
+      "velocity": 86
     },
     {
       "id": "n_trk_bs_00041",
@@ -2507,7 +2507,7 @@
       "tick": 21606,
       "duration": 612,
       "pitch": 48,
-      "velocity": 49
+      "velocity": 50
     },
     {
       "id": "n_trk_pn_00116",
@@ -2516,7 +2516,7 @@
       "tick": 21608,
       "duration": 612,
       "pitch": 50,
-      "velocity": 53
+      "velocity": 54
     },
     {
       "id": "n_trk_ts_00036",
@@ -2525,7 +2525,7 @@
       "tick": 21616,
       "duration": 221,
       "pitch": 59,
-      "velocity": 58
+      "velocity": 64
     },
     {
       "id": "n_trk_pn_00117",
@@ -2534,7 +2534,7 @@
       "tick": 21619,
       "duration": 612,
       "pitch": 53,
-      "velocity": 48
+      "velocity": 49
     },
     {
       "id": "n_trk_pn_00118",
@@ -2543,7 +2543,7 @@
       "tick": 21620,
       "duration": 612,
       "pitch": 56,
-      "velocity": 46
+      "velocity": 47
     },
     {
       "id": "n_trk_ts_00037",
@@ -2552,7 +2552,7 @@
       "tick": 21897,
       "duration": 389,
       "pitch": 60,
-      "velocity": 77
+      "velocity": 83
     },
     {
       "id": "n_trk_dr_00076",
@@ -2588,7 +2588,7 @@
       "tick": 22373,
       "duration": 559,
       "pitch": 53,
-      "velocity": 56
+      "velocity": 57
     },
     {
       "id": "n_trk_pn_00120",
@@ -2597,7 +2597,7 @@
       "tick": 22380,
       "duration": 559,
       "pitch": 56,
-      "velocity": 47
+      "velocity": 48
     },
     {
       "id": "n_trk_ts_00038",
@@ -2606,7 +2606,7 @@
       "tick": 22382,
       "duration": 168,
       "pitch": 62,
-      "velocity": 78
+      "velocity": 84
     },
     {
       "id": "n_trk_pn_00121",
@@ -2615,7 +2615,7 @@
       "tick": 22387,
       "duration": 559,
       "pitch": 59,
-      "velocity": 50
+      "velocity": 51
     },
     {
       "id": "n_trk_pn_00122",
@@ -2624,7 +2624,7 @@
       "tick": 22396,
       "duration": 559,
       "pitch": 62,
-      "velocity": 48
+      "velocity": 49
     },
     {
       "id": "n_trk_dr_00078",
@@ -2642,7 +2642,7 @@
       "tick": 22573,
       "duration": 442,
       "pitch": 63,
-      "velocity": 84
+      "velocity": 90
     },
     {
       "id": "n_trk_dr_00079",
@@ -2678,7 +2678,7 @@
       "tick": 23041,
       "duration": 624,
       "pitch": 51,
-      "velocity": 57
+      "velocity": 58
     },
     {
       "id": "n_trk_bs_00043",
@@ -2696,7 +2696,7 @@
       "tick": 23048,
       "duration": 706,
       "pitch": 62,
-      "velocity": 84
+      "velocity": 90
     },
     {
       "id": "n_trk_pn_00124",
@@ -2705,7 +2705,7 @@
       "tick": 23051,
       "duration": 624,
       "pitch": 55,
-      "velocity": 49
+      "velocity": 50
     },
     {
       "id": "n_trk_pn_00125",
@@ -2714,7 +2714,7 @@
       "tick": 23055,
       "duration": 624,
       "pitch": 62,
-      "velocity": 54
+      "velocity": 55
     },
     {
       "id": "n_trk_pn_00126",
@@ -2723,7 +2723,7 @@
       "tick": 23056,
       "duration": 624,
       "pitch": 58,
-      "velocity": 48
+      "velocity": 49
     },
     {
       "id": "n_trk_dr_00082",
@@ -2759,7 +2759,7 @@
       "tick": 23816,
       "duration": 379,
       "pitch": 51,
-      "velocity": 45
+      "velocity": 46
     },
     {
       "id": "n_trk_ts_00041",
@@ -2768,7 +2768,7 @@
       "tick": 23822,
       "duration": 168,
       "pitch": 59,
-      "velocity": 58
+      "velocity": 64
     },
     {
       "id": "n_trk_pn_00128",
@@ -2777,7 +2777,7 @@
       "tick": 23825,
       "duration": 379,
       "pitch": 55,
-      "velocity": 46
+      "velocity": 47
     },
     {
       "id": "n_trk_pn_00129",
@@ -2786,7 +2786,7 @@
       "tick": 23826,
       "duration": 379,
       "pitch": 58,
-      "velocity": 42
+      "velocity": 43
     },
     {
       "id": "n_trk_pn_00130",
@@ -2795,7 +2795,7 @@
       "tick": 23831,
       "duration": 379,
       "pitch": 62,
-      "velocity": 42
+      "velocity": 43
     },
     {
       "id": "n_trk_bs_00045",
@@ -2822,7 +2822,7 @@
       "tick": 24015,
       "duration": 442,
       "pitch": 55,
-      "velocity": 65
+      "velocity": 71
     },
     {
       "id": "n_trk_dr_00085",
@@ -2858,7 +2858,7 @@
       "tick": 24481,
       "duration": 612,
       "pitch": 51,
-      "velocity": 51
+      "velocity": 52
     },
     {
       "id": "n_trk_ts_00043",
@@ -2867,7 +2867,7 @@
       "tick": 24485,
       "duration": 941,
       "pitch": 60,
-      "velocity": 78
+      "velocity": 84
     },
     {
       "id": "n_trk_pn_00132",
@@ -2876,7 +2876,7 @@
       "tick": 24488,
       "duration": 612,
       "pitch": 55,
-      "velocity": 50
+      "velocity": 51
     },
     {
       "id": "n_trk_pn_00133",
@@ -2885,7 +2885,7 @@
       "tick": 24495,
       "duration": 612,
       "pitch": 56,
-      "velocity": 49
+      "velocity": 50
     },
     {
       "id": "n_trk_pn_00134",
@@ -2894,7 +2894,7 @@
       "tick": 24502,
       "duration": 612,
       "pitch": 60,
-      "velocity": 46
+      "velocity": 47
     },
     {
       "id": "n_trk_dr_00087",
@@ -2921,7 +2921,7 @@
       "tick": 25250,
       "duration": 559,
       "pitch": 50,
-      "velocity": 51
+      "velocity": 52
     },
     {
       "id": "n_trk_bs_00047",
@@ -2939,7 +2939,7 @@
       "tick": 25265,
       "duration": 559,
       "pitch": 55,
-      "velocity": 51
+      "velocity": 52
     },
     {
       "id": "n_trk_pn_00137",
@@ -2948,7 +2948,7 @@
       "tick": 25266,
       "duration": 559,
       "pitch": 56,
-      "velocity": 49
+      "velocity": 50
     },
     {
       "id": "n_trk_pn_00138",
@@ -2957,7 +2957,7 @@
       "tick": 25275,
       "duration": 559,
       "pitch": 60,
-      "velocity": 45
+      "velocity": 46
     },
     {
       "id": "n_trk_dr_00089",
@@ -3002,7 +3002,7 @@
       "tick": 25739,
       "duration": 168,
       "pitch": 63,
-      "velocity": 42
+      "velocity": 44
     },
     {
       "id": "n_trk_bs_00048",
@@ -3020,7 +3020,7 @@
       "tick": 25918,
       "duration": 624,
       "pitch": 50,
-      "velocity": 52
+      "velocity": 53
     },
     {
       "id": "n_trk_dr_00093",
@@ -3038,7 +3038,7 @@
       "tick": 25921,
       "duration": 221,
       "pitch": 65,
-      "velocity": 61
+      "velocity": 63
     },
     {
       "id": "n_trk_vb_00000",
@@ -3047,7 +3047,7 @@
       "tick": 25922,
       "duration": 1325,
       "pitch": 57,
-      "velocity": 41
+      "velocity": 43
     },
     {
       "id": "n_trk_dr_00094",
@@ -3065,7 +3065,7 @@
       "tick": 25927,
       "duration": 624,
       "pitch": 53,
-      "velocity": 50
+      "velocity": 51
     },
     {
       "id": "n_trk_pn_00143",
@@ -3074,7 +3074,7 @@
       "tick": 25935,
       "duration": 624,
       "pitch": 57,
-      "velocity": 49
+      "velocity": 50
     },
     {
       "id": "n_trk_ts_00044",
@@ -3083,7 +3083,7 @@
       "tick": 25935,
       "duration": 912,
       "pitch": 70,
-      "velocity": 114
+      "velocity": 120
     },
     {
       "id": "n_trk_vb_00001",
@@ -3092,7 +3092,7 @@
       "tick": 25939,
       "duration": 1325,
       "pitch": 60,
-      "velocity": 39
+      "velocity": 41
     },
     {
       "id": "n_trk_pn_00144",
@@ -3101,7 +3101,7 @@
       "tick": 25944,
       "duration": 624,
       "pitch": 60,
-      "velocity": 48
+      "velocity": 49
     },
     {
       "id": "n_trk_vb_00002",
@@ -3110,7 +3110,7 @@
       "tick": 25951,
       "duration": 1325,
       "pitch": 62,
-      "velocity": 34
+      "velocity": 36
     },
     {
       "id": "n_trk_bs_00049",
@@ -3155,7 +3155,7 @@
       "tick": 26694,
       "duration": 379,
       "pitch": 50,
-      "velocity": 50
+      "velocity": 51
     },
     {
       "id": "n_trk_pn_00146",
@@ -3164,7 +3164,7 @@
       "tick": 26697,
       "duration": 379,
       "pitch": 53,
-      "velocity": 48
+      "velocity": 49
     },
     {
       "id": "n_trk_pn_00147",
@@ -3173,7 +3173,7 @@
       "tick": 26703,
       "duration": 379,
       "pitch": 57,
-      "velocity": 48
+      "velocity": 49
     },
     {
       "id": "n_trk_pn_00148",
@@ -3182,7 +3182,7 @@
       "tick": 26715,
       "duration": 379,
       "pitch": 60,
-      "velocity": 42
+      "velocity": 43
     },
     {
       "id": "n_trk_bs_00050",
@@ -3209,7 +3209,7 @@
       "tick": 26889,
       "duration": 221,
       "pitch": 69,
-      "velocity": 78
+      "velocity": 84
     },
     {
       "id": "n_trk_ts_00046",
@@ -3218,7 +3218,7 @@
       "tick": 27188,
       "duration": 168,
       "pitch": 67,
-      "velocity": 89
+      "velocity": 95
     },
     {
       "id": "n_trk_dr_00099",
@@ -3245,7 +3245,7 @@
       "tick": 27362,
       "duration": 1325,
       "pitch": 55,
-      "velocity": 40
+      "velocity": 42
     },
     {
       "id": "n_trk_dr_00100",
@@ -3263,7 +3263,7 @@
       "tick": 27366,
       "duration": 941,
       "pitch": 65,
-      "velocity": 95
+      "velocity": 101
     },
     {
       "id": "n_trk_vb_00004",
@@ -3272,7 +3272,7 @@
       "tick": 27378,
       "duration": 1325,
       "pitch": 57,
-      "velocity": 40
+      "velocity": 42
     },
     {
       "id": "n_trk_vb_00005",
@@ -3281,7 +3281,7 @@
       "tick": 27385,
       "duration": 1325,
       "pitch": 60,
-      "velocity": 42
+      "velocity": 44
     },
     {
       "id": "n_trk_pn_00149",
@@ -3290,7 +3290,7 @@
       "tick": 27660,
       "duration": 379,
       "pitch": 48,
-      "velocity": 47
+      "velocity": 48
     },
     {
       "id": "n_trk_pn_00150",
@@ -3299,7 +3299,7 @@
       "tick": 27664,
       "duration": 379,
       "pitch": 55,
-      "velocity": 48
+      "velocity": 49
     },
     {
       "id": "n_trk_pn_00151",
@@ -3308,7 +3308,7 @@
       "tick": 27665,
       "duration": 379,
       "pitch": 51,
-      "velocity": 47
+      "velocity": 48
     },
     {
       "id": "n_trk_pn_00152",
@@ -3317,7 +3317,7 @@
       "tick": 27671,
       "duration": 379,
       "pitch": 59,
-      "velocity": 44
+      "velocity": 45
     },
     {
       "id": "n_trk_dr_00101",
@@ -3371,7 +3371,7 @@
       "tick": 28317,
       "duration": 384,
       "pitch": 48,
-      "velocity": 50
+      "velocity": 51
     },
     {
       "id": "n_trk_bs_00053",
@@ -3389,7 +3389,7 @@
       "tick": 28326,
       "duration": 384,
       "pitch": 51,
-      "velocity": 51
+      "velocity": 52
     },
     {
       "id": "n_trk_ts_00048",
@@ -3398,7 +3398,7 @@
       "tick": 28327,
       "duration": 221,
       "pitch": 62,
-      "velocity": 67
+      "velocity": 73
     },
     {
       "id": "n_trk_pn_00155",
@@ -3407,7 +3407,7 @@
       "tick": 28330,
       "duration": 384,
       "pitch": 55,
-      "velocity": 51
+      "velocity": 52
     },
     {
       "id": "n_trk_pn_00156",
@@ -3416,7 +3416,7 @@
       "tick": 28338,
       "duration": 384,
       "pitch": 59,
-      "velocity": 45
+      "velocity": 46
     },
     {
       "id": "n_trk_dr_00105",
@@ -3443,7 +3443,7 @@
       "tick": 28799,
       "duration": 624,
       "pitch": 48,
-      "velocity": 56
+      "velocity": 57
     },
     {
       "id": "n_trk_dr_00106",
@@ -3470,7 +3470,7 @@
       "tick": 28804,
       "duration": 1325,
       "pitch": 55,
-      "velocity": 39
+      "velocity": 41
     },
     {
       "id": "n_trk_pn_00158",
@@ -3479,7 +3479,7 @@
       "tick": 28809,
       "duration": 624,
       "pitch": 50,
-      "velocity": 50
+      "velocity": 51
     },
     {
       "id": "n_trk_ts_00049",
@@ -3488,7 +3488,7 @@
       "tick": 28813,
       "duration": 672,
       "pitch": 58,
-      "velocity": 88
+      "velocity": 94
     },
     {
       "id": "n_trk_vb_00007",
@@ -3497,7 +3497,7 @@
       "tick": 28817,
       "duration": 1325,
       "pitch": 58,
-      "velocity": 40
+      "velocity": 42
     },
     {
       "id": "n_trk_pn_00159",
@@ -3506,7 +3506,7 @@
       "tick": 28818,
       "duration": 624,
       "pitch": 55,
-      "velocity": 52
+      "velocity": 53
     },
     {
       "id": "n_trk_pn_00160",
@@ -3515,7 +3515,7 @@
       "tick": 28819,
       "duration": 624,
       "pitch": 58,
-      "velocity": 53
+      "velocity": 54
     },
     {
       "id": "n_trk_vb_00008",
@@ -3524,7 +3524,7 @@
       "tick": 28822,
       "duration": 1325,
       "pitch": 60,
-      "velocity": 37
+      "velocity": 39
     },
     {
       "id": "n_trk_dr_00108",
@@ -3569,7 +3569,7 @@
       "tick": 29577,
       "duration": 379,
       "pitch": 48,
-      "velocity": 47
+      "velocity": 48
     },
     {
       "id": "n_trk_pn_00162",
@@ -3578,7 +3578,7 @@
       "tick": 29583,
       "duration": 379,
       "pitch": 50,
-      "velocity": 43
+      "velocity": 44
     },
     {
       "id": "n_trk_ts_00050",
@@ -3587,7 +3587,7 @@
       "tick": 29583,
       "duration": 168,
       "pitch": 60,
-      "velocity": 69
+      "velocity": 75
     },
     {
       "id": "n_trk_pn_00163",
@@ -3596,7 +3596,7 @@
       "tick": 29585,
       "duration": 379,
       "pitch": 55,
-      "velocity": 48
+      "velocity": 49
     },
     {
       "id": "n_trk_pn_00164",
@@ -3605,7 +3605,7 @@
       "tick": 29590,
       "duration": 379,
       "pitch": 58,
-      "velocity": 43
+      "velocity": 44
     },
     {
       "id": "n_trk_bs_00056",
@@ -3632,7 +3632,7 @@
       "tick": 29773,
       "duration": 442,
       "pitch": 62,
-      "velocity": 89
+      "velocity": 95
     },
     {
       "id": "n_trk_dr_00112",
@@ -3668,7 +3668,7 @@
       "tick": 30244,
       "duration": 912,
       "pitch": 63,
-      "velocity": 109
+      "velocity": 115
     },
     {
       "id": "n_trk_vb_00009",
@@ -3677,7 +3677,7 @@
       "tick": 30249,
       "duration": 1325,
       "pitch": 53,
-      "velocity": 40
+      "velocity": 42
     },
     {
       "id": "n_trk_vb_00010",
@@ -3686,7 +3686,7 @@
       "tick": 30255,
       "duration": 1325,
       "pitch": 56,
-      "velocity": 36
+      "velocity": 38
     },
     {
       "id": "n_trk_vb_00011",
@@ -3695,7 +3695,7 @@
       "tick": 30269,
       "duration": 1325,
       "pitch": 59,
-      "velocity": 34
+      "velocity": 36
     },
     {
       "id": "n_trk_pn_00165",
@@ -3704,7 +3704,7 @@
       "tick": 30530,
       "duration": 379,
       "pitch": 53,
-      "velocity": 47
+      "velocity": 48
     },
     {
       "id": "n_trk_pn_00166",
@@ -3713,7 +3713,7 @@
       "tick": 30543,
       "duration": 379,
       "pitch": 56,
-      "velocity": 50
+      "velocity": 51
     },
     {
       "id": "n_trk_pn_00167",
@@ -3722,7 +3722,7 @@
       "tick": 30544,
       "duration": 379,
       "pitch": 59,
-      "velocity": 51
+      "velocity": 52
     },
     {
       "id": "n_trk_pn_00168",
@@ -3731,7 +3731,7 @@
       "tick": 30551,
       "duration": 379,
       "pitch": 63,
-      "velocity": 45
+      "velocity": 46
     },
     {
       "id": "n_trk_dr_00114",
@@ -3803,7 +3803,7 @@
       "tick": 31200,
       "duration": 384,
       "pitch": 53,
-      "velocity": 49
+      "velocity": 50
     },
     {
       "id": "n_trk_pn_00170",
@@ -3812,7 +3812,7 @@
       "tick": 31205,
       "duration": 384,
       "pitch": 56,
-      "velocity": 54
+      "velocity": 55
     },
     {
       "id": "n_trk_ts_00053",
@@ -3821,7 +3821,7 @@
       "tick": 31209,
       "duration": 442,
       "pitch": 60,
-      "velocity": 81
+      "velocity": 87
     },
     {
       "id": "n_trk_pn_00171",
@@ -3830,7 +3830,7 @@
       "tick": 31214,
       "duration": 384,
       "pitch": 59,
-      "velocity": 46
+      "velocity": 47
     },
     {
       "id": "n_trk_pn_00172",
@@ -3839,7 +3839,7 @@
       "tick": 31217,
       "duration": 384,
       "pitch": 63,
-      "velocity": 45
+      "velocity": 46
     },
     {
       "id": "n_trk_dr_00119",
@@ -3884,7 +3884,7 @@
       "tick": 31686,
       "duration": 624,
       "pitch": 51,
-      "velocity": 58
+      "velocity": 59
     },
     {
       "id": "n_trk_ts_00054",
@@ -3893,7 +3893,7 @@
       "tick": 31689,
       "duration": 672,
       "pitch": 60,
-      "velocity": 89
+      "velocity": 95
     },
     {
       "id": "n_trk_vb_00012",
@@ -3902,7 +3902,7 @@
       "tick": 31690,
       "duration": 1325,
       "pitch": 58,
-      "velocity": 39
+      "velocity": 41
     },
     {
       "id": "n_trk_pn_00174",
@@ -3911,7 +3911,7 @@
       "tick": 31691,
       "duration": 624,
       "pitch": 55,
-      "velocity": 53
+      "velocity": 54
     },
     {
       "id": "n_trk_pn_00175",
@@ -3920,7 +3920,7 @@
       "tick": 31696,
       "duration": 624,
       "pitch": 62,
-      "velocity": 48
+      "velocity": 49
     },
     {
       "id": "n_trk_vb_00013",
@@ -3929,7 +3929,7 @@
       "tick": 31696,
       "duration": 1325,
       "pitch": 62,
-      "velocity": 36
+      "velocity": 38
     },
     {
       "id": "n_trk_pn_00176",
@@ -3938,7 +3938,7 @@
       "tick": 31699,
       "duration": 624,
       "pitch": 58,
-      "velocity": 49
+      "velocity": 50
     },
     {
       "id": "n_trk_vb_00014",
@@ -3947,7 +3947,7 @@
       "tick": 31702,
       "duration": 1325,
       "pitch": 63,
-      "velocity": 35
+      "velocity": 37
     },
     {
       "id": "n_trk_dr_00122",
@@ -3983,7 +3983,7 @@
       "tick": 32452,
       "duration": 379,
       "pitch": 51,
-      "velocity": 44
+      "velocity": 45
     },
     {
       "id": "n_trk_dr_00124",
@@ -4001,7 +4001,7 @@
       "tick": 32457,
       "duration": 168,
       "pitch": 59,
-      "velocity": 63
+      "velocity": 69
     },
     {
       "id": "n_trk_pn_00178",
@@ -4010,7 +4010,7 @@
       "tick": 32464,
       "duration": 379,
       "pitch": 55,
-      "velocity": 49
+      "velocity": 50
     },
     {
       "id": "n_trk_pn_00179",
@@ -4019,7 +4019,7 @@
       "tick": 32468,
       "duration": 379,
       "pitch": 58,
-      "velocity": 43
+      "velocity": 44
     },
     {
       "id": "n_trk_pn_00180",
@@ -4028,7 +4028,7 @@
       "tick": 32473,
       "duration": 379,
       "pitch": 62,
-      "velocity": 46
+      "velocity": 47
     },
     {
       "id": "n_trk_bs_00062",
@@ -4055,7 +4055,7 @@
       "tick": 32656,
       "duration": 442,
       "pitch": 60,
-      "velocity": 82
+      "velocity": 88
     },
     {
       "id": "n_trk_dr_00126",
@@ -4082,7 +4082,7 @@
       "tick": 33123,
       "duration": 1325,
       "pitch": 57,
-      "velocity": 40
+      "velocity": 42
     },
     {
       "id": "n_trk_bs_00063",
@@ -4100,7 +4100,7 @@
       "tick": 33128,
       "duration": 1176,
       "pitch": 62,
-      "velocity": 90
+      "velocity": 96
     },
     {
       "id": "n_trk_vb_00016",
@@ -4109,7 +4109,7 @@
       "tick": 33137,
       "duration": 1325,
       "pitch": 62,
-      "velocity": 35
+      "velocity": 37
     },
     {
       "id": "n_trk_vb_00017",
@@ -4118,7 +4118,7 @@
       "tick": 33144,
       "duration": 1325,
       "pitch": 63,
-      "velocity": 36
+      "velocity": 38
     },
     {
       "id": "n_trk_pn_00181",
@@ -4127,7 +4127,7 @@
       "tick": 33414,
       "duration": 379,
       "pitch": 51,
-      "velocity": 53
+      "velocity": 54
     },
     {
       "id": "n_trk_pn_00182",
@@ -4136,7 +4136,7 @@
       "tick": 33421,
       "duration": 379,
       "pitch": 55,
-      "velocity": 46
+      "velocity": 47
     },
     {
       "id": "n_trk_pn_00183",
@@ -4145,7 +4145,7 @@
       "tick": 33423,
       "duration": 379,
       "pitch": 57,
-      "velocity": 51
+      "velocity": 52
     },
     {
       "id": "n_trk_pn_00184",
@@ -4154,7 +4154,7 @@
       "tick": 33436,
       "duration": 379,
       "pitch": 62,
-      "velocity": 49
+      "velocity": 50
     },
     {
       "id": "n_trk_dr_00128",
@@ -4217,7 +4217,7 @@
       "tick": 34085,
       "duration": 384,
       "pitch": 55,
-      "velocity": 46
+      "velocity": 47
     },
     {
       "id": "n_trk_pn_00186",
@@ -4226,7 +4226,7 @@
       "tick": 34087,
       "duration": 384,
       "pitch": 51,
-      "velocity": 52
+      "velocity": 53
     },
     {
       "id": "n_trk_pn_00187",
@@ -4235,7 +4235,7 @@
       "tick": 34095,
       "duration": 384,
       "pitch": 57,
-      "velocity": 48
+      "velocity": 49
     },
     {
       "id": "n_trk_pn_00188",
@@ -4244,7 +4244,7 @@
       "tick": 34095,
       "duration": 384,
       "pitch": 62,
-      "velocity": 46
+      "velocity": 47
     },
     {
       "id": "n_trk_dr_00132",
@@ -4262,7 +4262,7 @@
       "tick": 34389,
       "duration": 168,
       "pitch": 59,
-      "velocity": 59
+      "velocity": 65
     },
     {
       "id": "n_trk_dr_00133",
@@ -4280,7 +4280,7 @@
       "tick": 34563,
       "duration": 612,
       "pitch": 53,
-      "velocity": 49
+      "velocity": 50
     },
     {
       "id": "n_trk_bs_00066",
@@ -4307,7 +4307,7 @@
       "tick": 34565,
       "duration": 612,
       "pitch": 56,
-      "velocity": 54
+      "velocity": 55
     },
     {
       "id": "n_trk_vb_00018",
@@ -4316,7 +4316,7 @@
       "tick": 34568,
       "duration": 662,
       "pitch": 53,
-      "velocity": 41
+      "velocity": 43
     },
     {
       "id": "n_trk_ts_00059",
@@ -4325,7 +4325,7 @@
       "tick": 34571,
       "duration": 912,
       "pitch": 55,
-      "velocity": 77
+      "velocity": 83
     },
     {
       "id": "n_trk_vb_00019",
@@ -4334,7 +4334,7 @@
       "tick": 34577,
       "duration": 662,
       "pitch": 56,
-      "velocity": 37
+      "velocity": 39
     },
     {
       "id": "n_trk_pn_00191",
@@ -4343,7 +4343,7 @@
       "tick": 34578,
       "duration": 612,
       "pitch": 60,
-      "velocity": 51
+      "velocity": 52
     },
     {
       "id": "n_trk_pn_00192",
@@ -4352,7 +4352,7 @@
       "tick": 34580,
       "duration": 612,
       "pitch": 64,
-      "velocity": 46
+      "velocity": 47
     },
     {
       "id": "n_trk_vb_00020",
@@ -4361,7 +4361,7 @@
       "tick": 34588,
       "duration": 662,
       "pitch": 60,
-      "velocity": 38
+      "velocity": 40
     },
     {
       "id": "n_trk_dr_00135",
@@ -4406,7 +4406,7 @@
       "tick": 35333,
       "duration": 559,
       "pitch": 53,
-      "velocity": 52
+      "velocity": 53
     },
     {
       "id": "n_trk_pn_00194",
@@ -4415,7 +4415,7 @@
       "tick": 35342,
       "duration": 559,
       "pitch": 56,
-      "velocity": 52
+      "velocity": 53
     },
     {
       "id": "n_trk_vb_00021",
@@ -4424,7 +4424,7 @@
       "tick": 35343,
       "duration": 609,
       "pitch": 53,
-      "velocity": 39
+      "velocity": 41
     },
     {
       "id": "n_trk_vb_00022",
@@ -4433,7 +4433,7 @@
       "tick": 35348,
       "duration": 609,
       "pitch": 56,
-      "velocity": 40
+      "velocity": 42
     },
     {
       "id": "n_trk_pn_00195",
@@ -4442,7 +4442,7 @@
       "tick": 35349,
       "duration": 559,
       "pitch": 59,
-      "velocity": 47
+      "velocity": 48
     },
     {
       "id": "n_trk_vb_00023",
@@ -4451,7 +4451,7 @@
       "tick": 35354,
       "duration": 609,
       "pitch": 59,
-      "velocity": 34
+      "velocity": 36
     },
     {
       "id": "n_trk_pn_00196",
@@ -4460,7 +4460,7 @@
       "tick": 35355,
       "duration": 559,
       "pitch": 63,
-      "velocity": 47
+      "velocity": 48
     },
     {
       "id": "n_trk_dr_00138",
@@ -4505,7 +4505,7 @@
       "tick": 36003,
       "duration": 816,
       "pitch": 51,
-      "velocity": 54
+      "velocity": 55
     },
     {
       "id": "n_trk_pn_00198",
@@ -4514,7 +4514,7 @@
       "tick": 36008,
       "duration": 816,
       "pitch": 55,
-      "velocity": 53
+      "velocity": 54
     },
     {
       "id": "n_trk_vb_00024",
@@ -4523,7 +4523,7 @@
       "tick": 36009,
       "duration": 883,
       "pitch": 58,
-      "velocity": 36
+      "velocity": 38
     },
     {
       "id": "n_trk_pn_00199",
@@ -4532,7 +4532,7 @@
       "tick": 36010,
       "duration": 816,
       "pitch": 58,
-      "velocity": 54
+      "velocity": 55
     },
     {
       "id": "n_trk_pn_00200",
@@ -4541,7 +4541,7 @@
       "tick": 36020,
       "duration": 816,
       "pitch": 62,
-      "velocity": 48
+      "velocity": 49
     },
     {
       "id": "n_trk_vb_00025",
@@ -4550,7 +4550,7 @@
       "tick": 36020,
       "duration": 883,
       "pitch": 62,
-      "velocity": 40
+      "velocity": 42
     },
     {
       "id": "n_trk_vb_00026",
@@ -4559,7 +4559,7 @@
       "tick": 36022,
       "duration": 883,
       "pitch": 63,
-      "velocity": 38
+      "velocity": 40
     },
     {
       "id": "n_trk_pn_00201",
@@ -4568,7 +4568,7 @@
       "tick": 36299,
       "duration": 168,
       "pitch": 62,
-      "velocity": 38
+      "velocity": 40
     },
     {
       "id": "n_trk_dr_00141",
@@ -4595,7 +4595,7 @@
       "tick": 36486,
       "duration": 221,
       "pitch": 63,
-      "velocity": 60
+      "velocity": 62
     },
     {
       "id": "n_trk_pn_00203",
@@ -4604,7 +4604,7 @@
       "tick": 36771,
       "duration": 168,
       "pitch": 65,
-      "velocity": 57
+      "velocity": 59
     },
     {
       "id": "n_trk_dr_00143",
@@ -4631,7 +4631,7 @@
       "tick": 36958,
       "duration": 408,
       "pitch": 53,
-      "velocity": 50
+      "velocity": 51
     },
     {
       "id": "n_trk_dr_00145",
@@ -4658,7 +4658,7 @@
       "tick": 36966,
       "duration": 442,
       "pitch": 67,
-      "velocity": 57
+      "velocity": 59
     },
     {
       "id": "n_trk_vb_00027",
@@ -4667,7 +4667,7 @@
       "tick": 36966,
       "duration": 442,
       "pitch": 53,
-      "velocity": 41
+      "velocity": 43
     },
     {
       "id": "n_trk_pn_00206",
@@ -4676,7 +4676,7 @@
       "tick": 36970,
       "duration": 408,
       "pitch": 56,
-      "velocity": 54
+      "velocity": 55
     },
     {
       "id": "n_trk_vb_00028",
@@ -4685,7 +4685,7 @@
       "tick": 36971,
       "duration": 442,
       "pitch": 56,
-      "velocity": 42
+      "velocity": 44
     },
     {
       "id": "n_trk_pn_00207",
@@ -4694,7 +4694,7 @@
       "tick": 36973,
       "duration": 408,
       "pitch": 59,
-      "velocity": 50
+      "velocity": 51
     },
     {
       "id": "n_trk_pn_00208",
@@ -4703,7 +4703,7 @@
       "tick": 36977,
       "duration": 408,
       "pitch": 62,
-      "velocity": 49
+      "velocity": 50
     },
     {
       "id": "n_trk_vb_00029",
@@ -4712,7 +4712,7 @@
       "tick": 36989,
       "duration": 442,
       "pitch": 59,
-      "velocity": 41
+      "velocity": 43
     },
     {
       "id": "n_trk_dr_00146",
@@ -4730,7 +4730,7 @@
       "tick": 37262,
       "duration": 168,
       "pitch": 67,
-      "velocity": 72
+      "velocity": 78
     },
     {
       "id": "n_trk_dr_00147",
@@ -4748,7 +4748,7 @@
       "tick": 37442,
       "duration": 1325,
       "pitch": 57,
-      "velocity": 45
+      "velocity": 47
     },
     {
       "id": "n_trk_bs_00070",
@@ -4784,7 +4784,7 @@
       "tick": 37446,
       "duration": 672,
       "pitch": 70,
-      "velocity": 115
+      "velocity": 121
     },
     {
       "id": "n_trk_pn_00210",
@@ -4811,7 +4811,7 @@
       "tick": 37451,
       "duration": 1325,
       "pitch": 60,
-      "velocity": 43
+      "velocity": 45
     },
     {
       "id": "n_trk_pn_00212",
@@ -4829,7 +4829,7 @@
       "tick": 37471,
       "duration": 1325,
       "pitch": 62,
-      "velocity": 44
+      "velocity": 46
     },
     {
       "id": "n_trk_dr_00149",
@@ -4901,7 +4901,7 @@
       "tick": 38226,
       "duration": 168,
       "pitch": 69,
-      "velocity": 76
+      "velocity": 82
     },
     {
       "id": "n_trk_pn_00216",
@@ -4937,7 +4937,7 @@
       "tick": 38405,
       "duration": 221,
       "pitch": 67,
-      "velocity": 92
+      "velocity": 98
     },
     {
       "id": "n_trk_ts_00064",
@@ -4946,7 +4946,7 @@
       "tick": 38708,
       "duration": 168,
       "pitch": 65,
-      "velocity": 74
+      "velocity": 80
     },
     {
       "id": "n_trk_dr_00153",
@@ -4982,7 +4982,7 @@
       "tick": 38890,
       "duration": 1325,
       "pitch": 55,
-      "velocity": 41
+      "velocity": 43
     },
     {
       "id": "n_trk_ts_00065",
@@ -4991,7 +4991,7 @@
       "tick": 38895,
       "duration": 706,
       "pitch": 65,
-      "velocity": 95
+      "velocity": 101
     },
     {
       "id": "n_trk_vb_00034",
@@ -5000,7 +5000,7 @@
       "tick": 38896,
       "duration": 1325,
       "pitch": 57,
-      "velocity": 41
+      "velocity": 43
     },
     {
       "id": "n_trk_vb_00035",
@@ -5009,7 +5009,7 @@
       "tick": 38907,
       "duration": 1325,
       "pitch": 61,
-      "velocity": 40
+      "velocity": 42
     },
     {
       "id": "n_trk_pn_00217",
@@ -5090,7 +5090,7 @@
       "tick": 39664,
       "duration": 168,
       "pitch": 63,
-      "velocity": 73
+      "velocity": 79
     },
     {
       "id": "n_trk_bs_00075",
@@ -5126,7 +5126,7 @@
       "tick": 39845,
       "duration": 442,
       "pitch": 62,
-      "velocity": 87
+      "velocity": 93
     },
     {
       "id": "n_trk_pn_00222",
@@ -5189,7 +5189,7 @@
       "tick": 40321,
       "duration": 1325,
       "pitch": 55,
-      "velocity": 43
+      "velocity": 45
     },
     {
       "id": "n_trk_bs_00076",
@@ -5225,7 +5225,7 @@
       "tick": 40325,
       "duration": 442,
       "pitch": 58,
-      "velocity": 85
+      "velocity": 91
     },
     {
       "id": "n_trk_pn_00227",
@@ -5252,7 +5252,7 @@
       "tick": 40339,
       "duration": 1325,
       "pitch": 58,
-      "velocity": 38
+      "velocity": 40
     },
     {
       "id": "n_trk_vb_00038",
@@ -5261,7 +5261,7 @@
       "tick": 40351,
       "duration": 1325,
       "pitch": 60,
-      "velocity": 39
+      "velocity": 41
     },
     {
       "id": "n_trk_bs_00077",
@@ -5297,7 +5297,7 @@
       "tick": 40810,
       "duration": 221,
       "pitch": 60,
-      "velocity": 70
+      "velocity": 76
     },
     {
       "id": "n_trk_dr_00164",
@@ -5342,7 +5342,7 @@
       "tick": 41109,
       "duration": 389,
       "pitch": 62,
-      "velocity": 90
+      "velocity": 96
     },
     {
       "id": "n_trk_pn_00232",
@@ -5378,7 +5378,7 @@
       "tick": 41586,
       "duration": 168,
       "pitch": 63,
-      "velocity": 74
+      "velocity": 80
     },
     {
       "id": "n_trk_dr_00166",
@@ -5414,7 +5414,7 @@
       "tick": 41769,
       "duration": 1325,
       "pitch": 53,
-      "velocity": 43
+      "velocity": 45
     },
     {
       "id": "n_trk_ts_00072",
@@ -5423,7 +5423,7 @@
       "tick": 41775,
       "duration": 672,
       "pitch": 63,
-      "velocity": 111
+      "velocity": 117
     },
     {
       "id": "n_trk_vb_00040",
@@ -5432,7 +5432,7 @@
       "tick": 41780,
       "duration": 1325,
       "pitch": 55,
-      "velocity": 38
+      "velocity": 40
     },
     {
       "id": "n_trk_vb_00041",
@@ -5441,7 +5441,7 @@
       "tick": 41782,
       "duration": 1325,
       "pitch": 59,
-      "velocity": 38
+      "velocity": 40
     },
     {
       "id": "n_trk_pn_00233",
@@ -5522,7 +5522,7 @@
       "tick": 42540,
       "duration": 168,
       "pitch": 62,
-      "velocity": 90
+      "velocity": 96
     },
     {
       "id": "n_trk_bs_00081",
@@ -5576,7 +5576,7 @@
       "tick": 42729,
       "duration": 442,
       "pitch": 60,
-      "velocity": 87
+      "velocity": 93
     },
     {
       "id": "n_trk_pn_00239",
@@ -5657,7 +5657,7 @@
       "tick": 43210,
       "duration": 1325,
       "pitch": 58,
-      "velocity": 43
+      "velocity": 45
     },
     {
       "id": "n_trk_pn_00243",
@@ -5675,7 +5675,7 @@
       "tick": 43211,
       "duration": 221,
       "pitch": 59,
-      "velocity": 67
+      "velocity": 73
     },
     {
       "id": "n_trk_vb_00043",
@@ -5684,7 +5684,7 @@
       "tick": 43219,
       "duration": 1325,
       "pitch": 62,
-      "velocity": 37
+      "velocity": 39
     },
     {
       "id": "n_trk_pn_00244",
@@ -5702,7 +5702,7 @@
       "tick": 43223,
       "duration": 1325,
       "pitch": 63,
-      "velocity": 42
+      "velocity": 44
     },
     {
       "id": "n_trk_ts_00076",
@@ -5711,7 +5711,7 @@
       "tick": 43498,
       "duration": 168,
       "pitch": 60,
-      "velocity": 87
+      "velocity": 93
     },
     {
       "id": "n_trk_dr_00176",
@@ -5747,7 +5747,7 @@
       "tick": 43692,
       "duration": 442,
       "pitch": 62,
-      "velocity": 84
+      "velocity": 90
     },
     {
       "id": "n_trk_dr_00178",
@@ -5819,7 +5819,7 @@
       "tick": 44173,
       "duration": 221,
       "pitch": 63,
-      "velocity": 90
+      "velocity": 96
     },
     {
       "id": "n_trk_ts_00079",
@@ -5828,7 +5828,7 @@
       "tick": 44465,
       "duration": 168,
       "pitch": 62,
-      "velocity": 68
+      "velocity": 74
     },
     {
       "id": "n_trk_dr_00180",
@@ -5864,7 +5864,7 @@
       "tick": 44644,
       "duration": 1325,
       "pitch": 56,
-      "velocity": 38
+      "velocity": 40
     },
     {
       "id": "n_trk_vb_00046",
@@ -5873,7 +5873,7 @@
       "tick": 44655,
       "duration": 1325,
       "pitch": 60,
-      "velocity": 44
+      "velocity": 46
     },
     {
       "id": "n_trk_ts_00080",
@@ -5882,7 +5882,7 @@
       "tick": 44656,
       "duration": 706,
       "pitch": 60,
-      "velocity": 90
+      "velocity": 96
     },
     {
       "id": "n_trk_vb_00047",
@@ -5891,7 +5891,7 @@
       "tick": 44667,
       "duration": 1325,
       "pitch": 63,
-      "velocity": 39
+      "velocity": 41
     },
     {
       "id": "n_trk_pn_00249",
@@ -5972,7 +5972,7 @@
       "tick": 45420,
       "duration": 168,
       "pitch": 59,
-      "velocity": 62
+      "velocity": 68
     },
     {
       "id": "n_trk_dr_00185",
@@ -6008,7 +6008,7 @@
       "tick": 45604,
       "duration": 442,
       "pitch": 55,
-      "velocity": 70
+      "velocity": 76
     },
     {
       "id": "n_trk_pn_00254",
@@ -6080,7 +6080,7 @@
       "tick": 46086,
       "duration": 1176,
       "pitch": 60,
-      "velocity": 87
+      "velocity": 93
     },
     {
       "id": "n_trk_pn_00257",
@@ -6107,7 +6107,7 @@
       "tick": 46091,
       "duration": 662,
       "pitch": 53,
-      "velocity": 45
+      "velocity": 47
     },
     {
       "id": "n_trk_pn_00259",
@@ -6134,7 +6134,7 @@
       "tick": 46100,
       "duration": 662,
       "pitch": 56,
-      "velocity": 37
+      "velocity": 39
     },
     {
       "id": "n_trk_vb_00050",
@@ -6143,7 +6143,7 @@
       "tick": 46111,
       "duration": 662,
       "pitch": 60,
-      "velocity": 40
+      "velocity": 42
     },
     {
       "id": "n_trk_dr_00189",
@@ -6197,7 +6197,7 @@
       "tick": 46861,
       "duration": 609,
       "pitch": 53,
-      "velocity": 41
+      "velocity": 43
     },
     {
       "id": "n_trk_pn_00262",
@@ -6224,7 +6224,7 @@
       "tick": 46866,
       "duration": 609,
       "pitch": 56,
-      "velocity": 40
+      "velocity": 42
     },
     {
       "id": "n_trk_pn_00264",
@@ -6242,7 +6242,7 @@
       "tick": 46883,
       "duration": 609,
       "pitch": 59,
-      "velocity": 37
+      "velocity": 39
     },
     {
       "id": "n_trk_dr_00192",
@@ -6287,7 +6287,7 @@
       "tick": 47529,
       "duration": 1325,
       "pitch": 58,
-      "velocity": 39
+      "velocity": 41
     },
     {
       "id": "n_trk_vb_00055",
@@ -6296,7 +6296,7 @@
       "tick": 47532,
       "duration": 1325,
       "pitch": 62,
-      "velocity": 40
+      "velocity": 42
     },
     {
       "id": "n_trk_vb_00056",
@@ -6305,7 +6305,7 @@
       "tick": 47543,
       "duration": 1325,
       "pitch": 63,
-      "velocity": 40
+      "velocity": 42
     },
     {
       "id": "n_trk_pn_00265",
@@ -6467,7 +6467,7 @@
       "tick": 48965,
       "duration": 1104,
       "pitch": 51,
-      "velocity": 43
+      "velocity": 45
     },
     {
       "id": "n_trk_pn_00274",
@@ -6476,7 +6476,7 @@
       "tick": 48965,
       "duration": 1104,
       "pitch": 55,
-      "velocity": 39
+      "velocity": 41
     },
     {
       "id": "n_trk_pn_00275",
@@ -6485,7 +6485,7 @@
       "tick": 48971,
       "duration": 1104,
       "pitch": 58,
-      "velocity": 36
+      "velocity": 38
     },
     {
       "id": "n_trk_pn_00276",
@@ -6494,7 +6494,7 @@
       "tick": 48981,
       "duration": 1104,
       "pitch": 65,
-      "velocity": 36
+      "velocity": 38
     },
     {
       "id": "n_trk_vb_00057",
@@ -6503,7 +6503,7 @@
       "tick": 49255,
       "duration": 619,
       "pitch": 67,
-      "velocity": 45
+      "velocity": 55
     },
     {
       "id": "n_trk_bs_00094",
@@ -6521,7 +6521,7 @@
       "tick": 49924,
       "duration": 221,
       "pitch": 69,
-      "velocity": 58
+      "velocity": 68
     },
     {
       "id": "n_trk_vb_00059",
@@ -6530,7 +6530,7 @@
       "tick": 50224,
       "duration": 389,
       "pitch": 67,
-      "velocity": 54
+      "velocity": 64
     },
     {
       "id": "n_trk_bs_00095",
@@ -6548,7 +6548,7 @@
       "tick": 50403,
       "duration": 1104,
       "pitch": 51,
-      "velocity": 39
+      "velocity": 41
     },
     {
       "id": "n_trk_pn_00278",
@@ -6557,7 +6557,7 @@
       "tick": 50408,
       "duration": 1104,
       "pitch": 55,
-      "velocity": 39
+      "velocity": 41
     },
     {
       "id": "n_trk_pn_00279",
@@ -6566,7 +6566,7 @@
       "tick": 50413,
       "duration": 1104,
       "pitch": 57,
-      "velocity": 39
+      "velocity": 41
     },
     {
       "id": "n_trk_pn_00280",
@@ -6575,7 +6575,7 @@
       "tick": 50421,
       "duration": 1104,
       "pitch": 62,
-      "velocity": 41
+      "velocity": 43
     },
     {
       "id": "n_trk_vb_00060",
@@ -6584,7 +6584,7 @@
       "tick": 50701,
       "duration": 859,
       "pitch": 65,
-      "velocity": 61
+      "velocity": 71
     },
     {
       "id": "n_trk_bs_00096",
@@ -6602,7 +6602,7 @@
       "tick": 51657,
       "duration": 389,
       "pitch": 62,
-      "velocity": 37
+      "velocity": 47
     },
     {
       "id": "n_trk_bs_00097",
@@ -6620,7 +6620,7 @@
       "tick": 51840,
       "duration": 1104,
       "pitch": 55,
-      "velocity": 40
+      "velocity": 42
     },
     {
       "id": "n_trk_pn_00282",
@@ -6629,7 +6629,7 @@
       "tick": 51852,
       "duration": 1104,
       "pitch": 58,
-      "velocity": 36
+      "velocity": 38
     },
     {
       "id": "n_trk_pn_00283",
@@ -6638,7 +6638,7 @@
       "tick": 51856,
       "duration": 1104,
       "pitch": 60,
-      "velocity": 40
+      "velocity": 42
     },
     {
       "id": "n_trk_pn_00284",
@@ -6647,7 +6647,7 @@
       "tick": 51861,
       "duration": 1104,
       "pitch": 62,
-      "velocity": 41
+      "velocity": 43
     },
     {
       "id": "n_trk_vb_00062",
@@ -6656,7 +6656,7 @@
       "tick": 52144,
       "duration": 619,
       "pitch": 63,
-      "velocity": 62
+      "velocity": 72
     },
     {
       "id": "n_trk_bs_00098",
@@ -6674,7 +6674,7 @@
       "tick": 52804,
       "duration": 221,
       "pitch": 62,
-      "velocity": 36
+      "velocity": 46
     },
     {
       "id": "n_trk_vb_00064",
@@ -6683,7 +6683,7 @@
       "tick": 53104,
       "duration": 389,
       "pitch": 60,
-      "velocity": 45
+      "velocity": 55
     },
     {
       "id": "n_trk_pn_00285",
@@ -6692,7 +6692,7 @@
       "tick": 53279,
       "duration": 634,
       "pitch": 53,
-      "velocity": 44
+      "velocity": 46
     },
     {
       "id": "n_trk_bs_00099",
@@ -6710,7 +6710,7 @@
       "tick": 53289,
       "duration": 634,
       "pitch": 56,
-      "velocity": 36
+      "velocity": 38
     },
     {
       "id": "n_trk_pn_00287",
@@ -6719,7 +6719,7 @@
       "tick": 53294,
       "duration": 634,
       "pitch": 60,
-      "velocity": 42
+      "velocity": 44
     },
     {
       "id": "n_trk_pn_00288",
@@ -6728,7 +6728,7 @@
       "tick": 53303,
       "duration": 634,
       "pitch": 64,
-      "velocity": 35
+      "velocity": 37
     },
     {
       "id": "n_trk_vb_00065",
@@ -6737,7 +6737,7 @@
       "tick": 53580,
       "duration": 888,
       "pitch": 62,
-      "velocity": 53
+      "velocity": 63
     },
     {
       "id": "n_trk_pn_00289",
@@ -6746,7 +6746,7 @@
       "tick": 54057,
       "duration": 581,
       "pitch": 53,
-      "velocity": 42
+      "velocity": 44
     },
     {
       "id": "n_trk_pn_00290",
@@ -6755,7 +6755,7 @@
       "tick": 54065,
       "duration": 581,
       "pitch": 56,
-      "velocity": 41
+      "velocity": 43
     },
     {
       "id": "n_trk_pn_00291",
@@ -6764,7 +6764,7 @@
       "tick": 54072,
       "duration": 581,
       "pitch": 59,
-      "velocity": 35
+      "velocity": 37
     },
     {
       "id": "n_trk_pn_00292",
@@ -6773,7 +6773,7 @@
       "tick": 54078,
       "duration": 581,
       "pitch": 63,
-      "velocity": 40
+      "velocity": 42
     },
     {
       "id": "n_trk_bs_00100",
@@ -6791,7 +6791,7 @@
       "tick": 54535,
       "duration": 389,
       "pitch": 59,
-      "velocity": 23
+      "velocity": 33
     },
     {
       "id": "n_trk_bs_00101",
@@ -6806,19 +6806,19 @@
       "id": "n_trk_dr_00201",
       "trackId": "trk_dr",
       "channel": 9,
-      "tick": 54719,
+      "tick": 54720,
       "duration": 192,
-      "pitch": 36,
-      "velocity": 65
+      "pitch": 51,
+      "velocity": 53
     },
     {
       "id": "n_trk_dr_00202",
       "trackId": "trk_dr",
       "channel": 9,
-      "tick": 54723,
+      "tick": 54722,
       "duration": 192,
-      "pitch": 51,
-      "velocity": 53
+      "pitch": 36,
+      "velocity": 65
     },
     {
       "id": "n_trk_pn_00293",
@@ -6827,58 +6827,58 @@
       "tick": 54726,
       "duration": 624,
       "pitch": 51,
-      "velocity": 51
+      "velocity": 58
     },
     {
       "id": "n_trk_pn_00294",
       "trackId": "trk_pn",
       "channel": 1,
-      "tick": 54727,
+      "tick": 54726,
       "duration": 624,
       "pitch": 55,
-      "velocity": 52
+      "velocity": 53
     },
     {
       "id": "n_trk_pn_00295",
       "trackId": "trk_pn",
       "channel": 1,
-      "tick": 54735,
+      "tick": 54738,
       "duration": 624,
       "pitch": 58,
-      "velocity": 50
+      "velocity": 49
     },
     {
       "id": "n_trk_pn_00296",
       "trackId": "trk_pn",
       "channel": 1,
-      "tick": 54744,
+      "tick": 54739,
       "duration": 624,
       "pitch": 65,
-      "velocity": 51
+      "velocity": 50
     },
     {
       "id": "n_trk_dr_00203",
       "trackId": "trk_dr",
       "channel": 9,
       "tick": 55197,
-      "duration": 168,
-      "pitch": 51,
-      "velocity": 47
-    },
-    {
-      "id": "n_trk_dr_00204",
-      "trackId": "trk_dr",
-      "channel": 9,
-      "tick": 55202,
       "duration": 120,
       "pitch": 44,
       "velocity": 40
     },
     {
+      "id": "n_trk_dr_00204",
+      "trackId": "trk_dr",
+      "channel": 9,
+      "tick": 55199,
+      "duration": 168,
+      "pitch": 51,
+      "velocity": 47
+    },
+    {
       "id": "n_trk_bs_00102",
       "trackId": "trk_bs",
       "channel": 3,
-      "tick": 55204,
+      "tick": 55200,
       "duration": 442,
       "pitch": 43,
       "velocity": 84
@@ -6890,13 +6890,13 @@
       "tick": 55215,
       "duration": 216,
       "pitch": 60,
-      "velocity": 59
+      "velocity": 66
     },
     {
       "id": "n_trk_dr_00205",
       "trackId": "trk_dr",
       "channel": 9,
-      "tick": 55490,
+      "tick": 55496,
       "duration": 91,
       "pitch": 51,
       "velocity": 42
@@ -6905,28 +6905,19 @@
       "id": "n_trk_pn_00297",
       "trackId": "trk_pn",
       "channel": 1,
-      "tick": 55499,
+      "tick": 55496,
       "duration": 379,
       "pitch": 51,
-      "velocity": 47
+      "velocity": 45
     },
     {
       "id": "n_trk_pn_00298",
       "trackId": "trk_pn",
       "channel": 1,
-      "tick": 55504,
+      "tick": 55505,
       "duration": 379,
       "pitch": 55,
-      "velocity": 43
-    },
-    {
-      "id": "n_trk_pn_00299",
-      "trackId": "trk_pn",
-      "channel": 1,
-      "tick": 55508,
-      "duration": 379,
-      "pitch": 58,
-      "velocity": 47
+      "velocity": 46
     },
     {
       "id": "n_trk_ts_00085",
@@ -6935,22 +6926,31 @@
       "tick": 55509,
       "duration": 163,
       "pitch": 63,
-      "velocity": 80
+      "velocity": 88
+    },
+    {
+      "id": "n_trk_pn_00299",
+      "trackId": "trk_pn",
+      "channel": 1,
+      "tick": 55511,
+      "duration": 379,
+      "pitch": 58,
+      "velocity": 45
     },
     {
       "id": "n_trk_pn_00300",
       "trackId": "trk_pn",
       "channel": 1,
-      "tick": 55510,
+      "tick": 55516,
       "duration": 379,
       "pitch": 65,
-      "velocity": 46
+      "velocity": 41
     },
     {
       "id": "n_trk_bs_00103",
       "trackId": "trk_bs",
       "channel": 3,
-      "tick": 55681,
+      "tick": 55676,
       "duration": 432,
       "pitch": 40,
       "velocity": 86
@@ -6959,7 +6959,7 @@
       "id": "n_trk_dr_00206",
       "trackId": "trk_dr",
       "channel": 9,
-      "tick": 55682,
+      "tick": 55677,
       "duration": 168,
       "pitch": 51,
       "velocity": 49
@@ -6971,22 +6971,13 @@
       "tick": 55684,
       "duration": 432,
       "pitch": 65,
-      "velocity": 82
-    },
-    {
-      "id": "n_trk_bs_00104",
-      "trackId": "trk_bs",
-      "channel": 3,
-      "tick": 56158,
-      "duration": 451,
-      "pitch": 41,
-      "velocity": 92
+      "velocity": 90
     },
     {
       "id": "n_trk_dr_00207",
       "trackId": "trk_dr",
       "channel": 9,
-      "tick": 56158,
+      "tick": 56161,
       "duration": 192,
       "pitch": 36,
       "velocity": 65
@@ -6995,10 +6986,19 @@
       "id": "n_trk_dr_00208",
       "trackId": "trk_dr",
       "channel": 9,
-      "tick": 56158,
+      "tick": 56162,
       "duration": 192,
       "pitch": 51,
       "velocity": 53
+    },
+    {
+      "id": "n_trk_bs_00104",
+      "trackId": "trk_bs",
+      "channel": 3,
+      "tick": 56164,
+      "duration": 451,
+      "pitch": 41,
+      "velocity": 92
     },
     {
       "id": "n_trk_ts_00087",
@@ -7007,64 +7007,46 @@
       "tick": 56170,
       "duration": 672,
       "pitch": 67,
-      "velocity": 109
+      "velocity": 117
     },
     {
       "id": "n_trk_pn_00301",
       "trackId": "trk_pn",
       "channel": 1,
-      "tick": 56451,
+      "tick": 56456,
       "duration": 379,
       "pitch": 51,
-      "velocity": 50
+      "velocity": 52
     },
     {
       "id": "n_trk_pn_00302",
       "trackId": "trk_pn",
       "channel": 1,
-      "tick": 56462,
+      "tick": 56458,
       "duration": 379,
       "pitch": 55,
-      "velocity": 47
+      "velocity": 51
     },
     {
       "id": "n_trk_pn_00303",
       "trackId": "trk_pn",
       "channel": 1,
-      "tick": 56472,
+      "tick": 56463,
       "duration": 379,
       "pitch": 57,
-      "velocity": 51
+      "velocity": 48
     },
     {
       "id": "n_trk_pn_00304",
       "trackId": "trk_pn",
       "channel": 1,
-      "tick": 56475,
+      "tick": 56474,
       "duration": 379,
       "pitch": 62,
-      "velocity": 46
-    },
-    {
-      "id": "n_trk_bs_00105",
-      "trackId": "trk_bs",
-      "channel": 3,
-      "tick": 56637,
-      "duration": 442,
-      "pitch": 45,
-      "velocity": 84
+      "velocity": 45
     },
     {
       "id": "n_trk_dr_00209",
-      "trackId": "trk_dr",
-      "channel": 9,
-      "tick": 56637,
-      "duration": 120,
-      "pitch": 44,
-      "velocity": 40
-    },
-    {
-      "id": "n_trk_dr_00210",
       "trackId": "trk_dr",
       "channel": 9,
       "tick": 56639,
@@ -7073,10 +7055,28 @@
       "velocity": 47
     },
     {
+      "id": "n_trk_bs_00105",
+      "trackId": "trk_bs",
+      "channel": 3,
+      "tick": 56641,
+      "duration": 442,
+      "pitch": 45,
+      "velocity": 84
+    },
+    {
+      "id": "n_trk_dr_00210",
+      "trackId": "trk_dr",
+      "channel": 9,
+      "tick": 56642,
+      "duration": 120,
+      "pitch": 44,
+      "velocity": 40
+    },
+    {
       "id": "n_trk_dr_00211",
       "trackId": "trk_dr",
       "channel": 9,
-      "tick": 56935,
+      "tick": 56931,
       "duration": 91,
       "pitch": 51,
       "velocity": 42
@@ -7088,52 +7088,52 @@
       "tick": 56944,
       "duration": 163,
       "pitch": 69,
-      "velocity": 76
-    },
-    {
-      "id": "n_trk_pn_00305",
-      "trackId": "trk_pn",
-      "channel": 1,
-      "tick": 57117,
-      "duration": 384,
-      "pitch": 51,
-      "velocity": 53
-    },
-    {
-      "id": "n_trk_dr_00212",
-      "trackId": "trk_dr",
-      "channel": 9,
-      "tick": 57121,
-      "duration": 168,
-      "pitch": 51,
-      "velocity": 49
+      "velocity": 85
     },
     {
       "id": "n_trk_bs_00106",
       "trackId": "trk_bs",
       "channel": 3,
-      "tick": 57122,
+      "tick": 57118,
       "duration": 432,
       "pitch": 47,
       "velocity": 86
     },
     {
+      "id": "n_trk_dr_00212",
+      "trackId": "trk_dr",
+      "channel": 9,
+      "tick": 57119,
+      "duration": 168,
+      "pitch": 51,
+      "velocity": 49
+    },
+    {
+      "id": "n_trk_pn_00305",
+      "trackId": "trk_pn",
+      "channel": 1,
+      "tick": 57127,
+      "duration": 384,
+      "pitch": 51,
+      "velocity": 54
+    },
+    {
       "id": "n_trk_pn_00306",
       "trackId": "trk_pn",
       "channel": 1,
-      "tick": 57128,
+      "tick": 57129,
       "duration": 384,
-      "pitch": 55,
-      "velocity": 49
+      "pitch": 57,
+      "velocity": 51
     },
     {
       "id": "n_trk_pn_00307",
       "trackId": "trk_pn",
       "channel": 1,
-      "tick": 57132,
+      "tick": 57130,
       "duration": 384,
-      "pitch": 57,
-      "velocity": 52
+      "pitch": 55,
+      "velocity": 49
     },
     {
       "id": "n_trk_ts_00089",
@@ -7142,22 +7142,22 @@
       "tick": 57133,
       "duration": 432,
       "pitch": 67,
-      "velocity": 88
+      "velocity": 96
     },
     {
       "id": "n_trk_pn_00308",
       "trackId": "trk_pn",
       "channel": 1,
-      "tick": 57145,
+      "tick": 57140,
       "duration": 384,
       "pitch": 62,
-      "velocity": 50
+      "velocity": 47
     },
     {
       "id": "n_trk_dr_00213",
       "trackId": "trk_dr",
       "channel": 9,
-      "tick": 57413,
+      "tick": 57410,
       "duration": 67,
       "pitch": 38,
       "velocity": 40
@@ -7184,7 +7184,7 @@
       "id": "n_trk_dr_00215",
       "trackId": "trk_dr",
       "channel": 9,
-      "tick": 57597,
+      "tick": 57598,
       "duration": 192,
       "pitch": 51,
       "velocity": 53
@@ -7193,7 +7193,7 @@
       "id": "n_trk_pn_00309",
       "trackId": "trk_pn",
       "channel": 1,
-      "tick": 57603,
+      "tick": 57600,
       "duration": 624,
       "pitch": 50,
       "velocity": 57
@@ -7205,7 +7205,16 @@
       "tick": 57613,
       "duration": 624,
       "pitch": 53,
-      "velocity": 51
+      "velocity": 55
+    },
+    {
+      "id": "n_trk_pn_00311",
+      "trackId": "trk_pn",
+      "channel": 1,
+      "tick": 57615,
+      "duration": 624,
+      "pitch": 57,
+      "velocity": 55
     },
     {
       "id": "n_trk_ts_00090",
@@ -7214,31 +7223,22 @@
       "tick": 57615,
       "duration": 912,
       "pitch": 65,
-      "velocity": 92
-    },
-    {
-      "id": "n_trk_pn_00311",
-      "trackId": "trk_pn",
-      "channel": 1,
-      "tick": 57617,
-      "duration": 624,
-      "pitch": 57,
-      "velocity": 50
+      "velocity": 100
     },
     {
       "id": "n_trk_pn_00312",
       "trackId": "trk_pn",
       "channel": 1,
-      "tick": 57623,
+      "tick": 57625,
       "duration": 624,
       "pitch": 60,
-      "velocity": 52
+      "velocity": 49
     },
     {
       "id": "n_trk_dr_00216",
       "trackId": "trk_dr",
       "channel": 9,
-      "tick": 58076,
+      "tick": 58078,
       "duration": 120,
       "pitch": 44,
       "velocity": 40
@@ -7247,7 +7247,7 @@
       "id": "n_trk_dr_00217",
       "trackId": "trk_dr",
       "channel": 9,
-      "tick": 58077,
+      "tick": 58080,
       "duration": 168,
       "pitch": 51,
       "velocity": 47
@@ -7256,7 +7256,7 @@
       "id": "n_trk_bs_00108",
       "trackId": "trk_bs",
       "channel": 3,
-      "tick": 58079,
+      "tick": 58082,
       "duration": 442,
       "pitch": 50,
       "velocity": 84
@@ -7265,7 +7265,7 @@
       "id": "n_trk_dr_00218",
       "trackId": "trk_dr",
       "channel": 9,
-      "tick": 58371,
+      "tick": 58370,
       "duration": 91,
       "pitch": 51,
       "velocity": 42
@@ -7277,16 +7277,16 @@
       "tick": 58378,
       "duration": 379,
       "pitch": 50,
-      "velocity": 47
+      "velocity": 45
     },
     {
       "id": "n_trk_pn_00314",
       "trackId": "trk_pn",
       "channel": 1,
-      "tick": 58386,
+      "tick": 58384,
       "duration": 379,
       "pitch": 53,
-      "velocity": 46
+      "velocity": 47
     },
     {
       "id": "n_trk_pn_00315",
@@ -7301,10 +7301,19 @@
       "id": "n_trk_pn_00316",
       "trackId": "trk_pn",
       "channel": 1,
-      "tick": 58394,
+      "tick": 58398,
       "duration": 379,
       "pitch": 60,
-      "velocity": 41
+      "velocity": 44
+    },
+    {
+      "id": "n_trk_bs_00109",
+      "trackId": "trk_bs",
+      "channel": 3,
+      "tick": 58557,
+      "duration": 432,
+      "pitch": 42,
+      "velocity": 86
     },
     {
       "id": "n_trk_dr_00219",
@@ -7316,37 +7325,28 @@
       "velocity": 49
     },
     {
-      "id": "n_trk_bs_00109",
-      "trackId": "trk_bs",
-      "channel": 3,
-      "tick": 58560,
-      "duration": 432,
-      "pitch": 42,
-      "velocity": 86
-    },
-    {
       "id": "n_trk_ts_00091",
       "trackId": "trk_ts",
       "channel": 0,
       "tick": 58566,
       "duration": 216,
       "pitch": 62,
-      "velocity": 63
+      "velocity": 71
     },
     {
       "id": "n_trk_dr_00220",
       "trackId": "trk_dr",
       "channel": 9,
-      "tick": 59039,
+      "tick": 59036,
       "duration": 192,
-      "pitch": 36,
-      "velocity": 65
+      "pitch": 51,
+      "velocity": 53
     },
     {
       "id": "n_trk_bs_00110",
       "trackId": "trk_bs",
       "channel": 3,
-      "tick": 59041,
+      "tick": 59039,
       "duration": 864,
       "pitch": 43,
       "velocity": 91
@@ -7355,37 +7355,28 @@
       "id": "n_trk_dr_00221",
       "trackId": "trk_dr",
       "channel": 9,
-      "tick": 59041,
+      "tick": 59044,
       "duration": 192,
-      "pitch": 51,
-      "velocity": 53
+      "pitch": 36,
+      "velocity": 65
     },
     {
       "id": "n_trk_pn_00317",
       "trackId": "trk_pn",
       "channel": 1,
-      "tick": 59042,
+      "tick": 59045,
       "duration": 816,
       "pitch": 53,
-      "velocity": 54
+      "velocity": 52
     },
     {
       "id": "n_trk_pn_00318",
       "trackId": "trk_pn",
       "channel": 1,
-      "tick": 59050,
+      "tick": 59049,
       "duration": 816,
       "pitch": 57,
-      "velocity": 50
-    },
-    {
-      "id": "n_trk_pn_00319",
-      "trackId": "trk_pn",
-      "channel": 1,
-      "tick": 59050,
-      "duration": 816,
-      "pitch": 58,
-      "velocity": 47
+      "velocity": 48
     },
     {
       "id": "n_trk_ts_00092",
@@ -7394,7 +7385,16 @@
       "tick": 59052,
       "duration": 432,
       "pitch": 58,
-      "velocity": 79
+      "velocity": 87
+    },
+    {
+      "id": "n_trk_pn_00319",
+      "trackId": "trk_pn",
+      "channel": 1,
+      "tick": 59054,
+      "duration": 816,
+      "pitch": 58,
+      "velocity": 52
     },
     {
       "id": "n_trk_pn_00320",
@@ -7403,25 +7403,25 @@
       "tick": 59062,
       "duration": 816,
       "pitch": 62,
-      "velocity": 51
+      "velocity": 48
     },
     {
       "id": "n_trk_dr_00222",
       "trackId": "trk_dr",
       "channel": 9,
-      "tick": 59523,
-      "duration": 120,
-      "pitch": 44,
-      "velocity": 40
+      "tick": 59517,
+      "duration": 168,
+      "pitch": 51,
+      "velocity": 47
     },
     {
       "id": "n_trk_dr_00223",
       "trackId": "trk_dr",
       "channel": 9,
-      "tick": 59523,
-      "duration": 168,
-      "pitch": 51,
-      "velocity": 47
+      "tick": 59518,
+      "duration": 120,
+      "pitch": 44,
+      "velocity": 40
     },
     {
       "id": "n_trk_ts_00093",
@@ -7430,13 +7430,13 @@
       "tick": 59532,
       "duration": 216,
       "pitch": 60,
-      "velocity": 61
+      "velocity": 68
     },
     {
       "id": "n_trk_dr_00224",
       "trackId": "trk_dr",
       "channel": 9,
-      "tick": 59811,
+      "tick": 59814,
       "duration": 91,
       "pitch": 51,
       "velocity": 42
@@ -7448,40 +7448,40 @@
       "tick": 59828,
       "duration": 619,
       "pitch": 62,
-      "velocity": 93
-    },
-    {
-      "id": "n_trk_bs_00111",
-      "trackId": "trk_bs",
-      "channel": 3,
-      "tick": 59997,
-      "duration": 432,
-      "pitch": 36,
-      "velocity": 86
-    },
-    {
-      "id": "n_trk_dr_00225",
-      "trackId": "trk_dr",
-      "channel": 9,
-      "tick": 60003,
-      "duration": 120,
-      "pitch": 38,
-      "velocity": 45
+      "velocity": 101
     },
     {
       "id": "n_trk_pn_00321",
       "trackId": "trk_pn",
       "channel": 1,
-      "tick": 60003,
+      "tick": 59998,
       "duration": 408,
-      "pitch": 57,
-      "velocity": 47
+      "pitch": 52,
+      "velocity": 49
+    },
+    {
+      "id": "n_trk_dr_00225",
+      "trackId": "trk_dr",
+      "channel": 9,
+      "tick": 59999,
+      "duration": 120,
+      "pitch": 38,
+      "velocity": 45
+    },
+    {
+      "id": "n_trk_bs_00111",
+      "trackId": "trk_bs",
+      "channel": 3,
+      "tick": 60000,
+      "duration": 432,
+      "pitch": 36,
+      "velocity": 86
     },
     {
       "id": "n_trk_dr_00226",
       "trackId": "trk_dr",
       "channel": 9,
-      "tick": 60004,
+      "tick": 60003,
       "duration": 168,
       "pitch": 51,
       "velocity": 49
@@ -7490,28 +7490,28 @@
       "id": "n_trk_pn_00322",
       "trackId": "trk_pn",
       "channel": 1,
-      "tick": 60005,
+      "tick": 60010,
       "duration": 408,
-      "pitch": 52,
-      "velocity": 49
+      "pitch": 57,
+      "velocity": 53
     },
     {
       "id": "n_trk_pn_00323",
       "trackId": "trk_pn",
       "channel": 1,
-      "tick": 60019,
+      "tick": 60015,
       "duration": 408,
-      "pitch": 58,
-      "velocity": 52
+      "pitch": 62,
+      "velocity": 45
     },
     {
       "id": "n_trk_pn_00324",
       "trackId": "trk_pn",
       "channel": 1,
-      "tick": 60021,
+      "tick": 60017,
       "duration": 408,
-      "pitch": 62,
-      "velocity": 46
+      "pitch": 58,
+      "velocity": 47
     },
     {
       "id": "n_trk_dr_00227",
@@ -7523,28 +7523,10 @@
       "velocity": 40
     },
     {
-      "id": "n_trk_pn_00325",
-      "trackId": "trk_pn",
-      "channel": 1,
-      "tick": 60477,
-      "duration": 624,
-      "pitch": 55,
-      "velocity": 58
-    },
-    {
       "id": "n_trk_dr_00228",
       "trackId": "trk_dr",
       "channel": 9,
-      "tick": 60479,
-      "duration": 192,
-      "pitch": 51,
-      "velocity": 53
-    },
-    {
-      "id": "n_trk_dr_00229",
-      "trackId": "trk_dr",
-      "channel": 9,
-      "tick": 60483,
+      "tick": 60480,
       "duration": 192,
       "pitch": 36,
       "velocity": 65
@@ -7553,52 +7535,70 @@
       "id": "n_trk_bs_00112",
       "trackId": "trk_bs",
       "channel": 3,
-      "tick": 60484,
+      "tick": 60481,
       "duration": 451,
       "pitch": 44,
       "velocity": 92
+    },
+    {
+      "id": "n_trk_dr_00229",
+      "trackId": "trk_dr",
+      "channel": 9,
+      "tick": 60483,
+      "duration": 192,
+      "pitch": 51,
+      "velocity": 53
     },
     {
       "id": "n_trk_ts_00095",
       "trackId": "trk_ts",
       "channel": 0,
       "tick": 60484,
-      "duration": 912,
+      "duration": 672,
       "pitch": 63,
-      "velocity": 106
+      "velocity": 114
+    },
+    {
+      "id": "n_trk_pn_00325",
+      "trackId": "trk_pn",
+      "channel": 1,
+      "tick": 60487,
+      "duration": 624,
+      "pitch": 55,
+      "velocity": 56
     },
     {
       "id": "n_trk_pn_00326",
       "trackId": "trk_pn",
       "channel": 1,
-      "tick": 60492,
+      "tick": 60489,
       "duration": 624,
       "pitch": 58,
-      "velocity": 49
+      "velocity": 50
     },
     {
       "id": "n_trk_pn_00327",
       "trackId": "trk_pn",
       "channel": 1,
-      "tick": 60497,
+      "tick": 60489,
       "duration": 624,
       "pitch": 60,
-      "velocity": 53
+      "velocity": 56
     },
     {
       "id": "n_trk_pn_00328",
       "trackId": "trk_pn",
       "channel": 1,
-      "tick": 60503,
+      "tick": 60504,
       "duration": 624,
       "pitch": 62,
-      "velocity": 53
+      "velocity": 47
     },
     {
       "id": "n_trk_bs_00113",
       "trackId": "trk_bs",
       "channel": 3,
-      "tick": 60960,
+      "tick": 60957,
       "duration": 442,
       "pitch": 48,
       "velocity": 84
@@ -7608,24 +7608,24 @@
       "trackId": "trk_dr",
       "channel": 9,
       "tick": 60960,
-      "duration": 168,
-      "pitch": 51,
-      "velocity": 47
+      "duration": 120,
+      "pitch": 44,
+      "velocity": 40
     },
     {
       "id": "n_trk_dr_00231",
       "trackId": "trk_dr",
       "channel": 9,
       "tick": 60963,
-      "duration": 120,
-      "pitch": 44,
-      "velocity": 40
+      "duration": 168,
+      "pitch": 51,
+      "velocity": 47
     },
     {
       "id": "n_trk_dr_00232",
       "trackId": "trk_dr",
       "channel": 9,
-      "tick": 61253,
+      "tick": 61252,
       "duration": 91,
       "pitch": 51,
       "velocity": 42
@@ -7634,46 +7634,46 @@
       "id": "n_trk_pn_00329",
       "trackId": "trk_pn",
       "channel": 1,
-      "tick": 61255,
+      "tick": 61258,
       "duration": 379,
       "pitch": 55,
-      "velocity": 50
+      "velocity": 48
+    },
+    {
+      "id": "n_trk_ts_00096",
+      "trackId": "trk_ts",
+      "channel": 0,
+      "tick": 61260,
+      "duration": 163,
+      "pitch": 62,
+      "velocity": 92
     },
     {
       "id": "n_trk_pn_00330",
       "trackId": "trk_pn",
       "channel": 1,
-      "tick": 61259,
+      "tick": 61264,
       "duration": 379,
       "pitch": 58,
-      "velocity": 49
+      "velocity": 48
     },
     {
       "id": "n_trk_pn_00331",
       "trackId": "trk_pn",
       "channel": 1,
-      "tick": 61272,
+      "tick": 61267,
       "duration": 379,
       "pitch": 60,
-      "velocity": 43
+      "velocity": 48
     },
     {
       "id": "n_trk_pn_00332",
       "trackId": "trk_pn",
       "channel": 1,
-      "tick": 61277,
+      "tick": 61271,
       "duration": 379,
       "pitch": 62,
-      "velocity": 45
-    },
-    {
-      "id": "n_trk_bs_00114",
-      "trackId": "trk_bs",
-      "channel": 3,
-      "tick": 61436,
-      "duration": 432,
-      "pitch": 40,
-      "velocity": 86
+      "velocity": 47
     },
     {
       "id": "n_trk_dr_00233",
@@ -7685,154 +7685,172 @@
       "velocity": 49
     },
     {
-      "id": "n_trk_ts_00096",
-      "trackId": "trk_ts",
-      "channel": 0,
-      "tick": 61447,
-      "duration": 216,
-      "pitch": 60,
-      "velocity": 81
-    },
-    {
-      "id": "n_trk_dr_00234",
-      "trackId": "trk_dr",
-      "channel": 9,
-      "tick": 61916,
-      "duration": 192,
-      "pitch": 36,
-      "velocity": 65
-    },
-    {
-      "id": "n_trk_dr_00235",
-      "trackId": "trk_dr",
-      "channel": 9,
-      "tick": 61920,
-      "duration": 192,
-      "pitch": 51,
-      "velocity": 53
-    },
-    {
-      "id": "n_trk_bs_00115",
+      "id": "n_trk_bs_00114",
       "trackId": "trk_bs",
       "channel": 3,
-      "tick": 61921,
-      "duration": 451,
-      "pitch": 41,
-      "velocity": 92
+      "tick": 61444,
+      "duration": 432,
+      "pitch": 40,
+      "velocity": 86
     },
     {
       "id": "n_trk_ts_00097",
       "trackId": "trk_ts",
       "channel": 0,
-      "tick": 61930,
-      "duration": 144,
-      "pitch": 62,
-      "velocity": 83
+      "tick": 61450,
+      "duration": 432,
+      "pitch": 60,
+      "velocity": 88
+    },
+    {
+      "id": "n_trk_dr_00234",
+      "trackId": "trk_dr",
+      "channel": 9,
+      "tick": 61917,
+      "duration": 192,
+      "pitch": 36,
+      "velocity": 65
+    },
+    {
+      "id": "n_trk_bs_00115",
+      "trackId": "trk_bs",
+      "channel": 3,
+      "tick": 61920,
+      "duration": 451,
+      "pitch": 41,
+      "velocity": 92
+    },
+    {
+      "id": "n_trk_dr_00235",
+      "trackId": "trk_dr",
+      "channel": 9,
+      "tick": 61923,
+      "duration": 192,
+      "pitch": 51,
+      "velocity": 53
     },
     {
       "id": "n_trk_ts_00098",
       "trackId": "trk_ts",
       "channel": 0,
-      "tick": 62087,
-      "duration": 144,
-      "pitch": 63,
-      "velocity": 88
+      "tick": 61927,
+      "duration": 216,
+      "pitch": 60,
+      "velocity": 75
     },
     {
       "id": "n_trk_pn_00333",
       "trackId": "trk_pn",
       "channel": 1,
-      "tick": 62216,
+      "tick": 62220,
       "duration": 379,
       "pitch": 56,
-      "velocity": 52
-    },
-    {
-      "id": "n_trk_pn_00334",
-      "trackId": "trk_pn",
-      "channel": 1,
-      "tick": 62223,
-      "duration": 379,
-      "pitch": 60,
-      "velocity": 47
-    },
-    {
-      "id": "n_trk_pn_00335",
-      "trackId": "trk_pn",
-      "channel": 1,
-      "tick": 62227,
-      "duration": 379,
-      "pitch": 63,
       "velocity": 48
-    },
-    {
-      "id": "n_trk_pn_00336",
-      "trackId": "trk_pn",
-      "channel": 1,
-      "tick": 62233,
-      "duration": 379,
-      "pitch": 67,
-      "velocity": 47
     },
     {
       "id": "n_trk_ts_00099",
       "trackId": "trk_ts",
       "channel": 0,
-      "tick": 62251,
-      "duration": 144,
-      "pitch": 65,
-      "velocity": 88
+      "tick": 62224,
+      "duration": 91,
+      "pitch": 63,
+      "velocity": 93
     },
     {
-      "id": "n_trk_dr_00236",
-      "trackId": "trk_dr",
-      "channel": 9,
-      "tick": 62400,
-      "duration": 168,
-      "pitch": 51,
-      "velocity": 47
+      "id": "n_trk_pn_00334",
+      "trackId": "trk_pn",
+      "channel": 1,
+      "tick": 62225,
+      "duration": 379,
+      "pitch": 60,
+      "velocity": 50
     },
     {
-      "id": "n_trk_bs_00116",
-      "trackId": "trk_bs",
-      "channel": 3,
-      "tick": 62403,
-      "duration": 442,
-      "pitch": 44,
-      "velocity": 84
+      "id": "n_trk_pn_00335",
+      "trackId": "trk_pn",
+      "channel": 1,
+      "tick": 62228,
+      "duration": 379,
+      "pitch": 63,
+      "velocity": 50
     },
     {
-      "id": "n_trk_dr_00237",
-      "trackId": "trk_dr",
-      "channel": 9,
-      "tick": 62404,
-      "duration": 120,
-      "pitch": 44,
-      "velocity": 40
+      "id": "n_trk_pn_00336",
+      "trackId": "trk_pn",
+      "channel": 1,
+      "tick": 62235,
+      "duration": 379,
+      "pitch": 67,
+      "velocity": 45
     },
     {
       "id": "n_trk_ts_00100",
       "trackId": "trk_ts",
       "channel": 0,
-      "tick": 62413,
-      "duration": 432,
+      "tick": 62333,
+      "duration": 144,
+      "pitch": 65,
+      "velocity": 96
+    },
+    {
+      "id": "n_trk_bs_00116",
+      "trackId": "trk_bs",
+      "channel": 3,
+      "tick": 62396,
+      "duration": 442,
+      "pitch": 44,
+      "velocity": 84
+    },
+    {
+      "id": "n_trk_dr_00236",
+      "trackId": "trk_dr",
+      "channel": 9,
+      "tick": 62396,
+      "duration": 120,
+      "pitch": 44,
+      "velocity": 40
+    },
+    {
+      "id": "n_trk_dr_00237",
+      "trackId": "trk_dr",
+      "channel": 9,
+      "tick": 62403,
+      "duration": 168,
+      "pitch": 51,
+      "velocity": 47
+    },
+    {
+      "id": "n_trk_ts_00101",
+      "trackId": "trk_ts",
+      "channel": 0,
+      "tick": 62484,
+      "duration": 144,
       "pitch": 67,
-      "velocity": 91
+      "velocity": 98
     },
     {
       "id": "n_trk_dr_00238",
       "trackId": "trk_dr",
       "channel": 9,
-      "tick": 62689,
+      "tick": 62693,
       "duration": 91,
       "pitch": 51,
       "velocity": 42
     },
     {
+      "id": "n_trk_ts_00102",
+      "trackId": "trk_ts",
+      "channel": 0,
+      "tick": 62702,
+      "duration": 163,
+      "pitch": 69,
+      "velocity": 101
+    },
+    {
       "id": "n_trk_dr_00239",
       "trackId": "trk_dr",
       "channel": 9,
-      "tick": 62877,
+      "tick": 62880,
       "duration": 168,
       "pitch": 51,
       "velocity": 49
@@ -7841,7 +7859,7 @@
       "id": "n_trk_bs_00117",
       "trackId": "trk_bs",
       "channel": 3,
-      "tick": 62878,
+      "tick": 62881,
       "duration": 432,
       "pitch": 39,
       "velocity": 86
@@ -7850,91 +7868,91 @@
       "id": "n_trk_pn_00337",
       "trackId": "trk_pn",
       "channel": 1,
-      "tick": 62884,
+      "tick": 62882,
       "duration": 384,
       "pitch": 56,
-      "velocity": 53
+      "velocity": 51
     },
     {
-      "id": "n_trk_ts_00101",
+      "id": "n_trk_ts_00103",
       "trackId": "trk_ts",
       "channel": 0,
-      "tick": 62884,
+      "tick": 62885,
       "duration": 216,
-      "pitch": 65,
-      "velocity": 70
+      "pitch": 67,
+      "velocity": 86
     },
     {
       "id": "n_trk_pn_00338",
       "trackId": "trk_pn",
       "channel": 1,
-      "tick": 62889,
+      "tick": 62888,
       "duration": 384,
       "pitch": 60,
-      "velocity": 52
+      "velocity": 50
     },
     {
       "id": "n_trk_pn_00339",
       "trackId": "trk_pn",
       "channel": 1,
-      "tick": 62889,
+      "tick": 62896,
       "duration": 384,
       "pitch": 63,
-      "velocity": 49
+      "velocity": 51
     },
     {
       "id": "n_trk_pn_00340",
       "trackId": "trk_pn",
       "channel": 1,
-      "tick": 62899,
+      "tick": 62901,
       "duration": 384,
       "pitch": 67,
-      "velocity": 52
+      "velocity": 50
     },
     {
       "id": "n_trk_dr_00240",
       "trackId": "trk_dr",
       "channel": 9,
-      "tick": 63171,
+      "tick": 63177,
       "duration": 67,
       "pitch": 38,
       "velocity": 40
     },
     {
-      "id": "n_trk_ts_00102",
+      "id": "n_trk_ts_00104",
       "trackId": "trk_ts",
       "channel": 0,
-      "tick": 63182,
+      "tick": 63188,
       "duration": 163,
-      "pitch": 63,
-      "velocity": 84
-    },
-    {
-      "id": "n_trk_pn_00341",
-      "trackId": "trk_pn",
-      "channel": 1,
-      "tick": 63358,
-      "duration": 624,
-      "pitch": 53,
-      "velocity": 54
+      "pitch": 65,
+      "velocity": 100
     },
     {
       "id": "n_trk_dr_00241",
       "trackId": "trk_dr",
       "channel": 9,
-      "tick": 63360,
+      "tick": 63356,
       "duration": 192,
-      "pitch": 36,
-      "velocity": 65
+      "pitch": 51,
+      "velocity": 53
+    },
+    {
+      "id": "n_trk_pn_00341",
+      "trackId": "trk_pn",
+      "channel": 1,
+      "tick": 63357,
+      "duration": 624,
+      "pitch": 53,
+      "velocity": 54
     },
     {
       "id": "n_trk_dr_00242",
       "trackId": "trk_dr",
       "channel": 9,
-      "tick": 63361,
+      "tick": 63359,
       "duration": 192,
-      "pitch": 51,
-      "velocity": 53
+      "pitch": 36,
+      "velocity": 65
     },
     {
       "id": "n_trk_bs_00118",
@@ -7949,19 +7967,19 @@
       "id": "n_trk_pn_00342",
       "trackId": "trk_pn",
       "channel": 1,
-      "tick": 63365,
+      "tick": 63367,
       "duration": 624,
       "pitch": 56,
-      "velocity": 51
+      "velocity": 57
     },
     {
-      "id": "n_trk_ts_00103",
+      "id": "n_trk_ts_00105",
       "trackId": "trk_ts",
       "channel": 0,
-      "tick": 63365,
-      "duration": 216,
-      "pitch": 64,
-      "velocity": 90
+      "tick": 63368,
+      "duration": 432,
+      "pitch": 65,
+      "velocity": 99
     },
     {
       "id": "n_trk_pn_00343",
@@ -7976,115 +7994,106 @@
       "id": "n_trk_pn_00344",
       "trackId": "trk_pn",
       "channel": 1,
-      "tick": 63381,
+      "tick": 63377,
       "duration": 624,
       "pitch": 64,
-      "velocity": 48
-    },
-    {
-      "id": "n_trk_ts_00104",
-      "trackId": "trk_ts",
-      "channel": 0,
-      "tick": 63668,
-      "duration": 163,
-      "pitch": 65,
-      "velocity": 92
+      "velocity": 49
     },
     {
       "id": "n_trk_dr_00243",
       "trackId": "trk_dr",
       "channel": 9,
-      "tick": 63841,
+      "tick": 63836,
       "duration": 120,
       "pitch": 44,
       "velocity": 40
     },
     {
-      "id": "n_trk_dr_00244",
-      "trackId": "trk_dr",
-      "channel": 9,
-      "tick": 63842,
-      "duration": 168,
-      "pitch": 51,
-      "velocity": 47
-    },
-    {
       "id": "n_trk_bs_00119",
       "trackId": "trk_bs",
       "channel": 3,
-      "tick": 63844,
+      "tick": 63838,
       "duration": 442,
       "pitch": 45,
       "velocity": 84
     },
     {
-      "id": "n_trk_ts_00105",
-      "trackId": "trk_ts",
-      "channel": 0,
-      "tick": 63848,
-      "duration": 216,
-      "pitch": 63,
-      "velocity": 88
-    },
-    {
-      "id": "n_trk_dr_00245",
+      "id": "n_trk_dr_00244",
       "trackId": "trk_dr",
       "channel": 9,
-      "tick": 64129,
-      "duration": 91,
+      "tick": 63838,
+      "duration": 168,
       "pitch": 51,
-      "velocity": 42
-    },
-    {
-      "id": "n_trk_pn_00345",
-      "trackId": "trk_pn",
-      "channel": 1,
-      "tick": 64136,
-      "duration": 379,
-      "pitch": 53,
-      "velocity": 50
-    },
-    {
-      "id": "n_trk_pn_00346",
-      "trackId": "trk_pn",
-      "channel": 1,
-      "tick": 64141,
-      "duration": 379,
-      "pitch": 56,
-      "velocity": 46
+      "velocity": 47
     },
     {
       "id": "n_trk_ts_00106",
       "trackId": "trk_ts",
       "channel": 0,
-      "tick": 64141,
+      "tick": 63848,
+      "duration": 216,
+      "pitch": 63,
+      "velocity": 77
+    },
+    {
+      "id": "n_trk_pn_00345",
+      "trackId": "trk_pn",
+      "channel": 1,
+      "tick": 64131,
+      "duration": 379,
+      "pitch": 53,
+      "velocity": 47
+    },
+    {
+      "id": "n_trk_dr_00245",
+      "trackId": "trk_dr",
+      "channel": 9,
+      "tick": 64134,
+      "duration": 91,
+      "pitch": 51,
+      "velocity": 42
+    },
+    {
+      "id": "n_trk_ts_00107",
+      "trackId": "trk_ts",
+      "channel": 0,
+      "tick": 64137,
       "duration": 619,
       "pitch": 62,
-      "velocity": 91
+      "velocity": 98
+    },
+    {
+      "id": "n_trk_pn_00346",
+      "trackId": "trk_pn",
+      "channel": 1,
+      "tick": 64142,
+      "duration": 379,
+      "pitch": 56,
+      "velocity": 43
     },
     {
       "id": "n_trk_pn_00347",
       "trackId": "trk_pn",
       "channel": 1,
-      "tick": 64143,
+      "tick": 64148,
       "duration": 379,
       "pitch": 60,
-      "velocity": 44
+      "velocity": 48
     },
     {
       "id": "n_trk_pn_00348",
       "trackId": "trk_pn",
       "channel": 1,
-      "tick": 64149,
+      "tick": 64153,
       "duration": 379,
       "pitch": 64,
-      "velocity": 42
+      "velocity": 44
     },
     {
       "id": "n_trk_dr_00246",
       "trackId": "trk_dr",
       "channel": 9,
-      "tick": 64319,
+      "tick": 64322,
       "duration": 168,
       "pitch": 51,
       "velocity": 49
@@ -8093,7 +8102,7 @@
       "id": "n_trk_bs_00120",
       "trackId": "trk_bs",
       "channel": 3,
-      "tick": 64324,
+      "tick": 64323,
       "duration": 432,
       "pitch": 42,
       "velocity": 86
@@ -8102,106 +8111,106 @@
       "id": "n_trk_dr_00247",
       "trackId": "trk_dr",
       "channel": 9,
-      "tick": 64799,
+      "tick": 64796,
       "duration": 192,
       "pitch": 36,
       "velocity": 65
     },
     {
-      "id": "n_trk_bs_00121",
-      "trackId": "trk_bs",
-      "channel": 3,
-      "tick": 64800,
-      "duration": 451,
-      "pitch": 43,
-      "velocity": 92
-    },
-    {
       "id": "n_trk_dr_00248",
       "trackId": "trk_dr",
       "channel": 9,
-      "tick": 64802,
+      "tick": 64801,
       "duration": 192,
       "pitch": 51,
       "velocity": 53
     },
     {
-      "id": "n_trk_ts_00107",
+      "id": "n_trk_bs_00121",
+      "trackId": "trk_bs",
+      "channel": 3,
+      "tick": 64804,
+      "duration": 451,
+      "pitch": 43,
+      "velocity": 92
+    },
+    {
+      "id": "n_trk_ts_00108",
       "trackId": "trk_ts",
       "channel": 0,
-      "tick": 64804,
+      "tick": 64812,
       "duration": 941,
       "pitch": 62,
-      "velocity": 90
+      "velocity": 104
     },
     {
       "id": "n_trk_pn_00349",
       "trackId": "trk_pn",
       "channel": 1,
-      "tick": 65098,
+      "tick": 65091,
       "duration": 379,
-      "pitch": 56,
-      "velocity": 48
+      "pitch": 53,
+      "velocity": 49
     },
     {
       "id": "n_trk_pn_00350",
       "trackId": "trk_pn",
       "channel": 1,
-      "tick": 65100,
+      "tick": 65097,
       "duration": 379,
-      "pitch": 53,
-      "velocity": 46
+      "pitch": 56,
+      "velocity": 47
     },
     {
       "id": "n_trk_pn_00351",
       "trackId": "trk_pn",
       "channel": 1,
-      "tick": 65108,
+      "tick": 65110,
       "duration": 379,
       "pitch": 63,
-      "velocity": 44
+      "velocity": 46
     },
     {
       "id": "n_trk_pn_00352",
       "trackId": "trk_pn",
       "channel": 1,
-      "tick": 65111,
+      "tick": 65112,
       "duration": 379,
       "pitch": 59,
-      "velocity": 48
+      "velocity": 44
     },
     {
       "id": "n_trk_dr_00249",
       "trackId": "trk_dr",
       "channel": 9,
-      "tick": 65278,
+      "tick": 65276,
       "duration": 120,
       "pitch": 44,
       "velocity": 40
     },
     {
-      "id": "n_trk_bs_00122",
-      "trackId": "trk_bs",
-      "channel": 3,
-      "tick": 65279,
-      "duration": 442,
-      "pitch": 46,
-      "velocity": 84
-    },
-    {
       "id": "n_trk_dr_00250",
       "trackId": "trk_dr",
       "channel": 9,
-      "tick": 65279,
+      "tick": 65280,
       "duration": 168,
       "pitch": 51,
       "velocity": 47
     },
     {
+      "id": "n_trk_bs_00122",
+      "trackId": "trk_bs",
+      "channel": 3,
+      "tick": 65284,
+      "duration": 442,
+      "pitch": 46,
+      "velocity": 84
+    },
+    {
       "id": "n_trk_dr_00251",
       "trackId": "trk_dr",
       "channel": 9,
-      "tick": 65569,
+      "tick": 65575,
       "duration": 91,
       "pitch": 51,
       "velocity": 42
@@ -8210,7 +8219,16 @@
       "id": "n_trk_dr_00252",
       "trackId": "trk_dr",
       "channel": 9,
-      "tick": 65756,
+      "tick": 65759,
+      "duration": 120,
+      "pitch": 38,
+      "velocity": 45
+    },
+    {
+      "id": "n_trk_dr_00253",
+      "trackId": "trk_dr",
+      "channel": 9,
+      "tick": 65759,
       "duration": 168,
       "pitch": 51,
       "velocity": 49
@@ -8219,28 +8237,19 @@
       "id": "n_trk_bs_00123",
       "trackId": "trk_bs",
       "channel": 3,
-      "tick": 65761,
+      "tick": 65760,
       "duration": 432,
       "pitch": 37,
       "velocity": 86
     },
     {
-      "id": "n_trk_dr_00253",
-      "trackId": "trk_dr",
-      "channel": 9,
-      "tick": 65762,
-      "duration": 120,
-      "pitch": 38,
-      "velocity": 45
-    },
-    {
       "id": "n_trk_pn_00353",
       "trackId": "trk_pn",
       "channel": 1,
-      "tick": 65765,
+      "tick": 65763,
       "duration": 384,
       "pitch": 56,
-      "velocity": 52
+      "velocity": 47
     },
     {
       "id": "n_trk_pn_00354",
@@ -8249,25 +8258,25 @@
       "tick": 65766,
       "duration": 384,
       "pitch": 53,
-      "velocity": 53
+      "velocity": 51
     },
     {
       "id": "n_trk_pn_00355",
       "trackId": "trk_pn",
       "channel": 1,
-      "tick": 65774,
+      "tick": 65777,
       "duration": 384,
-      "pitch": 59,
-      "velocity": 53
+      "pitch": 63,
+      "velocity": 50
     },
     {
       "id": "n_trk_pn_00356",
       "trackId": "trk_pn",
       "channel": 1,
-      "tick": 65781,
+      "tick": 65778,
       "duration": 384,
-      "pitch": 63,
-      "velocity": 50
+      "pitch": 59,
+      "velocity": 51
     },
     {
       "id": "n_trk_dr_00254",
@@ -8291,16 +8300,7 @@
       "id": "n_trk_dr_00256",
       "trackId": "trk_dr",
       "channel": 9,
-      "tick": 66237,
-      "duration": 144,
-      "pitch": 45,
-      "velocity": 62
-    },
-    {
-      "id": "n_trk_dr_00257",
-      "trackId": "trk_dr",
-      "channel": 9,
-      "tick": 66237,
+      "tick": 66238,
       "duration": 192,
       "pitch": 51,
       "velocity": 53
@@ -8309,7 +8309,7 @@
       "id": "n_trk_bs_00124",
       "trackId": "trk_bs",
       "channel": 3,
-      "tick": 66242,
+      "tick": 66239,
       "duration": 451,
       "pitch": 36,
       "velocity": 92
@@ -8321,22 +8321,31 @@
       "tick": 66242,
       "duration": 624,
       "pitch": 51,
-      "velocity": 54
+      "velocity": 58
+    },
+    {
+      "id": "n_trk_dr_00257",
+      "trackId": "trk_dr",
+      "channel": 9,
+      "tick": 66244,
+      "duration": 144,
+      "pitch": 45,
+      "velocity": 62
     },
     {
       "id": "n_trk_pn_00358",
       "trackId": "trk_pn",
       "channel": 1,
-      "tick": 66246,
+      "tick": 66249,
       "duration": 624,
       "pitch": 55,
-      "velocity": 51
+      "velocity": 55
     },
     {
       "id": "n_trk_pn_00359",
       "trackId": "trk_pn",
       "channel": 1,
-      "tick": 66251,
+      "tick": 66254,
       "duration": 624,
       "pitch": 58,
       "velocity": 52
@@ -8345,31 +8354,22 @@
       "id": "n_trk_pn_00360",
       "trackId": "trk_pn",
       "channel": 1,
-      "tick": 66265,
+      "tick": 66258,
       "duration": 624,
       "pitch": 62,
-      "velocity": 52
+      "velocity": 49
     },
     {
-      "id": "n_trk_ts_00108",
+      "id": "n_trk_ts_00109",
       "trackId": "trk_ts",
       "channel": 0,
-      "tick": 66545,
+      "tick": 66548,
       "duration": 163,
-      "pitch": 55,
-      "velocity": 78
+      "pitch": 67,
+      "velocity": 82
     },
     {
       "id": "n_trk_dr_00258",
-      "trackId": "trk_dr",
-      "channel": 9,
-      "tick": 66717,
-      "duration": 168,
-      "pitch": 51,
-      "velocity": 47
-    },
-    {
-      "id": "n_trk_dr_00259",
       "trackId": "trk_dr",
       "channel": 9,
       "tick": 66718,
@@ -8381,25 +8381,34 @@
       "id": "n_trk_bs_00125",
       "trackId": "trk_bs",
       "channel": 3,
-      "tick": 66723,
+      "tick": 66721,
       "duration": 442,
       "pitch": 43,
       "velocity": 84
     },
     {
-      "id": "n_trk_ts_00109",
+      "id": "n_trk_dr_00259",
+      "trackId": "trk_dr",
+      "channel": 9,
+      "tick": 66722,
+      "duration": 168,
+      "pitch": 51,
+      "velocity": 47
+    },
+    {
+      "id": "n_trk_ts_00110",
       "trackId": "trk_ts",
       "channel": 0,
       "tick": 66735,
-      "duration": 216,
-      "pitch": 58,
-      "velocity": 77
+      "duration": 432,
+      "pitch": 70,
+      "velocity": 119
     },
     {
       "id": "n_trk_dr_00260",
       "trackId": "trk_dr",
       "channel": 9,
-      "tick": 67011,
+      "tick": 67010,
       "duration": 91,
       "pitch": 51,
       "velocity": 42
@@ -8408,52 +8417,43 @@
       "id": "n_trk_pn_00361",
       "trackId": "trk_pn",
       "channel": 1,
-      "tick": 67017,
+      "tick": 67012,
       "duration": 379,
       "pitch": 51,
-      "velocity": 48
+      "velocity": 47
     },
     {
       "id": "n_trk_pn_00362",
       "trackId": "trk_pn",
       "channel": 1,
-      "tick": 67024,
-      "duration": 379,
-      "pitch": 58,
-      "velocity": 42
-    },
-    {
-      "id": "n_trk_pn_00363",
-      "trackId": "trk_pn",
-      "channel": 1,
-      "tick": 67025,
+      "tick": 67026,
       "duration": 379,
       "pitch": 55,
       "velocity": 47
     },
     {
-      "id": "n_trk_ts_00110",
-      "trackId": "trk_ts",
-      "channel": 0,
-      "tick": 67028,
-      "duration": 163,
-      "pitch": 60,
-      "velocity": 83
+      "id": "n_trk_pn_00363",
+      "trackId": "trk_pn",
+      "channel": 1,
+      "tick": 67029,
+      "duration": 379,
+      "pitch": 58,
+      "velocity": 46
     },
     {
       "id": "n_trk_pn_00364",
       "trackId": "trk_pn",
       "channel": 1,
-      "tick": 67031,
+      "tick": 67037,
       "duration": 379,
       "pitch": 62,
-      "velocity": 40
+      "velocity": 45
     },
     {
       "id": "n_trk_dr_00261",
       "trackId": "trk_dr",
       "channel": 9,
-      "tick": 67196,
+      "tick": 67197,
       "duration": 168,
       "pitch": 51,
       "velocity": 49
@@ -8462,7 +8462,7 @@
       "id": "n_trk_bs_00126",
       "trackId": "trk_bs",
       "channel": 3,
-      "tick": 67201,
+      "tick": 67202,
       "duration": 432,
       "pitch": 40,
       "velocity": 86
@@ -8472,21 +8472,30 @@
       "trackId": "trk_ts",
       "channel": 0,
       "tick": 67216,
-      "duration": 432,
-      "pitch": 62,
-      "velocity": 84
+      "duration": 216,
+      "pitch": 69,
+      "velocity": 86
     },
     {
-      "id": "n_trk_bs_00127",
-      "trackId": "trk_bs",
-      "channel": 3,
-      "tick": 67678,
-      "duration": 451,
-      "pitch": 41,
-      "velocity": 92
+      "id": "n_trk_ts_00112",
+      "trackId": "trk_ts",
+      "channel": 0,
+      "tick": 67499,
+      "duration": 163,
+      "pitch": 67,
+      "velocity": 100
     },
     {
       "id": "n_trk_dr_00262",
+      "trackId": "trk_dr",
+      "channel": 9,
+      "tick": 67678,
+      "duration": 192,
+      "pitch": 51,
+      "velocity": 53
+    },
+    {
+      "id": "n_trk_dr_00263",
       "trackId": "trk_dr",
       "channel": 9,
       "tick": 67679,
@@ -8495,28 +8504,28 @@
       "velocity": 65
     },
     {
-      "id": "n_trk_dr_00263",
-      "trackId": "trk_dr",
-      "channel": 9,
-      "tick": 67681,
-      "duration": 192,
-      "pitch": 51,
-      "velocity": 53
+      "id": "n_trk_bs_00127",
+      "trackId": "trk_bs",
+      "channel": 3,
+      "tick": 67683,
+      "duration": 451,
+      "pitch": 41,
+      "velocity": 92
     },
     {
-      "id": "n_trk_ts_00112",
+      "id": "n_trk_ts_00113",
       "trackId": "trk_ts",
       "channel": 0,
       "tick": 67686,
-      "duration": 432,
-      "pitch": 63,
-      "velocity": 86
+      "duration": 706,
+      "pitch": 65,
+      "velocity": 108
     },
     {
       "id": "n_trk_pn_00365",
       "trackId": "trk_pn",
       "channel": 1,
-      "tick": 67975,
+      "tick": 67972,
       "duration": 379,
       "pitch": 51,
       "velocity": 47
@@ -8525,25 +8534,25 @@
       "id": "n_trk_pn_00366",
       "trackId": "trk_pn",
       "channel": 1,
-      "tick": 67982,
+      "tick": 67979,
       "duration": 379,
       "pitch": 55,
-      "velocity": 50
+      "velocity": 45
     },
     {
       "id": "n_trk_pn_00367",
       "trackId": "trk_pn",
       "channel": 1,
-      "tick": 67986,
+      "tick": 67987,
       "duration": 379,
       "pitch": 57,
-      "velocity": 49
+      "velocity": 45
     },
     {
       "id": "n_trk_pn_00368",
       "trackId": "trk_pn",
       "channel": 1,
-      "tick": 67990,
+      "tick": 67994,
       "duration": 379,
       "pitch": 62,
       "velocity": 48
@@ -8552,16 +8561,16 @@
       "id": "n_trk_dr_00264",
       "trackId": "trk_dr",
       "channel": 9,
-      "tick": 68160,
-      "duration": 120,
-      "pitch": 44,
-      "velocity": 40
+      "tick": 68156,
+      "duration": 168,
+      "pitch": 51,
+      "velocity": 47
     },
     {
       "id": "n_trk_bs_00128",
       "trackId": "trk_bs",
       "channel": 3,
-      "tick": 68162,
+      "tick": 68161,
       "duration": 442,
       "pitch": 45,
       "velocity": 84
@@ -8570,19 +8579,10 @@
       "id": "n_trk_dr_00265",
       "trackId": "trk_dr",
       "channel": 9,
-      "tick": 68163,
-      "duration": 168,
-      "pitch": 51,
-      "velocity": 47
-    },
-    {
-      "id": "n_trk_ts_00113",
-      "trackId": "trk_ts",
-      "channel": 0,
-      "tick": 68166,
-      "duration": 216,
-      "pitch": 65,
-      "velocity": 93
+      "tick": 68161,
+      "duration": 120,
+      "pitch": 44,
+      "velocity": 40
     },
     {
       "id": "n_trk_dr_00266",
@@ -8598,87 +8598,96 @@
       "trackId": "trk_ts",
       "channel": 0,
       "tick": 68461,
-      "duration": 379,
+      "duration": 163,
       "pitch": 67,
-      "velocity": 91
-    },
-    {
-      "id": "n_trk_pn_00369",
-      "trackId": "trk_pn",
-      "channel": 1,
-      "tick": 68637,
-      "duration": 384,
-      "pitch": 51,
-      "velocity": 53
-    },
-    {
-      "id": "n_trk_dr_00267",
-      "trackId": "trk_dr",
-      "channel": 9,
-      "tick": 68639,
-      "duration": 168,
-      "pitch": 51,
-      "velocity": 49
+      "velocity": 82
     },
     {
       "id": "n_trk_bs_00129",
       "trackId": "trk_bs",
       "channel": 3,
-      "tick": 68642,
+      "tick": 68638,
       "duration": 432,
       "pitch": 47,
       "velocity": 86
     },
     {
+      "id": "n_trk_pn_00369",
+      "trackId": "trk_pn",
+      "channel": 1,
+      "tick": 68641,
+      "duration": 384,
+      "pitch": 51,
+      "velocity": 52
+    },
+    {
+      "id": "n_trk_dr_00267",
+      "trackId": "trk_dr",
+      "channel": 9,
+      "tick": 68643,
+      "duration": 168,
+      "pitch": 51,
+      "velocity": 49
+    },
+    {
       "id": "n_trk_pn_00370",
       "trackId": "trk_pn",
       "channel": 1,
-      "tick": 68652,
+      "tick": 68645,
       "duration": 384,
       "pitch": 55,
-      "velocity": 49
+      "velocity": 51
     },
     {
       "id": "n_trk_pn_00371",
       "trackId": "trk_pn",
       "channel": 1,
-      "tick": 68655,
+      "tick": 68649,
       "duration": 384,
       "pitch": 57,
-      "velocity": 53
-    },
-    {
-      "id": "n_trk_pn_00372",
-      "trackId": "trk_pn",
-      "channel": 1,
-      "tick": 68663,
-      "duration": 384,
-      "pitch": 62,
-      "velocity": 48
-    },
-    {
-      "id": "n_trk_dr_00268",
-      "trackId": "trk_dr",
-      "channel": 9,
-      "tick": 68937,
-      "duration": 67,
-      "pitch": 38,
-      "velocity": 40
+      "velocity": 51
     },
     {
       "id": "n_trk_ts_00115",
       "trackId": "trk_ts",
       "channel": 0,
-      "tick": 68948,
-      "duration": 163,
-      "pitch": 69,
-      "velocity": 95
+      "tick": 68655,
+      "duration": 432,
+      "pitch": 62,
+      "velocity": 93
+    },
+    {
+      "id": "n_trk_pn_00372",
+      "trackId": "trk_pn",
+      "channel": 1,
+      "tick": 68664,
+      "duration": 384,
+      "pitch": 62,
+      "velocity": 47
+    },
+    {
+      "id": "n_trk_dr_00268",
+      "trackId": "trk_dr",
+      "channel": 9,
+      "tick": 68933,
+      "duration": 67,
+      "pitch": 38,
+      "velocity": 40
+    },
+    {
+      "id": "n_trk_dr_00269",
+      "trackId": "trk_dr",
+      "channel": 9,
+      "tick": 69119,
+      "duration": 192,
+      "pitch": 51,
+      "velocity": 53
     },
     {
       "id": "n_trk_bs_00130",
       "trackId": "trk_bs",
       "channel": 3,
-      "tick": 69117,
+      "tick": 69122,
       "duration": 864,
       "pitch": 46,
       "velocity": 91
@@ -8687,28 +8696,19 @@
       "id": "n_trk_pn_00373",
       "trackId": "trk_pn",
       "channel": 1,
-      "tick": 69117,
+      "tick": 69123,
       "duration": 816,
       "pitch": 50,
-      "velocity": 51
-    },
-    {
-      "id": "n_trk_dr_00269",
-      "trackId": "trk_dr",
-      "channel": 9,
-      "tick": 69120,
-      "duration": 192,
-      "pitch": 36,
-      "velocity": 65
+      "velocity": 56
     },
     {
       "id": "n_trk_dr_00270",
       "trackId": "trk_dr",
       "channel": 9,
-      "tick": 69120,
+      "tick": 69124,
       "duration": 192,
-      "pitch": 51,
-      "velocity": 53
+      "pitch": 36,
+      "velocity": 65
     },
     {
       "id": "n_trk_pn_00374",
@@ -8716,44 +8716,35 @@
       "channel": 1,
       "tick": 69129,
       "duration": 816,
-      "pitch": 53,
-      "velocity": 50
+      "pitch": 57,
+      "velocity": 49
     },
     {
       "id": "n_trk_pn_00375",
       "trackId": "trk_pn",
       "channel": 1,
-      "tick": 69133,
+      "tick": 69131,
       "duration": 816,
-      "pitch": 57,
-      "velocity": 53
+      "pitch": 53,
+      "velocity": 51
     },
     {
       "id": "n_trk_ts_00116",
       "trackId": "trk_ts",
       "channel": 0,
       "tick": 69134,
-      "duration": 216,
-      "pitch": 65,
-      "velocity": 101
+      "duration": 432,
+      "pitch": 58,
+      "velocity": 84
     },
     {
       "id": "n_trk_pn_00376",
       "trackId": "trk_pn",
       "channel": 1,
-      "tick": 69143,
+      "tick": 69141,
       "duration": 816,
       "pitch": 60,
-      "velocity": 53
-    },
-    {
-      "id": "n_trk_ts_00117",
-      "trackId": "trk_ts",
-      "channel": 0,
-      "tick": 69429,
-      "duration": 163,
-      "pitch": 67,
-      "velocity": 95
+      "velocity": 48
     },
     {
       "id": "n_trk_dr_00271",
@@ -8768,169 +8759,178 @@
       "id": "n_trk_dr_00272",
       "trackId": "trk_dr",
       "channel": 9,
-      "tick": 69601,
+      "tick": 69604,
       "duration": 168,
       "pitch": 51,
       "velocity": 47
     },
     {
-      "id": "n_trk_ts_00118",
+      "id": "n_trk_ts_00117",
       "trackId": "trk_ts",
       "channel": 0,
-      "tick": 69612,
+      "tick": 69616,
       "duration": 216,
-      "pitch": 69,
-      "velocity": 94
+      "pitch": 60,
+      "velocity": 75
     },
     {
       "id": "n_trk_dr_00273",
       "trackId": "trk_dr",
       "channel": 9,
-      "tick": 69889,
+      "tick": 69893,
       "duration": 91,
       "pitch": 51,
       "velocity": 42
     },
     {
-      "id": "n_trk_ts_00119",
+      "id": "n_trk_ts_00118",
       "trackId": "trk_ts",
       "channel": 0,
-      "tick": 69901,
-      "duration": 653,
-      "pitch": 70,
-      "velocity": 107
-    },
-    {
-      "id": "n_trk_bs_00131",
-      "trackId": "trk_bs",
-      "channel": 3,
-      "tick": 70076,
-      "duration": 432,
-      "pitch": 45,
-      "velocity": 86
-    },
-    {
-      "id": "n_trk_pn_00377",
-      "trackId": "trk_pn",
-      "channel": 1,
-      "tick": 70083,
-      "duration": 408,
-      "pitch": 48,
-      "velocity": 51
+      "tick": 69905,
+      "duration": 379,
+      "pitch": 62,
+      "velocity": 91
     },
     {
       "id": "n_trk_dr_00274",
       "trackId": "trk_dr",
       "channel": 9,
-      "tick": 70084,
+      "tick": 70081,
       "duration": 168,
       "pitch": 51,
       "velocity": 49
     },
     {
+      "id": "n_trk_pn_00377",
+      "trackId": "trk_pn",
+      "channel": 1,
+      "tick": 70081,
+      "duration": 408,
+      "pitch": 48,
+      "velocity": 55
+    },
+    {
+      "id": "n_trk_bs_00131",
+      "trackId": "trk_bs",
+      "channel": 3,
+      "tick": 70082,
+      "duration": 432,
+      "pitch": 45,
+      "velocity": 86
+    },
+    {
       "id": "n_trk_pn_00378",
       "trackId": "trk_pn",
       "channel": 1,
-      "tick": 70089,
+      "tick": 70091,
       "duration": 408,
       "pitch": 51,
-      "velocity": 54
+      "velocity": 55
     },
     {
       "id": "n_trk_pn_00379",
       "trackId": "trk_pn",
       "channel": 1,
-      "tick": 70093,
+      "tick": 70095,
       "duration": 408,
       "pitch": 55,
-      "velocity": 47
+      "velocity": 49
     },
     {
       "id": "n_trk_pn_00380",
       "trackId": "trk_pn",
       "channel": 1,
-      "tick": 70102,
+      "tick": 70101,
       "duration": 408,
       "pitch": 59,
-      "velocity": 51
+      "velocity": 52
     },
     {
-      "id": "n_trk_bs_00132",
-      "trackId": "trk_bs",
-      "channel": 3,
-      "tick": 70560,
-      "duration": 451,
-      "pitch": 39,
-      "velocity": 92
+      "id": "n_trk_ts_00119",
+      "trackId": "trk_ts",
+      "channel": 0,
+      "tick": 70381,
+      "duration": 163,
+      "pitch": 63,
+      "velocity": 80
     },
     {
       "id": "n_trk_dr_00275",
       "trackId": "trk_dr",
       "channel": 9,
-      "tick": 70560,
+      "tick": 70556,
       "duration": 192,
-      "pitch": 36,
-      "velocity": 65
+      "pitch": 51,
+      "velocity": 53
+    },
+    {
+      "id": "n_trk_bs_00132",
+      "trackId": "trk_bs",
+      "channel": 3,
+      "tick": 70557,
+      "duration": 451,
+      "pitch": 39,
+      "velocity": 92
     },
     {
       "id": "n_trk_dr_00276",
       "trackId": "trk_dr",
       "channel": 9,
-      "tick": 70561,
+      "tick": 70563,
       "duration": 192,
-      "pitch": 51,
-      "velocity": 53
+      "pitch": 36,
+      "velocity": 65
     },
     {
       "id": "n_trk_ts_00120",
       "trackId": "trk_ts",
       "channel": 0,
       "tick": 70575,
-      "duration": 432,
-      "pitch": 68,
-      "velocity": 92
+      "duration": 672,
+      "pitch": 63,
+      "velocity": 112
     },
     {
       "id": "n_trk_pn_00381",
       "trackId": "trk_pn",
       "channel": 1,
-      "tick": 70852,
+      "tick": 70854,
       "duration": 379,
       "pitch": 50,
-      "velocity": 51
+      "velocity": 47
     },
     {
       "id": "n_trk_pn_00382",
       "trackId": "trk_pn",
       "channel": 1,
-      "tick": 70862,
+      "tick": 70863,
       "duration": 379,
       "pitch": 53,
-      "velocity": 47
+      "velocity": 51
     },
     {
       "id": "n_trk_pn_00383",
       "trackId": "trk_pn",
       "channel": 1,
-      "tick": 70863,
+      "tick": 70864,
       "duration": 379,
       "pitch": 55,
-      "velocity": 50
+      "velocity": 49
     },
     {
       "id": "n_trk_pn_00384",
       "trackId": "trk_pn",
       "channel": 1,
-      "tick": 70870,
+      "tick": 70874,
       "duration": 379,
       "pitch": 58,
-      "velocity": 44
+      "velocity": 45
     },
     {
       "id": "n_trk_bs_00133",
       "trackId": "trk_bs",
       "channel": 3,
-      "tick": 71039,
+      "tick": 71036,
       "duration": 442,
       "pitch": 43,
       "velocity": 84
@@ -8939,55 +8939,46 @@
       "id": "n_trk_dr_00277",
       "trackId": "trk_dr",
       "channel": 9,
+      "tick": 71037,
+      "duration": 120,
+      "pitch": 44,
+      "velocity": 40
+    },
+    {
+      "id": "n_trk_dr_00278",
+      "trackId": "trk_dr",
+      "channel": 9,
       "tick": 71040,
       "duration": 168,
       "pitch": 51,
       "velocity": 47
     },
     {
-      "id": "n_trk_dr_00278",
-      "trackId": "trk_dr",
-      "channel": 9,
-      "tick": 71041,
-      "duration": 120,
-      "pitch": 44,
-      "velocity": 40
-    },
-    {
-      "id": "n_trk_ts_00121",
-      "trackId": "trk_ts",
-      "channel": 0,
-      "tick": 71049,
-      "duration": 216,
-      "pitch": 67,
-      "velocity": 94
-    },
-    {
       "id": "n_trk_dr_00279",
       "trackId": "trk_dr",
       "channel": 9,
-      "tick": 71330,
+      "tick": 71334,
       "duration": 91,
       "pitch": 51,
       "velocity": 42
     },
     {
-      "id": "n_trk_ts_00122",
+      "id": "n_trk_ts_00121",
       "trackId": "trk_ts",
       "channel": 0,
-      "tick": 71347,
+      "tick": 71342,
       "duration": 163,
-      "pitch": 65,
-      "velocity": 70
+      "pitch": 62,
+      "velocity": 94
     },
     {
       "id": "n_trk_pn_00385",
       "trackId": "trk_pn",
       "channel": 1,
-      "tick": 71517,
+      "tick": 71518,
       "duration": 384,
       "pitch": 50,
-      "velocity": 48
+      "velocity": 53
     },
     {
       "id": "n_trk_bs_00134",
@@ -9011,7 +9002,7 @@
       "id": "n_trk_dr_00281",
       "trackId": "trk_dr",
       "channel": 9,
-      "tick": 71523,
+      "tick": 71520,
       "duration": 168,
       "pitch": 51,
       "velocity": 49
@@ -9020,43 +9011,43 @@
       "id": "n_trk_pn_00386",
       "trackId": "trk_pn",
       "channel": 1,
-      "tick": 71526,
+      "tick": 71525,
       "duration": 384,
       "pitch": 53,
-      "velocity": 52
-    },
-    {
-      "id": "n_trk_ts_00123",
-      "trackId": "trk_ts",
-      "channel": 0,
-      "tick": 71534,
-      "duration": 432,
-      "pitch": 63,
-      "velocity": 89
+      "velocity": 47
     },
     {
       "id": "n_trk_pn_00387",
       "trackId": "trk_pn",
       "channel": 1,
-      "tick": 71538,
+      "tick": 71529,
       "duration": 384,
       "pitch": 55,
-      "velocity": 48
+      "velocity": 46
+    },
+    {
+      "id": "n_trk_ts_00122",
+      "trackId": "trk_ts",
+      "channel": 0,
+      "tick": 71534,
+      "duration": 432,
+      "pitch": 60,
+      "velocity": 87
     },
     {
       "id": "n_trk_pn_00388",
       "trackId": "trk_pn",
       "channel": 1,
-      "tick": 71539,
+      "tick": 71538,
       "duration": 384,
       "pitch": 58,
-      "velocity": 48
+      "velocity": 50
     },
     {
       "id": "n_trk_dr_00282",
       "trackId": "trk_dr",
       "channel": 9,
-      "tick": 71810,
+      "tick": 71814,
       "duration": 67,
       "pitch": 38,
       "velocity": 40
@@ -9067,8 +9058,8 @@
       "channel": 9,
       "tick": 71997,
       "duration": 192,
-      "pitch": 36,
-      "velocity": 65
+      "pitch": 51,
+      "velocity": 53
     },
     {
       "id": "n_trk_bs_00135",
@@ -9083,61 +9074,70 @@
       "id": "n_trk_dr_00284",
       "trackId": "trk_dr",
       "channel": 9,
-      "tick": 72000,
+      "tick": 72002,
       "duration": 192,
-      "pitch": 51,
-      "velocity": 53
+      "pitch": 36,
+      "velocity": 65
     },
     {
       "id": "n_trk_pn_00389",
       "trackId": "trk_pn",
       "channel": 1,
-      "tick": 72004,
+      "tick": 72006,
       "duration": 624,
       "pitch": 48,
-      "velocity": 51
-    },
-    {
-      "id": "n_trk_ts_00124",
-      "trackId": "trk_ts",
-      "channel": 0,
-      "tick": 72004,
-      "duration": 432,
-      "pitch": 62,
-      "velocity": 81
+      "velocity": 53
     },
     {
       "id": "n_trk_pn_00390",
       "trackId": "trk_pn",
       "channel": 1,
-      "tick": 72008,
+      "tick": 72007,
       "duration": 624,
       "pitch": 50,
-      "velocity": 54
+      "velocity": 53
+    },
+    {
+      "id": "n_trk_ts_00123",
+      "trackId": "trk_ts",
+      "channel": 0,
+      "tick": 72014,
+      "duration": 216,
+      "pitch": 59,
+      "velocity": 73
     },
     {
       "id": "n_trk_pn_00391",
       "trackId": "trk_pn",
       "channel": 1,
-      "tick": 72009,
+      "tick": 72016,
       "duration": 624,
       "pitch": 55,
-      "velocity": 55
+      "velocity": 49
     },
     {
       "id": "n_trk_pn_00392",
       "trackId": "trk_pn",
       "channel": 1,
-      "tick": 72024,
+      "tick": 72020,
       "duration": 624,
       "pitch": 58,
-      "velocity": 49
+      "velocity": 52
+    },
+    {
+      "id": "n_trk_ts_00124",
+      "trackId": "trk_ts",
+      "channel": 0,
+      "tick": 72297,
+      "duration": 163,
+      "pitch": 60,
+      "velocity": 85
     },
     {
       "id": "n_trk_bs_00136",
       "trackId": "trk_bs",
       "channel": 3,
-      "tick": 72478,
+      "tick": 72480,
       "duration": 442,
       "pitch": 48,
       "velocity": 84
@@ -9146,7 +9146,7 @@
       "id": "n_trk_dr_00285",
       "trackId": "trk_dr",
       "channel": 9,
-      "tick": 72481,
+      "tick": 72480,
       "duration": 168,
       "pitch": 51,
       "velocity": 47
@@ -9165,69 +9165,60 @@
       "trackId": "trk_ts",
       "channel": 0,
       "tick": 72489,
-      "duration": 216,
-      "pitch": 60,
-      "velocity": 79
-    },
-    {
-      "id": "n_trk_dr_00287",
-      "trackId": "trk_dr",
-      "channel": 9,
-      "tick": 72776,
-      "duration": 91,
-      "pitch": 51,
-      "velocity": 42
+      "duration": 432,
+      "pitch": 62,
+      "velocity": 89
     },
     {
       "id": "n_trk_pn_00393",
       "trackId": "trk_pn",
       "channel": 1,
-      "tick": 72777,
+      "tick": 72770,
       "duration": 379,
       "pitch": 48,
-      "velocity": 45
+      "velocity": 50
+    },
+    {
+      "id": "n_trk_dr_00287",
+      "trackId": "trk_dr",
+      "channel": 9,
+      "tick": 72773,
+      "duration": 91,
+      "pitch": 51,
+      "velocity": 42
     },
     {
       "id": "n_trk_pn_00394",
       "trackId": "trk_pn",
       "channel": 1,
-      "tick": 72777,
+      "tick": 72785,
       "duration": 379,
       "pitch": 50,
-      "velocity": 46
-    },
-    {
-      "id": "n_trk_ts_00126",
-      "trackId": "trk_ts",
-      "channel": 0,
-      "tick": 72784,
-      "duration": 163,
-      "pitch": 59,
-      "velocity": 64
+      "velocity": 44
     },
     {
       "id": "n_trk_pn_00395",
       "trackId": "trk_pn",
       "channel": 1,
-      "tick": 72786,
+      "tick": 72789,
       "duration": 379,
       "pitch": 55,
-      "velocity": 46
+      "velocity": 43
     },
     {
       "id": "n_trk_pn_00396",
       "trackId": "trk_pn",
       "channel": 1,
-      "tick": 72792,
+      "tick": 72789,
       "duration": 379,
       "pitch": 58,
-      "velocity": 43
+      "velocity": 44
     },
     {
       "id": "n_trk_bs_00137",
       "trackId": "trk_bs",
       "channel": 3,
-      "tick": 72957,
+      "tick": 72959,
       "duration": 432,
       "pitch": 37,
       "velocity": 86
@@ -9236,43 +9227,25 @@
       "id": "n_trk_dr_00288",
       "trackId": "trk_dr",
       "channel": 9,
-      "tick": 72962,
+      "tick": 72961,
       "duration": 168,
       "pitch": 51,
       "velocity": 49
     },
     {
-      "id": "n_trk_ts_00127",
+      "id": "n_trk_ts_00126",
       "trackId": "trk_ts",
       "channel": 0,
-      "tick": 72973,
+      "tick": 72971,
       "duration": 432,
-      "pitch": 57,
-      "velocity": 73
+      "pitch": 63,
+      "velocity": 94
     },
     {
       "id": "n_trk_dr_00289",
       "trackId": "trk_dr",
       "channel": 9,
-      "tick": 73436,
-      "duration": 192,
-      "pitch": 51,
-      "velocity": 53
-    },
-    {
-      "id": "n_trk_pn_00397",
-      "trackId": "trk_pn",
-      "channel": 1,
       "tick": 73437,
-      "duration": 612,
-      "pitch": 48,
-      "velocity": 53
-    },
-    {
-      "id": "n_trk_dr_00290",
-      "trackId": "trk_dr",
-      "channel": 9,
-      "tick": 73439,
       "duration": 192,
       "pitch": 36,
       "velocity": 65
@@ -9281,61 +9254,70 @@
       "id": "n_trk_bs_00138",
       "trackId": "trk_bs",
       "channel": 3,
-      "tick": 73443,
+      "tick": 73438,
       "duration": 648,
       "pitch": 38,
       "velocity": 91
     },
     {
+      "id": "n_trk_pn_00397",
+      "trackId": "trk_pn",
+      "channel": 1,
+      "tick": 73441,
+      "duration": 612,
+      "pitch": 48,
+      "velocity": 53
+    },
+    {
+      "id": "n_trk_dr_00290",
+      "trackId": "trk_dr",
+      "channel": 9,
+      "tick": 73443,
+      "duration": 192,
+      "pitch": 51,
+      "velocity": 53
+    },
+    {
       "id": "n_trk_pn_00398",
       "trackId": "trk_pn",
       "channel": 1,
-      "tick": 73451,
+      "tick": 73447,
       "duration": 612,
       "pitch": 50,
-      "velocity": 54
+      "velocity": 50
     },
     {
       "id": "n_trk_pn_00399",
       "trackId": "trk_pn",
       "channel": 1,
-      "tick": 73452,
+      "tick": 73449,
       "duration": 612,
       "pitch": 53,
-      "velocity": 47
+      "velocity": 51
     },
     {
-      "id": "n_trk_ts_00128",
+      "id": "n_trk_ts_00127",
       "trackId": "trk_ts",
       "channel": 0,
-      "tick": 73452,
-      "duration": 216,
-      "pitch": 55,
-      "velocity": 54
+      "tick": 73453,
+      "duration": 706,
+      "pitch": 62,
+      "velocity": 94
     },
     {
       "id": "n_trk_pn_00400",
       "trackId": "trk_pn",
       "channel": 1,
-      "tick": 73464,
+      "tick": 73463,
       "duration": 612,
       "pitch": 56,
-      "velocity": 49
-    },
-    {
-      "id": "n_trk_ts_00129",
-      "trackId": "trk_ts",
-      "channel": 0,
-      "tick": 73743,
-      "duration": 163,
-      "pitch": 59,
-      "velocity": 76
+      "velocity": 52
     },
     {
       "id": "n_trk_dr_00291",
       "trackId": "trk_dr",
       "channel": 9,
-      "tick": 73921,
+      "tick": 73917,
       "duration": 168,
       "pitch": 51,
       "velocity": 47
@@ -9344,19 +9326,19 @@
       "id": "n_trk_dr_00292",
       "trackId": "trk_dr",
       "channel": 9,
-      "tick": 73923,
+      "tick": 73921,
       "duration": 120,
       "pitch": 44,
       "velocity": 40
     },
     {
-      "id": "n_trk_ts_00130",
-      "trackId": "trk_ts",
-      "channel": 0,
-      "tick": 73924,
-      "duration": 432,
-      "pitch": 62,
-      "velocity": 80
+      "id": "n_trk_dr_00293",
+      "trackId": "trk_dr",
+      "channel": 9,
+      "tick": 74209,
+      "duration": 91,
+      "pitch": 51,
+      "velocity": 42
     },
     {
       "id": "n_trk_bs_00139",
@@ -9368,73 +9350,73 @@
       "velocity": 86
     },
     {
-      "id": "n_trk_dr_00293",
-      "trackId": "trk_dr",
-      "channel": 9,
-      "tick": 74214,
-      "duration": 91,
-      "pitch": 51,
-      "velocity": 42
-    },
-    {
       "id": "n_trk_pn_00401",
       "trackId": "trk_pn",
       "channel": 1,
-      "tick": 74218,
+      "tick": 74213,
       "duration": 559,
       "pitch": 53,
-      "velocity": 53
+      "velocity": 49
     },
     {
       "id": "n_trk_pn_00402",
       "trackId": "trk_pn",
       "channel": 1,
-      "tick": 74221,
+      "tick": 74225,
       "duration": 559,
       "pitch": 56,
-      "velocity": 50
+      "velocity": 51
+    },
+    {
+      "id": "n_trk_ts_00128",
+      "trackId": "trk_ts",
+      "channel": 0,
+      "tick": 74225,
+      "duration": 163,
+      "pitch": 59,
+      "velocity": 67
     },
     {
       "id": "n_trk_pn_00403",
       "trackId": "trk_pn",
       "channel": 1,
-      "tick": 74229,
+      "tick": 74230,
       "duration": 559,
-      "pitch": 62,
+      "pitch": 59,
       "velocity": 51
     },
     {
       "id": "n_trk_pn_00404",
       "trackId": "trk_pn",
       "channel": 1,
-      "tick": 74230,
+      "tick": 74233,
       "duration": 559,
-      "pitch": 59,
-      "velocity": 49
+      "pitch": 62,
+      "velocity": 48
     },
     {
       "id": "n_trk_dr_00294",
       "trackId": "trk_dr",
       "channel": 9,
-      "tick": 74397,
+      "tick": 74401,
       "duration": 168,
       "pitch": 51,
       "velocity": 49
     },
     {
-      "id": "n_trk_ts_00131",
+      "id": "n_trk_ts_00129",
       "trackId": "trk_ts",
       "channel": 0,
-      "tick": 74413,
+      "tick": 74410,
       "duration": 432,
-      "pitch": 65,
-      "velocity": 85
+      "pitch": 55,
+      "velocity": 76
     },
     {
       "id": "n_trk_dr_00295",
       "trackId": "trk_dr",
       "channel": 9,
-      "tick": 74691,
+      "tick": 74696,
       "duration": 67,
       "pitch": 38,
       "velocity": 40
@@ -9443,25 +9425,7 @@
       "id": "n_trk_dr_00296",
       "trackId": "trk_dr",
       "channel": 9,
-      "tick": 74877,
-      "duration": 192,
-      "pitch": 36,
-      "velocity": 65
-    },
-    {
-      "id": "n_trk_pn_00405",
-      "trackId": "trk_pn",
-      "channel": 1,
       "tick": 74879,
-      "duration": 624,
-      "pitch": 51,
-      "velocity": 52
-    },
-    {
-      "id": "n_trk_dr_00297",
-      "trackId": "trk_dr",
-      "channel": 9,
-      "tick": 74880,
       "duration": 192,
       "pitch": 51,
       "velocity": 53
@@ -9470,88 +9434,115 @@
       "id": "n_trk_bs_00140",
       "trackId": "trk_bs",
       "channel": 3,
-      "tick": 74882,
+      "tick": 74883,
       "duration": 451,
       "pitch": 36,
       "velocity": 92
     },
     {
-      "id": "n_trk_ts_00132",
+      "id": "n_trk_dr_00297",
+      "trackId": "trk_dr",
+      "channel": 9,
+      "tick": 74884,
+      "duration": 192,
+      "pitch": 36,
+      "velocity": 65
+    },
+    {
+      "id": "n_trk_pn_00405",
+      "trackId": "trk_pn",
+      "channel": 1,
+      "tick": 74884,
+      "duration": 624,
+      "pitch": 55,
+      "velocity": 55
+    },
+    {
+      "id": "n_trk_ts_00130",
       "trackId": "trk_ts",
       "channel": 0,
       "tick": 74884,
-      "duration": 432,
-      "pitch": 63,
-      "velocity": 81
+      "duration": 216,
+      "pitch": 60,
+      "velocity": 67
     },
     {
       "id": "n_trk_pn_00406",
       "trackId": "trk_pn",
       "channel": 1,
-      "tick": 74890,
+      "tick": 74885,
       "duration": 624,
-      "pitch": 55,
-      "velocity": 54
+      "pitch": 51,
+      "velocity": 53
     },
     {
       "id": "n_trk_pn_00407",
       "trackId": "trk_pn",
       "channel": 1,
-      "tick": 74892,
+      "tick": 74891,
       "duration": 624,
       "pitch": 58,
-      "velocity": 56
+      "velocity": 50
     },
     {
       "id": "n_trk_pn_00408",
       "trackId": "trk_pn",
       "channel": 1,
-      "tick": 74903,
+      "tick": 74902,
       "duration": 624,
       "pitch": 62,
-      "velocity": 54
+      "velocity": 52
     },
     {
-      "id": "n_trk_dr_00298",
-      "trackId": "trk_dr",
-      "channel": 9,
-      "tick": 75360,
-      "duration": 120,
-      "pitch": 44,
-      "velocity": 40
+      "id": "n_trk_ts_00131",
+      "trackId": "trk_ts",
+      "channel": 0,
+      "tick": 75186,
+      "duration": 163,
+      "pitch": 63,
+      "velocity": 90
     },
     {
       "id": "n_trk_bs_00141",
       "trackId": "trk_bs",
       "channel": 3,
-      "tick": 75361,
+      "tick": 75357,
       "duration": 442,
       "pitch": 43,
       "velocity": 84
     },
     {
-      "id": "n_trk_dr_00299",
+      "id": "n_trk_dr_00298",
       "trackId": "trk_dr",
       "channel": 9,
-      "tick": 75363,
+      "tick": 75358,
       "duration": 168,
       "pitch": 51,
       "velocity": 47
     },
     {
-      "id": "n_trk_ts_00133",
+      "id": "n_trk_dr_00299",
+      "trackId": "trk_dr",
+      "channel": 9,
+      "tick": 75359,
+      "duration": 120,
+      "pitch": 44,
+      "velocity": 40
+    },
+    {
+      "id": "n_trk_ts_00132",
       "trackId": "trk_ts",
       "channel": 0,
-      "tick": 75376,
-      "duration": 216,
-      "pitch": 62,
-      "velocity": 82
+      "tick": 75364,
+      "duration": 432,
+      "pitch": 65,
+      "velocity": 91
     },
     {
       "id": "n_trk_dr_00300",
       "trackId": "trk_dr",
       "channel": 9,
-      "tick": 75652,
+      "tick": 75653,
       "duration": 91,
       "pitch": 51,
       "velocity": 42
@@ -9560,37 +9551,28 @@
       "id": "n_trk_pn_00409",
       "trackId": "trk_pn",
       "channel": 1,
-      "tick": 75655,
+      "tick": 75653,
       "duration": 379,
       "pitch": 51,
-      "velocity": 49
-    },
-    {
-      "id": "n_trk_ts_00134",
-      "trackId": "trk_ts",
-      "channel": 0,
-      "tick": 75664,
-      "duration": 163,
-      "pitch": 60,
-      "velocity": 78
+      "velocity": 51
     },
     {
       "id": "n_trk_pn_00410",
       "trackId": "trk_pn",
       "channel": 1,
-      "tick": 75666,
+      "tick": 75664,
       "duration": 379,
       "pitch": 55,
-      "velocity": 42
+      "velocity": 49
     },
     {
       "id": "n_trk_pn_00411",
       "trackId": "trk_pn",
       "channel": 1,
-      "tick": 75671,
+      "tick": 75667,
       "duration": 379,
       "pitch": 58,
-      "velocity": 43
+      "velocity": 47
     },
     {
       "id": "n_trk_pn_00412",
@@ -9599,13 +9581,13 @@
       "tick": 75678,
       "duration": 379,
       "pitch": 62,
-      "velocity": 45
+      "velocity": 40
     },
     {
       "id": "n_trk_bs_00142",
       "trackId": "trk_bs",
       "channel": 3,
-      "tick": 75844,
+      "tick": 75842,
       "duration": 432,
       "pitch": 40,
       "velocity": 86
@@ -9614,34 +9596,25 @@
       "id": "n_trk_dr_00301",
       "trackId": "trk_dr",
       "channel": 9,
-      "tick": 75844,
+      "tick": 75843,
       "duration": 168,
       "pitch": 51,
       "velocity": 49
     },
     {
-      "id": "n_trk_ts_00135",
+      "id": "n_trk_ts_00133",
       "trackId": "trk_ts",
       "channel": 0,
-      "tick": 75853,
+      "tick": 75856,
       "duration": 432,
-      "pitch": 59,
-      "velocity": 61
-    },
-    {
-      "id": "n_trk_bs_00143",
-      "trackId": "trk_bs",
-      "channel": 3,
-      "tick": 76320,
-      "duration": 648,
-      "pitch": 41,
-      "velocity": 91
+      "pitch": 62,
+      "velocity": 72
     },
     {
       "id": "n_trk_dr_00302",
       "trackId": "trk_dr",
       "channel": 9,
-      "tick": 76321,
+      "tick": 76319,
       "duration": 192,
       "pitch": 36,
       "velocity": 65
@@ -9650,52 +9623,61 @@
       "id": "n_trk_dr_00303",
       "trackId": "trk_dr",
       "channel": 9,
-      "tick": 76323,
+      "tick": 76320,
       "duration": 192,
       "pitch": 51,
       "velocity": 53
     },
     {
+      "id": "n_trk_bs_00143",
+      "trackId": "trk_bs",
+      "channel": 3,
+      "tick": 76321,
+      "duration": 648,
+      "pitch": 41,
+      "velocity": 91
+    },
+    {
       "id": "n_trk_pn_00413",
       "trackId": "trk_pn",
       "channel": 1,
-      "tick": 76327,
+      "tick": 76326,
       "duration": 612,
       "pitch": 51,
-      "velocity": 54
+      "velocity": 50
     },
     {
-      "id": "n_trk_ts_00136",
+      "id": "n_trk_ts_00134",
       "trackId": "trk_ts",
       "channel": 0,
-      "tick": 76327,
+      "tick": 76331,
       "duration": 1176,
       "pitch": 60,
-      "velocity": 83
+      "velocity": 92
     },
     {
       "id": "n_trk_pn_00414",
       "trackId": "trk_pn",
       "channel": 1,
-      "tick": 76330,
+      "tick": 76333,
       "duration": 612,
       "pitch": 55,
-      "velocity": 49
+      "velocity": 52
     },
     {
       "id": "n_trk_pn_00415",
       "trackId": "trk_pn",
       "channel": 1,
-      "tick": 76332,
+      "tick": 76339,
       "duration": 612,
       "pitch": 56,
-      "velocity": 49
+      "velocity": 52
     },
     {
       "id": "n_trk_pn_00416",
       "trackId": "trk_pn",
       "channel": 1,
-      "tick": 76340,
+      "tick": 76342,
       "duration": 612,
       "pitch": 60,
       "velocity": 47
@@ -9704,7 +9686,7 @@
       "id": "n_trk_dr_00304",
       "trackId": "trk_dr",
       "channel": 9,
-      "tick": 76798,
+      "tick": 76797,
       "duration": 168,
       "pitch": 51,
       "velocity": 47
@@ -9713,52 +9695,52 @@
       "id": "n_trk_dr_00305",
       "trackId": "trk_dr",
       "channel": 9,
-      "tick": 76804,
+      "tick": 76801,
       "duration": 120,
       "pitch": 44,
       "velocity": 40
     },
     {
-      "id": "n_trk_bs_00144",
-      "trackId": "trk_bs",
-      "channel": 3,
-      "tick": 77092,
-      "duration": 595,
-      "pitch": 46,
-      "velocity": 86
+      "id": "n_trk_pn_00417",
+      "trackId": "trk_pn",
+      "channel": 1,
+      "tick": 77093,
+      "duration": 559,
+      "pitch": 50,
+      "velocity": 51
     },
     {
       "id": "n_trk_dr_00306",
       "trackId": "trk_dr",
       "channel": 9,
-      "tick": 77094,
+      "tick": 77096,
       "duration": 91,
       "pitch": 51,
       "velocity": 42
     },
     {
-      "id": "n_trk_pn_00417",
-      "trackId": "trk_pn",
-      "channel": 1,
+      "id": "n_trk_bs_00144",
+      "trackId": "trk_bs",
+      "channel": 3,
       "tick": 77097,
-      "duration": 559,
-      "pitch": 50,
-      "velocity": 54
+      "duration": 595,
+      "pitch": 46,
+      "velocity": 86
     },
     {
       "id": "n_trk_pn_00418",
       "trackId": "trk_pn",
       "channel": 1,
-      "tick": 77097,
+      "tick": 77101,
       "duration": 559,
       "pitch": 55,
-      "velocity": 54
+      "velocity": 49
     },
     {
       "id": "n_trk_pn_00419",
       "trackId": "trk_pn",
       "channel": 1,
-      "tick": 77102,
+      "tick": 77109,
       "duration": 559,
       "pitch": 56,
       "velocity": 52
@@ -9767,28 +9749,28 @@
       "id": "n_trk_pn_00420",
       "trackId": "trk_pn",
       "channel": 1,
-      "tick": 77118,
+      "tick": 77109,
       "duration": 559,
       "pitch": 60,
-      "velocity": 50
+      "velocity": 52
     },
     {
       "id": "n_trk_dr_00307",
       "trackId": "trk_dr",
       "channel": 9,
-      "tick": 77276,
-      "duration": 120,
-      "pitch": 38,
-      "velocity": 45
+      "tick": 77278,
+      "duration": 168,
+      "pitch": 51,
+      "velocity": 49
     },
     {
       "id": "n_trk_dr_00308",
       "trackId": "trk_dr",
       "channel": 9,
-      "tick": 77279,
-      "duration": 168,
-      "pitch": 51,
-      "velocity": 49
+      "tick": 77281,
+      "duration": 120,
+      "pitch": 38,
+      "velocity": 45
     },
     {
       "id": "n_trk_dr_00309",
@@ -9824,7 +9806,7 @@
       "tick": 77763,
       "duration": 624,
       "pitch": 48,
-      "velocity": 50
+      "velocity": 52
     },
     {
       "id": "n_trk_dr_00311",
@@ -9842,16 +9824,16 @@
       "tick": 77764,
       "duration": 624,
       "pitch": 55,
-      "velocity": 48
+      "velocity": 50
     },
     {
       "id": "n_trk_pn_00423",
       "trackId": "trk_pn",
       "channel": 1,
-      "tick": 78053,
+      "tick": 78057,
       "duration": 163,
       "pitch": 62,
-      "velocity": 49
+      "velocity": 56
     },
     {
       "id": "n_trk_bs_00146",
@@ -9869,7 +9851,7 @@
       "tick": 78237,
       "duration": 216,
       "pitch": 65,
-      "velocity": 73
+      "velocity": 79
     },
     {
       "id": "n_trk_dr_00312",
@@ -9896,7 +9878,7 @@
       "tick": 78535,
       "duration": 163,
       "pitch": 67,
-      "velocity": 77
+      "velocity": 88
     },
     {
       "id": "n_trk_dr_00314",
@@ -9923,7 +9905,7 @@
       "tick": 78724,
       "duration": 432,
       "pitch": 70,
-      "velocity": 78
+      "velocity": 89
     },
     {
       "id": "n_trk_bs_00148",
@@ -9941,7 +9923,7 @@
       "tick": 79201,
       "duration": 624,
       "pitch": 52,
-      "velocity": 48
+      "velocity": 50
     },
     {
       "id": "n_trk_dr_00315",
@@ -9968,7 +9950,7 @@
       "tick": 79203,
       "duration": 624,
       "pitch": 45,
-      "velocity": 50
+      "velocity": 52
     },
     {
       "id": "n_trk_pn_00429",
@@ -9977,7 +9959,7 @@
       "tick": 79205,
       "duration": 672,
       "pitch": 70,
-      "velocity": 102
+      "velocity": 113
     },
     {
       "id": "n_trk_dr_00317",
@@ -10013,7 +9995,7 @@
       "tick": 79979,
       "duration": 163,
       "pitch": 69,
-      "velocity": 64
+      "velocity": 74
     },
     {
       "id": "n_trk_dr_00319",
@@ -10031,7 +10013,7 @@
       "tick": 80157,
       "duration": 432,
       "pitch": 67,
-      "velocity": 78
+      "velocity": 88
     },
     {
       "id": "n_trk_bs_00150",
@@ -10049,7 +10031,7 @@
       "tick": 80163,
       "duration": 384,
       "pitch": 45,
-      "velocity": 44
+      "velocity": 46
     },
     {
       "id": "n_trk_pn_00433",
@@ -10058,7 +10040,7 @@
       "tick": 80165,
       "duration": 384,
       "pitch": 52,
-      "velocity": 43
+      "velocity": 45
     },
     {
       "id": "n_trk_dr_00320",
@@ -10103,7 +10085,7 @@
       "tick": 80642,
       "duration": 624,
       "pitch": 44,
-      "velocity": 50
+      "velocity": 52
     },
     {
       "id": "n_trk_pn_00435",
@@ -10112,7 +10094,7 @@
       "tick": 80642,
       "duration": 672,
       "pitch": 65,
-      "velocity": 82
+      "velocity": 92
     },
     {
       "id": "n_trk_pn_00436",
@@ -10121,7 +10103,7 @@
       "tick": 80645,
       "duration": 624,
       "pitch": 51,
-      "velocity": 48
+      "velocity": 50
     },
     {
       "id": "n_trk_dr_00323",
@@ -10157,7 +10139,7 @@
       "tick": 81416,
       "duration": 163,
       "pitch": 63,
-      "velocity": 55
+      "velocity": 65
     },
     {
       "id": "n_trk_dr_00325",
@@ -10184,7 +10166,7 @@
       "tick": 81599,
       "duration": 432,
       "pitch": 62,
-      "velocity": 72
+      "velocity": 82
     },
     {
       "id": "n_trk_bs_00154",
@@ -10202,7 +10184,7 @@
       "tick": 82079,
       "duration": 941,
       "pitch": 60,
-      "velocity": 79
+      "velocity": 89
     },
     {
       "id": "n_trk_dr_00326",
@@ -10229,7 +10211,7 @@
       "tick": 82087,
       "duration": 624,
       "pitch": 43,
-      "velocity": 50
+      "velocity": 52
     },
     {
       "id": "n_trk_pn_00441",
@@ -10238,7 +10220,7 @@
       "tick": 82087,
       "duration": 624,
       "pitch": 53,
-      "velocity": 48
+      "velocity": 50
     },
     {
       "id": "n_trk_dr_00328",
@@ -10283,7 +10265,7 @@
       "tick": 83037,
       "duration": 384,
       "pitch": 53,
-      "velocity": 43
+      "velocity": 45
     },
     {
       "id": "n_trk_pn_00443",
@@ -10292,7 +10274,7 @@
       "tick": 83039,
       "duration": 384,
       "pitch": 43,
-      "velocity": 44
+      "velocity": 46
     },
     {
       "id": "n_trk_dr_00330",
@@ -10319,7 +10301,7 @@
       "tick": 83045,
       "duration": 221,
       "pitch": 67,
-      "velocity": 32
+      "velocity": 42
     },
     {
       "id": "n_trk_dr_00332",
@@ -10337,7 +10319,7 @@
       "tick": 83344,
       "duration": 168,
       "pitch": 65,
-      "velocity": 44
+      "velocity": 54
     },
     {
       "id": "n_trk_bs_00157",
@@ -10373,7 +10355,7 @@
       "tick": 83524,
       "duration": 624,
       "pitch": 48,
-      "velocity": 50
+      "velocity": 52
     },
     {
       "id": "n_trk_pn_00445",
@@ -10382,7 +10364,7 @@
       "tick": 83525,
       "duration": 624,
       "pitch": 55,
-      "velocity": 48
+      "velocity": 50
     },
     {
       "id": "n_trk_pn_00446",
@@ -10391,7 +10373,7 @@
       "tick": 83819,
       "duration": 163,
       "pitch": 63,
-      "velocity": 76
+      "velocity": 85
     },
     {
       "id": "n_trk_bs_00158",
@@ -10409,7 +10391,7 @@
       "tick": 83998,
       "duration": 144,
       "pitch": 65,
-      "velocity": 77
+      "velocity": 87
     },
     {
       "id": "n_trk_dr_00335",
@@ -10436,7 +10418,7 @@
       "tick": 84157,
       "duration": 144,
       "pitch": 67,
-      "velocity": 82
+      "velocity": 92
     },
     {
       "id": "n_trk_pn_00449",
@@ -10445,7 +10427,7 @@
       "tick": 84318,
       "duration": 144,
       "pitch": 68,
-      "velocity": 82
+      "velocity": 93
     },
     {
       "id": "n_trk_dr_00337",
@@ -10463,7 +10445,7 @@
       "tick": 84477,
       "duration": 432,
       "pitch": 67,
-      "velocity": 81
+      "velocity": 91
     },
     {
       "id": "n_trk_bs_00159",
@@ -10490,7 +10472,7 @@
       "tick": 84958,
       "duration": 624,
       "pitch": 51,
-      "velocity": 48
+      "velocity": 50
     },
     {
       "id": "n_trk_bs_00160",
@@ -10517,7 +10499,7 @@
       "tick": 84964,
       "duration": 624,
       "pitch": 45,
-      "velocity": 50
+      "velocity": 52
     },
     {
       "id": "n_trk_pn_00453",
@@ -10526,7 +10508,7 @@
       "tick": 84967,
       "duration": 216,
       "pitch": 65,
-      "velocity": 76
+      "velocity": 86
     },
     {
       "id": "n_trk_pn_00454",
@@ -10535,7 +10517,7 @@
       "tick": 85258,
       "duration": 163,
       "pitch": 63,
-      "velocity": 76
+      "velocity": 86
     },
     {
       "id": "n_trk_dr_00340",
@@ -10562,7 +10544,7 @@
       "tick": 85443,
       "duration": 432,
       "pitch": 62,
-      "velocity": 72
+      "velocity": 82
     },
     {
       "id": "n_trk_dr_00341",
@@ -10589,7 +10571,7 @@
       "tick": 85917,
       "duration": 384,
       "pitch": 45,
-      "velocity": 44
+      "velocity": 46
     },
     {
       "id": "n_trk_bs_00162",
@@ -10607,7 +10589,7 @@
       "tick": 85927,
       "duration": 384,
       "pitch": 51,
-      "velocity": 43
+      "velocity": 45
     },
     {
       "id": "n_trk_pn_00458",
@@ -10616,7 +10598,7 @@
       "tick": 85927,
       "duration": 216,
       "pitch": 60,
-      "velocity": 53
+      "velocity": 63
     },
     {
       "id": "n_trk_pn_00459",
@@ -10625,7 +10607,7 @@
       "tick": 86212,
       "duration": 163,
       "pitch": 59,
-      "velocity": 65
+      "velocity": 74
     },
     {
       "id": "n_trk_dr_00343",
@@ -10661,7 +10643,7 @@
       "tick": 86401,
       "duration": 624,
       "pitch": 56,
-      "velocity": 48
+      "velocity": 50
     },
     {
       "id": "n_trk_pn_00461",
@@ -10670,7 +10652,7 @@
       "tick": 86403,
       "duration": 432,
       "pitch": 60,
-      "velocity": 65
+      "velocity": 74
     },
     {
       "id": "n_trk_dr_00345",
@@ -10688,7 +10670,7 @@
       "tick": 86406,
       "duration": 624,
       "pitch": 50,
-      "velocity": 50
+      "velocity": 52
     },
     {
       "id": "n_trk_pn_00463",
@@ -10697,7 +10679,7 @@
       "tick": 86879,
       "duration": 216,
       "pitch": 62,
-      "velocity": 71
+      "velocity": 81
     },
     {
       "id": "n_trk_dr_00346",
@@ -10733,7 +10715,7 @@
       "tick": 87176,
       "duration": 163,
       "pitch": 63,
-      "velocity": 70
+      "velocity": 80
     },
     {
       "id": "n_trk_dr_00348",
@@ -10751,7 +10733,7 @@
       "tick": 87364,
       "duration": 432,
       "pitch": 65,
-      "velocity": 74
+      "velocity": 84
     },
     {
       "id": "n_trk_dr_00349",
@@ -10787,7 +10769,7 @@
       "tick": 87842,
       "duration": 624,
       "pitch": 53,
-      "velocity": 48
+      "velocity": 50
     },
     {
       "id": "n_trk_pn_00467",
@@ -10796,7 +10778,7 @@
       "tick": 87845,
       "duration": 706,
       "pitch": 63,
-      "velocity": 74
+      "velocity": 84
     },
     {
       "id": "n_trk_pn_00468",
@@ -10805,7 +10787,7 @@
       "tick": 87846,
       "duration": 624,
       "pitch": 43,
-      "velocity": 50
+      "velocity": 52
     },
     {
       "id": "n_trk_dr_00351",
@@ -10832,7 +10814,7 @@
       "tick": 88616,
       "duration": 163,
       "pitch": 62,
-      "velocity": 70
+      "velocity": 79
     },
     {
       "id": "n_trk_dr_00353",
@@ -10859,7 +10841,7 @@
       "tick": 88802,
       "duration": 432,
       "pitch": 60,
-      "velocity": 64
+      "velocity": 74
     },
     {
       "id": "n_trk_pn_00471",
@@ -10868,7 +10850,7 @@
       "tick": 88803,
       "duration": 384,
       "pitch": 43,
-      "velocity": 44
+      "velocity": 46
     },
     {
       "id": "n_trk_bs_00166",
@@ -10886,7 +10868,7 @@
       "tick": 88805,
       "duration": 384,
       "pitch": 53,
-      "velocity": 43
+      "velocity": 45
     },
     {
       "id": "n_trk_dr_00355",
@@ -10904,7 +10886,7 @@
       "tick": 89098,
       "duration": 168,
       "pitch": 62,
-      "velocity": 28
+      "velocity": 38
     },
     {
       "id": "n_trk_pn_00473",
@@ -10913,7 +10895,7 @@
       "tick": 89277,
       "duration": 672,
       "pitch": 55,
-      "velocity": 46
+      "velocity": 48
     },
     {
       "id": "n_trk_pn_00474",
@@ -10922,7 +10904,7 @@
       "tick": 89278,
       "duration": 672,
       "pitch": 48,
-      "velocity": 48
+      "velocity": 50
     },
     {
       "id": "n_trk_bs_00167",
@@ -10949,7 +10931,7 @@
       "tick": 89283,
       "duration": 221,
       "pitch": 63,
-      "velocity": 71
+      "velocity": 79
     },
     {
       "id": "n_trk_dr_00357",
@@ -10967,7 +10949,7 @@
       "tick": 89574,
       "duration": 168,
       "pitch": 65,
-      "velocity": 74
+      "velocity": 82
     },
     {
       "id": "n_trk_bs_00168",
@@ -10985,7 +10967,7 @@
       "tick": 89758,
       "duration": 442,
       "pitch": 67,
-      "velocity": 82
+      "velocity": 90
     },
     {
       "id": "n_trk_dr_00358",
@@ -11039,7 +11021,7 @@
       "tick": 90244,
       "duration": 221,
       "pitch": 69,
-      "velocity": 84
+      "velocity": 92
     },
     {
       "id": "n_trk_pn_00479",
@@ -11048,7 +11030,7 @@
       "tick": 90535,
       "duration": 168,
       "pitch": 67,
-      "velocity": 82
+      "velocity": 90
     },
     {
       "id": "n_trk_bs_00170",
@@ -11084,7 +11066,7 @@
       "tick": 90717,
       "duration": 672,
       "pitch": 51,
-      "velocity": 46
+      "velocity": 48
     },
     {
       "id": "n_trk_pn_00481",
@@ -11093,7 +11075,7 @@
       "tick": 90718,
       "duration": 442,
       "pitch": 65,
-      "velocity": 76
+      "velocity": 84
     },
     {
       "id": "n_trk_pn_00482",
@@ -11102,7 +11084,7 @@
       "tick": 90727,
       "duration": 672,
       "pitch": 45,
-      "velocity": 48
+      "velocity": 50
     },
     {
       "id": "n_trk_dr_00364",
@@ -11129,7 +11111,7 @@
       "tick": 91199,
       "duration": 221,
       "pitch": 63,
-      "velocity": 57
+      "velocity": 65
     },
     {
       "id": "n_trk_bs_00171",
@@ -11156,7 +11138,7 @@
       "tick": 91500,
       "duration": 168,
       "pitch": 62,
-      "velocity": 68
+      "velocity": 76
     },
     {
       "id": "n_trk_dr_00367",
@@ -11183,7 +11165,7 @@
       "tick": 91684,
       "duration": 442,
       "pitch": 60,
-      "velocity": 62
+      "velocity": 70
     },
     {
       "id": "n_trk_dr_00368",
@@ -11219,7 +11201,7 @@
       "tick": 92158,
       "duration": 624,
       "pitch": 53,
-      "velocity": 53
+      "velocity": 55
     },
     {
       "id": "n_trk_bs_00173",
@@ -11237,7 +11219,7 @@
       "tick": 92164,
       "duration": 624,
       "pitch": 56,
-      "velocity": 48
+      "velocity": 50
     },
     {
       "id": "n_trk_pn_00488",
@@ -11246,7 +11228,7 @@
       "tick": 92174,
       "duration": 624,
       "pitch": 60,
-      "velocity": 53
+      "velocity": 55
     },
     {
       "id": "n_trk_pn_00489",
@@ -11255,7 +11237,7 @@
       "tick": 92178,
       "duration": 624,
       "pitch": 64,
-      "velocity": 52
+      "velocity": 54
     },
     {
       "id": "n_trk_vb_00070",
@@ -11264,7 +11246,7 @@
       "tick": 92462,
       "duration": 168,
       "pitch": 67,
-      "velocity": 39
+      "velocity": 49
     },
     {
       "id": "n_trk_bs_00174",
@@ -11300,7 +11282,7 @@
       "tick": 92649,
       "duration": 442,
       "pitch": 70,
-      "velocity": 65
+      "velocity": 75
     },
     {
       "id": "n_trk_dr_00373",
@@ -11318,7 +11300,7 @@
       "tick": 92934,
       "duration": 379,
       "pitch": 53,
-      "velocity": 42
+      "velocity": 44
     },
     {
       "id": "n_trk_pn_00491",
@@ -11327,7 +11309,7 @@
       "tick": 92938,
       "duration": 379,
       "pitch": 56,
-      "velocity": 40
+      "velocity": 42
     },
     {
       "id": "n_trk_pn_00492",
@@ -11336,7 +11318,7 @@
       "tick": 92949,
       "duration": 379,
       "pitch": 60,
-      "velocity": 44
+      "velocity": 46
     },
     {
       "id": "n_trk_pn_00493",
@@ -11345,7 +11327,7 @@
       "tick": 92957,
       "duration": 379,
       "pitch": 64,
-      "velocity": 45
+      "velocity": 47
     },
     {
       "id": "n_trk_dr_00374",
@@ -11372,7 +11354,7 @@
       "tick": 93129,
       "duration": 221,
       "pitch": 69,
-      "velocity": 64
+      "velocity": 75
     },
     {
       "id": "n_trk_vb_00073",
@@ -11381,7 +11363,7 @@
       "tick": 93422,
       "duration": 168,
       "pitch": 67,
-      "velocity": 61
+      "velocity": 71
     },
     {
       "id": "n_trk_bs_00176",
@@ -11417,7 +11399,7 @@
       "tick": 93606,
       "duration": 221,
       "pitch": 65,
-      "velocity": 58
+      "velocity": 68
     },
     {
       "id": "n_trk_pn_00494",
@@ -11426,7 +11408,7 @@
       "tick": 93900,
       "duration": 379,
       "pitch": 53,
-      "velocity": 49
+      "velocity": 51
     },
     {
       "id": "n_trk_vb_00075",
@@ -11435,7 +11417,7 @@
       "tick": 93904,
       "duration": 168,
       "pitch": 63,
-      "velocity": 54
+      "velocity": 65
     },
     {
       "id": "n_trk_pn_00495",
@@ -11444,7 +11426,7 @@
       "tick": 93905,
       "duration": 379,
       "pitch": 56,
-      "velocity": 49
+      "velocity": 51
     },
     {
       "id": "n_trk_pn_00496",
@@ -11453,7 +11435,7 @@
       "tick": 93905,
       "duration": 379,
       "pitch": 59,
-      "velocity": 49
+      "velocity": 51
     },
     {
       "id": "n_trk_pn_00497",
@@ -11462,7 +11444,7 @@
       "tick": 93914,
       "duration": 379,
       "pitch": 63,
-      "velocity": 42
+      "velocity": 44
     },
     {
       "id": "n_trk_bs_00177",
@@ -11498,7 +11480,7 @@
       "tick": 94089,
       "duration": 442,
       "pitch": 62,
-      "velocity": 55
+      "velocity": 66
     },
     {
       "id": "n_trk_dr_00379",
@@ -11543,7 +11525,7 @@
       "tick": 94562,
       "duration": 221,
       "pitch": 59,
-      "velocity": 32
+      "velocity": 42
     },
     {
       "id": "n_trk_pn_00498",
@@ -11552,7 +11534,7 @@
       "tick": 94563,
       "duration": 384,
       "pitch": 53,
-      "velocity": 49
+      "velocity": 51
     },
     {
       "id": "n_trk_pn_00499",
@@ -11561,7 +11543,7 @@
       "tick": 94573,
       "duration": 384,
       "pitch": 56,
-      "velocity": 50
+      "velocity": 52
     },
     {
       "id": "n_trk_pn_00500",
@@ -11570,7 +11552,7 @@
       "tick": 94578,
       "duration": 384,
       "pitch": 59,
-      "velocity": 48
+      "velocity": 50
     },
     {
       "id": "n_trk_pn_00501",
@@ -11579,7 +11561,7 @@
       "tick": 94580,
       "duration": 384,
       "pitch": 63,
-      "velocity": 47
+      "velocity": 49
     },
     {
       "id": "n_trk_dr_00382",
@@ -11605,8 +11587,8 @@
       "channel": 2,
       "tick": 94859,
       "duration": 168,
-      "pitch": 62,
-      "velocity": 51
+      "pitch": 60,
+      "velocity": 59
     },
     {
       "id": "n_trk_pn_00502",
@@ -11624,7 +11606,7 @@
       "tick": 95042,
       "duration": 662,
       "pitch": 43,
-      "velocity": 80
+      "velocity": 84
     },
     {
       "id": "n_trk_pn_00503",
@@ -11660,7 +11642,7 @@
       "tick": 95817,
       "duration": 168,
       "pitch": 50,
-      "velocity": 70
+      "velocity": 74
     },
     {
       "id": "n_trk_bs_00181",
@@ -11669,7 +11651,7 @@
       "tick": 96002,
       "duration": 442,
       "pitch": 53,
-      "velocity": 74
+      "velocity": 78
     },
     {
       "id": "n_trk_bs_00182",
@@ -11678,7 +11660,7 @@
       "tick": 96484,
       "duration": 442,
       "pitch": 55,
-      "velocity": 78
+      "velocity": 82
     },
     {
       "id": "n_trk_pn_00506",
@@ -11723,7 +11705,7 @@
       "tick": 96961,
       "duration": 221,
       "pitch": 51,
-      "velocity": 68
+      "velocity": 72
     },
     {
       "id": "n_trk_bs_00184",
@@ -11732,7 +11714,7 @@
       "tick": 97255,
       "duration": 609,
       "pitch": 48,
-      "velocity": 74
+      "velocity": 78
     },
     {
       "id": "n_trk_pn_00510",
@@ -11750,7 +11732,7 @@
       "tick": 97924,
       "duration": 442,
       "pitch": 44,
-      "velocity": 72
+      "velocity": 76
     },
     {
       "id": "n_trk_pn_00511",
@@ -11786,7 +11768,7 @@
       "tick": 98397,
       "duration": 221,
       "pitch": 48,
-      "velocity": 66
+      "velocity": 70
     },
     {
       "id": "n_trk_bs_00187",
@@ -11795,7 +11777,7 @@
       "tick": 98693,
       "duration": 389,
       "pitch": 51,
-      "velocity": 72
+      "velocity": 76
     },
     {
       "id": "n_trk_bs_00188",
@@ -11804,7 +11786,7 @@
       "tick": 99174,
       "duration": 168,
       "pitch": 53,
-      "velocity": 68
+      "velocity": 72
     },
     {
       "id": "n_trk_pn_00514",
@@ -11822,7 +11804,7 @@
       "tick": 99364,
       "duration": 221,
       "pitch": 50,
-      "velocity": 70
+      "velocity": 74
     },
     {
       "id": "n_trk_pn_00515",
@@ -11858,7 +11840,7 @@
       "tick": 99651,
       "duration": 168,
       "pitch": 47,
-      "velocity": 66
+      "velocity": 70
     },
     {
       "id": "n_trk_bs_00191",
@@ -11867,7 +11849,7 @@
       "tick": 99841,
       "duration": 221,
       "pitch": 45,
-      "velocity": 68
+      "velocity": 72
     },
     {
       "id": "n_trk_bs_00192",
@@ -11876,7 +11858,7 @@
       "tick": 100130,
       "duration": 609,
       "pitch": 43,
-      "velocity": 78
+      "velocity": 82
     },
     {
       "id": "n_trk_dr_00384",
@@ -11906,13 +11888,13 @@
       "velocity": 62
     },
     {
-      "id": "n_trk_ts_00137",
+      "id": "n_trk_ts_00135",
       "trackId": "trk_ts",
       "channel": 0,
       "tick": 100626,
       "duration": 168,
       "pitch": 60,
-      "velocity": 64
+      "velocity": 72
     },
     {
       "id": "n_trk_dr_00387",
@@ -11951,13 +11933,13 @@
       "velocity": 94
     },
     {
-      "id": "n_trk_ts_00138",
+      "id": "n_trk_ts_00136",
       "trackId": "trk_ts",
       "channel": 0,
       "tick": 100804,
       "duration": 672,
       "pitch": 63,
-      "velocity": 106
+      "velocity": 114
     },
     {
       "id": "n_trk_pn_00519",
@@ -12050,13 +12032,13 @@
       "velocity": 46
     },
     {
-      "id": "n_trk_ts_00139",
+      "id": "n_trk_ts_00137",
       "trackId": "trk_ts",
       "channel": 0,
       "tick": 101589,
       "duration": 389,
       "pitch": 65,
-      "velocity": 88
+      "velocity": 96
     },
     {
       "id": "n_trk_pn_00525",
@@ -12095,13 +12077,13 @@
       "velocity": 49
     },
     {
-      "id": "n_trk_ts_00140",
+      "id": "n_trk_ts_00138",
       "trackId": "trk_ts",
       "channel": 0,
       "tick": 102069,
       "duration": 168,
       "pitch": 67,
-      "velocity": 78
+      "velocity": 86
     },
     {
       "id": "n_trk_bs_00196",
@@ -12131,13 +12113,13 @@
       "velocity": 54
     },
     {
-      "id": "n_trk_ts_00141",
+      "id": "n_trk_ts_00139",
       "trackId": "trk_ts",
       "channel": 0,
       "tick": 102250,
       "duration": 470,
       "pitch": 67,
-      "velocity": 96
+      "velocity": 104
     },
     {
       "id": "n_trk_vb_00080",
@@ -12212,13 +12194,13 @@
       "velocity": 41
     },
     {
-      "id": "n_trk_ts_00142",
+      "id": "n_trk_ts_00140",
       "trackId": "trk_ts",
       "channel": 0,
       "tick": 102730,
       "duration": 221,
       "pitch": 69,
-      "velocity": 97
+      "velocity": 105
     },
     {
       "id": "n_trk_dr_00397",
@@ -12230,13 +12212,13 @@
       "velocity": 43
     },
     {
-      "id": "n_trk_ts_00143",
+      "id": "n_trk_ts_00141",
       "trackId": "trk_ts",
       "channel": 0,
       "tick": 103024,
       "duration": 168,
       "pitch": 67,
-      "velocity": 79
+      "velocity": 87
     },
     {
       "id": "n_trk_pn_00530",
@@ -12275,13 +12257,13 @@
       "velocity": 51
     },
     {
-      "id": "n_trk_ts_00144",
+      "id": "n_trk_ts_00142",
       "trackId": "trk_ts",
       "channel": 0,
       "tick": 103216,
       "duration": 442,
       "pitch": 65,
-      "velocity": 96
+      "velocity": 104
     },
     {
       "id": "n_trk_pn_00532",
@@ -12365,13 +12347,13 @@
       "velocity": 53
     },
     {
-      "id": "n_trk_ts_00145",
+      "id": "n_trk_ts_00143",
       "trackId": "trk_ts",
       "channel": 0,
       "tick": 103685,
       "duration": 672,
       "pitch": 65,
-      "velocity": 103
+      "velocity": 111
     },
     {
       "id": "n_trk_pn_00536",
@@ -12419,13 +12401,13 @@
       "velocity": 43
     },
     {
-      "id": "n_trk_ts_00146",
+      "id": "n_trk_ts_00144",
       "trackId": "trk_ts",
       "channel": 0,
       "tick": 104464,
       "duration": 168,
       "pitch": 63,
-      "velocity": 76
+      "velocity": 84
     },
     {
       "id": "n_trk_vb_00082",
@@ -12464,13 +12446,13 @@
       "velocity": 88
     },
     {
-      "id": "n_trk_ts_00147",
+      "id": "n_trk_ts_00145",
       "trackId": "trk_ts",
       "channel": 0,
       "tick": 104647,
       "duration": 442,
       "pitch": 62,
-      "velocity": 88
+      "velocity": 96
     },
     {
       "id": "n_trk_vb_00083",
@@ -12545,13 +12527,13 @@
       "velocity": 70
     },
     {
-      "id": "n_trk_ts_00148",
+      "id": "n_trk_ts_00146",
       "trackId": "trk_ts",
       "channel": 0,
       "tick": 105135,
       "duration": 672,
       "pitch": 58,
-      "velocity": 91
+      "velocity": 99
     },
     {
       "id": "n_trk_pn_00542",
@@ -12626,13 +12608,13 @@
       "velocity": 43
     },
     {
-      "id": "n_trk_ts_00149",
+      "id": "n_trk_ts_00147",
       "trackId": "trk_ts",
       "channel": 0,
       "tick": 105897,
       "duration": 168,
       "pitch": 60,
-      "velocity": 68
+      "velocity": 76
     },
     {
       "id": "n_trk_pn_00546",
@@ -12680,13 +12662,13 @@
       "velocity": 52
     },
     {
-      "id": "n_trk_ts_00150",
+      "id": "n_trk_ts_00148",
       "trackId": "trk_ts",
       "channel": 0,
       "tick": 106089,
       "duration": 442,
       "pitch": 62,
-      "velocity": 88
+      "velocity": 96
     },
     {
       "id": "n_trk_vb_00085",
@@ -12770,13 +12752,13 @@
       "velocity": 59
     },
     {
-      "id": "n_trk_ts_00151",
+      "id": "n_trk_ts_00149",
       "trackId": "trk_ts",
       "channel": 0,
       "tick": 106570,
       "duration": 912,
       "pitch": 63,
-      "velocity": 110
+      "velocity": 118
     },
     {
       "id": "n_trk_vb_00086",
@@ -12905,13 +12887,13 @@
       "velocity": 54
     },
     {
-      "id": "n_trk_ts_00152",
+      "id": "n_trk_ts_00150",
       "trackId": "trk_ts",
       "channel": 0,
       "tick": 107533,
       "duration": 442,
       "pitch": 60,
-      "velocity": 85
+      "velocity": 93
     },
     {
       "id": "n_trk_dr_00420",
@@ -12968,13 +12950,13 @@
       "velocity": 64
     },
     {
-      "id": "n_trk_ts_00153",
+      "id": "n_trk_ts_00151",
       "trackId": "trk_ts",
       "channel": 0,
       "tick": 108009,
       "duration": 442,
       "pitch": 60,
-      "velocity": 85
+      "velocity": 93
     },
     {
       "id": "n_trk_pn_00560",
@@ -13013,13 +12995,13 @@
       "velocity": 41
     },
     {
-      "id": "n_trk_ts_00154",
+      "id": "n_trk_ts_00152",
       "trackId": "trk_ts",
       "channel": 0,
       "tick": 108496,
       "duration": 442,
       "pitch": 62,
-      "velocity": 68
+      "velocity": 76
     },
     {
       "id": "n_trk_bs_00208",
@@ -13094,13 +13076,13 @@
       "velocity": 51
     },
     {
-      "id": "n_trk_ts_00155",
+      "id": "n_trk_ts_00153",
       "trackId": "trk_ts",
       "channel": 0,
       "tick": 108975,
       "duration": 442,
       "pitch": 63,
-      "velocity": 86
+      "velocity": 94
     },
     {
       "id": "n_trk_dr_00426",
@@ -13166,13 +13148,13 @@
       "velocity": 57
     },
     {
-      "id": "n_trk_ts_00156",
+      "id": "n_trk_ts_00154",
       "trackId": "trk_ts",
       "channel": 0,
       "tick": 109451,
       "duration": 1176,
       "pitch": 62,
-      "velocity": 95
+      "velocity": 103
     },
     {
       "id": "n_trk_pn_00568",
@@ -13301,13 +13283,13 @@
       "velocity": 50
     },
     {
-      "id": "n_trk_ts_00157",
+      "id": "n_trk_ts_00155",
       "trackId": "trk_ts",
       "channel": 0,
       "tick": 110702,
       "duration": 168,
       "pitch": 59,
-      "velocity": 63
+      "velocity": 71
     },
     {
       "id": "n_trk_bs_00212",
@@ -13373,13 +13355,13 @@
       "velocity": 57
     },
     {
-      "id": "n_trk_ts_00158",
+      "id": "n_trk_ts_00156",
       "trackId": "trk_ts",
       "channel": 0,
       "tick": 110895,
       "duration": 941,
       "pitch": 60,
-      "velocity": 87
+      "velocity": 95
     },
     {
       "id": "n_trk_pn_00577",
@@ -13499,13 +13481,13 @@
       "velocity": 40
     },
     {
-      "id": "n_trk_ts_00159",
+      "id": "n_trk_ts_00157",
       "trackId": "trk_ts",
       "channel": 0,
       "tick": 112143,
       "duration": 168,
       "pitch": 67,
-      "velocity": 82
+      "velocity": 90
     },
     {
       "id": "n_trk_pn_00582",
@@ -13544,13 +13526,13 @@
       "velocity": 54
     },
     {
-      "id": "n_trk_ts_00160",
+      "id": "n_trk_ts_00158",
       "trackId": "trk_ts",
       "channel": 0,
       "tick": 112327,
       "duration": 912,
       "pitch": 70,
-      "velocity": 121
+      "velocity": 127
     },
     {
       "id": "n_trk_pn_00583",
@@ -13679,22 +13661,22 @@
       "velocity": 53
     },
     {
-      "id": "n_trk_ts_00161",
+      "id": "n_trk_ts_00159",
       "trackId": "trk_ts",
       "channel": 0,
       "tick": 113296,
       "duration": 221,
       "pitch": 69,
-      "velocity": 84
+      "velocity": 92
     },
     {
-      "id": "n_trk_ts_00162",
+      "id": "n_trk_ts_00160",
       "trackId": "trk_ts",
       "channel": 0,
       "tick": 113582,
       "duration": 168,
       "pitch": 67,
-      "velocity": 102
+      "velocity": 110
     },
     {
       "id": "n_trk_bs_00217",
@@ -13733,13 +13715,13 @@
       "velocity": 70
     },
     {
-      "id": "n_trk_ts_00163",
+      "id": "n_trk_ts_00161",
       "trackId": "trk_ts",
       "channel": 0,
       "tick": 113774,
       "duration": 706,
       "pitch": 65,
-      "velocity": 102
+      "velocity": 110
     },
     {
       "id": "n_trk_pn_00590",
@@ -13814,13 +13796,13 @@
       "velocity": 43
     },
     {
-      "id": "n_trk_ts_00164",
+      "id": "n_trk_ts_00162",
       "trackId": "trk_ts",
       "channel": 0,
       "tick": 114537,
       "duration": 168,
       "pitch": 67,
-      "velocity": 83
+      "velocity": 91
     },
     {
       "id": "n_trk_bs_00219",
@@ -13877,13 +13859,13 @@
       "velocity": 61
     },
     {
-      "id": "n_trk_ts_00165",
+      "id": "n_trk_ts_00163",
       "trackId": "trk_ts",
       "channel": 0,
       "tick": 114735,
       "duration": 442,
       "pitch": 62,
-      "velocity": 96
+      "velocity": 104
     },
     {
       "id": "n_trk_pn_00597",
@@ -13940,13 +13922,13 @@
       "velocity": 54
     },
     {
-      "id": "n_trk_ts_00166",
+      "id": "n_trk_ts_00164",
       "trackId": "trk_ts",
       "channel": 0,
       "tick": 115209,
       "duration": 672,
       "pitch": 58,
-      "velocity": 96
+      "velocity": 104
     },
     {
       "id": "n_trk_vb_00098",
@@ -14048,13 +14030,13 @@
       "velocity": 52
     },
     {
-      "id": "n_trk_ts_00167",
+      "id": "n_trk_ts_00165",
       "trackId": "trk_ts",
       "channel": 0,
       "tick": 115985,
       "duration": 168,
       "pitch": 60,
-      "velocity": 74
+      "velocity": 82
     },
     {
       "id": "n_trk_pn_00605",
@@ -14084,13 +14066,13 @@
       "velocity": 50
     },
     {
-      "id": "n_trk_ts_00168",
+      "id": "n_trk_ts_00166",
       "trackId": "trk_ts",
       "channel": 0,
       "tick": 116165,
       "duration": 442,
       "pitch": 62,
-      "velocity": 97
+      "velocity": 105
     },
     {
       "id": "n_trk_vb_00099",
@@ -14129,13 +14111,13 @@
       "velocity": 67
     },
     {
-      "id": "n_trk_ts_00169",
+      "id": "n_trk_ts_00167",
       "trackId": "trk_ts",
       "channel": 0,
       "tick": 116645,
       "duration": 912,
       "pitch": 63,
-      "velocity": 114
+      "velocity": 122
     },
     {
       "id": "n_trk_vb_00100",
@@ -14282,13 +14264,13 @@
       "velocity": 60
     },
     {
-      "id": "n_trk_ts_00170",
+      "id": "n_trk_ts_00168",
       "trackId": "trk_ts",
       "channel": 0,
       "tick": 117610,
       "duration": 442,
       "pitch": 60,
-      "velocity": 91
+      "velocity": 99
     },
     {
       "id": "n_trk_pn_00612",
@@ -14363,13 +14345,13 @@
       "velocity": 60
     },
     {
-      "id": "n_trk_ts_00171",
+      "id": "n_trk_ts_00169",
       "trackId": "trk_ts",
       "channel": 0,
       "tick": 118089,
       "duration": 221,
       "pitch": 59,
-      "velocity": 75
+      "velocity": 83
     },
     {
       "id": "n_trk_vb_00103",
@@ -14399,13 +14381,13 @@
       "velocity": 62
     },
     {
-      "id": "n_trk_ts_00172",
+      "id": "n_trk_ts_00170",
       "trackId": "trk_ts",
       "channel": 0,
       "tick": 118378,
       "duration": 389,
       "pitch": 60,
-      "velocity": 89
+      "velocity": 97
     },
     {
       "id": "n_trk_bs_00227",
@@ -14462,13 +14444,13 @@
       "velocity": 51
     },
     {
-      "id": "n_trk_ts_00173",
+      "id": "n_trk_ts_00171",
       "trackId": "trk_ts",
       "channel": 0,
       "tick": 118861,
       "duration": 168,
       "pitch": 62,
-      "velocity": 91
+      "velocity": 99
     },
     {
       "id": "n_trk_pn_00620",
@@ -14516,13 +14498,13 @@
       "velocity": 55
     },
     {
-      "id": "n_trk_ts_00174",
+      "id": "n_trk_ts_00172",
       "trackId": "trk_ts",
       "channel": 0,
       "tick": 119054,
       "duration": 442,
       "pitch": 63,
-      "velocity": 93
+      "velocity": 101
     },
     {
       "id": "n_trk_dr_00474",
@@ -14561,13 +14543,13 @@
       "velocity": 61
     },
     {
-      "id": "n_trk_ts_00175",
+      "id": "n_trk_ts_00173",
       "trackId": "trk_ts",
       "channel": 0,
       "tick": 119536,
       "duration": 706,
       "pitch": 62,
-      "velocity": 96
+      "velocity": 104
     },
     {
       "id": "n_trk_pn_00622",
@@ -14651,13 +14633,13 @@
       "velocity": 46
     },
     {
-      "id": "n_trk_ts_00176",
+      "id": "n_trk_ts_00174",
       "trackId": "trk_ts",
       "channel": 0,
       "tick": 120305,
       "duration": 168,
       "pitch": 59,
-      "velocity": 70
+      "velocity": 78
     },
     {
       "id": "n_trk_bs_00231",
@@ -14705,13 +14687,13 @@
       "velocity": 47
     },
     {
-      "id": "n_trk_ts_00177",
+      "id": "n_trk_ts_00175",
       "trackId": "trk_ts",
       "channel": 0,
       "tick": 120488,
       "duration": 442,
       "pitch": 55,
-      "velocity": 75
+      "velocity": 83
     },
     {
       "id": "n_trk_pn_00628",
@@ -14786,13 +14768,13 @@
       "velocity": 57
     },
     {
-      "id": "n_trk_ts_00178",
+      "id": "n_trk_ts_00176",
       "trackId": "trk_ts",
       "channel": 0,
       "tick": 120969,
       "duration": 1176,
       "pitch": 60,
-      "velocity": 92
+      "velocity": 100
     },
     {
       "id": "n_trk_pn_00632",
@@ -15074,13 +15056,13 @@
       "velocity": 61
     },
     {
-      "id": "n_trk_ts_00179",
+      "id": "n_trk_ts_00177",
       "trackId": "trk_ts",
       "channel": 0,
       "tick": 123367,
       "duration": 442,
       "pitch": 60,
-      "velocity": 39
+      "velocity": 45
     },
     {
       "id": "n_trk_pn_00644",
@@ -15146,13 +15128,13 @@
       "velocity": 36
     },
     {
-      "id": "n_trk_ts_00180",
+      "id": "n_trk_ts_00178",
       "trackId": "trk_ts",
       "channel": 0,
       "tick": 123853,
       "duration": 912,
       "pitch": 63,
-      "velocity": 83
+      "velocity": 89
     },
     {
       "id": "n_trk_pn_00649",
@@ -15173,13 +15155,13 @@
       "velocity": 64
     },
     {
-      "id": "n_trk_ts_00181",
+      "id": "n_trk_ts_00179",
       "trackId": "trk_ts",
       "channel": 0,
       "tick": 124812,
       "duration": 442,
       "pitch": 65,
-      "velocity": 64
+      "velocity": 70
     },
     {
       "id": "n_trk_bs_00239",
@@ -15200,13 +15182,13 @@
       "velocity": 40
     },
     {
-      "id": "n_trk_ts_00182",
+      "id": "n_trk_ts_00180",
       "trackId": "trk_ts",
       "channel": 0,
       "tick": 125290,
       "duration": 706,
       "pitch": 67,
-      "velocity": 80
+      "velocity": 86
     },
     {
       "id": "n_trk_pn_00651",
@@ -15236,13 +15218,13 @@
       "velocity": 35
     },
     {
-      "id": "n_trk_ts_00183",
+      "id": "n_trk_ts_00181",
       "trackId": "trk_ts",
       "channel": 0,
       "tick": 126065,
       "duration": 168,
       "pitch": 69,
-      "velocity": 55
+      "velocity": 61
     },
     {
       "id": "n_trk_bs_00240",
@@ -15254,13 +15236,13 @@
       "velocity": 64
     },
     {
-      "id": "n_trk_ts_00184",
+      "id": "n_trk_ts_00182",
       "trackId": "trk_ts",
       "channel": 0,
       "tick": 126253,
       "duration": 442,
       "pitch": 67,
-      "velocity": 72
+      "velocity": 78
     },
     {
       "id": "n_trk_bs_00241",
@@ -15299,13 +15281,13 @@
       "velocity": 35
     },
     {
-      "id": "n_trk_ts_00185",
+      "id": "n_trk_ts_00183",
       "trackId": "trk_ts",
       "channel": 0,
       "tick": 126736,
       "duration": 1152,
       "pitch": 65,
-      "velocity": 77
+      "velocity": 83
     },
     {
       "id": "n_trk_pn_00657",
@@ -15335,13 +15317,13 @@
       "velocity": 75
     },
     {
-      "id": "n_trk_ts_00186",
+      "id": "n_trk_ts_00184",
       "trackId": "trk_ts",
       "channel": 0,
       "tick": 128164,
       "duration": 672,
       "pitch": 63,
-      "velocity": 71
+      "velocity": 77
     },
     {
       "id": "n_trk_pn_00658",
@@ -15380,13 +15362,13 @@
       "velocity": 36
     },
     {
-      "id": "n_trk_ts_00187",
+      "id": "n_trk_ts_00185",
       "trackId": "trk_ts",
       "channel": 0,
       "tick": 128938,
       "duration": 168,
       "pitch": 62,
-      "velocity": 50
+      "velocity": 56
     },
     {
       "id": "n_trk_bs_00244",
@@ -15398,13 +15380,13 @@
       "velocity": 64
     },
     {
-      "id": "n_trk_ts_00188",
+      "id": "n_trk_ts_00186",
       "trackId": "trk_ts",
       "channel": 0,
       "tick": 129128,
       "duration": 442,
       "pitch": 60,
-      "velocity": 59
+      "velocity": 65
     },
     {
       "id": "n_trk_bs_00245",
@@ -15425,13 +15407,13 @@
       "velocity": 37
     },
     {
-      "id": "n_trk_ts_00189",
+      "id": "n_trk_ts_00187",
       "trackId": "trk_ts",
       "channel": 0,
       "tick": 129608,
       "duration": 1411,
       "pitch": 60,
-      "velocity": 67
+      "velocity": 73
     },
     {
       "id": "n_trk_pn_00663",
@@ -15488,13 +15470,13 @@
       "velocity": 41
     },
     {
-      "id": "n_trk_ts_00190",
+      "id": "n_trk_ts_00188",
       "trackId": "trk_ts",
       "channel": 0,
       "tick": 131047,
       "duration": 1392,
       "pitch": 60,
-      "velocity": 49
+      "velocity": 55
     },
     {
       "id": "n_trk_pn_00667",
@@ -15597,9 +15579,9 @@
     "key": "C Dorian",
     "descriptors": {
       "style": "modal Dorian 3/4 jazz waltz",
-      "form": "intro(bass+piano, tenor hook pickup)-A1(tenor/piano/bass/brushes)-A2(piano answers)-B1(vibes enters)-B2-interlude(piano/vibes/bass)-tenor solo(hand-written, vibes out)-piano solo(hand-written RH, tenor out, vibes replies)-trading 2s(piano/vibes)-breakdown(bass feature)-out A3(vibes countermelody)-out B3(climax)-coda",
+      "form": "intro(bass+piano, tenor hook pickup)-A1(tenor/piano/bass/brushes)-A2(piano answers)-B1(vibes enters)-B2-interlude(piano/vibes/bass)-tenor solo(hand-written thematic arc, vibes out)-piano solo(hand-written RH, tenor out, vibes replies)-trading 2s(piano/vibes)-breakdown(bass feature)-out A3(vibes countermelody)-out B3(climax)-coda",
       "sourceClassic": "Greensleeves - Traditional English folk tune (c. 1580, public domain)",
-      "iteration": 2
+      "iteration": 3
     },
     "sections": [
       {

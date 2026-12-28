@@ -104,3 +104,43 @@ All three drafts passed `artist-precheck.mjs` and rendered cleanly through `scri
 - motif3Recurrence sits right at the 0.30 warning floor (it was 0.31 on Day 1), and unrelatedShare rose from 0.34 to 0.52. On Day 3, tie the solo and trading phrases more explicitly to Greensleeves 3-note figures so there is more margin.
 - The mix is still bass-forward (lowBand 0.847). Day 3 can check by ear whether the tenor reads clearly in front.
 - Day 3 is the final polish and publication day.
+
+---
+
+## Day 3 — 2026-12-28 (Iteration 3: Stem LUFS Calibration, Motivic Cohesion & Publication)
+
+### Per-Section Stem LUFS Audit (raw unnormalized engine output via ffmpeg ebur128)
+Measuring soloed stems on `r2` revealed that the Upright Bass (`-37.7 LUFS`) sat **9.2 dB louder** than the Tenor Sax lead (`-46.9 LUFS`) and even the Acoustic Piano (`-43.1 LUFS`) and Vibes (`-46.0 LUFS`) sat above the Tenor in several sections.
+
+| Stem | r2 Overall LUFS | r3 Overall LUFS | Delta | Mix Role in r3 |
+|---|---:|---:|---:|---|
+| Tenor Sax (Lead) | -46.9 | **-41.3** | +5.6 dB | Unmistakably up front (#1 voice across all heads & solo) |
+| Upright Bass | -37.7 | **-41.7** | -4.0 dB | Warm, present pocket anchored just below the Tenor |
+| Acoustic Piano | -43.1 | **-45.2** | -2.1 dB | Clear mid-range comping; steps up in Piano Solo (-45.1) |
+| Jazz Kit | -45.8 | **-46.3** | -0.5 dB | Brushed/ride pulse sitting 5.0 dB behind the Tenor |
+| Vibraphone | -46.0 | **-48.0** | -2.0 dB | Shimmering countermelody in Out A3/B3; steps up in Interlude (-46.6) & Trading Twos (-44.1) |
+
+### Day 3 Musical & Mix Changes (`compose_r3.py`)
+1. **Thematic Tenor Solo & Motivic Cohesion:**
+   - Reworked bars 5–16 of `TSOLO` so the 16-bar solo develops recognizable 3-note *Greensleeves* cells naturally across its full arc: statement (`C-Eb-F-G-A-G`), triplet development (`Eb-F-G-A-G-F`, `F-Eb-D`), B-theme climax paraphrase (`Bb4-A4-G4-F4` + `Bb3-C4-D4-Eb4`), and cadence release (`B3-C4-D4-Eb4`, `D4-B3-G3`, `C-Eb-F-D-C`).
+   - Tightened `TR_VB` resolution in Trading Twos into a clean `C4` answer.
+   - Result: `motif3Recurrence` jumped **0.30 → 0.44** (+0.14 margin above 0.30 floor), `variedShare` rose **0.35 → 0.45**, `unrelatedShare` dropped **0.52 → 0.42** (max 0.60), while `literalShare` stayed low at **0.13**.
+2. **Stem-Calibrated Mix Balance:**
+   - Track CC7 volumes adjusted: Tenor Sax `96 → 124`, Upright Bass `78 → 62`, Acoustic Piano `80 → 70`, Vibraphone `56 → 48`, Jazz Kit `84 → 82`, plus expressive velocity lift on Tenor phrases (`velocitySd` 14.1 → **14.6**) and Piano/Vibes solo turns.
+   - Result: `lowBandShare` balanced from `0.847 → 0.705` (floor 0.40), `centroidHz` warmed from `833 → 1130 Hz` (MP3) / `1156 Hz` (WAV) — well below the 1650 Hz ceiling, register remains `0.0% >= C5`.
+
+### Final Gate Metrics (r3 / published `song.mp3`, rendered with `artist-render.ts --artist juniperblue`)
+- **Gate Result:** **PASS — Score 100 / 100** (0 hard fails, 0 warnings)
+- **Duration:** 129.8 s (min 90 s)
+- **Intro / hook arrival:** introSec 1.4 s, leadEntrySec 2.3 s
+- **Register:** 0.0% >= C5, 17.0% < C3, medianPitch 56, maxPitch 70 (Bb4)
+- **Motif:** motif3Recurrence 0.44, variedShare 0.45, literalShare 0.13, unrelatedShare 0.42
+- **Texture:** densityContrast 0.98, activeTrackRange 2, velocityContrast 11.1, 13 sections
+- **Dynamics:** Tenor velocitySd 14.6, velocityRange 82
+- **Loudness / peak:** -16.3 LUFS (WAV -16.0 LUFS), -1.4 dBTP (WAV -1.2 dBTP)
+- **Low end / brightness:** lowBandShare 0.705, centroidHz 1130 Hz (WAV 1156 Hz)
+
+### Publication
+- **Published URL:** https://compose.grepawk.com/s/midnight-greensleeves-zdvr688k
+- **Artist account:** `juniperblue`
+- **Source Classic Credit:** *Greensleeves* (Traditional English, c. 1580, public domain)
