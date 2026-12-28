@@ -71,3 +71,24 @@
 
 ### Plan for Iteration 3 (2026-12-28 — Final Polish & Publish)
 - Final listening/metric check, minor mix or turnaround polish if needed, verify gate PASS, push final commit to `yishengjiang99/gbk`, and publish to `compose.grepawk.com` via `scripts/artist-publish.mjs`.
+
+## Iteration 3 (2026-12-28) — Final Polish r2, Gate & Release
+
+### Musical changes made (on top of r1; all Nylon Lead pitches unchanged)
+1. **Lead micro-dynamics:** each 2-bar nylon phrase now has a gentle velocity arch (rising toward the phrase peak, settling at the tail), light metric accents (downbeats/beat 3 slightly stronger, off-16ths softer), relaxed phrase endings that ring ~18% longer, and subtle fingerstyle timing humanization (+/-3 ticks, kept inside the same bar). `leadVelocitySd` **11.1 -> 13.0**, velocity range **54 -> 62**.
+2. **Groove pocket:** snare/rim backbeats laid back ~11 ticks, closed hats ~5 ticks behind, kick stays on the grid with the bass downbeat; hats breathe in soft 4-bar swells.
+3. **Bass / chord balance:** upright bass downbeats anchored (+3) with beats 2–4 a touch lighter, bass notes more legato-connected for a warmer, fuller low end; Rhodes rolled chords bloom bottom-up (low voice leads, top voice swells) with 4-bar phrase dynamics.
+4. **Section transitions:** Warm Pad swells in over bars 5–6, eases out before the A2 breakdown (bar 36), swells back over bars 39–40, and eases out across bars 51–52; drums thin out across bars 51–52 into the Outro. Section instrumentation is unchanged, so `densityContrast` stays **1.07**.
+5. **Tenor Sax:** each of the 7 answers swells toward its middle and relaxes on its held tail note.
+6. **Outro resolution:** Rhodes, bass, lead and drums ease down gradually across bars 53–56; the last nylon tonic note (Eb4) now rings on into bar 55 over the final Rhodes/bass, and the final upright root rings to the end.
+
+### Before / After Gate Metrics (`r1` -> `r2`)
+- **Gate:** PASS 100 -> **PASS 100** (0 hard fails, 0 warnings)
+- **Hook & motif:** `motif3Recurrence` 0.34 -> **0.34**, `variedShare` 0.57 -> **0.57**, `literalShare` 0.00 -> **0.00**, `unrelatedShare` 0.43 -> **0.43**
+- **Texture & dynamics:** `densityContrast` 1.07 -> **1.07**, `velocityContrast` 12.1 -> **15.6**, `leadVelocitySd` 11.1 -> **13.0**
+- **Register & low end:** `>=C5` 0% -> **0%**, `<C3` 21.9% -> **22.4%**, `lowBandShare` 0.835 -> **0.829**, `subShare` 0.095 -> **0.100**, `centroidHz` 441 -> **438 Hz**
+- **Loudness & peak:** -16.3 LUFS, -1.4 dBTP, duration 163.1 s
+- Rendered and mastered only with `scripts/artist-render.ts --artist lofiluna`; MP3 encoded from that render (192 kbps) with no extra processing.
+
+### Release
+- Published via `scripts/artist-publish.mjs` as @lofiluna (label lofi; tags lofi, chill, study, chillhop), shared prompt from prompt.md.

@@ -108,7 +108,7 @@
       "status": "pass",
       "value": {
         "pctNoteTimeAtOrAboveC5": 0,
-        "pctNoteTimeBelowC3": 21.9,
+        "pctNoteTimeBelowC3": 22.4,
         "medianPitch": 51,
         "maxPitch": 70
       },
@@ -157,7 +157,7 @@
       "value": {
         "densityContrast": 1.07,
         "activeTrackRange": 2,
-        "velocityContrast": 12.1,
+        "velocityContrast": 15.6,
         "sections": 5,
         "sectionSource": "project.meta.sections"
       },
@@ -187,8 +187,8 @@
       "status": "pass",
       "value": {
         "lead": "Nylon Lead",
-        "velocitySd": 11.1,
-        "velocityRange": 54
+        "velocitySd": 13,
+        "velocityRange": 62
       },
       "target": {
         "leadVelocitySdMin": 6
@@ -213,8 +213,8 @@
       "hard": true,
       "status": "pass",
       "value": {
-        "truePeakDb": -1.5,
-        "samplePeakDb": -1.5
+        "truePeakDb": -1.4,
+        "samplePeakDb": -1.4
       },
       "target": {
         "maxDb": -1
@@ -226,8 +226,8 @@
       "hard": true,
       "status": "pass",
       "value": {
-        "lowBandShare": 0.835,
-        "subShare": 0.095
+        "lowBandShare": 0.829,
+        "subShare": 0.1
       },
       "target": {
         "min": 0.6
@@ -239,7 +239,7 @@
       "hard": true,
       "status": "pass",
       "value": {
-        "centroidHz": 441,
+        "centroidHz": 438,
         "presenceShare": 0,
         "airShare": 0
       },
@@ -254,17 +254,17 @@
       "durationSec": 163.1,
       "sampleRate": 44100,
       "lufs": -16.3,
-      "samplePeakDb": -1.5,
-      "truePeakDb": -1.5,
-      "lowBandShare": 0.835,
-      "subShare": 0.095,
+      "samplePeakDb": -1.4,
+      "truePeakDb": -1.4,
+      "lowBandShare": 0.829,
+      "subShare": 0.1,
       "presenceShare": 0,
       "airShare": 0,
-      "centroidHz": 441
+      "centroidHz": 438
     },
     "register": {
       "pctNoteTimeAtOrAboveC5": 0,
-      "pctNoteTimeBelowC3": 21.9,
+      "pctNoteTimeBelowC3": 22.4,
       "medianPitch": 51,
       "maxPitch": 70,
       "highTracks": []
@@ -286,36 +286,36 @@
           "name": "Intro",
           "notesPerBeat": 2.06,
           "activeTracks": 4,
-          "meanVelocity": 63.4
+          "meanVelocity": 63.2
         },
         {
           "name": "A",
           "notesPerBeat": 8.27,
           "activeTracks": 5,
-          "meanVelocity": 55.7
+          "meanVelocity": 55.5
         },
         {
           "name": "B",
           "notesPerBeat": 8.3,
           "activeTracks": 6,
-          "meanVelocity": 61.4
+          "meanVelocity": 61.2
         },
         {
           "name": "A2",
-          "notesPerBeat": 8.14,
+          "notesPerBeat": 8.13,
           "activeTracks": 6,
-          "meanVelocity": 55.2
+          "meanVelocity": 54.8
         },
         {
           "name": "Outro",
-          "notesPerBeat": 2.44,
+          "notesPerBeat": 2.5,
           "activeTracks": 4,
-          "meanVelocity": 51.3
+          "meanVelocity": 47.6
         }
       ],
       "densityContrast": 1.07,
       "activeTrackRange": 2,
-      "velocityContrast": 12.1
+      "velocityContrast": 15.6
     },
     "intro": {
       "fullTextureSec": 5.7,
@@ -326,13 +326,13 @@
     "dynamics": {
       "lead": "Nylon Lead",
       "leadNotes": 119,
-      "velocitySd": 11.1,
-      "velocityRange": 54
+      "velocitySd": 13,
+      "velocityRange": 62
     }
   },
   "inputs": {
-    "project": "/workspace/lofiluna/tmp-front-steps-r1/project.json",
-    "midi": "/workspace/lofiluna/tmp-front-steps-r1/front_steps.mid",
-    "audio": "/workspace/lofiluna/tmp-front-steps-r1/front_steps.mp3"
+    "project": "/workspace/lofiluna/2026-12-26-front-steps/project.json",
+    "midi": "/workspace/lofiluna/2026-12-26-front-steps/front_steps.mid",
+    "audio": "/workspace/lofiluna/2026-12-26-front-steps/front_steps.mp3"
   }
 }

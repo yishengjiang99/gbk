@@ -794,6 +794,155 @@
           "after": 441
         }
       ]
+    },
+    {
+      "name": "r2",
+      "note": "Iteration 3 (r2, final polish): lead phrase-arch micro-dynamics + metric accents + light fingerstyle timing (+/-3 ticks, bar-safe) + longer phrase-end rings; laid-back snare/rim backbeats (~11 ticks) and hats (~5 ticks) with 4-bar hat swells; bass downbeats anchored, legato-connected notes, final root rings out; Rhodes rolled chords bloom bottom-up with 4-bar phrase dynamics; Warm Pad swells in/out at section hand-offs (bars 5-6, 36, 39-40, 51-52); Tenor Sax answers swell and relax; drums thin across bars 51-52 into the Outro; Outro eases down gradually and the last nylon note rings into bar 55 over the final Ebmaj9.",
+      "before": {
+        "ok": true,
+        "score": 100,
+        "hardFails": [],
+        "inputs": {
+          "project": "/workspace/lofiluna/tmp-front-steps-r2/iter2-before/project.json",
+          "midi": "/workspace/lofiluna/tmp-front-steps-r2/iter2-before/front_steps.mid",
+          "audio": "/workspace/lofiluna/tmp-front-steps-r2/iter2-before/front_steps.mp3"
+        },
+        "values": {
+          "project.tracks": 6,
+          "project.notes": 1653,
+          "midi.notes": 1653,
+          "midi.tracks": 6,
+          "audio.durationSec": 163.1,
+          "audio.sampleRate": 44100,
+          "emptyTracks.count": 0,
+          "length.durationSec": 163.1,
+          "register.pctNoteTimeAtOrAboveC5": 0,
+          "register.pctNoteTimeBelowC3": 21.9,
+          "register.medianPitch": 51,
+          "register.maxPitch": 70,
+          "thematicReturn.motif3Recurrence": 0.34,
+          "thematicReturn.unrelatedShare": 0.43,
+          "motif.motif3Recurrence": 0.34,
+          "motif.literalShare": 0,
+          "motif.variedShare": 0.57,
+          "motif.unrelatedShare": 0.43,
+          "motif.phrases2bar": 14,
+          "texture.densityContrast": 1.07,
+          "texture.activeTrackRange": 2,
+          "texture.velocityContrast": 12.1,
+          "texture.sections": 5,
+          "intro.introSec": 3.2,
+          "intro.leadEntrySec": 3.2,
+          "intro.fullTextureSec": 5.7,
+          "intro.bpm": 84,
+          "dynamics.velocitySd": 11.1,
+          "dynamics.velocityRange": 54,
+          "loudness.lufs": -16.3,
+          "truePeak.truePeakDb": -1.5,
+          "truePeak.samplePeakDb": -1.5,
+          "lowBand.lowBandShare": 0.835,
+          "lowBand.subShare": 0.095,
+          "brightness.centroidHz": 441,
+          "brightness.presenceShare": 0,
+          "brightness.airShare": 0
+        }
+      },
+      "after": {
+        "ok": true,
+        "score": 100,
+        "hardFails": [],
+        "inputs": {
+          "project": "/workspace/lofiluna/2026-12-26-front-steps/project.json",
+          "midi": "/workspace/lofiluna/2026-12-26-front-steps/front_steps.mid",
+          "audio": "/workspace/lofiluna/2026-12-26-front-steps/front_steps.mp3"
+        },
+        "values": {
+          "project.tracks": 6,
+          "project.notes": 1653,
+          "midi.notes": 1653,
+          "midi.tracks": 6,
+          "audio.durationSec": 163.1,
+          "audio.sampleRate": 44100,
+          "emptyTracks.count": 0,
+          "length.durationSec": 163.1,
+          "register.pctNoteTimeAtOrAboveC5": 0,
+          "register.pctNoteTimeBelowC3": 22.4,
+          "register.medianPitch": 51,
+          "register.maxPitch": 70,
+          "thematicReturn.motif3Recurrence": 0.34,
+          "thematicReturn.unrelatedShare": 0.43,
+          "motif.motif3Recurrence": 0.34,
+          "motif.literalShare": 0,
+          "motif.variedShare": 0.57,
+          "motif.unrelatedShare": 0.43,
+          "motif.phrases2bar": 14,
+          "texture.densityContrast": 1.07,
+          "texture.activeTrackRange": 2,
+          "texture.velocityContrast": 15.6,
+          "texture.sections": 5,
+          "intro.introSec": 3.2,
+          "intro.leadEntrySec": 3.2,
+          "intro.fullTextureSec": 5.7,
+          "intro.bpm": 84,
+          "dynamics.velocitySd": 13,
+          "dynamics.velocityRange": 62,
+          "loudness.lufs": -16.3,
+          "truePeak.truePeakDb": -1.4,
+          "truePeak.samplePeakDb": -1.4,
+          "lowBand.lowBandShare": 0.829,
+          "lowBand.subShare": 0.1,
+          "brightness.centroidHz": 438,
+          "brightness.presenceShare": 0,
+          "brightness.airShare": 0
+        }
+      },
+      "changed": [
+        {
+          "metric": "register.pctNoteTimeBelowC3",
+          "before": 21.9,
+          "after": 22.4
+        },
+        {
+          "metric": "texture.velocityContrast",
+          "before": 12.1,
+          "after": 15.6
+        },
+        {
+          "metric": "dynamics.velocitySd",
+          "before": 11.1,
+          "after": 13
+        },
+        {
+          "metric": "dynamics.velocityRange",
+          "before": 54,
+          "after": 62
+        },
+        {
+          "metric": "truePeak.truePeakDb",
+          "before": -1.5,
+          "after": -1.4
+        },
+        {
+          "metric": "truePeak.samplePeakDb",
+          "before": -1.5,
+          "after": -1.4
+        },
+        {
+          "metric": "lowBand.lowBandShare",
+          "before": 0.835,
+          "after": 0.829
+        },
+        {
+          "metric": "lowBand.subShare",
+          "before": 0.095,
+          "after": 0.1
+        },
+        {
+          "metric": "brightness.centroidHz",
+          "before": 441,
+          "after": 438
+        }
+      ]
     }
   ]
 }
