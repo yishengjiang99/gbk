@@ -786,6 +786,188 @@
           "after": 789
         }
       ]
+    },
+    {
+      "name": "r2",
+      "note": "Day 3 final polish: fixed 20 sub-C1 contrabass walking dropouts in Section C (lowBandShare 0.467->0.494, centroid 789->775Hz), replaced bar 33-34 B->C harmonic clash with idiomatic Fm->C7->Db transition, enriched bar 55-56 Picardy F-major cadence with 4-3 inner-voice suspension and concert-hall CC11 bloom.",
+      "before": {
+        "ok": true,
+        "score": 100,
+        "hardFails": [],
+        "inputs": {
+          "project": "/workspace/maestro-wip/capriccio-of-the-windmill-sails/drafts/r1/project.json",
+          "midi": "/workspace/maestro-wip/capriccio-of-the-windmill-sails/drafts/r1/capriccio-of-the-windmill-sails.mid",
+          "audio": "/workspace/maestro-wip/capriccio-of-the-windmill-sails/drafts/r1/capriccio-of-the-windmill-sails.mp3"
+        },
+        "values": {
+          "project.tracks": 13,
+          "project.notes": 2872,
+          "midi.notes": 2872,
+          "midi.tracks": 13,
+          "audio.durationSec": 126.5,
+          "audio.sampleRate": 44100,
+          "emptyTracks.count": 0,
+          "length.durationSec": 126.5,
+          "register.pctNoteTimeAtOrAboveC5": 0,
+          "register.pctNoteTimeBelowC3": 69.9,
+          "register.medianPitch": 43,
+          "register.maxPitch": 68,
+          "thematicReturn.motif3Recurrence": 0.38,
+          "thematicReturn.unrelatedShare": 0.48,
+          "motif.motif3Recurrence": 0.38,
+          "motif.literalShare": 0,
+          "motif.variedShare": 0.52,
+          "motif.unrelatedShare": 0.48,
+          "motif.phrases2bar": 27,
+          "texture.densityContrast": 1.03,
+          "texture.activeTrackRange": 7,
+          "texture.velocityContrast": 33.7,
+          "texture.sections": 7,
+          "intro.introSec": 4.4,
+          "intro.fullTextureSec": 4.4,
+          "intro.bpm": 136,
+          "dynamics.velocitySd": 18.2,
+          "dynamics.velocityRange": 83,
+          "loudness.lufs": -16.3,
+          "truePeak.truePeakDb": -1.4,
+          "truePeak.samplePeakDb": -1.4,
+          "lowBand.lowBandShare": 0.467,
+          "lowBand.subShare": 0.04,
+          "brightness.centroidHz": 789,
+          "brightness.presenceShare": 0.004,
+          "brightness.airShare": 0
+        }
+      },
+      "after": {
+        "ok": true,
+        "score": 100,
+        "hardFails": [],
+        "inputs": {
+          "project": "/workspace/maestro-wip/capriccio-of-the-windmill-sails/drafts/r2/project.json",
+          "midi": "/workspace/maestro-wip/capriccio-of-the-windmill-sails/drafts/r2/capriccio-of-the-windmill-sails.mid",
+          "audio": "/workspace/maestro-wip/capriccio-of-the-windmill-sails/drafts/r2/song.wav"
+        },
+        "values": {
+          "project.tracks": 13,
+          "project.notes": 2882,
+          "midi.notes": 2882,
+          "midi.tracks": 13,
+          "audio.durationSec": 126.5,
+          "audio.sampleRate": 44100,
+          "emptyTracks.count": 0,
+          "length.durationSec": 126.5,
+          "register.pctNoteTimeAtOrAboveC5": 0,
+          "register.pctNoteTimeBelowC3": 69.4,
+          "register.medianPitch": 43,
+          "register.maxPitch": 68,
+          "thematicReturn.motif3Recurrence": 0.35,
+          "thematicReturn.unrelatedShare": 0.52,
+          "motif.motif3Recurrence": 0.35,
+          "motif.literalShare": 0,
+          "motif.variedShare": 0.48,
+          "motif.unrelatedShare": 0.52,
+          "motif.phrases2bar": 27,
+          "texture.densityContrast": 1.02,
+          "texture.activeTrackRange": 7,
+          "texture.velocityContrast": 33.6,
+          "texture.sections": 7,
+          "intro.introSec": 4.4,
+          "intro.fullTextureSec": 4.4,
+          "intro.bpm": 136,
+          "dynamics.velocitySd": 18.2,
+          "dynamics.velocityRange": 83,
+          "loudness.lufs": -16,
+          "truePeak.truePeakDb": -1.2,
+          "truePeak.samplePeakDb": -1.2,
+          "lowBand.lowBandShare": 0.494,
+          "lowBand.subShare": 0.042,
+          "brightness.centroidHz": 804,
+          "brightness.presenceShare": 0.004,
+          "brightness.airShare": 0
+        }
+      },
+      "changed": [
+        {
+          "metric": "project.notes",
+          "before": 2872,
+          "after": 2882
+        },
+        {
+          "metric": "midi.notes",
+          "before": 2872,
+          "after": 2882
+        },
+        {
+          "metric": "register.pctNoteTimeBelowC3",
+          "before": 69.9,
+          "after": 69.4
+        },
+        {
+          "metric": "thematicReturn.motif3Recurrence",
+          "before": 0.38,
+          "after": 0.35
+        },
+        {
+          "metric": "thematicReturn.unrelatedShare",
+          "before": 0.48,
+          "after": 0.52
+        },
+        {
+          "metric": "motif.motif3Recurrence",
+          "before": 0.38,
+          "after": 0.35
+        },
+        {
+          "metric": "motif.variedShare",
+          "before": 0.52,
+          "after": 0.48
+        },
+        {
+          "metric": "motif.unrelatedShare",
+          "before": 0.48,
+          "after": 0.52
+        },
+        {
+          "metric": "texture.densityContrast",
+          "before": 1.03,
+          "after": 1.02
+        },
+        {
+          "metric": "texture.velocityContrast",
+          "before": 33.7,
+          "after": 33.6
+        },
+        {
+          "metric": "loudness.lufs",
+          "before": -16.3,
+          "after": -16
+        },
+        {
+          "metric": "truePeak.truePeakDb",
+          "before": -1.4,
+          "after": -1.2
+        },
+        {
+          "metric": "truePeak.samplePeakDb",
+          "before": -1.4,
+          "after": -1.2
+        },
+        {
+          "metric": "lowBand.lowBandShare",
+          "before": 0.467,
+          "after": 0.494
+        },
+        {
+          "metric": "lowBand.subShare",
+          "before": 0.04,
+          "after": 0.042
+        },
+        {
+          "metric": "brightness.centroidHz",
+          "before": 789,
+          "after": 804
+        }
+      ]
     }
   ]
 }

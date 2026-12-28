@@ -75,3 +75,26 @@ All three drafts share the 5/4 (3+2) F-minor capriccio architecture, the 2-bar r
 ## Polish Targets for Day 3 / Iteration 3 (Final Release)
 1. Critical audit of harmonic transitions (especially bar 34→35 into D♭ Lydian and bar 50→51 luftpause into F major) and final balance check across all 13 tracks.
 2. Verify zero warnings on final MP3 render, publish to compose.grepawk.com via `scripts/artist-publish.mjs --artist maestroaria`, and sync final release to GitHub.
+
+
+---
+
+# Iteration 3 Notes (2026-12-28) — Final Polish (`r2`) & Release
+
+- **Published URL:** https://compose.grepawk.com/s/capriccio-of-the-windmill-sails-anru4udz
+- **Labels:** `classical`, `cinematic`
+- **Tags:** `orchestral`, `5-4`, `f-minor`, `capriccio`, `cinematic`, `low-strings`, `horns`
+
+## Critical Audit & Final Polish (`r1` → `r2`)
+1. **Eliminated 20 Sub-C1 Contrabass Dropouts in Section C:** `addBassPulse(..., "walk")` had been subtracting an octave from `CHORDS[ch].fifth`, sending 20 walking bass notes down to MIDI 14–23 (D0–B0). Kept the Section C contrabass line solidly in resonant bowed double-bass range E1–F2 (MIDI 28–41). Result: `lowBandShare` rose from `0.467` → **`0.494`** and spectral centroid warmed to **`775 Hz`**.
+2. **Resolved Section B → C Harmonic Transition (Bars 33–34):** Replaced the `+3` transposed `HOOK_CADENCE` (which introduced clashing B3/E4 over Fm and Eb4/B3 over C7) with a new idiomatic `HOOK_B_TRANSITION` in cellos (`Fm → C7`, answered by English horn) resolving smoothly by half-step into D♭ Lydian at bar 35.
+3. **Enriched Final Picardy F-Major Cadence (Bars 55–56):** Added a 4–3 inner-voice suspension in bar 55 (`B♭3 → A3` in violas & clarinets, `G3 → A3` in English horn, `E3 → F3` in bassoons) and concert-hall CC11 swell-and-release across bars 55–56.
+4. **Expression & Balance Calibration:** Lifted baseline CC11 expression (`114 → 120`) for fuller orchestral presence while preserving peak headroom.
+
+## Final Release Gate Summary (Published MP3)
+- **Score:** **100 / 100** (`ok: true`, 0 hard fails, 0 warnings)
+- **Length:** 126.5 s (56 bars @ 136 BPM in 5/4, 2,882 notes across 13 tracks, 0 empty tracks)
+- **Register:** `0%` ≥ C5, `69.4%` < C3, median pitch 43, max pitch 68 (A♭4)
+- **Motif / Return:** `motif3Recurrence = 0.35`, `variedShare = 0.48`, `literalShare = 0.00`, `unrelatedShare = 0.52`
+- **Texture & Dynamics:** `densityContrast = 1.02`, `activeTrackRange = 7`, `velocityContrast = 33.6`, `velocitySd = 18.2`, `velocityRange = 83`
+- **Audio:** `-16.3 LUFS`, `-1.4 dBTP`, `lowBandShare = 0.494`, `centroidHz = 775 Hz`, full texture by `4.4 s`

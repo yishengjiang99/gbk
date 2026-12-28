@@ -54,7 +54,7 @@
       "status": "pass",
       "value": {
         "tracks": 13,
-        "notes": 2872
+        "notes": 2882
       },
       "target": "gbk project JSON with tracks[] and notes[]",
       "score": 1
@@ -64,7 +64,7 @@
       "hard": true,
       "status": "pass",
       "value": {
-        "notes": 2872,
+        "notes": 2882,
         "tracks": 13
       },
       "target": "parses and has notes",
@@ -108,7 +108,7 @@
       "status": "pass",
       "value": {
         "pctNoteTimeAtOrAboveC5": 0,
-        "pctNoteTimeBelowC3": 69.9,
+        "pctNoteTimeBelowC3": 69.4,
         "medianPitch": 43,
         "maxPitch": 68
       },
@@ -122,8 +122,8 @@
       "hard": true,
       "status": "pass",
       "value": {
-        "motif3Recurrence": 0.38,
-        "unrelatedShare": 0.48,
+        "motif3Recurrence": 0.35,
+        "unrelatedShare": 0.52,
         "lead": "composite top voice"
       },
       "target": {
@@ -136,10 +136,10 @@
       "hard": false,
       "status": "pass",
       "value": {
-        "motif3Recurrence": 0.38,
+        "motif3Recurrence": 0.35,
         "literalShare": 0,
-        "variedShare": 0.52,
-        "unrelatedShare": 0.48,
+        "variedShare": 0.48,
+        "unrelatedShare": 0.52,
         "phrases2bar": 27
       },
       "target": {
@@ -155,9 +155,9 @@
       "hard": false,
       "status": "pass",
       "value": {
-        "densityContrast": 1.03,
+        "densityContrast": 1.02,
         "activeTrackRange": 7,
-        "velocityContrast": 33.7,
+        "velocityContrast": 33.6,
         "sections": 7,
         "sectionSource": "project.meta.sections"
       },
@@ -226,8 +226,8 @@
       "hard": true,
       "status": "pass",
       "value": {
-        "lowBandShare": 0.467,
-        "subShare": 0.04
+        "lowBandShare": 0.494,
+        "subShare": 0.042
       },
       "target": {
         "min": 0.3
@@ -239,7 +239,7 @@
       "hard": true,
       "status": "pass",
       "value": {
-        "centroidHz": 789,
+        "centroidHz": 775,
         "presenceShare": 0.004,
         "airShare": 0
       },
@@ -256,15 +256,15 @@
       "lufs": -16.3,
       "samplePeakDb": -1.4,
       "truePeakDb": -1.4,
-      "lowBandShare": 0.467,
-      "subShare": 0.04,
+      "lowBandShare": 0.494,
+      "subShare": 0.042,
       "presenceShare": 0.004,
       "airShare": 0,
-      "centroidHz": 789
+      "centroidHz": 775
     },
     "register": {
       "pctNoteTimeAtOrAboveC5": 0,
-      "pctNoteTimeBelowC3": 69.9,
+      "pctNoteTimeBelowC3": 69.4,
       "medianPitch": 43,
       "maxPitch": 68,
       "highTracks": []
@@ -273,11 +273,11 @@
       "lead": "composite top voice",
       "leadNotes": 344,
       "leadMedianPitch": 58,
-      "motif3Recurrence": 0.38,
+      "motif3Recurrence": 0.35,
       "phrases2bar": 27,
       "literalShare": 0,
-      "variedShare": 0.52,
-      "unrelatedShare": 0.48
+      "variedShare": 0.48,
+      "unrelatedShare": 0.52
     },
     "texture": {
       "sectionSource": "project.meta.sections",
@@ -302,15 +302,15 @@
         },
         {
           "name": "B (pastoral A-flat major episode)",
-          "notesPerBeat": 4.56,
+          "notesPerBeat": 4.6,
           "activeTracks": 7,
-          "meanVelocity": 60.2
+          "meanVelocity": 60.3
         },
         {
           "name": "C (crosswinds: D-flat Lydian / C minor)",
           "notesPerBeat": 9.1,
           "activeTracks": 12,
-          "meanVelocity": 79.3
+          "meanVelocity": 79.8
         },
         {
           "name": "A3 (full low tutti, stretto canon & luftpause)",
@@ -320,14 +320,14 @@
         },
         {
           "name": "Coda (F major resolution)",
-          "notesPerBeat": 10.54,
+          "notesPerBeat": 10.81,
           "activeTracks": 13,
-          "meanVelocity": 91.2
+          "meanVelocity": 91.3
         }
       ],
-      "densityContrast": 1.03,
+      "densityContrast": 1.02,
       "activeTrackRange": 7,
-      "velocityContrast": 33.7
+      "velocityContrast": 33.6
     },
     "intro": {
       "fullTextureSec": 4.4,
