@@ -1,0 +1,597 @@
+{
+  "artist": "maestroaria",
+  "genre": "classical",
+  "rule": "pick the draft with no hard gate fails and the highest gate score (scripts/artist-gate.mjs); ties go to fewer warnings, then the earlier draft",
+  "drafts": [
+    {
+      "name": "d1",
+      "ok": true,
+      "score": 100,
+      "hardFails": [],
+      "warnings": [],
+      "inputs": {
+        "project": "/workspace/maestro-wip/galop-of-the-ironbark-sleighs/drafts/d1/project.json",
+        "midi": "/workspace/maestro-wip/galop-of-the-ironbark-sleighs/drafts/d1/galop-of-the-ironbark-sleighs.mid",
+        "audio": "/workspace/maestro-wip/galop-of-the-ironbark-sleighs/drafts/d1/song.wav"
+      },
+      "values": {
+        "project": {
+          "status": "pass",
+          "value": {
+            "tracks": 13,
+            "notes": 2882
+          }
+        },
+        "midi": {
+          "status": "pass",
+          "value": {
+            "notes": 2882,
+            "tracks": 13
+          }
+        },
+        "audio": {
+          "status": "pass",
+          "value": {
+            "durationSec": 104.1,
+            "sampleRate": 44100
+          }
+        },
+        "emptyTracks": {
+          "status": "pass",
+          "value": []
+        },
+        "length": {
+          "status": "pass",
+          "value": {
+            "durationSec": 104.1,
+            "from": "render"
+          }
+        },
+        "register": {
+          "status": "pass",
+          "value": {
+            "pctNoteTimeAtOrAboveC5": 0,
+            "pctNoteTimeBelowC3": 22.7,
+            "medianPitch": 52,
+            "maxPitch": 71
+          }
+        },
+        "thematicReturn": {
+          "status": "pass",
+          "value": {
+            "motif3Recurrence": 0.56,
+            "unrelatedShare": 0.16,
+            "lead": "composite top voice"
+          }
+        },
+        "motif": {
+          "status": "pass",
+          "value": {
+            "motif3Recurrence": 0.56,
+            "literalShare": 0.19,
+            "variedShare": 0.65,
+            "unrelatedShare": 0.16,
+            "phrases2bar": 31
+          }
+        },
+        "texture": {
+          "status": "pass",
+          "value": {
+            "densityContrast": 1.25,
+            "activeTrackRange": 8,
+            "velocityContrast": 11.1,
+            "sections": 6,
+            "sectionSource": "project.meta.sections"
+          }
+        },
+        "intro": {
+          "status": "pass",
+          "value": {
+            "introSec": 3.2,
+            "leadEntrySec": null,
+            "fullTextureSec": 3.2,
+            "bpm": 152
+          }
+        },
+        "dynamics": {
+          "status": "pass",
+          "value": {
+            "lead": "composite top voice",
+            "velocitySd": 10,
+            "velocityRange": 49
+          }
+        },
+        "loudness": {
+          "status": "pass",
+          "value": {
+            "lufs": -15.5
+          }
+        },
+        "truePeak": {
+          "status": "pass",
+          "value": {
+            "truePeakDb": -1.2,
+            "samplePeakDb": -1.2
+          }
+        },
+        "lowBand": {
+          "status": "pass",
+          "value": {
+            "lowBandShare": 0.401,
+            "subShare": 0.032
+          }
+        },
+        "brightness": {
+          "status": "pass",
+          "value": {
+            "centroidHz": 1090,
+            "presenceShare": 0.008,
+            "airShare": 0
+          }
+        }
+      },
+      "feedback": {
+        "baseScore": 100,
+        "term": 0,
+        "nearestTop": {
+          "slug": "farandole-of-the-basalt-causeway-kxabz9h3",
+          "distance": 1.106,
+          "shared": 14
+        },
+        "nearestBottom": {
+          "slug": "legend-of-the-cinder-fjord-jgrzwzvy",
+          "distance": 1.956,
+          "shared": 4
+        },
+        "nearestRejected": null
+      },
+      "precheck": {
+        "ok": true,
+        "hardFails": [],
+        "warnings": [],
+        "checks": [
+          {
+            "id": "register",
+            "hard": true,
+            "status": "pass",
+            "value": {
+              "pctNoteTimeAtOrAboveC5": 0,
+              "pctNoteTimeBelowC3": 22.7,
+              "medianPitch": 52,
+              "maxPitch": 71
+            },
+            "target": {
+              "pctNoteTimeAtOrAboveC5Max": 10
+            }
+          },
+          {
+            "id": "length",
+            "hard": true,
+            "status": "pass",
+            "value": {
+              "durationSec": 101,
+              "from": "notes"
+            },
+            "target": {
+              "minSec": 90
+            }
+          },
+          {
+            "id": "hookVariation",
+            "hard": false,
+            "status": "pass",
+            "value": {
+              "motif3Recurrence": 0.56,
+              "literalShare": 0.19,
+              "variedShare": 0.65,
+              "unrelatedShare": 0.16,
+              "phrases2bar": 31,
+              "lead": "composite top voice"
+            },
+            "target": {
+              "motif3RecurrenceMin": 0.3,
+              "variedShareMin": 0.2,
+              "literalShareMax": 0.6,
+              "unrelatedShareMax": 0.6
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "d2",
+      "ok": true,
+      "score": 97.2,
+      "hardFails": [],
+      "warnings": [
+        "intro",
+        "dynamics"
+      ],
+      "inputs": {
+        "project": "/workspace/maestro-wip/galop-of-the-ironbark-sleighs/drafts/d2/project.json",
+        "midi": "/workspace/maestro-wip/galop-of-the-ironbark-sleighs/drafts/d2/galop-of-the-ironbark-sleighs.mid",
+        "audio": "/workspace/maestro-wip/galop-of-the-ironbark-sleighs/drafts/d2/song.wav"
+      },
+      "values": {
+        "project": {
+          "status": "pass",
+          "value": {
+            "tracks": 13,
+            "notes": 2297
+          }
+        },
+        "midi": {
+          "status": "pass",
+          "value": {
+            "notes": 2297,
+            "tracks": 13
+          }
+        },
+        "audio": {
+          "status": "pass",
+          "value": {
+            "durationSec": 107.3,
+            "sampleRate": 44100
+          }
+        },
+        "emptyTracks": {
+          "status": "pass",
+          "value": []
+        },
+        "length": {
+          "status": "pass",
+          "value": {
+            "durationSec": 107.3,
+            "from": "render"
+          }
+        },
+        "register": {
+          "status": "pass",
+          "value": {
+            "pctNoteTimeAtOrAboveC5": 0,
+            "pctNoteTimeBelowC3": 25.4,
+            "medianPitch": 52,
+            "maxPitch": 69
+          }
+        },
+        "thematicReturn": {
+          "status": "pass",
+          "value": {
+            "motif3Recurrence": 0.76,
+            "unrelatedShare": 0.21,
+            "lead": "composite top voice"
+          }
+        },
+        "motif": {
+          "status": "pass",
+          "value": {
+            "motif3Recurrence": 0.76,
+            "literalShare": 0.34,
+            "variedShare": 0.45,
+            "unrelatedShare": 0.21,
+            "phrases2bar": 29
+          }
+        },
+        "texture": {
+          "status": "pass",
+          "value": {
+            "densityContrast": 1,
+            "activeTrackRange": 7,
+            "velocityContrast": 11.6,
+            "sections": 7,
+            "sectionSource": "project.meta.sections"
+          }
+        },
+        "intro": {
+          "status": "warn",
+          "value": {
+            "introSec": 41.7,
+            "leadEntrySec": null,
+            "fullTextureSec": 41.7,
+            "bpm": 138
+          }
+        },
+        "dynamics": {
+          "status": "warn",
+          "value": {
+            "lead": "composite top voice",
+            "velocitySd": 5.8,
+            "velocityRange": 31
+          }
+        },
+        "loudness": {
+          "status": "pass",
+          "value": {
+            "lufs": -15.5
+          }
+        },
+        "truePeak": {
+          "status": "pass",
+          "value": {
+            "truePeakDb": -1.2,
+            "samplePeakDb": -1.2
+          }
+        },
+        "lowBand": {
+          "status": "pass",
+          "value": {
+            "lowBandShare": 0.566,
+            "subShare": 0.033
+          }
+        },
+        "brightness": {
+          "status": "pass",
+          "value": {
+            "centroidHz": 869,
+            "presenceShare": 0.003,
+            "airShare": 0
+          }
+        }
+      },
+      "feedback": {
+        "baseScore": 96.03,
+        "term": 1.2,
+        "nearestTop": {
+          "slug": "elegy-for-the-sunken-forest-k7qpnypi",
+          "distance": 0.852,
+          "shared": 4
+        },
+        "nearestBottom": {
+          "slug": "vespers-of-the-copper-hills-wnztic2h",
+          "distance": 1.54,
+          "shared": 4
+        },
+        "nearestRejected": null
+      },
+      "precheck": {
+        "ok": true,
+        "hardFails": [],
+        "warnings": [],
+        "checks": [
+          {
+            "id": "register",
+            "hard": true,
+            "status": "pass",
+            "value": {
+              "pctNoteTimeAtOrAboveC5": 0,
+              "pctNoteTimeBelowC3": 25.4,
+              "medianPitch": 52,
+              "maxPitch": 69
+            },
+            "target": {
+              "pctNoteTimeAtOrAboveC5Max": 10
+            }
+          },
+          {
+            "id": "length",
+            "hard": true,
+            "status": "pass",
+            "value": {
+              "durationSec": 104.3,
+              "from": "notes"
+            },
+            "target": {
+              "minSec": 90
+            }
+          },
+          {
+            "id": "hookVariation",
+            "hard": false,
+            "status": "pass",
+            "value": {
+              "motif3Recurrence": 0.76,
+              "literalShare": 0.34,
+              "variedShare": 0.45,
+              "unrelatedShare": 0.21,
+              "phrases2bar": 29,
+              "lead": "composite top voice"
+            },
+            "target": {
+              "motif3RecurrenceMin": 0.3,
+              "variedShareMin": 0.2,
+              "literalShareMax": 0.6,
+              "unrelatedShareMax": 0.6
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "d3",
+      "ok": true,
+      "score": 100,
+      "hardFails": [],
+      "warnings": [],
+      "inputs": {
+        "project": "/workspace/maestro-wip/galop-of-the-ironbark-sleighs/drafts/d3/project.json",
+        "midi": "/workspace/maestro-wip/galop-of-the-ironbark-sleighs/drafts/d3/galop-of-the-ironbark-sleighs.mid",
+        "audio": "/workspace/maestro-wip/galop-of-the-ironbark-sleighs/drafts/d3/song.wav"
+      },
+      "values": {
+        "project": {
+          "status": "pass",
+          "value": {
+            "tracks": 13,
+            "notes": 3172
+          }
+        },
+        "midi": {
+          "status": "pass",
+          "value": {
+            "notes": 3172,
+            "tracks": 13
+          }
+        },
+        "audio": {
+          "status": "pass",
+          "value": {
+            "durationSec": 105,
+            "sampleRate": 44100
+          }
+        },
+        "emptyTracks": {
+          "status": "pass",
+          "value": []
+        },
+        "length": {
+          "status": "pass",
+          "value": {
+            "durationSec": 105,
+            "from": "render"
+          }
+        },
+        "register": {
+          "status": "pass",
+          "value": {
+            "pctNoteTimeAtOrAboveC5": 0,
+            "pctNoteTimeBelowC3": 27,
+            "medianPitch": 52,
+            "maxPitch": 73
+          }
+        },
+        "thematicReturn": {
+          "status": "pass",
+          "value": {
+            "motif3Recurrence": 0.69,
+            "unrelatedShare": 0.18,
+            "lead": "composite top voice"
+          }
+        },
+        "motif": {
+          "status": "pass",
+          "value": {
+            "motif3Recurrence": 0.69,
+            "literalShare": 0.12,
+            "variedShare": 0.7,
+            "unrelatedShare": 0.18,
+            "phrases2bar": 33
+          }
+        },
+        "texture": {
+          "status": "pass",
+          "value": {
+            "densityContrast": 1.05,
+            "activeTrackRange": 8,
+            "velocityContrast": 10.6,
+            "sections": 6,
+            "sectionSource": "project.meta.sections"
+          }
+        },
+        "intro": {
+          "status": "pass",
+          "value": {
+            "introSec": 3,
+            "leadEntrySec": null,
+            "fullTextureSec": 3,
+            "bpm": 160
+          }
+        },
+        "dynamics": {
+          "status": "pass",
+          "value": {
+            "lead": "composite top voice",
+            "velocitySd": 7.6,
+            "velocityRange": 41
+          }
+        },
+        "loudness": {
+          "status": "pass",
+          "value": {
+            "lufs": -15.5
+          }
+        },
+        "truePeak": {
+          "status": "pass",
+          "value": {
+            "truePeakDb": -1.2,
+            "samplePeakDb": -1.2
+          }
+        },
+        "lowBand": {
+          "status": "pass",
+          "value": {
+            "lowBandShare": 0.433,
+            "subShare": 0.031
+          }
+        },
+        "brightness": {
+          "status": "pass",
+          "value": {
+            "centroidHz": 1016,
+            "presenceShare": 0.007,
+            "airShare": 0
+          }
+        }
+      },
+      "feedback": {
+        "baseScore": 100,
+        "term": 0,
+        "nearestTop": {
+          "slug": "farandole-of-the-basalt-causeway-kxabz9h3",
+          "distance": 1.206,
+          "shared": 14
+        },
+        "nearestBottom": {
+          "slug": "legend-of-the-cinder-fjord-jgrzwzvy",
+          "distance": 2.18,
+          "shared": 4
+        },
+        "nearestRejected": null
+      },
+      "precheck": {
+        "ok": true,
+        "hardFails": [],
+        "warnings": [],
+        "checks": [
+          {
+            "id": "register",
+            "hard": true,
+            "status": "pass",
+            "value": {
+              "pctNoteTimeAtOrAboveC5": 0,
+              "pctNoteTimeBelowC3": 27,
+              "medianPitch": 52,
+              "maxPitch": 73
+            },
+            "target": {
+              "pctNoteTimeAtOrAboveC5Max": 10
+            }
+          },
+          {
+            "id": "length",
+            "hard": true,
+            "status": "pass",
+            "value": {
+              "durationSec": 102,
+              "from": "notes"
+            },
+            "target": {
+              "minSec": 90
+            }
+          },
+          {
+            "id": "hookVariation",
+            "hard": false,
+            "status": "pass",
+            "value": {
+              "motif3Recurrence": 0.69,
+              "literalShare": 0.12,
+              "variedShare": 0.7,
+              "unrelatedShare": 0.18,
+              "phrases2bar": 33,
+              "lead": "composite top voice"
+            },
+            "target": {
+              "motif3RecurrenceMin": 0.3,
+              "variedShareMin": 0.2,
+              "literalShareMax": 0.6,
+              "unrelatedShareMax": 0.6
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "picked": "d1",
+  "revisions": []
+}
