@@ -54,7 +54,7 @@
       "status": "pass",
       "value": {
         "tracks": 3,
-        "notes": 383
+        "notes": 453
       },
       "target": "gbk project JSON with tracks[] and notes[]",
       "score": 1
@@ -64,7 +64,7 @@
       "hard": true,
       "status": "pass",
       "value": {
-        "notes": 383,
+        "notes": 453,
         "tracks": 3
       },
       "target": "parses and has notes",
@@ -75,7 +75,7 @@
       "hard": true,
       "status": "pass",
       "value": {
-        "durationSec": 76.2,
+        "durationSec": 87.5,
         "sampleRate": 44100
       },
       "target": "the final gbk render (MP3 or WAV)",
@@ -94,7 +94,7 @@
       "hard": true,
       "status": "pass",
       "value": {
-        "durationSec": 76.2,
+        "durationSec": 87.5,
         "from": "render"
       },
       "target": {
@@ -108,9 +108,9 @@
       "status": "pass",
       "value": {
         "pctNoteTimeAtOrAboveC5": 0,
-        "pctNoteTimeBelowC3": 57.7,
+        "pctNoteTimeBelowC3": 61.8,
         "medianPitch": 47,
-        "maxPitch": 56
+        "maxPitch": 59
       },
       "target": {
         "pctNoteTimeAtOrAboveC5Max": 10
@@ -122,8 +122,8 @@
       "hard": true,
       "status": "pass",
       "value": {
-        "motif3Recurrence": 0.45,
-        "unrelatedShare": 0.31,
+        "motif3Recurrence": 0.4,
+        "unrelatedShare": 0.07,
         "lead": "Bassoon"
       },
       "target": {
@@ -136,11 +136,11 @@
       "hard": false,
       "status": "pass",
       "value": {
-        "motif3Recurrence": 0.45,
-        "literalShare": 0.15,
-        "variedShare": 0.54,
-        "unrelatedShare": 0.31,
-        "phrases2bar": 13
+        "motif3Recurrence": 0.4,
+        "literalShare": 0,
+        "variedShare": 0.93,
+        "unrelatedShare": 0.07,
+        "phrases2bar": 15
       },
       "target": {
         "motif3RecurrenceMin": 0.3,
@@ -155,9 +155,9 @@
       "hard": false,
       "status": "pass",
       "value": {
-        "densityContrast": 1.09,
+        "densityContrast": 1.13,
         "activeTrackRange": 1,
-        "velocityContrast": 20.8,
+        "velocityContrast": 31.4,
         "sections": 6,
         "sectionSource": "project.meta.sections"
       },
@@ -187,8 +187,8 @@
       "status": "pass",
       "value": {
         "lead": "Bassoon",
-        "velocitySd": 9.4,
-        "velocityRange": 54
+        "velocitySd": 15.4,
+        "velocityRange": 70
       },
       "target": {
         "leadVelocitySdMin": 6
@@ -226,8 +226,8 @@
       "hard": true,
       "status": "pass",
       "value": {
-        "lowBandShare": 0.281,
-        "subShare": 0.002
+        "lowBandShare": 0.322,
+        "subShare": 0.001
       },
       "target": {
         "min": 0.25
@@ -239,8 +239,8 @@
       "hard": true,
       "status": "pass",
       "value": {
-        "centroidHz": 906,
-        "presenceShare": 0.006,
+        "centroidHz": 905,
+        "presenceShare": 0.007,
         "airShare": 0
       },
       "target": {
@@ -251,60 +251,60 @@
   ],
   "measured": {
     "audio": {
-      "durationSec": 76.2,
+      "durationSec": 87.5,
       "sampleRate": 44100,
       "lufs": -16.3,
       "samplePeakDb": -2.1,
       "truePeakDb": -2.1,
-      "lowBandShare": 0.281,
-      "subShare": 0.002,
-      "presenceShare": 0.006,
+      "lowBandShare": 0.322,
+      "subShare": 0.001,
+      "presenceShare": 0.007,
       "airShare": 0,
-      "centroidHz": 906
+      "centroidHz": 905
     },
     "register": {
       "pctNoteTimeAtOrAboveC5": 0,
-      "pctNoteTimeBelowC3": 57.7,
+      "pctNoteTimeBelowC3": 61.8,
       "medianPitch": 47,
-      "maxPitch": 56,
+      "maxPitch": 59,
       "highTracks": []
     },
     "motif": {
       "lead": "Bassoon",
-      "leadNotes": 117,
+      "leadNotes": 139,
       "leadMedianPitch": 49,
-      "motif3Recurrence": 0.45,
-      "phrases2bar": 13,
-      "literalShare": 0.15,
-      "variedShare": 0.54,
-      "unrelatedShare": 0.31
+      "motif3Recurrence": 0.4,
+      "phrases2bar": 15,
+      "literalShare": 0,
+      "variedShare": 0.93,
+      "unrelatedShare": 0.07
     },
     "texture": {
       "sectionSource": "project.meta.sections",
       "sections": [
         {
           "name": "A, B major",
-          "notesPerBeat": 3.13,
+          "notesPerBeat": 2.97,
           "activeTracks": 2,
-          "meanVelocity": 73.7
+          "meanVelocity": 67.9
         },
         {
           "name": "B, viola sings",
-          "notesPerBeat": 4.25,
+          "notesPerBeat": 4.38,
           "activeTracks": 3,
-          "meanVelocity": 74.1
+          "meanVelocity": 83.3
         },
         {
           "name": "A2, return",
-          "notesPerBeat": 4.08,
-          "activeTracks": 3,
-          "meanVelocity": 84.1
-        },
-        {
-          "name": "Trio, viola",
           "notesPerBeat": 4,
           "activeTracks": 3,
-          "meanVelocity": 63.3
+          "meanVelocity": 89.3
+        },
+        {
+          "name": "Trio, musette",
+          "notesPerBeat": 4.42,
+          "activeTracks": 3,
+          "meanVelocity": 57.9
         },
         {
           "name": "Coda",
@@ -316,12 +316,12 @@
           "name": "end",
           "notesPerBeat": 0.75,
           "activeTracks": 2,
-          "meanVelocity": 63.7
+          "meanVelocity": 59.3
         }
       ],
-      "densityContrast": 1.09,
+      "densityContrast": 1.13,
       "activeTrackRange": 1,
-      "velocityContrast": 20.8
+      "velocityContrast": 31.4
     },
     "intro": {
       "fullTextureSec": 0,
@@ -331,14 +331,14 @@
     },
     "dynamics": {
       "lead": "Bassoon",
-      "leadNotes": 117,
-      "velocitySd": 9.4,
-      "velocityRange": 54
+      "leadNotes": 139,
+      "velocitySd": 15.4,
+      "velocityRange": 70
     }
   },
   "inputs": {
-    "project": "/workspace/clara-weekly/current/d2/project.json",
-    "midi": "/workspace/clara-weekly/current/d2/d2.mid",
-    "audio": "/workspace/clara-weekly/current/d2/d2.mp3"
+    "project": "/workspace/clara-weekly/current/iter2/project.json",
+    "midi": "/workspace/clara-weekly/current/iter2/iter2.mid",
+    "audio": "/workspace/clara-weekly/current/iter2/rigaudon-the-potters-kiln.mp3"
   }
 }

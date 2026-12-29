@@ -207,6 +207,36 @@ def build(plan, ts, solo=None, out='d', agogic=None, detach=False, solo_vol=None
             elif lh=='chorale':
                 PN.append([t,BAR-30,g,lv]); PN.append([t,BAR-30,g-12 if g>=40 else g+12,lv-6])
                 for y in tones: PN.append([t+Qn//4,BAR-Qn//4-30,y,lv-12])
+            elif lh=='rig':  # rigaudon: full-bar sustained deep low root + dancing beat 1/3 bass, crisp chords on 2 & 4
+                f5=g+7 if (g+7)%12 in P else g+12; f5=f5 if f5<50 else g
+                b3=f5 if (t//BAR)%2==1 else g
+                lo_g=g-12 if g>=40 else g+12
+                PN.append([t,BAR-30,lo_g,lv+13])
+                PN.append([t,2*bl-40,g,lv+15])
+                PN.append([t+2*bl,2*bl-40,b3,lv+9])
+                if b3!=g:
+                    lo_b3=b3-12 if b3>=40 else b3+12
+                    if lo_b3!=lo_g: PN.append([t+2*bl,2*bl-40,lo_b3,lv+5])
+                for j,a in ((1,-20),(3,-23)):
+                    for y in tones[1:]: PN.append([t+j*bl,int(bl*0.42),y,lv+a])
+            elif lh=='rig_b':  # rigaudon B: sustained deep bass octave + walking fifth on 3, light dance chords on 2 & 4
+                f5=g+7 if (g+7)%12 in P else g+12; f5=f5 if f5<50 else g
+                lo_g=g-12 if g>=40 else g+12
+                PN.append([t,BAR-30,lo_g,lv+13])
+                PN.append([t,2*bl-40,g,lv+14])
+                PN.append([t+2*bl,2*bl-40,f5,lv+8])
+                for j,a in ((1,-18),(3,-21)):
+                    for y in tones: PN.append([t+j*bl,int(bl*0.48),y,lv+a])
+            elif lh=='musette2':  # deep musette drone: full-bar low octave + open fifth, soft legato tenor chords on 2 & 4
+                lo_g=g-12 if g>=40 else g+12
+                PN.append([t,BAR-30,lo_g,lv+12]); PN.append([t,BAR-30,g,lv+10])
+                PN.append([t,BAR-30,g+7 if g+7<52 else g,lv-4])
+                for j in (1,3):
+                    for y in tones: PN.append([t+j*bl,int(bl*0.85),y,lv-20])
+            elif lh=='chorale2':  # rich coda chorale: deep low octave held full bar, warm soft tenor chord
+                lo_g=g-12 if g>=40 else g+12
+                PN.append([t,BAR-30,g,lv+11]); PN.append([t,BAR-30,lo_g,lv+9])
+                for y in tones: PN.append([t+Qn//4,BAR-Qn//4-30,y,lv-16])
             elif lh=='bour':  # bourree: low bass octave held on beats 1 and 3 (walking fifth on 3 in odd bars), short tenor chords on 2 and 4
                 f5=g+7 if (g+7)%12 in P else g+12; f5=f5 if f5<50 else g
                 b3=f5 if (t//BAR)%2==1 else g

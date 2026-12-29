@@ -62,3 +62,36 @@ All three cleared the gate at 100 with no warnings. `artist-drafts.mjs pick` app
 5. **Harmony:** add one or two colour chords — e.g. a secondary dominant into C-sharp minor or a brief E minor / G-sharp minor shadow in the trio — without leaving the low register.
 6. **Literal repeat:** bar 19–20 is the allowed exact repeat; consider a light ornament there if the repeat sounds static.
 7. Keep length within 65–95 s (now 76.2 s), register at 0% ≥ C5, and render only with `scripts/artist-render.ts --artist clarakeys`.
+
+
+---
+
+## Iteration 2 (2026-12-29) — Low End, 6-Bar Musette Trio, Colour Harmony & Terraced Dynamics
+
+### What changed (before → after)
+- **Form & Trio expansion:** expanded the Trio from 2 bars to **6 bars** (total **27 → 31 bars**, rendered length **76.2 s → 87.5 s**). The Trio is now a true contrasting musette strain: E major → B/D# → **G-sharp minor** → **E minor** (modal minor subdominant shadow, bassoon descending to E2) → B/F# → F#7, with the viola singing a lyrical hook variant over the deep musette drone and the bassoon weaving low-register hook answers underneath.
+- **Low-end fullness:** added dedicated rigaudon accompaniment patterns in `eng.py` (`rig`, `rig_b`, `musette2`, `chorale2`) that hold a deep low root below C3 through the full bar underneath the dancing beat-1/beat-3 bass and crisp beat-2/beat-4 chords, replacing the dry quarter-note `gav` bass in B and thin drone in the Trio. Raised `bass_boost` to 1.65 and trimmed `inner_scale` to 0.58.
+- **Harmony:** added secondary dominants **G#7 (V7/ii)** in bar 6 leading into C# minor, **G# minor (vi) → C#7 (V7/V) → B/F# (cadential 6/4)** in Section B (bars 11–13), and the **G#m → Em** modal shadow in the Trio (bars 23–24).
+- **Hook replies & thematic unity:** reworked bar 7 (C#m sigh echo), bars 10–12 (recognizable climbing answers and vi/V7/V hook replies), bar 19 (lightly ornamented return instead of literal repeat), and the 6-bar Trio so almost every 2-bar phrase connects to the opening rigaudon hook.
+- **Terraced dynamics & phrasing:** widened section velocity targets (A 50–66, B 62–82, A2 78–96, Trio 44–56, Coda 62–40, End 36–32) and added half-beat woodwind phrase breaths at bars 2, 4, 8, 10, 12, 14, 20, 22, and 26.
+
+### Measured gate comparison (`d2` → `iter-2`)
+| Metric | Iteration 1 (`d2`) | Iteration 2 (`iter-2`) | Change |
+|---|---|---|---|
+| Gate score / hard fails / warnings | PASS 100 / 0 / 0 | **PASS 100 / 0 / 0** | Maintained |
+| Rendered length | 76.2 s | **87.5 s** (31 bars) | +11.3 s (real 6-bar Trio) |
+| Register (% ≥ C5 / % < C3) | 0% / 57.7% | **0% / 61.8%** | Deeper low-end share |
+| Low band (`lowBandShare`) | 0.281 | **0.322** | +0.041 (comfortable margin over 0.25) |
+| Brightness (`centroidHz`) | 906 Hz | **905 Hz** | Warm, well below 1300 Hz |
+| Motif (`varied` / `literal` / `unrelated`) | 0.54 / 0.15 / 0.31 | **0.93 / 0.00 / 0.07** | Far tighter thematic unity |
+| Motif 3-note recurrence | 0.45 | **0.40** | Healthy (min 0.30) |
+| Texture (`densityContrast` / `velocityContrast`) | 1.09 / 20.8 | **1.13 / 31.4** | +10.6 terraced dynamic contrast |
+| Lead dynamics (`velocitySd` / `velocityRange`) | 9.4 / 54 | **15.4 / 70** | +6.0 more expressive phrasing |
+| Loudness / True Peak | −16.3 LUFS / −2.1 dBTP | **−16.3 LUFS / −2.1 dBTP** | Dead-center in −17…−15 LUFS |
+
+### Iteration 2 critique & Day 3 polish targets
+- **Strengths:** every Day 2 target landed cleanly — the 6-bar Trio now breathes as a genuine musette contrast, the G#7 / C#7 / Em harmonic colours enrich the B-major frame without brightening the timbre, dynamic terracing and bassoon phrasing are much more alive, and thematic unity jumped from 0.54 to 0.93 varied share.
+- **Day 3 polish targets:**
+  1. Check strong-beat appoggiaturas/passing tones in the Bassoon (e.g. bar 3 D#3 over E major, bar 22 G#2 over B/D#, bar 24 A2 over Em) and smooth any that rub against the piano's inner voicing while preserving the rigaudon sigh contour.
+  2. Consider giving the Viola a slightly more independent rhythmic profile in the Trio (e.g. sustained singing half-note arches against the bassoon's eighth-note motion) and a subtle *ritardando* into bar 26 before the Coda enters.
+  3. Re-verify all hard checks with `scripts/artist-gate.mjs --artist clarakeys`, log `iter-3`, publish via `scripts/artist-publish.mjs`, commit final files, and archive.
