@@ -1,0 +1,386 @@
+{
+  "ok": true,
+  "score": 100,
+  "hardFails": [],
+  "warnings": [],
+  "artist": "juniperblue",
+  "genre": "jazz",
+  "targets": {
+    "hardChecks": [
+      "project",
+      "midi",
+      "audio",
+      "emptyTracks",
+      "length",
+      "register",
+      "thematicReturn",
+      "loudness",
+      "truePeak",
+      "lowBand",
+      "brightness"
+    ],
+    "lengthMinSec": 90,
+    "introMaxSec": 8,
+    "registerPctAtOrAboveC5Max": 12,
+    "thematicReturn": {
+      "unrelatedShareFailAt": 0.9,
+      "motif3RecurrenceFailBelow": 0.15
+    },
+    "motif": {
+      "motif3RecurrenceMin": 0.3,
+      "variedShareMin": 0.2,
+      "literalShareMax": 0.6,
+      "unrelatedShareMax": 0.6
+    },
+    "texture": {
+      "densityContrastMin": 0.5,
+      "activeTrackRangeMin": 2
+    },
+    "dynamics": {
+      "leadVelocitySdMin": 6
+    },
+    "lufs": {
+      "min": -17,
+      "max": -15
+    },
+    "truePeakMaxDb": -1,
+    "lowBandShareMin": 0.4,
+    "centroidHzMax": 1650
+  },
+  "checks": [
+    {
+      "id": "project",
+      "hard": true,
+      "status": "pass",
+      "value": {
+        "tracks": 5,
+        "notes": 2562
+      },
+      "target": "gbk project JSON with tracks[] and notes[]",
+      "score": 1
+    },
+    {
+      "id": "midi",
+      "hard": true,
+      "status": "pass",
+      "value": {
+        "notes": 2562,
+        "tracks": 5
+      },
+      "target": "parses and has notes",
+      "score": 1
+    },
+    {
+      "id": "audio",
+      "hard": true,
+      "status": "pass",
+      "value": {
+        "durationSec": 125,
+        "sampleRate": 44100
+      },
+      "target": "the final gbk render (MP3 or WAV)",
+      "score": 1
+    },
+    {
+      "id": "emptyTracks",
+      "hard": true,
+      "status": "pass",
+      "value": [],
+      "target": "no tracks without notes",
+      "score": 1
+    },
+    {
+      "id": "length",
+      "hard": true,
+      "status": "pass",
+      "value": {
+        "durationSec": 125,
+        "from": "render"
+      },
+      "target": {
+        "minSec": 90
+      },
+      "score": 1
+    },
+    {
+      "id": "register",
+      "hard": true,
+      "status": "pass",
+      "value": {
+        "pctNoteTimeAtOrAboveC5": 0,
+        "pctNoteTimeBelowC3": 10.5,
+        "medianPitch": 57,
+        "maxPitch": 71
+      },
+      "target": {
+        "pctNoteTimeAtOrAboveC5Max": 12
+      },
+      "score": 1
+    },
+    {
+      "id": "thematicReturn",
+      "hard": true,
+      "status": "pass",
+      "value": {
+        "motif3Recurrence": 0.56,
+        "unrelatedShare": 0.24,
+        "lead": "Baritone Sax"
+      },
+      "target": {
+        "failWhen": "unrelatedShare >= 0.9 and motif3Recurrence < 0.15"
+      },
+      "score": 1
+    },
+    {
+      "id": "motif",
+      "hard": false,
+      "status": "pass",
+      "value": {
+        "motif3Recurrence": 0.56,
+        "literalShare": 0.16,
+        "variedShare": 0.6,
+        "unrelatedShare": 0.24,
+        "phrases2bar": 25
+      },
+      "target": {
+        "motif3RecurrenceMin": 0.3,
+        "variedShareMin": 0.2,
+        "literalShareMax": 0.6,
+        "unrelatedShareMax": 0.6
+      },
+      "score": 1
+    },
+    {
+      "id": "texture",
+      "hard": false,
+      "status": "pass",
+      "value": {
+        "densityContrast": 1.03,
+        "activeTrackRange": 2,
+        "velocityContrast": 12,
+        "sections": 13,
+        "sectionSource": "project.meta.sections"
+      },
+      "target": {
+        "passWhen": "densityContrast >= 0.5 or activeTrackRange >= 2"
+      },
+      "score": 1
+    },
+    {
+      "id": "intro",
+      "hard": false,
+      "status": "pass",
+      "value": {
+        "introSec": 0,
+        "leadEntrySec": 4.3,
+        "fullTextureSec": 0,
+        "bpm": 112
+      },
+      "target": {
+        "introMaxSec": 8
+      },
+      "score": 1
+    },
+    {
+      "id": "dynamics",
+      "hard": false,
+      "status": "pass",
+      "value": {
+        "lead": "Baritone Sax",
+        "velocitySd": 8.7,
+        "velocityRange": 58
+      },
+      "target": {
+        "leadVelocitySdMin": 6
+      },
+      "score": 1
+    },
+    {
+      "id": "loudness",
+      "hard": true,
+      "status": "pass",
+      "value": {
+        "lufs": -16
+      },
+      "target": {
+        "min": -17,
+        "max": -15
+      },
+      "score": 1
+    },
+    {
+      "id": "truePeak",
+      "hard": true,
+      "status": "pass",
+      "value": {
+        "truePeakDb": -2.4,
+        "samplePeakDb": -2.4
+      },
+      "target": {
+        "maxDb": -1
+      },
+      "score": 1
+    },
+    {
+      "id": "lowBand",
+      "hard": true,
+      "status": "pass",
+      "value": {
+        "lowBandShare": 0.578,
+        "subShare": 0.077
+      },
+      "target": {
+        "min": 0.4
+      },
+      "score": 1
+    },
+    {
+      "id": "brightness",
+      "hard": true,
+      "status": "pass",
+      "value": {
+        "centroidHz": 1547,
+        "presenceShare": 0.071,
+        "airShare": 0
+      },
+      "target": {
+        "centroidHzMax": 1650
+      },
+      "score": 1
+    }
+  ],
+  "measured": {
+    "audio": {
+      "durationSec": 125,
+      "sampleRate": 44100,
+      "lufs": -16,
+      "samplePeakDb": -2.4,
+      "truePeakDb": -2.4,
+      "lowBandShare": 0.578,
+      "subShare": 0.077,
+      "presenceShare": 0.071,
+      "airShare": 0,
+      "centroidHz": 1547
+    },
+    "register": {
+      "pctNoteTimeAtOrAboveC5": 0,
+      "pctNoteTimeBelowC3": 10.5,
+      "medianPitch": 57,
+      "maxPitch": 71,
+      "highTracks": []
+    },
+    "motif": {
+      "lead": "Baritone Sax",
+      "leadNotes": 311,
+      "leadMedianPitch": 64,
+      "motif3Recurrence": 0.56,
+      "phrases2bar": 25,
+      "literalShare": 0.16,
+      "variedShare": 0.6,
+      "unrelatedShare": 0.24
+    },
+    "texture": {
+      "sectionSource": "project.meta.sections",
+      "sections": [
+        {
+          "name": "Intro",
+          "notesPerBeat": 9.38,
+          "activeTracks": 4,
+          "meanVelocity": 61.9
+        },
+        {
+          "name": "Head A1",
+          "notesPerBeat": 14.94,
+          "activeTracks": 5,
+          "meanVelocity": 60.5
+        },
+        {
+          "name": "Head A2",
+          "notesPerBeat": 14.94,
+          "activeTracks": 5,
+          "meanVelocity": 62
+        },
+        {
+          "name": "Head B",
+          "notesPerBeat": 8.06,
+          "activeTracks": 4,
+          "meanVelocity": 63.2
+        },
+        {
+          "name": "Head A3",
+          "notesPerBeat": 15.25,
+          "activeTracks": 5,
+          "meanVelocity": 63.1
+        },
+        {
+          "name": "Bari Solo",
+          "notesPerBeat": 12.5,
+          "activeTracks": 5,
+          "meanVelocity": 62.4
+        },
+        {
+          "name": "Rhodes Solo",
+          "notesPerBeat": 11.53,
+          "activeTracks": 5,
+          "meanVelocity": 61.3
+        },
+        {
+          "name": "Breakdown",
+          "notesPerBeat": 5.88,
+          "activeTracks": 3,
+          "meanVelocity": 64.3
+        },
+        {
+          "name": "Out A1",
+          "notesPerBeat": 11.38,
+          "activeTracks": 5,
+          "meanVelocity": 68.9
+        },
+        {
+          "name": "Out A2",
+          "notesPerBeat": 11.31,
+          "activeTracks": 5,
+          "meanVelocity": 67.5
+        },
+        {
+          "name": "Out B",
+          "notesPerBeat": 11.81,
+          "activeTracks": 5,
+          "meanVelocity": 68.9
+        },
+        {
+          "name": "Out A3",
+          "notesPerBeat": 11.88,
+          "activeTracks": 5,
+          "meanVelocity": 70.3
+        },
+        {
+          "name": "Coda",
+          "notesPerBeat": 3.98,
+          "activeTracks": 4,
+          "meanVelocity": 58.3
+        }
+      ],
+      "densityContrast": 1.03,
+      "activeTrackRange": 2,
+      "velocityContrast": 12
+    },
+    "intro": {
+      "fullTextureSec": 0,
+      "leadEntrySec": 4.3,
+      "introSec": 0,
+      "bpm": 112
+    },
+    "dynamics": {
+      "lead": "Baritone Sax",
+      "leadNotes": 311,
+      "velocitySd": 8.7,
+      "velocityRange": 58
+    }
+  },
+  "inputs": {
+    "project": "/workspace/juniper-weekly/2026-12-29-umber-mountain-king/r1/project.json",
+    "midi": "/workspace/juniper-weekly/2026-12-29-umber-mountain-king/r1/umber_mountain_king.mid",
+    "audio": "/workspace/juniper-weekly/2026-12-29-umber-mountain-king/r1/song.wav"
+  }
+}
