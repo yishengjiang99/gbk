@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "proj_kitchen_light_i1",
-  "revision": 1,
+  "revision": 2,
   "name": "Kitchen Light",
   "ppq": 480,
   "format": 1,
@@ -29,7 +29,7 @@
       "visible": true,
       "mix": {
         "volume": 78,
-        "pan": 48,
+        "pan": 43,
         "expression": 127,
         "mute": false,
         "solo": false
@@ -44,7 +44,7 @@
       "visible": true,
       "mix": {
         "volume": 82,
-        "pan": 78,
+        "pan": 70,
         "expression": 127,
         "mute": false,
         "solo": false
@@ -59,7 +59,7 @@
       "visible": true,
       "mix": {
         "volume": 76,
-        "pan": 84,
+        "pan": 88,
         "expression": 127,
         "mute": false,
         "solo": false
@@ -1332,13 +1332,13 @@
       "velocity": 31
     },
     {
-      "id": "n_d1_29",
+      "id": "n_i2_1",
       "trackId": "trk_kitchen_light_lead",
       "channel": 0,
       "tick": 13440,
-      "duration": 114,
+      "duration": 336,
       "pitch": 62,
-      "velocity": 80
+      "velocity": 77
     },
     {
       "id": "n_d1_349",
@@ -1404,24 +1404,6 @@
       "velocity": 66
     },
     {
-      "id": "n_d1_30",
-      "trackId": "trk_kitchen_light_lead",
-      "channel": 0,
-      "tick": 13590,
-      "duration": 114,
-      "pitch": 64,
-      "velocity": 72
-    },
-    {
-      "id": "n_d1_31",
-      "trackId": "trk_kitchen_light_lead",
-      "channel": 0,
-      "tick": 13678,
-      "duration": 228,
-      "pitch": 62,
-      "velocity": 78
-    },
-    {
       "id": "n_d1_370",
       "trackId": "trk_kitchen_light_drums",
       "channel": 9,
@@ -1431,13 +1413,13 @@
       "velocity": 37
     },
     {
-      "id": "n_d1_32",
+      "id": "n_i2_2",
       "trackId": "trk_kitchen_light_lead",
       "channel": 0,
-      "tick": 13918,
-      "duration": 228,
-      "pitch": 61,
-      "velocity": 74
+      "tick": 13832,
+      "duration": 324,
+      "pitch": 66,
+      "velocity": 72
     },
     {
       "id": "n_d1_371",
@@ -1458,13 +1440,13 @@
       "velocity": 65
     },
     {
-      "id": "n_d1_33",
+      "id": "n_i2_3",
       "trackId": "trk_kitchen_light_lead",
       "channel": 0,
-      "tick": 14161,
+      "tick": 14162,
       "duration": 228,
-      "pitch": 57,
-      "velocity": 65
+      "pitch": 64,
+      "velocity": 69
     },
     {
       "id": "n_d1_372",
@@ -1503,13 +1485,13 @@
       "velocity": 47
     },
     {
-      "id": "n_d1_34",
+      "id": "n_i2_4",
       "trackId": "trk_kitchen_light_lead",
       "channel": 0,
-      "tick": 14401,
-      "duration": 684,
+      "tick": 14399,
+      "duration": 348,
       "pitch": 61,
-      "velocity": 56
+      "velocity": 64
     },
     {
       "id": "n_d1_373",
@@ -1593,22 +1575,31 @@
       "velocity": 54
     },
     {
-      "id": "n_d1_375",
-      "trackId": "trk_kitchen_light_drums",
-      "channel": 9,
-      "tick": 14882,
-      "duration": 120,
-      "pitch": 42,
-      "velocity": 42
+      "id": "n_i2_5",
+      "trackId": "trk_kitchen_light_lead",
+      "channel": 0,
+      "tick": 14789,
+      "duration": 420,
+      "pitch": 57,
+      "velocity": 56
     },
     {
-      "id": "n_d1_367",
+      "id": "n_i2_247",
+      "trackId": "trk_kitchen_light_drums",
+      "channel": 9,
+      "tick": 14880,
+      "duration": 96,
+      "pitch": 42,
+      "velocity": 38
+    },
+    {
+      "id": "n_i2_246",
       "trackId": "trk_kitchen_light_drums",
       "channel": 9,
       "tick": 14890,
-      "duration": 240,
+      "duration": 96,
       "pitch": 38,
-      "velocity": 69
+      "velocity": 66
     },
     {
       "id": "n_d1_361",
@@ -1620,22 +1611,22 @@
       "velocity": 70
     },
     {
-      "id": "n_d1_376",
+      "id": "n_i2_248",
       "trackId": "trk_kitchen_light_drums",
       "channel": 9,
-      "tick": 15132,
-      "duration": 120,
-      "pitch": 42,
-      "velocity": 36
+      "tick": 15139,
+      "duration": 96,
+      "pitch": 37,
+      "velocity": 35
     },
     {
-      "id": "n_d1_365",
+      "id": "n_i2_249",
       "trackId": "trk_kitchen_light_drums",
       "channel": 9,
-      "tick": 15269,
-      "duration": 92,
-      "pitch": 36,
-      "velocity": 46
+      "tick": 15277,
+      "duration": 96,
+      "pitch": 38,
+      "velocity": 32
     },
     {
       "id": "n_d1_377",
@@ -2533,7 +2524,7 @@
       "trackId": "trk_kitchen_light_comp",
       "channel": 1,
       "tick": 21143,
-      "duration": 818,
+      "duration": 1877,
       "pitch": 54,
       "velocity": 62
     },
@@ -2682,15 +2673,6 @@
       "velocity": 35
     },
     {
-      "id": "n_d1_51",
-      "trackId": "trk_kitchen_light_comp",
-      "channel": 1,
-      "tick": 22333,
-      "duration": 2,
-      "pitch": 54,
-      "velocity": 51
-    },
-    {
       "id": "n_d1_469",
       "trackId": "trk_kitchen_light_bass",
       "channel": 4,
@@ -2727,31 +2709,31 @@
       "velocity": 57
     },
     {
-      "id": "n_d1_484",
-      "trackId": "trk_kitchen_light_drums",
-      "channel": 9,
-      "tick": 22558,
-      "duration": 120,
-      "pitch": 42,
-      "velocity": 45
-    },
-    {
-      "id": "n_d1_476",
+      "id": "n_i2_250",
       "trackId": "trk_kitchen_light_drums",
       "channel": 9,
       "tick": 22571,
-      "duration": 240,
+      "duration": 96,
       "pitch": 38,
-      "velocity": 70
+      "velocity": 67
     },
     {
-      "id": "n_d1_485",
+      "id": "n_i2_251",
       "trackId": "trk_kitchen_light_drums",
       "channel": 9,
-      "tick": 22810,
-      "duration": 120,
+      "tick": 22718,
+      "duration": 96,
+      "pitch": 37,
+      "velocity": 33
+    },
+    {
+      "id": "n_i2_252",
+      "trackId": "trk_kitchen_light_drums",
+      "channel": 9,
+      "tick": 22811,
+      "duration": 96,
       "pitch": 42,
-      "velocity": 35
+      "velocity": 32
     },
     {
       "id": "n_d1_470",
@@ -2763,11 +2745,11 @@
       "velocity": 67
     },
     {
-      "id": "n_d1_474",
+      "id": "n_i2_253",
       "trackId": "trk_kitchen_light_drums",
       "channel": 9,
-      "tick": 22949,
-      "duration": 92,
+      "tick": 22952,
+      "duration": 96,
       "pitch": 36,
       "velocity": 42
     },
@@ -3087,6 +3069,15 @@
       "velocity": 92
     },
     {
+      "id": "n_i2_6",
+      "trackId": "trk_kitchen_light_lead",
+      "channel": 0,
+      "tick": 24961,
+      "duration": 576,
+      "pitch": 61,
+      "velocity": 79
+    },
+    {
       "id": "n_d1_532",
       "trackId": "trk_kitchen_light_drums",
       "channel": 9,
@@ -3123,15 +3114,6 @@
       "velocity": 63
     },
     {
-      "id": "n_d1_57",
-      "trackId": "trk_kitchen_light_lead",
-      "channel": 0,
-      "tick": 25110,
-      "duration": 456,
-      "pitch": 61,
-      "velocity": 78
-    },
-    {
       "id": "n_d1_533",
       "trackId": "trk_kitchen_light_drums",
       "channel": 9,
@@ -3159,13 +3141,13 @@
       "velocity": 68
     },
     {
-      "id": "n_d1_58",
+      "id": "n_i2_7",
       "trackId": "trk_kitchen_light_lead",
       "channel": 0,
-      "tick": 25590,
-      "duration": 228,
-      "pitch": 59,
-      "velocity": 73
+      "tick": 25592,
+      "duration": 336,
+      "pitch": 64,
+      "velocity": 74
     },
     {
       "id": "n_d1_535",
@@ -3175,15 +3157,6 @@
       "duration": 120,
       "pitch": 42,
       "velocity": 36
-    },
-    {
-      "id": "n_d1_59",
-      "trackId": "trk_kitchen_light_lead",
-      "channel": 0,
-      "tick": 25829,
-      "duration": 228,
-      "pitch": 56,
-      "velocity": 66
     },
     {
       "id": "n_d1_522",
@@ -3204,6 +3177,15 @@
       "velocity": 62
     },
     {
+      "id": "n_i2_8",
+      "trackId": "trk_kitchen_light_lead",
+      "channel": 0,
+      "tick": 25919,
+      "duration": 228,
+      "pitch": 61,
+      "velocity": 67
+    },
+    {
       "id": "n_d1_536",
       "trackId": "trk_kitchen_light_drums",
       "channel": 9,
@@ -3213,15 +3195,6 @@
       "velocity": 41
     },
     {
-      "id": "n_d1_60",
-      "trackId": "trk_kitchen_light_lead",
-      "channel": 0,
-      "tick": 26069,
-      "duration": 684,
-      "pitch": 59,
-      "velocity": 57
-    },
-    {
       "id": "n_d1_531",
       "trackId": "trk_kitchen_light_drums",
       "channel": 9,
@@ -3229,6 +3202,15 @@
       "duration": 120,
       "pitch": 38,
       "velocity": 28
+    },
+    {
+      "id": "n_i2_9",
+      "trackId": "trk_kitchen_light_lead",
+      "channel": 0,
+      "tick": 26162,
+      "duration": 540,
+      "pitch": 56,
+      "velocity": 56
     },
     {
       "id": "n_d1_527",
@@ -3627,13 +3609,13 @@
       "velocity": 32
     },
     {
-      "id": "n_d1_66",
+      "id": "n_i2_10",
       "trackId": "trk_kitchen_light_lead",
       "channel": 0,
       "tick": 28800,
       "duration": 456,
       "pitch": 62,
-      "velocity": 87
+      "velocity": 80
     },
     {
       "id": "n_d1_567",
@@ -3643,15 +3625,6 @@
       "duration": 840,
       "pitch": 50,
       "velocity": 64
-    },
-    {
-      "id": "n_d1_576",
-      "trackId": "trk_kitchen_light_bass",
-      "channel": 4,
-      "tick": 28800,
-      "duration": 756,
-      "pitch": 40,
-      "velocity": 88
     },
     {
       "id": "n_d1_580",
@@ -3670,6 +3643,15 @@
       "duration": 120,
       "pitch": 42,
       "velocity": 43
+    },
+    {
+      "id": "n_i2_224",
+      "trackId": "trk_kitchen_light_bass",
+      "channel": 4,
+      "tick": 28802,
+      "duration": 780,
+      "pitch": 40,
+      "velocity": 87
     },
     {
       "id": "n_d1_568",
@@ -3708,6 +3690,15 @@
       "velocity": 35
     },
     {
+      "id": "n_i2_11",
+      "trackId": "trk_kitchen_light_lead",
+      "channel": 0,
+      "tick": 29279,
+      "duration": 336,
+      "pitch": 61,
+      "velocity": 70
+    },
+    {
       "id": "n_d1_589",
       "trackId": "trk_kitchen_light_drums",
       "channel": 9,
@@ -3715,15 +3706,6 @@
       "duration": 120,
       "pitch": 42,
       "velocity": 46
-    },
-    {
-      "id": "n_d1_67",
-      "trackId": "trk_kitchen_light_lead",
-      "channel": 0,
-      "tick": 29280,
-      "duration": 228,
-      "pitch": 61,
-      "velocity": 77
     },
     {
       "id": "n_d1_584",
@@ -3744,13 +3726,22 @@
       "velocity": 38
     },
     {
-      "id": "n_d1_68",
+      "id": "n_i2_225",
+      "trackId": "trk_kitchen_light_bass",
+      "channel": 4,
+      "tick": 29668,
+      "duration": 300,
+      "pitch": 40,
+      "velocity": 68
+    },
+    {
+      "id": "n_i2_12",
       "trackId": "trk_kitchen_light_lead",
       "channel": 0,
       "tick": 29670,
-      "duration": 114,
-      "pitch": 57,
-      "velocity": 57
+      "duration": 660,
+      "pitch": 59,
+      "velocity": 58
     },
     {
       "id": "n_d1_581",
@@ -3762,202 +3753,94 @@
       "velocity": 61
     },
     {
-      "id": "n_d1_577",
-      "trackId": "trk_kitchen_light_bass",
-      "channel": 4,
-      "tick": 29671,
-      "duration": 312,
-      "pitch": 40,
-      "velocity": 68
+      "id": "n_i2_254",
+      "trackId": "trk_kitchen_light_drums",
+      "channel": 9,
+      "tick": 29762,
+      "duration": 96,
+      "pitch": 42,
+      "velocity": 39
     },
     {
-      "id": "n_d1_575",
+      "id": "n_i2_218",
       "trackId": "trk_kitchen_light_comp",
       "channel": 1,
-      "tick": 29758,
-      "duration": 180,
-      "pitch": 61,
-      "velocity": 47
+      "tick": 30010,
+      "duration": 504,
+      "pitch": 59,
+      "velocity": 41
     },
     {
-      "id": "n_d1_591",
-      "trackId": "trk_kitchen_light_drums",
-      "channel": 9,
-      "tick": 29759,
-      "duration": 120,
-      "pitch": 42,
-      "velocity": 44
-    },
-    {
-      "id": "n_d1_69",
-      "trackId": "trk_kitchen_light_lead",
-      "channel": 0,
-      "tick": 29760,
-      "duration": 684,
-      "pitch": 56,
-      "velocity": 61
-    },
-    {
-      "id": "n_d1_586",
-      "trackId": "trk_kitchen_light_drums",
-      "channel": 9,
-      "tick": 29919,
-      "duration": 120,
-      "pitch": 38,
-      "velocity": 25
-    },
-    {
-      "id": "n_d1_578",
-      "trackId": "trk_kitchen_light_bass",
-      "channel": 4,
-      "tick": 30011,
-      "duration": 420,
-      "pitch": 35,
-      "velocity": 79
-    },
-    {
-      "id": "n_d1_592",
+      "id": "n_i2_255",
       "trackId": "trk_kitchen_light_drums",
       "channel": 9,
       "tick": 30011,
-      "duration": 120,
-      "pitch": 42,
-      "velocity": 35
-    },
-    {
-      "id": "n_d1_582",
-      "trackId": "trk_kitchen_light_drums",
-      "channel": 9,
-      "tick": 30012,
-      "duration": 240,
+      "duration": 96,
       "pitch": 36,
-      "velocity": 79
+      "velocity": 65
     },
     {
-      "id": "n_d1_571",
+      "id": "n_i2_217",
       "trackId": "trk_kitchen_light_comp",
       "channel": 1,
-      "tick": 30014,
-      "duration": 660,
-      "pitch": 50,
-      "velocity": 57
-    },
-    {
-      "id": "n_d1_572",
-      "trackId": "trk_kitchen_light_comp",
-      "channel": 1,
-      "tick": 30014,
-      "duration": 646,
+      "tick": 30012,
+      "duration": 540,
       "pitch": 54,
-      "velocity": 52
+      "velocity": 43
     },
     {
-      "id": "n_d1_573",
-      "trackId": "trk_kitchen_light_comp",
-      "channel": 1,
-      "tick": 30030,
-      "duration": 631,
-      "pitch": 56,
-      "velocity": 54
-    },
-    {
-      "id": "n_d1_574",
-      "trackId": "trk_kitchen_light_comp",
-      "channel": 1,
-      "tick": 30044,
-      "duration": 617,
-      "pitch": 61,
-      "velocity": 54
-    },
-    {
-      "id": "n_d1_593",
-      "trackId": "trk_kitchen_light_drums",
-      "channel": 9,
-      "tick": 30241,
-      "duration": 120,
-      "pitch": 42,
-      "velocity": 42
-    },
-    {
-      "id": "n_d1_585",
-      "trackId": "trk_kitchen_light_drums",
-      "channel": 9,
-      "tick": 30249,
-      "duration": 240,
-      "pitch": 38,
-      "velocity": 75
-    },
-    {
-      "id": "n_d1_595",
-      "trackId": "trk_kitchen_light_drums",
-      "channel": 9,
-      "tick": 30391,
-      "duration": 120,
-      "pitch": 45,
-      "velocity": 45
-    },
-    {
-      "id": "n_d1_579",
+      "id": "n_i2_226",
       "trackId": "trk_kitchen_light_bass",
       "channel": 4,
-      "tick": 30491,
-      "duration": 216,
-      "pitch": 39,
-      "velocity": 68
+      "tick": 30013,
+      "duration": 624,
+      "pitch": 35,
+      "velocity": 69
     },
     {
-      "id": "n_d1_594",
+      "id": "n_i2_256",
       "trackId": "trk_kitchen_light_drums",
       "channel": 9,
-      "tick": 30492,
-      "duration": 120,
+      "tick": 30013,
+      "duration": 96,
       "pitch": 42,
+      "velocity": 32
+    },
+    {
+      "id": "n_i2_219",
+      "trackId": "trk_kitchen_light_comp",
+      "channel": 1,
+      "tick": 30151,
+      "duration": 468,
+      "pitch": 62,
       "velocity": 38
     },
     {
-      "id": "n_d1_596",
+      "id": "n_i2_257",
       "trackId": "trk_kitchen_light_drums",
       "channel": 9,
-      "tick": 30493,
-      "duration": 120,
-      "pitch": 43,
-      "velocity": 50
+      "tick": 30249,
+      "duration": 96,
+      "pitch": 37,
+      "velocity": 48
     },
     {
-      "id": "n_d1_597",
+      "id": "n_i2_258",
       "trackId": "trk_kitchen_light_drums",
       "channel": 9,
-      "tick": 30630,
-      "duration": 120,
-      "pitch": 41,
-      "velocity": 53
+      "tick": 30499,
+      "duration": 96,
+      "pitch": 38,
+      "velocity": 34
     },
     {
-      "id": "n_d1_583",
-      "trackId": "trk_kitchen_light_drums",
-      "channel": 9,
-      "tick": 30632,
-      "duration": 88,
-      "pitch": 36,
-      "velocity": 45
-    },
-    {
-      "id": "n_d1_70",
-      "trackId": "trk_kitchen_light_lead",
-      "channel": 0,
-      "tick": 30720,
-      "duration": 342,
-      "pitch": 64,
-      "velocity": 67
-    },
-    {
-      "id": "n_d1_604",
-      "trackId": "trk_kitchen_light_bass",
-      "channel": 4,
+      "id": "n_i2_86",
+      "trackId": "trk_kitchen_light_ctr",
+      "channel": 2,
       "tick": 30720,
       "duration": 660,
-      "pitch": 38,
-      "velocity": 88
+      "pitch": 50,
+      "velocity": 50
     },
     {
       "id": "n_d1_609",
@@ -3966,7 +3849,7 @@
       "tick": 30720,
       "duration": 240,
       "pitch": 36,
-      "velocity": 93
+      "velocity": 82
     },
     {
       "id": "n_d1_616",
@@ -3975,16 +3858,34 @@
       "tick": 30720,
       "duration": 120,
       "pitch": 42,
-      "velocity": 42
+      "velocity": 37
     },
     {
-      "id": "n_d1_598",
+      "id": "n_i2_227",
+      "trackId": "trk_kitchen_light_bass",
+      "channel": 4,
+      "tick": 30722,
+      "duration": 1080,
+      "pitch": 38,
+      "velocity": 85
+    },
+    {
+      "id": "n_i2_13",
+      "trackId": "trk_kitchen_light_lead",
+      "channel": 0,
+      "tick": 30962,
+      "duration": 456,
+      "pitch": 64,
+      "velocity": 62
+    },
+    {
+      "id": "n_i2_134",
       "trackId": "trk_kitchen_light_extra",
       "channel": 3,
-      "tick": 30721,
-      "duration": 216,
-      "pitch": 50,
-      "velocity": 54
+      "tick": 30970,
+      "duration": 168,
+      "pitch": 54,
+      "velocity": 56
     },
     {
       "id": "n_d1_617",
@@ -3993,16 +3894,7 @@
       "tick": 30974,
       "duration": 120,
       "pitch": 42,
-      "velocity": 37
-    },
-    {
-      "id": "n_d1_71",
-      "trackId": "trk_kitchen_light_lead",
-      "channel": 0,
-      "tick": 31109,
-      "duration": 342,
-      "pitch": 61,
-      "velocity": 67
+      "velocity": 33
     },
     {
       "id": "n_d1_624",
@@ -4011,16 +3903,7 @@
       "tick": 31110,
       "duration": 90,
       "pitch": 42,
-      "velocity": 25
-    },
-    {
-      "id": "n_d1_599",
-      "trackId": "trk_kitchen_light_extra",
-      "channel": 3,
-      "tick": 31111,
-      "duration": 216,
-      "pitch": 57,
-      "velocity": 60
+      "velocity": 22
     },
     {
       "id": "n_d1_618",
@@ -4041,22 +3924,22 @@
       "velocity": 70
     },
     {
-      "id": "n_d1_72",
+      "id": "n_i2_14",
       "trackId": "trk_kitchen_light_lead",
       "channel": 0,
-      "tick": 31439,
-      "duration": 228,
-      "pitch": 64,
-      "velocity": 75
+      "tick": 31442,
+      "duration": 456,
+      "pitch": 61,
+      "velocity": 68
     },
     {
-      "id": "n_d1_600",
+      "id": "n_i2_135",
       "trackId": "trk_kitchen_light_extra",
       "channel": 3,
       "tick": 31450,
-      "duration": 216,
-      "pitch": 54,
-      "velocity": 52
+      "duration": 168,
+      "pitch": 57,
+      "velocity": 48
     },
     {
       "id": "n_d1_619",
@@ -4068,13 +3951,13 @@
       "velocity": 33
     },
     {
-      "id": "n_d1_605",
-      "trackId": "trk_kitchen_light_bass",
-      "channel": 4,
-      "tick": 31453,
-      "duration": 240,
-      "pitch": 45,
-      "velocity": 73
+      "id": "n_i2_87",
+      "trackId": "trk_kitchen_light_ctr",
+      "channel": 2,
+      "tick": 31454,
+      "duration": 960,
+      "pitch": 54,
+      "velocity": 53
     },
     {
       "id": "n_d1_610",
@@ -4095,42 +3978,6 @@
       "velocity": 43
     },
     {
-      "id": "n_d1_81",
-      "trackId": "trk_kitchen_light_ctr",
-      "channel": 2,
-      "tick": 31680,
-      "duration": 876,
-      "pitch": 52,
-      "velocity": 57
-    },
-    {
-      "id": "n_d1_601",
-      "trackId": "trk_kitchen_light_extra",
-      "channel": 3,
-      "tick": 31680,
-      "duration": 216,
-      "pitch": 61,
-      "velocity": 62
-    },
-    {
-      "id": "n_d1_73",
-      "trackId": "trk_kitchen_light_lead",
-      "channel": 0,
-      "tick": 31681,
-      "duration": 342,
-      "pitch": 57,
-      "velocity": 82
-    },
-    {
-      "id": "n_d1_606",
-      "trackId": "trk_kitchen_light_bass",
-      "channel": 4,
-      "tick": 31681,
-      "duration": 480,
-      "pitch": 42,
-      "velocity": 76
-    },
-    {
       "id": "n_d1_614",
       "trackId": "trk_kitchen_light_drums",
       "channel": 9,
@@ -4138,6 +3985,15 @@
       "duration": 120,
       "pitch": 38,
       "velocity": 26
+    },
+    {
+      "id": "n_i2_15",
+      "trackId": "trk_kitchen_light_lead",
+      "channel": 0,
+      "tick": 31921,
+      "duration": 456,
+      "pitch": 64,
+      "velocity": 77
     },
     {
       "id": "n_d1_621",
@@ -4158,6 +4014,15 @@
       "velocity": 80
     },
     {
+      "id": "n_i2_228",
+      "trackId": "trk_kitchen_light_bass",
+      "channel": 4,
+      "tick": 31933,
+      "duration": 600,
+      "pitch": 45,
+      "velocity": 70
+    },
+    {
       "id": "n_d1_625",
       "trackId": "trk_kitchen_light_drums",
       "channel": 9,
@@ -4167,31 +4032,13 @@
       "velocity": 26
     },
     {
-      "id": "n_d1_74",
-      "trackId": "trk_kitchen_light_lead",
-      "channel": 0,
-      "tick": 32072,
-      "duration": 456,
-      "pitch": 59,
-      "velocity": 83
-    },
-    {
-      "id": "n_d1_602",
+      "id": "n_i2_136",
       "trackId": "trk_kitchen_light_extra",
       "channel": 3,
-      "tick": 32072,
-      "duration": 216,
-      "pitch": 57,
-      "velocity": 52
-    },
-    {
-      "id": "n_d1_607",
-      "trackId": "trk_kitchen_light_bass",
-      "channel": 4,
-      "tick": 32159,
-      "duration": 240,
-      "pitch": 38,
-      "velocity": 73
+      "tick": 32071,
+      "duration": 168,
+      "pitch": 61,
+      "velocity": 55
     },
     {
       "id": "n_d1_622",
@@ -4212,6 +4059,15 @@
       "velocity": 72
     },
     {
+      "id": "n_i2_16",
+      "trackId": "trk_kitchen_light_lead",
+      "channel": 0,
+      "tick": 32400,
+      "duration": 456,
+      "pitch": 57,
+      "velocity": 81
+    },
+    {
       "id": "n_d1_623",
       "trackId": "trk_kitchen_light_drums",
       "channel": 9,
@@ -4221,22 +4077,13 @@
       "velocity": 34
     },
     {
-      "id": "n_d1_608",
-      "trackId": "trk_kitchen_light_bass",
-      "channel": 4,
-      "tick": 32412,
-      "duration": 216,
-      "pitch": 38,
-      "velocity": 67
-    },
-    {
-      "id": "n_d1_603",
+      "id": "n_i2_137",
       "trackId": "trk_kitchen_light_extra",
       "channel": 3,
       "tick": 32414,
-      "duration": 216,
-      "pitch": 54,
-      "velocity": 61
+      "duration": 168,
+      "pitch": 57,
+      "velocity": 46
     },
     {
       "id": "n_d1_615",
@@ -4248,31 +4095,13 @@
       "velocity": 32
     },
     {
-      "id": "n_d1_75",
-      "trackId": "trk_kitchen_light_lead",
-      "channel": 0,
-      "tick": 32640,
-      "duration": 114,
-      "pitch": 61,
-      "velocity": 80
-    },
-    {
-      "id": "n_d1_82",
-      "trackId": "trk_kitchen_light_ctr",
-      "channel": 2,
-      "tick": 32640,
-      "duration": 840,
-      "pitch": 49,
-      "velocity": 59
-    },
-    {
-      "id": "n_d1_626",
+      "id": "n_i2_138",
       "trackId": "trk_kitchen_light_extra",
       "channel": 3,
       "tick": 32640,
-      "duration": 216,
-      "pitch": 49,
-      "velocity": 56
+      "duration": 168,
+      "pitch": 56,
+      "velocity": 53
     },
     {
       "id": "n_d1_637",
@@ -4293,6 +4122,15 @@
       "velocity": 45
     },
     {
+      "id": "n_i2_88",
+      "trackId": "trk_kitchen_light_ctr",
+      "channel": 2,
+      "tick": 32641,
+      "duration": 840,
+      "pitch": 52,
+      "velocity": 49
+    },
+    {
       "id": "n_d1_632",
       "trackId": "trk_kitchen_light_bass",
       "channel": 4,
@@ -4302,22 +4140,13 @@
       "velocity": 91
     },
     {
-      "id": "n_d1_76",
+      "id": "n_i2_17",
       "trackId": "trk_kitchen_light_lead",
       "channel": 0,
-      "tick": 32790,
-      "duration": 114,
+      "tick": 32880,
+      "duration": 696,
       "pitch": 59,
       "velocity": 76
-    },
-    {
-      "id": "n_d1_77",
-      "trackId": "trk_kitchen_light_lead",
-      "channel": 0,
-      "tick": 32881,
-      "duration": 228,
-      "pitch": 61,
-      "velocity": 83
     },
     {
       "id": "n_d1_644",
@@ -4327,15 +4156,6 @@
       "duration": 120,
       "pitch": 42,
       "velocity": 37
-    },
-    {
-      "id": "n_d1_627",
-      "trackId": "trk_kitchen_light_extra",
-      "channel": 3,
-      "tick": 33030,
-      "duration": 216,
-      "pitch": 56,
-      "velocity": 60
     },
     {
       "id": "n_d1_651",
@@ -4356,13 +4176,13 @@
       "velocity": 45
     },
     {
-      "id": "n_d1_78",
-      "trackId": "trk_kitchen_light_lead",
-      "channel": 0,
-      "tick": 33119,
-      "duration": 228,
-      "pitch": 59,
-      "velocity": 74
+      "id": "n_i2_139",
+      "trackId": "trk_kitchen_light_extra",
+      "channel": 3,
+      "tick": 33120,
+      "duration": 168,
+      "pitch": 61,
+      "velocity": 49
     },
     {
       "id": "n_d1_640",
@@ -4372,24 +4192,6 @@
       "duration": 240,
       "pitch": 38,
       "velocity": 67
-    },
-    {
-      "id": "n_d1_79",
-      "trackId": "trk_kitchen_light_lead",
-      "channel": 0,
-      "tick": 33360,
-      "duration": 228,
-      "pitch": 56,
-      "velocity": 65
-    },
-    {
-      "id": "n_d1_628",
-      "trackId": "trk_kitchen_light_extra",
-      "channel": 3,
-      "tick": 33370,
-      "duration": 216,
-      "pitch": 52,
-      "velocity": 59
     },
     {
       "id": "n_d1_646",
@@ -4419,15 +4221,6 @@
       "velocity": 63
     },
     {
-      "id": "n_d1_83",
-      "trackId": "trk_kitchen_light_ctr",
-      "channel": 2,
-      "tick": 33597,
-      "duration": 420,
-      "pitch": 52,
-      "velocity": 52
-    },
-    {
       "id": "n_d1_634",
       "trackId": "trk_kitchen_light_bass",
       "channel": 4,
@@ -4437,13 +4230,13 @@
       "velocity": 79
     },
     {
-      "id": "n_d1_80",
+      "id": "n_i2_18",
       "trackId": "trk_kitchen_light_lead",
       "channel": 0,
       "tick": 33600,
-      "duration": 684,
-      "pitch": 59,
-      "velocity": 60
+      "duration": 228,
+      "pitch": 61,
+      "velocity": 68
     },
     {
       "id": "n_d1_647",
@@ -4455,13 +4248,13 @@
       "velocity": 44
     },
     {
-      "id": "n_d1_629",
+      "id": "n_i2_140",
       "trackId": "trk_kitchen_light_extra",
       "channel": 3,
-      "tick": 33603,
-      "duration": 216,
+      "tick": 33601,
+      "duration": 168,
       "pitch": 59,
-      "velocity": 61
+      "velocity": 55
     },
     {
       "id": "n_d1_642",
@@ -4471,6 +4264,15 @@
       "duration": 120,
       "pitch": 38,
       "velocity": 26
+    },
+    {
+      "id": "n_i2_19",
+      "trackId": "trk_kitchen_light_lead",
+      "channel": 0,
+      "tick": 33841,
+      "duration": 420,
+      "pitch": 59,
+      "velocity": 58
     },
     {
       "id": "n_d1_639",
@@ -4491,15 +4293,6 @@
       "velocity": 32
     },
     {
-      "id": "n_d1_630",
-      "trackId": "trk_kitchen_light_extra",
-      "channel": 3,
-      "tick": 33987,
-      "duration": 216,
-      "pitch": 56,
-      "velocity": 59
-    },
-    {
       "id": "n_d1_652",
       "trackId": "trk_kitchen_light_drums",
       "channel": 9,
@@ -4507,15 +4300,6 @@
       "duration": 92,
       "pitch": 42,
       "velocity": 29
-    },
-    {
-      "id": "n_d1_84",
-      "trackId": "trk_kitchen_light_ctr",
-      "channel": 2,
-      "tick": 34078,
-      "duration": 420,
-      "pitch": 49,
-      "velocity": 47
     },
     {
       "id": "n_d1_635",
@@ -4536,6 +4320,15 @@
       "velocity": 41
     },
     {
+      "id": "n_i2_141",
+      "trackId": "trk_kitchen_light_extra",
+      "channel": 3,
+      "tick": 34082,
+      "duration": 168,
+      "pitch": 56,
+      "velocity": 47
+    },
+    {
       "id": "n_d1_641",
       "trackId": "trk_kitchen_light_drums",
       "channel": 9,
@@ -4545,13 +4338,13 @@
       "velocity": 72
     },
     {
-      "id": "n_d1_631",
-      "trackId": "trk_kitchen_light_extra",
-      "channel": 3,
+      "id": "n_i2_89",
+      "trackId": "trk_kitchen_light_ctr",
+      "channel": 2,
       "tick": 34331,
       "duration": 216,
-      "pitch": 52,
-      "velocity": 61
+      "pitch": 49,
+      "velocity": 45
     },
     {
       "id": "n_d1_636",
@@ -4572,13 +4365,13 @@
       "velocity": 36
     },
     {
-      "id": "n_d1_85",
-      "trackId": "trk_kitchen_light_lead",
-      "channel": 0,
+      "id": "n_i2_90",
+      "trackId": "trk_kitchen_light_ctr",
+      "channel": 2,
       "tick": 34560,
-      "duration": 342,
-      "pitch": 64,
-      "velocity": 66
+      "duration": 1020,
+      "pitch": 48,
+      "velocity": 51
     },
     {
       "id": "n_d1_659",
@@ -4599,15 +4392,6 @@
       "velocity": 92
     },
     {
-      "id": "n_d1_653",
-      "trackId": "trk_kitchen_light_extra",
-      "channel": 3,
-      "tick": 34562,
-      "duration": 216,
-      "pitch": 48,
-      "velocity": 60
-    },
-    {
       "id": "n_d1_671",
       "trackId": "trk_kitchen_light_drums",
       "channel": 9,
@@ -4615,6 +4399,24 @@
       "duration": 120,
       "pitch": 42,
       "velocity": 41
+    },
+    {
+      "id": "n_i2_20",
+      "trackId": "trk_kitchen_light_lead",
+      "channel": 0,
+      "tick": 34800,
+      "duration": 456,
+      "pitch": 62,
+      "velocity": 60
+    },
+    {
+      "id": "n_i2_142",
+      "trackId": "trk_kitchen_light_extra",
+      "channel": 3,
+      "tick": 34812,
+      "duration": 168,
+      "pitch": 55,
+      "velocity": 52
     },
     {
       "id": "n_d1_672",
@@ -4635,24 +4437,6 @@
       "velocity": 26
     },
     {
-      "id": "n_d1_86",
-      "trackId": "trk_kitchen_light_lead",
-      "channel": 0,
-      "tick": 34952,
-      "duration": 342,
-      "pitch": 60,
-      "velocity": 67
-    },
-    {
-      "id": "n_d1_654",
-      "trackId": "trk_kitchen_light_extra",
-      "channel": 3,
-      "tick": 34953,
-      "duration": 216,
-      "pitch": 55,
-      "velocity": 65
-    },
-    {
       "id": "n_d1_673",
       "trackId": "trk_kitchen_light_drums",
       "channel": 9,
@@ -4671,22 +4455,13 @@
       "velocity": 70
     },
     {
-      "id": "n_d1_87",
+      "id": "n_i2_21",
       "trackId": "trk_kitchen_light_lead",
       "channel": 0,
-      "tick": 35280,
-      "duration": 228,
-      "pitch": 64,
-      "velocity": 76
-    },
-    {
-      "id": "n_d1_655",
-      "trackId": "trk_kitchen_light_extra",
-      "channel": 3,
-      "tick": 35290,
-      "duration": 216,
-      "pitch": 52,
-      "velocity": 61
+      "tick": 35281,
+      "duration": 456,
+      "pitch": 59,
+      "velocity": 66
     },
     {
       "id": "n_d1_660",
@@ -4696,6 +4471,15 @@
       "duration": 240,
       "pitch": 43,
       "velocity": 71
+    },
+    {
+      "id": "n_i2_143",
+      "trackId": "trk_kitchen_light_extra",
+      "channel": 3,
+      "tick": 35292,
+      "duration": 168,
+      "pitch": 59,
+      "velocity": 50
     },
     {
       "id": "n_d1_674",
@@ -4716,15 +4500,6 @@
       "velocity": 60
     },
     {
-      "id": "n_d1_96",
-      "trackId": "trk_kitchen_light_ctr",
-      "channel": 2,
-      "tick": 35518,
-      "duration": 876,
-      "pitch": 52,
-      "velocity": 54
-    },
-    {
       "id": "n_d1_661",
       "trackId": "trk_kitchen_light_bass",
       "channel": 4,
@@ -4732,24 +4507,6 @@
       "duration": 480,
       "pitch": 40,
       "velocity": 75
-    },
-    {
-      "id": "n_d1_88",
-      "trackId": "trk_kitchen_light_lead",
-      "channel": 0,
-      "tick": 35521,
-      "duration": 342,
-      "pitch": 57,
-      "velocity": 77
-    },
-    {
-      "id": "n_d1_656",
-      "trackId": "trk_kitchen_light_extra",
-      "channel": 3,
-      "tick": 35521,
-      "duration": 216,
-      "pitch": 59,
-      "velocity": 67
     },
     {
       "id": "n_d1_675",
@@ -4761,6 +4518,15 @@
       "velocity": 43
     },
     {
+      "id": "n_i2_91",
+      "trackId": "trk_kitchen_light_ctr",
+      "channel": 2,
+      "tick": 35669,
+      "duration": 660,
+      "pitch": 52,
+      "velocity": 49
+    },
+    {
       "id": "n_d1_669",
       "trackId": "trk_kitchen_light_drums",
       "channel": 9,
@@ -4768,6 +4534,15 @@
       "duration": 120,
       "pitch": 38,
       "velocity": 28
+    },
+    {
+      "id": "n_i2_22",
+      "trackId": "trk_kitchen_light_lead",
+      "channel": 0,
+      "tick": 35761,
+      "duration": 456,
+      "pitch": 62,
+      "velocity": 75
     },
     {
       "id": "n_d1_666",
@@ -4788,15 +4563,6 @@
       "velocity": 36
     },
     {
-      "id": "n_d1_89",
-      "trackId": "trk_kitchen_light_lead",
-      "channel": 0,
-      "tick": 35908,
-      "duration": 456,
-      "pitch": 59,
-      "velocity": 84
-    },
-    {
       "id": "n_d1_680",
       "trackId": "trk_kitchen_light_drums",
       "channel": 9,
@@ -4806,13 +4572,13 @@
       "velocity": 28
     },
     {
-      "id": "n_d1_657",
+      "id": "n_i2_144",
       "trackId": "trk_kitchen_light_extra",
       "channel": 3,
       "tick": 35912,
-      "duration": 216,
-      "pitch": 55,
-      "velocity": 58
+      "duration": 168,
+      "pitch": 62,
+      "velocity": 57
     },
     {
       "id": "n_d1_677",
@@ -4842,13 +4608,22 @@
       "velocity": 71
     },
     {
-      "id": "n_d1_658",
+      "id": "n_i2_23",
+      "trackId": "trk_kitchen_light_lead",
+      "channel": 0,
+      "tick": 36240,
+      "duration": 456,
+      "pitch": 55,
+      "velocity": 79
+    },
+    {
+      "id": "n_i2_145",
       "trackId": "trk_kitchen_light_extra",
       "channel": 3,
       "tick": 36251,
-      "duration": 216,
-      "pitch": 52,
-      "velocity": 65
+      "duration": 168,
+      "pitch": 59,
+      "velocity": 45
     },
     {
       "id": "n_d1_678",
@@ -4878,31 +4653,13 @@
       "velocity": 30
     },
     {
-      "id": "n_d1_90",
-      "trackId": "trk_kitchen_light_lead",
-      "channel": 0,
-      "tick": 36480,
-      "duration": 114,
-      "pitch": 61,
-      "velocity": 83
-    },
-    {
-      "id": "n_d1_97",
-      "trackId": "trk_kitchen_light_ctr",
-      "channel": 2,
-      "tick": 36480,
-      "duration": 840,
-      "pitch": 54,
-      "velocity": 59
-    },
-    {
-      "id": "n_d1_681",
+      "id": "n_i2_146",
       "trackId": "trk_kitchen_light_extra",
       "channel": 3,
       "tick": 36480,
-      "duration": 216,
-      "pitch": 50,
-      "velocity": 54
+      "duration": 168,
+      "pitch": 54,
+      "velocity": 51
     },
     {
       "id": "n_d1_687",
@@ -4932,22 +4689,22 @@
       "velocity": 43
     },
     {
-      "id": "n_d1_91",
-      "trackId": "trk_kitchen_light_lead",
-      "channel": 0,
-      "tick": 36631,
-      "duration": 114,
-      "pitch": 59,
-      "velocity": 74
+      "id": "n_i2_92",
+      "trackId": "trk_kitchen_light_ctr",
+      "channel": 2,
+      "tick": 36482,
+      "duration": 960,
+      "pitch": 50,
+      "velocity": 50
     },
     {
-      "id": "n_d1_92",
+      "id": "n_i2_24",
       "trackId": "trk_kitchen_light_lead",
       "channel": 0,
       "tick": 36720,
-      "duration": 228,
-      "pitch": 61,
-      "velocity": 80
+      "duration": 696,
+      "pitch": 57,
+      "velocity": 74
     },
     {
       "id": "n_d1_699",
@@ -4968,13 +4725,13 @@
       "velocity": 27
     },
     {
-      "id": "n_d1_682",
+      "id": "n_i2_147",
       "trackId": "trk_kitchen_light_extra",
       "channel": 3,
-      "tick": 36873,
-      "duration": 216,
-      "pitch": 57,
-      "velocity": 60
+      "tick": 36959,
+      "duration": 168,
+      "pitch": 62,
+      "velocity": 50
     },
     {
       "id": "n_d1_700",
@@ -4986,15 +4743,6 @@
       "velocity": 44
     },
     {
-      "id": "n_d1_93",
-      "trackId": "trk_kitchen_light_lead",
-      "channel": 0,
-      "tick": 36961,
-      "duration": 228,
-      "pitch": 59,
-      "velocity": 73
-    },
-    {
       "id": "n_d1_695",
       "trackId": "trk_kitchen_light_drums",
       "channel": 9,
@@ -5002,15 +4750,6 @@
       "duration": 240,
       "pitch": 38,
       "velocity": 68
-    },
-    {
-      "id": "n_d1_94",
-      "trackId": "trk_kitchen_light_lead",
-      "channel": 0,
-      "tick": 37201,
-      "duration": 228,
-      "pitch": 56,
-      "velocity": 66
     },
     {
       "id": "n_d1_688",
@@ -5031,15 +4770,6 @@
       "velocity": 37
     },
     {
-      "id": "n_d1_683",
-      "trackId": "trk_kitchen_light_extra",
-      "channel": 3,
-      "tick": 37213,
-      "duration": 216,
-      "pitch": 54,
-      "velocity": 55
-    },
-    {
       "id": "n_d1_693",
       "trackId": "trk_kitchen_light_drums",
       "channel": 9,
@@ -5049,22 +4779,22 @@
       "velocity": 62
     },
     {
-      "id": "n_d1_95",
+      "id": "n_i2_25",
       "trackId": "trk_kitchen_light_lead",
       "channel": 0,
-      "tick": 37438,
-      "duration": 684,
-      "pitch": 59,
-      "velocity": 59
+      "tick": 37439,
+      "duration": 228,
+      "pitch": 61,
+      "velocity": 68
     },
     {
-      "id": "n_d1_684",
+      "id": "n_i2_148",
       "trackId": "trk_kitchen_light_extra",
       "channel": 3,
       "tick": 37439,
-      "duration": 216,
-      "pitch": 59,
-      "velocity": 62
+      "duration": 168,
+      "pitch": 57,
+      "velocity": 56
     },
     {
       "id": "n_d1_689",
@@ -5074,15 +4804,6 @@
       "duration": 480,
       "pitch": 38,
       "velocity": 80
-    },
-    {
-      "id": "n_d1_98",
-      "trackId": "trk_kitchen_light_ctr",
-      "channel": 2,
-      "tick": 37442,
-      "duration": 420,
-      "pitch": 57,
-      "velocity": 55
     },
     {
       "id": "n_d1_702",
@@ -5101,6 +4822,15 @@
       "duration": 120,
       "pitch": 38,
       "velocity": 27
+    },
+    {
+      "id": "n_i2_26",
+      "trackId": "trk_kitchen_light_lead",
+      "channel": 0,
+      "tick": 37678,
+      "duration": 360,
+      "pitch": 59,
+      "velocity": 57
     },
     {
       "id": "n_d1_703",
@@ -5130,33 +4860,6 @@
       "velocity": 29
     },
     {
-      "id": "n_d1_685",
-      "trackId": "trk_kitchen_light_extra",
-      "channel": 3,
-      "tick": 37831,
-      "duration": 216,
-      "pitch": 57,
-      "velocity": 55
-    },
-    {
-      "id": "n_d1_99",
-      "trackId": "trk_kitchen_light_ctr",
-      "channel": 2,
-      "tick": 37919,
-      "duration": 420,
-      "pitch": 54,
-      "velocity": 47
-    },
-    {
-      "id": "n_d1_704",
-      "trackId": "trk_kitchen_light_drums",
-      "channel": 9,
-      "tick": 37919,
-      "duration": 120,
-      "pitch": 42,
-      "velocity": 42
-    },
-    {
       "id": "n_d1_690",
       "trackId": "trk_kitchen_light_bass",
       "channel": 4,
@@ -5166,13 +4869,40 @@
       "velocity": 76
     },
     {
-      "id": "n_d1_696",
+      "id": "n_i2_149",
+      "trackId": "trk_kitchen_light_extra",
+      "channel": 3,
+      "tick": 37922,
+      "duration": 168,
+      "pitch": 54,
+      "velocity": 47
+    },
+    {
+      "id": "n_i2_259",
       "trackId": "trk_kitchen_light_drums",
       "channel": 9,
       "tick": 37929,
-      "duration": 240,
-      "pitch": 38,
-      "velocity": 70
+      "duration": 96,
+      "pitch": 37,
+      "velocity": 55
+    },
+    {
+      "id": "n_i2_93",
+      "trackId": "trk_kitchen_light_ctr",
+      "channel": 2,
+      "tick": 38072,
+      "duration": 324,
+      "pitch": 54,
+      "velocity": 52
+    },
+    {
+      "id": "n_i2_260",
+      "trackId": "trk_kitchen_light_drums",
+      "channel": 9,
+      "tick": 38079,
+      "duration": 96,
+      "pitch": 37,
+      "velocity": 34
     },
     {
       "id": "n_d1_691",
@@ -5184,49 +4914,31 @@
       "velocity": 69
     },
     {
-      "id": "n_d1_686",
-      "trackId": "trk_kitchen_light_extra",
-      "channel": 3,
-      "tick": 38172,
-      "duration": 216,
-      "pitch": 54,
-      "velocity": 62
-    },
-    {
-      "id": "n_d1_705",
+      "id": "n_i2_261",
       "trackId": "trk_kitchen_light_drums",
       "channel": 9,
-      "tick": 38173,
-      "duration": 120,
-      "pitch": 42,
-      "velocity": 36
+      "tick": 38182,
+      "duration": 96,
+      "pitch": 38,
+      "velocity": 43
     },
     {
-      "id": "n_d1_100",
+      "id": "n_i2_94",
       "trackId": "trk_kitchen_light_ctr",
       "channel": 2,
       "tick": 38400,
-      "duration": 360,
-      "pitch": 61,
-      "velocity": 55
+      "duration": 456,
+      "pitch": 54,
+      "velocity": 57
     },
     {
-      "id": "n_d1_708",
-      "trackId": "trk_kitchen_light_extra",
-      "channel": 3,
-      "tick": 38401,
-      "duration": 216,
-      "pitch": 52,
-      "velocity": 56
-    },
-    {
-      "id": "n_d1_714",
+      "id": "n_i2_229",
       "trackId": "trk_kitchen_light_bass",
       "channel": 4,
-      "tick": 38401,
-      "duration": 660,
+      "tick": 38402,
+      "duration": 840,
       "pitch": 42,
-      "velocity": 91
+      "velocity": 84
     },
     {
       "id": "n_d1_719",
@@ -5247,6 +4959,15 @@
       "velocity": 45
     },
     {
+      "id": "n_i2_150",
+      "trackId": "trk_kitchen_light_extra",
+      "channel": 3,
+      "tick": 38652,
+      "duration": 168,
+      "pitch": 54,
+      "velocity": 53
+    },
+    {
       "id": "n_d1_727",
       "trackId": "trk_kitchen_light_drums",
       "channel": 9,
@@ -5256,31 +4977,13 @@
       "velocity": 34
     },
     {
-      "id": "n_d1_101",
+      "id": "n_i2_95",
       "trackId": "trk_kitchen_light_ctr",
       "channel": 2,
-      "tick": 38789,
-      "duration": 360,
+      "tick": 38879,
+      "duration": 456,
       "pitch": 57,
-      "velocity": 62
-    },
-    {
-      "id": "n_d1_734",
-      "trackId": "trk_kitchen_light_drums",
-      "channel": 9,
-      "tick": 38791,
-      "duration": 91,
-      "pitch": 42,
-      "velocity": 27
-    },
-    {
-      "id": "n_d1_709",
-      "trackId": "trk_kitchen_light_extra",
-      "channel": 3,
-      "tick": 38792,
-      "duration": 216,
-      "pitch": 57,
-      "velocity": 58
+      "velocity": 63
     },
     {
       "id": "n_d1_728",
@@ -5301,15 +5004,6 @@
       "velocity": 66
     },
     {
-      "id": "n_d1_710",
-      "trackId": "trk_kitchen_light_extra",
-      "channel": 3,
-      "tick": 39131,
-      "duration": 216,
-      "pitch": 54,
-      "velocity": 55
-    },
-    {
       "id": "n_d1_729",
       "trackId": "trk_kitchen_light_drums",
       "channel": 9,
@@ -5319,22 +5013,13 @@
       "velocity": 37
     },
     {
-      "id": "n_d1_102",
-      "trackId": "trk_kitchen_light_ctr",
-      "channel": 2,
-      "tick": 39132,
-      "duration": 240,
-      "pitch": 61,
-      "velocity": 64
-    },
-    {
-      "id": "n_d1_715",
-      "trackId": "trk_kitchen_light_bass",
-      "channel": 4,
-      "tick": 39132,
-      "duration": 240,
-      "pitch": 37,
-      "velocity": 72
+      "id": "n_i2_151",
+      "trackId": "trk_kitchen_light_extra",
+      "channel": 3,
+      "tick": 39134,
+      "duration": 168,
+      "pitch": 57,
+      "velocity": 50
     },
     {
       "id": "n_d1_720",
@@ -5346,6 +5031,15 @@
       "velocity": 60
     },
     {
+      "id": "n_i2_230",
+      "trackId": "trk_kitchen_light_bass",
+      "channel": 4,
+      "tick": 39358,
+      "duration": 540,
+      "pitch": 37,
+      "velocity": 72
+    },
+    {
       "id": "n_d1_730",
       "trackId": "trk_kitchen_light_drums",
       "channel": 9,
@@ -5355,31 +5049,13 @@
       "velocity": 43
     },
     {
-      "id": "n_d1_711",
-      "trackId": "trk_kitchen_light_extra",
-      "channel": 3,
-      "tick": 39359,
-      "duration": 216,
-      "pitch": 61,
-      "velocity": 57
-    },
-    {
-      "id": "n_d1_716",
-      "trackId": "trk_kitchen_light_bass",
-      "channel": 4,
-      "tick": 39361,
-      "duration": 480,
-      "pitch": 45,
-      "velocity": 76
-    },
-    {
-      "id": "n_d1_103",
+      "id": "n_i2_96",
       "trackId": "trk_kitchen_light_ctr",
       "channel": 2,
       "tick": 39362,
-      "duration": 360,
-      "pitch": 54,
-      "velocity": 57
+      "duration": 336,
+      "pitch": 56,
+      "velocity": 60
     },
     {
       "id": "n_d1_724",
@@ -5389,6 +5065,15 @@
       "duration": 120,
       "pitch": 38,
       "velocity": 27
+    },
+    {
+      "id": "n_i2_152",
+      "trackId": "trk_kitchen_light_extra",
+      "channel": 3,
+      "tick": 39611,
+      "duration": 168,
+      "pitch": 61,
+      "velocity": 56
     },
     {
       "id": "n_d1_721",
@@ -5409,31 +5094,13 @@
       "velocity": 32
     },
     {
-      "id": "n_d1_104",
+      "id": "n_i2_97",
       "trackId": "trk_kitchen_light_ctr",
       "channel": 2,
       "tick": 39748,
-      "duration": 480,
-      "pitch": 56,
-      "velocity": 60
-    },
-    {
-      "id": "n_d1_735",
-      "trackId": "trk_kitchen_light_drums",
-      "channel": 9,
-      "tick": 39751,
-      "duration": 88,
-      "pitch": 42,
-      "velocity": 30
-    },
-    {
-      "id": "n_d1_712",
-      "trackId": "trk_kitchen_light_extra",
-      "channel": 3,
-      "tick": 39752,
-      "duration": 216,
-      "pitch": 57,
-      "velocity": 54
+      "duration": 540,
+      "pitch": 54,
+      "velocity": 56
     },
     {
       "id": "n_d1_732",
@@ -5445,15 +5112,6 @@
       "velocity": 45
     },
     {
-      "id": "n_d1_717",
-      "trackId": "trk_kitchen_light_bass",
-      "channel": 4,
-      "tick": 39840,
-      "duration": 240,
-      "pitch": 42,
-      "velocity": 73
-    },
-    {
       "id": "n_d1_723",
       "trackId": "trk_kitchen_light_drums",
       "channel": 9,
@@ -5463,22 +5121,22 @@
       "velocity": 75
     },
     {
-      "id": "n_d1_713",
-      "trackId": "trk_kitchen_light_extra",
-      "channel": 3,
-      "tick": 40091,
-      "duration": 216,
-      "pitch": 54,
-      "velocity": 58
-    },
-    {
-      "id": "n_d1_718",
+      "id": "n_i2_231",
       "trackId": "trk_kitchen_light_bass",
       "channel": 4,
-      "tick": 40092,
-      "duration": 216,
-      "pitch": 36,
-      "velocity": 68
+      "tick": 39988,
+      "duration": 300,
+      "pitch": 45,
+      "velocity": 62
+    },
+    {
+      "id": "n_i2_153",
+      "trackId": "trk_kitchen_light_extra",
+      "channel": 3,
+      "tick": 40090,
+      "duration": 168,
+      "pitch": 57,
+      "velocity": 47
     },
     {
       "id": "n_d1_733",
@@ -5499,13 +5157,13 @@
       "velocity": 29
     },
     {
-      "id": "n_d1_736",
-      "trackId": "trk_kitchen_light_extra",
-      "channel": 3,
+      "id": "n_i2_98",
+      "trackId": "trk_kitchen_light_ctr",
+      "channel": 2,
       "tick": 40320,
-      "duration": 216,
+      "duration": 660,
       "pitch": 51,
-      "velocity": 59
+      "velocity": 58
     },
     {
       "id": "n_d1_742",
@@ -5535,13 +5193,13 @@
       "velocity": 94
     },
     {
-      "id": "n_d1_105",
-      "trackId": "trk_kitchen_light_ctr",
-      "channel": 2,
-      "tick": 40572,
-      "duration": 480,
-      "pitch": 59,
-      "velocity": 59
+      "id": "n_i2_154",
+      "trackId": "trk_kitchen_light_extra",
+      "channel": 3,
+      "tick": 40571,
+      "duration": 168,
+      "pitch": 54,
+      "velocity": 54
     },
     {
       "id": "n_d1_754",
@@ -5551,24 +5209,6 @@
       "duration": 120,
       "pitch": 42,
       "velocity": 32
-    },
-    {
-      "id": "n_d1_737",
-      "trackId": "trk_kitchen_light_extra",
-      "channel": 3,
-      "tick": 40707,
-      "duration": 216,
-      "pitch": 59,
-      "velocity": 61
-    },
-    {
-      "id": "n_d1_761",
-      "trackId": "trk_kitchen_light_drums",
-      "channel": 9,
-      "tick": 40709,
-      "duration": 90,
-      "pitch": 42,
-      "velocity": 26
     },
     {
       "id": "n_d1_755",
@@ -5589,22 +5229,13 @@
       "velocity": 68
     },
     {
-      "id": "n_d1_106",
-      "trackId": "trk_kitchen_light_ctr",
-      "channel": 2,
-      "tick": 41049,
-      "duration": 360,
-      "pitch": 56,
-      "velocity": 56
-    },
-    {
-      "id": "n_d1_738",
+      "id": "n_i2_155",
       "trackId": "trk_kitchen_light_extra",
       "channel": 3,
-      "tick": 41051,
-      "duration": 216,
+      "tick": 41050,
+      "duration": 168,
       "pitch": 57,
-      "velocity": 54
+      "velocity": 49
     },
     {
       "id": "n_d1_756",
@@ -5625,6 +5256,15 @@
       "velocity": 75
     },
     {
+      "id": "n_i2_99",
+      "trackId": "trk_kitchen_light_ctr",
+      "channel": 2,
+      "tick": 41054,
+      "duration": 456,
+      "pitch": 54,
+      "velocity": 61
+    },
+    {
       "id": "n_d1_748",
       "trackId": "trk_kitchen_light_drums",
       "channel": 9,
@@ -5641,15 +5281,6 @@
       "duration": 480,
       "pitch": 39,
       "velocity": 81
-    },
-    {
-      "id": "n_d1_739",
-      "trackId": "trk_kitchen_light_extra",
-      "channel": 3,
-      "tick": 41281,
-      "duration": 216,
-      "pitch": 61,
-      "velocity": 59
     },
     {
       "id": "n_d1_757",
@@ -5670,15 +5301,6 @@
       "velocity": 26
     },
     {
-      "id": "n_d1_107",
-      "trackId": "trk_kitchen_light_ctr",
-      "channel": 2,
-      "tick": 41529,
-      "duration": 660,
-      "pitch": 56,
-      "velocity": 53
-    },
-    {
       "id": "n_d1_758",
       "trackId": "trk_kitchen_light_drums",
       "channel": 9,
@@ -5686,6 +5308,15 @@
       "duration": 120,
       "pitch": 42,
       "velocity": 36
+    },
+    {
+      "id": "n_i2_100",
+      "trackId": "trk_kitchen_light_ctr",
+      "channel": 2,
+      "tick": 41533,
+      "duration": 600,
+      "pitch": 57,
+      "velocity": 53
     },
     {
       "id": "n_d1_749",
@@ -5697,22 +5328,13 @@
       "velocity": 80
     },
     {
-      "id": "n_d1_740",
+      "id": "n_i2_156",
       "trackId": "trk_kitchen_light_extra",
       "channel": 3,
-      "tick": 41667,
-      "duration": 216,
-      "pitch": 59,
-      "velocity": 59
-    },
-    {
-      "id": "n_d1_762",
-      "trackId": "trk_kitchen_light_drums",
-      "channel": 9,
-      "tick": 41669,
-      "duration": 91,
-      "pitch": 42,
-      "velocity": 27
+      "tick": 41534,
+      "duration": 168,
+      "pitch": 61,
+      "velocity": 55
     },
     {
       "id": "n_d1_745",
@@ -5742,6 +5364,15 @@
       "velocity": 74
     },
     {
+      "id": "n_i2_157",
+      "trackId": "trk_kitchen_light_extra",
+      "channel": 3,
+      "tick": 42010,
+      "duration": 168,
+      "pitch": 57,
+      "velocity": 49
+    },
+    {
       "id": "n_d1_746",
       "trackId": "trk_kitchen_light_bass",
       "channel": 4,
@@ -5758,33 +5389,6 @@
       "duration": 120,
       "pitch": 42,
       "velocity": 35
-    },
-    {
-      "id": "n_d1_741",
-      "trackId": "trk_kitchen_light_extra",
-      "channel": 3,
-      "tick": 42014,
-      "duration": 216,
-      "pitch": 57,
-      "velocity": 64
-    },
-    {
-      "id": "n_d1_108",
-      "trackId": "trk_kitchen_light_lead",
-      "channel": 0,
-      "tick": 42240,
-      "duration": 342,
-      "pitch": 64,
-      "velocity": 66
-    },
-    {
-      "id": "n_d1_763",
-      "trackId": "trk_kitchen_light_extra",
-      "channel": 3,
-      "tick": 42240,
-      "duration": 216,
-      "pitch": 53,
-      "velocity": 57
     },
     {
       "id": "n_d1_769",
@@ -5814,6 +5418,33 @@
       "velocity": 45
     },
     {
+      "id": "n_i2_101",
+      "trackId": "trk_kitchen_light_ctr",
+      "channel": 2,
+      "tick": 42241,
+      "duration": 1320,
+      "pitch": 53,
+      "velocity": 51
+    },
+    {
+      "id": "n_i2_27",
+      "trackId": "trk_kitchen_light_lead",
+      "channel": 0,
+      "tick": 42478,
+      "duration": 456,
+      "pitch": 65,
+      "velocity": 61
+    },
+    {
+      "id": "n_i2_158",
+      "trackId": "trk_kitchen_light_extra",
+      "channel": 3,
+      "tick": 42493,
+      "duration": 168,
+      "pitch": 53,
+      "velocity": 52
+    },
+    {
       "id": "n_d1_782",
       "trackId": "trk_kitchen_light_drums",
       "channel": 9,
@@ -5830,24 +5461,6 @@
       "duration": 90,
       "pitch": 42,
       "velocity": 23
-    },
-    {
-      "id": "n_d1_109",
-      "trackId": "trk_kitchen_light_lead",
-      "channel": 0,
-      "tick": 42632,
-      "duration": 342,
-      "pitch": 62,
-      "velocity": 66
-    },
-    {
-      "id": "n_d1_764",
-      "trackId": "trk_kitchen_light_extra",
-      "channel": 3,
-      "tick": 42632,
-      "duration": 216,
-      "pitch": 59,
-      "velocity": 61
     },
     {
       "id": "n_d1_783",
@@ -5868,22 +5481,22 @@
       "velocity": 68
     },
     {
-      "id": "n_d1_110",
+      "id": "n_i2_28",
       "trackId": "trk_kitchen_light_lead",
       "channel": 0,
-      "tick": 42959,
-      "duration": 228,
-      "pitch": 64,
-      "velocity": 73
+      "tick": 42958,
+      "duration": 456,
+      "pitch": 62,
+      "velocity": 67
     },
     {
-      "id": "n_d1_765",
+      "id": "n_i2_159",
       "trackId": "trk_kitchen_light_extra",
       "channel": 3,
-      "tick": 42970,
-      "duration": 216,
+      "tick": 42971,
+      "duration": 168,
       "pitch": 57,
-      "velocity": 57
+      "velocity": 48
     },
     {
       "id": "n_d1_770",
@@ -5913,15 +5526,6 @@
       "velocity": 61
     },
     {
-      "id": "n_d1_766",
-      "trackId": "trk_kitchen_light_extra",
-      "channel": 3,
-      "tick": 43197,
-      "duration": 216,
-      "pitch": 62,
-      "velocity": 66
-    },
-    {
       "id": "n_d1_771",
       "trackId": "trk_kitchen_light_bass",
       "channel": 4,
@@ -5940,24 +5544,6 @@
       "velocity": 45
     },
     {
-      "id": "n_d1_111",
-      "trackId": "trk_kitchen_light_lead",
-      "channel": 0,
-      "tick": 43201,
-      "duration": 342,
-      "pitch": 57,
-      "velocity": 77
-    },
-    {
-      "id": "n_d1_119",
-      "trackId": "trk_kitchen_light_ctr",
-      "channel": 2,
-      "tick": 43203,
-      "duration": 876,
-      "pitch": 52,
-      "velocity": 53
-    },
-    {
       "id": "n_d1_779",
       "trackId": "trk_kitchen_light_drums",
       "channel": 9,
@@ -5965,6 +5551,15 @@
       "duration": 120,
       "pitch": 38,
       "velocity": 29
+    },
+    {
+      "id": "n_i2_29",
+      "trackId": "trk_kitchen_light_lead",
+      "channel": 0,
+      "tick": 43440,
+      "duration": 456,
+      "pitch": 65,
+      "velocity": 78
     },
     {
       "id": "n_d1_776",
@@ -5985,22 +5580,13 @@
       "velocity": 34
     },
     {
-      "id": "n_d1_767",
+      "id": "n_i2_160",
       "trackId": "trk_kitchen_light_extra",
       "channel": 3,
       "tick": 43590,
-      "duration": 216,
-      "pitch": 59,
-      "velocity": 58
-    },
-    {
-      "id": "n_d1_112",
-      "trackId": "trk_kitchen_light_lead",
-      "channel": 0,
-      "tick": 43591,
-      "duration": 456,
-      "pitch": 59,
-      "velocity": 84
+      "duration": 168,
+      "pitch": 62,
+      "velocity": 54
     },
     {
       "id": "n_d1_790",
@@ -6039,13 +5625,22 @@
       "velocity": 72
     },
     {
-      "id": "n_d1_768",
+      "id": "n_i2_30",
+      "trackId": "trk_kitchen_light_lead",
+      "channel": 0,
+      "tick": 43921,
+      "duration": 456,
+      "pitch": 59,
+      "velocity": 80
+    },
+    {
+      "id": "n_i2_161",
       "trackId": "trk_kitchen_light_extra",
       "channel": 3,
       "tick": 43930,
-      "duration": 216,
+      "duration": 168,
       "pitch": 57,
-      "velocity": 63
+      "velocity": 49
     },
     {
       "id": "n_d1_773",
@@ -6075,15 +5670,6 @@
       "velocity": 31
     },
     {
-      "id": "n_d1_791",
-      "trackId": "trk_kitchen_light_extra",
-      "channel": 3,
-      "tick": 44160,
-      "duration": 216,
-      "pitch": 50,
-      "velocity": 53
-    },
-    {
       "id": "n_d1_802",
       "trackId": "trk_kitchen_light_drums",
       "channel": 9,
@@ -6091,15 +5677,6 @@
       "duration": 240,
       "pitch": 36,
       "velocity": 89
-    },
-    {
-      "id": "n_d1_113",
-      "trackId": "trk_kitchen_light_lead",
-      "channel": 0,
-      "tick": 44161,
-      "duration": 114,
-      "pitch": 61,
-      "velocity": 82
     },
     {
       "id": "n_d1_797",
@@ -6120,31 +5697,31 @@
       "velocity": 43
     },
     {
-      "id": "n_d1_120",
+      "id": "n_i2_162",
+      "trackId": "trk_kitchen_light_extra",
+      "channel": 3,
+      "tick": 44162,
+      "duration": 168,
+      "pitch": 56,
+      "velocity": 53
+    },
+    {
+      "id": "n_i2_31",
+      "trackId": "trk_kitchen_light_lead",
+      "channel": 0,
+      "tick": 44400,
+      "duration": 456,
+      "pitch": 61,
+      "velocity": 76
+    },
+    {
+      "id": "n_i2_102",
       "trackId": "trk_kitchen_light_ctr",
       "channel": 2,
-      "tick": 44162,
-      "duration": 840,
-      "pitch": 54,
-      "velocity": 60
-    },
-    {
-      "id": "n_d1_114",
-      "trackId": "trk_kitchen_light_lead",
-      "channel": 0,
-      "tick": 44310,
-      "duration": 114,
-      "pitch": 62,
-      "velocity": 72
-    },
-    {
-      "id": "n_d1_115",
-      "trackId": "trk_kitchen_light_lead",
-      "channel": 0,
-      "tick": 44399,
-      "duration": 228,
-      "pitch": 61,
-      "velocity": 79
+      "tick": 44411,
+      "duration": 960,
+      "pitch": 52,
+      "velocity": 49
     },
     {
       "id": "n_d1_809",
@@ -6154,15 +5731,6 @@
       "duration": 120,
       "pitch": 42,
       "velocity": 37
-    },
-    {
-      "id": "n_d1_792",
-      "trackId": "trk_kitchen_light_extra",
-      "channel": 3,
-      "tick": 44547,
-      "duration": 216,
-      "pitch": 56,
-      "velocity": 60
     },
     {
       "id": "n_d1_816",
@@ -6183,13 +5751,13 @@
       "velocity": 45
     },
     {
-      "id": "n_d1_116",
-      "trackId": "trk_kitchen_light_lead",
-      "channel": 0,
+      "id": "n_i2_163",
+      "trackId": "trk_kitchen_light_extra",
+      "channel": 3,
       "tick": 44641,
-      "duration": 228,
-      "pitch": 61,
-      "velocity": 72
+      "duration": 168,
+      "pitch": 62,
+      "velocity": 51
     },
     {
       "id": "n_d1_805",
@@ -6201,22 +5769,13 @@
       "velocity": 69
     },
     {
-      "id": "n_d1_117",
+      "id": "n_i2_32",
       "trackId": "trk_kitchen_light_lead",
       "channel": 0,
       "tick": 44881,
-      "duration": 228,
-      "pitch": 56,
-      "velocity": 67
-    },
-    {
-      "id": "n_d1_793",
-      "trackId": "trk_kitchen_light_extra",
-      "channel": 3,
-      "tick": 44889,
-      "duration": 216,
-      "pitch": 54,
-      "velocity": 58
+      "duration": 336,
+      "pitch": 62,
+      "velocity": 72
     },
     {
       "id": "n_d1_798",
@@ -6246,6 +5805,15 @@
       "velocity": 59
     },
     {
+      "id": "n_i2_164",
+      "trackId": "trk_kitchen_light_extra",
+      "channel": 3,
+      "tick": 45118,
+      "duration": 168,
+      "pitch": 59,
+      "velocity": 55
+    },
+    {
       "id": "n_d1_812",
       "trackId": "trk_kitchen_light_drums",
       "channel": 9,
@@ -6253,24 +5821,6 @@
       "duration": 120,
       "pitch": 42,
       "velocity": 43
-    },
-    {
-      "id": "n_d1_794",
-      "trackId": "trk_kitchen_light_extra",
-      "channel": 3,
-      "tick": 45119,
-      "duration": 216,
-      "pitch": 61,
-      "velocity": 63
-    },
-    {
-      "id": "n_d1_118",
-      "trackId": "trk_kitchen_light_lead",
-      "channel": 0,
-      "tick": 45120,
-      "duration": 684,
-      "pitch": 61,
-      "velocity": 64
     },
     {
       "id": "n_d1_799",
@@ -6282,13 +5832,13 @@
       "velocity": 80
     },
     {
-      "id": "n_d1_121",
-      "trackId": "trk_kitchen_light_ctr",
-      "channel": 2,
-      "tick": 45122,
-      "duration": 420,
-      "pitch": 56,
-      "velocity": 52
+      "id": "n_i2_33",
+      "trackId": "trk_kitchen_light_lead",
+      "channel": 0,
+      "tick": 45268,
+      "duration": 540,
+      "pitch": 59,
+      "velocity": 60
     },
     {
       "id": "n_d1_807",
@@ -6327,22 +5877,22 @@
       "velocity": 26
     },
     {
-      "id": "n_d1_795",
+      "id": "n_i2_165",
       "trackId": "trk_kitchen_light_extra",
       "channel": 3,
-      "tick": 45510,
-      "duration": 216,
+      "tick": 45599,
+      "duration": 168,
       "pitch": 56,
-      "velocity": 57
+      "velocity": 45
     },
     {
-      "id": "n_d1_122",
-      "trackId": "trk_kitchen_light_ctr",
-      "channel": 2,
-      "tick": 45600,
-      "duration": 420,
-      "pitch": 54,
-      "velocity": 51
+      "id": "n_i2_263",
+      "trackId": "trk_kitchen_light_drums",
+      "channel": 9,
+      "tick": 45599,
+      "duration": 96,
+      "pitch": 42,
+      "velocity": 35
     },
     {
       "id": "n_d1_800",
@@ -6354,40 +5904,22 @@
       "velocity": 75
     },
     {
-      "id": "n_d1_814",
-      "trackId": "trk_kitchen_light_drums",
-      "channel": 9,
-      "tick": 45602,
-      "duration": 120,
-      "pitch": 42,
-      "velocity": 44
-    },
-    {
-      "id": "n_d1_806",
+      "id": "n_i2_262",
       "trackId": "trk_kitchen_light_drums",
       "channel": 9,
       "tick": 45610,
-      "duration": 240,
+      "duration": 96,
       "pitch": 38,
-      "velocity": 75
+      "velocity": 65
     },
     {
-      "id": "n_d1_815",
-      "trackId": "trk_kitchen_light_drums",
-      "channel": 9,
-      "tick": 45851,
-      "duration": 120,
-      "pitch": 42,
-      "velocity": 35
-    },
-    {
-      "id": "n_d1_796",
-      "trackId": "trk_kitchen_light_extra",
-      "channel": 3,
-      "tick": 45852,
-      "duration": 216,
-      "pitch": 54,
-      "velocity": 59
+      "id": "n_i2_103",
+      "trackId": "trk_kitchen_light_ctr",
+      "channel": 2,
+      "tick": 45750,
+      "duration": 312,
+      "pitch": 50,
+      "velocity": 47
     },
     {
       "id": "n_d1_801",
@@ -6399,13 +5931,40 @@
       "velocity": 67
     },
     {
-      "id": "n_d1_123",
-      "trackId": "trk_kitchen_light_lead",
-      "channel": 0,
+      "id": "n_i2_264",
+      "trackId": "trk_kitchen_light_drums",
+      "channel": 9,
+      "tick": 45852,
+      "duration": 96,
+      "pitch": 36,
+      "velocity": 55
+    },
+    {
+      "id": "n_i2_266",
+      "trackId": "trk_kitchen_light_drums",
+      "channel": 9,
+      "tick": 46000,
+      "duration": 96,
+      "pitch": 38,
+      "velocity": 36
+    },
+    {
+      "id": "n_i2_265",
+      "trackId": "trk_kitchen_light_drums",
+      "channel": 9,
+      "tick": 46001,
+      "duration": 96,
+      "pitch": 37,
+      "velocity": 39
+    },
+    {
+      "id": "n_i2_104",
+      "trackId": "trk_kitchen_light_ctr",
+      "channel": 2,
       "tick": 46080,
-      "duration": 342,
-      "pitch": 64,
-      "velocity": 65
+      "duration": 660,
+      "pitch": 54,
+      "velocity": 53
     },
     {
       "id": "n_d1_836",
@@ -6435,13 +5994,13 @@
       "velocity": 89
     },
     {
-      "id": "n_d1_818",
+      "id": "n_i2_166",
       "trackId": "trk_kitchen_light_extra",
       "channel": 3,
-      "tick": 46082,
-      "duration": 216,
-      "pitch": 50,
-      "velocity": 56
+      "tick": 46330,
+      "duration": 168,
+      "pitch": 54,
+      "velocity": 52
     },
     {
       "id": "n_d1_837",
@@ -6462,24 +6021,6 @@
       "velocity": 23
     },
     {
-      "id": "n_d1_124",
-      "trackId": "trk_kitchen_light_lead",
-      "channel": 0,
-      "tick": 46470,
-      "duration": 342,
-      "pitch": 61,
-      "velocity": 70
-    },
-    {
-      "id": "n_d1_819",
-      "trackId": "trk_kitchen_light_extra",
-      "channel": 3,
-      "tick": 46472,
-      "duration": 216,
-      "pitch": 57,
-      "velocity": 58
-    },
-    {
       "id": "n_d1_838",
       "trackId": "trk_kitchen_light_drums",
       "channel": 9,
@@ -6489,6 +6030,15 @@
       "velocity": 44
     },
     {
+      "id": "n_i2_34",
+      "trackId": "trk_kitchen_light_lead",
+      "channel": 0,
+      "tick": 46562,
+      "duration": 348,
+      "pitch": 64,
+      "velocity": 61
+    },
+    {
       "id": "n_d1_832",
       "trackId": "trk_kitchen_light_drums",
       "channel": 9,
@@ -6496,24 +6046,6 @@
       "duration": 240,
       "pitch": 38,
       "velocity": 67
-    },
-    {
-      "id": "n_d1_125",
-      "trackId": "trk_kitchen_light_lead",
-      "channel": 0,
-      "tick": 46799,
-      "duration": 228,
-      "pitch": 64,
-      "velocity": 78
-    },
-    {
-      "id": "n_d1_820",
-      "trackId": "trk_kitchen_light_extra",
-      "channel": 3,
-      "tick": 46810,
-      "duration": 216,
-      "pitch": 54,
-      "velocity": 58
     },
     {
       "id": "n_d1_839",
@@ -6534,6 +6066,33 @@
       "velocity": 70
     },
     {
+      "id": "n_i2_105",
+      "trackId": "trk_kitchen_light_ctr",
+      "channel": 2,
+      "tick": 46813,
+      "duration": 420,
+      "pitch": 52,
+      "velocity": 49
+    },
+    {
+      "id": "n_i2_167",
+      "trackId": "trk_kitchen_light_extra",
+      "channel": 3,
+      "tick": 46814,
+      "duration": 168,
+      "pitch": 57,
+      "velocity": 52
+    },
+    {
+      "id": "n_i2_35",
+      "trackId": "trk_kitchen_light_lead",
+      "channel": 0,
+      "tick": 46950,
+      "duration": 348,
+      "pitch": 61,
+      "velocity": 68
+    },
+    {
       "id": "n_d1_830",
       "trackId": "trk_kitchen_light_drums",
       "channel": 9,
@@ -6541,24 +6100,6 @@
       "duration": 240,
       "pitch": 36,
       "velocity": 63
-    },
-    {
-      "id": "n_d1_126",
-      "trackId": "trk_kitchen_light_lead",
-      "channel": 0,
-      "tick": 47039,
-      "duration": 342,
-      "pitch": 57,
-      "velocity": 85
-    },
-    {
-      "id": "n_d1_821",
-      "trackId": "trk_kitchen_light_extra",
-      "channel": 3,
-      "tick": 47040,
-      "duration": 216,
-      "pitch": 61,
-      "velocity": 59
     },
     {
       "id": "n_d1_826",
@@ -6579,15 +6120,6 @@
       "velocity": 42
     },
     {
-      "id": "n_d1_132",
-      "trackId": "trk_kitchen_light_ctr",
-      "channel": 2,
-      "tick": 47042,
-      "duration": 876,
-      "pitch": 52,
-      "velocity": 54
-    },
-    {
       "id": "n_d1_834",
       "trackId": "trk_kitchen_light_drums",
       "channel": 9,
@@ -6595,6 +6127,15 @@
       "duration": 120,
       "pitch": 38,
       "velocity": 24
+    },
+    {
+      "id": "n_i2_36",
+      "trackId": "trk_kitchen_light_lead",
+      "channel": 0,
+      "tick": 47278,
+      "duration": 228,
+      "pitch": 64,
+      "velocity": 77
     },
     {
       "id": "n_d1_831",
@@ -6615,6 +6156,15 @@
       "velocity": 37
     },
     {
+      "id": "n_i2_106",
+      "trackId": "trk_kitchen_light_ctr",
+      "channel": 2,
+      "tick": 47294,
+      "duration": 600,
+      "pitch": 50,
+      "velocity": 47
+    },
+    {
       "id": "n_d1_845",
       "trackId": "trk_kitchen_light_drums",
       "channel": 9,
@@ -6624,22 +6174,13 @@
       "velocity": 27
     },
     {
-      "id": "n_d1_127",
-      "trackId": "trk_kitchen_light_lead",
-      "channel": 0,
-      "tick": 47430,
-      "duration": 456,
-      "pitch": 59,
-      "velocity": 82
-    },
-    {
-      "id": "n_d1_822",
+      "id": "n_i2_168",
       "trackId": "trk_kitchen_light_extra",
       "channel": 3,
-      "tick": 47430,
-      "duration": 216,
-      "pitch": 57,
-      "velocity": 53
+      "tick": 47432,
+      "duration": 168,
+      "pitch": 61,
+      "velocity": 54
     },
     {
       "id": "n_d1_827",
@@ -6649,6 +6190,15 @@
       "duration": 240,
       "pitch": 38,
       "velocity": 70
+    },
+    {
+      "id": "n_i2_37",
+      "trackId": "trk_kitchen_light_lead",
+      "channel": 0,
+      "tick": 47520,
+      "duration": 348,
+      "pitch": 57,
+      "velocity": 79
     },
     {
       "id": "n_d1_842",
@@ -6669,15 +6219,6 @@
       "velocity": 72
     },
     {
-      "id": "n_d1_823",
-      "trackId": "trk_kitchen_light_extra",
-      "channel": 3,
-      "tick": 47771,
-      "duration": 216,
-      "pitch": 54,
-      "velocity": 59
-    },
-    {
       "id": "n_d1_828",
       "trackId": "trk_kitchen_light_bass",
       "channel": 4,
@@ -6685,6 +6226,15 @@
       "duration": 216,
       "pitch": 38,
       "velocity": 69
+    },
+    {
+      "id": "n_i2_169",
+      "trackId": "trk_kitchen_light_extra",
+      "channel": 3,
+      "tick": 47773,
+      "duration": 168,
+      "pitch": 57,
+      "velocity": 49
     },
     {
       "id": "n_d1_843",
@@ -6696,6 +6246,15 @@
       "velocity": 35
     },
     {
+      "id": "n_i2_38",
+      "trackId": "trk_kitchen_light_lead",
+      "channel": 0,
+      "tick": 47912,
+      "duration": 348,
+      "pitch": 59,
+      "velocity": 73
+    },
+    {
       "id": "n_d1_835",
       "trackId": "trk_kitchen_light_drums",
       "channel": 9,
@@ -6703,15 +6262,6 @@
       "duration": 120,
       "pitch": 37,
       "velocity": 33
-    },
-    {
-      "id": "n_d1_846",
-      "trackId": "trk_kitchen_light_extra",
-      "channel": 3,
-      "tick": 48000,
-      "duration": 216,
-      "pitch": 49,
-      "velocity": 54
     },
     {
       "id": "n_d1_852",
@@ -6741,22 +6291,31 @@
       "velocity": 42
     },
     {
-      "id": "n_d1_128",
-      "trackId": "trk_kitchen_light_lead",
-      "channel": 0,
-      "tick": 48002,
-      "duration": 456,
-      "pitch": 61,
-      "velocity": 85
+      "id": "n_i2_170",
+      "trackId": "trk_kitchen_light_extra",
+      "channel": 3,
+      "tick": 48001,
+      "duration": 168,
+      "pitch": 56,
+      "velocity": 54
     },
     {
-      "id": "n_d1_133",
+      "id": "n_i2_107",
       "trackId": "trk_kitchen_light_ctr",
       "channel": 2,
-      "tick": 48003,
-      "duration": 840,
+      "tick": 48148,
+      "duration": 1440,
       "pitch": 49,
-      "velocity": 59
+      "velocity": 50
+    },
+    {
+      "id": "n_i2_39",
+      "trackId": "trk_kitchen_light_lead",
+      "channel": 0,
+      "tick": 48238,
+      "duration": 576,
+      "pitch": 61,
+      "velocity": 76
     },
     {
       "id": "n_d1_864",
@@ -6777,22 +6336,13 @@
       "velocity": 24
     },
     {
-      "id": "n_d1_847",
+      "id": "n_i2_171",
       "trackId": "trk_kitchen_light_extra",
       "channel": 3,
-      "tick": 48392,
-      "duration": 216,
-      "pitch": 56,
-      "velocity": 62
-    },
-    {
-      "id": "n_d1_129",
-      "trackId": "trk_kitchen_light_lead",
-      "channel": 0,
-      "tick": 48479,
-      "duration": 228,
-      "pitch": 59,
-      "velocity": 77
+      "tick": 48480,
+      "duration": 168,
+      "pitch": 61,
+      "velocity": 49
     },
     {
       "id": "n_d1_865",
@@ -6813,15 +6363,6 @@
       "velocity": 67
     },
     {
-      "id": "n_d1_130",
-      "trackId": "trk_kitchen_light_lead",
-      "channel": 0,
-      "tick": 48722,
-      "duration": 228,
-      "pitch": 56,
-      "velocity": 68
-    },
-    {
       "id": "n_d1_853",
       "trackId": "trk_kitchen_light_bass",
       "channel": 4,
@@ -6829,15 +6370,6 @@
       "duration": 240,
       "pitch": 44,
       "velocity": 75
-    },
-    {
-      "id": "n_d1_848",
-      "trackId": "trk_kitchen_light_extra",
-      "channel": 3,
-      "tick": 48734,
-      "duration": 216,
-      "pitch": 52,
-      "velocity": 59
     },
     {
       "id": "n_d1_866",
@@ -6858,6 +6390,15 @@
       "velocity": 59
     },
     {
+      "id": "n_i2_40",
+      "trackId": "trk_kitchen_light_lead",
+      "channel": 0,
+      "tick": 48872,
+      "duration": 336,
+      "pitch": 59,
+      "velocity": 67
+    },
+    {
       "id": "n_d1_854",
       "trackId": "trk_kitchen_light_bass",
       "channel": 4,
@@ -6876,30 +6417,12 @@
       "velocity": 42
     },
     {
-      "id": "n_d1_131",
-      "trackId": "trk_kitchen_light_lead",
-      "channel": 0,
-      "tick": 48960,
-      "duration": 798,
-      "pitch": 61,
-      "velocity": 59
-    },
-    {
-      "id": "n_d1_849",
+      "id": "n_i2_172",
       "trackId": "trk_kitchen_light_extra",
       "channel": 3,
       "tick": 48960,
-      "duration": 216,
+      "duration": 168,
       "pitch": 59,
-      "velocity": 65
-    },
-    {
-      "id": "n_d1_134",
-      "trackId": "trk_kitchen_light_ctr",
-      "channel": 2,
-      "tick": 48961,
-      "duration": 420,
-      "pitch": 52,
       "velocity": 57
     },
     {
@@ -6910,6 +6433,15 @@
       "duration": 120,
       "pitch": 38,
       "velocity": 29
+    },
+    {
+      "id": "n_i2_41",
+      "trackId": "trk_kitchen_light_lead",
+      "channel": 0,
+      "tick": 49199,
+      "duration": 480,
+      "pitch": 56,
+      "velocity": 57
     },
     {
       "id": "n_d1_868",
@@ -6939,21 +6471,12 @@
       "velocity": 28
     },
     {
-      "id": "n_d1_850",
+      "id": "n_i2_173",
       "trackId": "trk_kitchen_light_extra",
       "channel": 3,
-      "tick": 49351,
-      "duration": 216,
+      "tick": 49439,
+      "duration": 168,
       "pitch": 56,
-      "velocity": 55
-    },
-    {
-      "id": "n_d1_135",
-      "trackId": "trk_kitchen_light_ctr",
-      "channel": 2,
-      "tick": 49438,
-      "duration": 420,
-      "pitch": 49,
       "velocity": 48
     },
     {
@@ -7002,40 +6525,13 @@
       "velocity": 36
     },
     {
-      "id": "n_d1_851",
-      "trackId": "trk_kitchen_light_extra",
-      "channel": 3,
-      "tick": 49693,
-      "duration": 216,
-      "pitch": 52,
-      "velocity": 64
-    },
-    {
-      "id": "n_d1_136",
-      "trackId": "trk_kitchen_light_lead",
-      "channel": 0,
-      "tick": 49920,
-      "duration": 342,
-      "pitch": 64,
-      "velocity": 67
-    },
-    {
-      "id": "n_d1_879",
+      "id": "n_i2_232",
       "trackId": "trk_kitchen_light_bass",
       "channel": 4,
       "tick": 49920,
-      "duration": 660,
+      "duration": 780,
       "pitch": 35,
-      "velocity": 87
-    },
-    {
-      "id": "n_d1_873",
-      "trackId": "trk_kitchen_light_extra",
-      "channel": 3,
-      "tick": 49921,
-      "duration": 216,
-      "pitch": 50,
-      "velocity": 57
+      "velocity": 86
     },
     {
       "id": "n_d1_884",
@@ -7056,6 +6552,15 @@
       "velocity": 45
     },
     {
+      "id": "n_i2_108",
+      "trackId": "trk_kitchen_light_ctr",
+      "channel": 2,
+      "tick": 49922,
+      "duration": 900,
+      "pitch": 50,
+      "velocity": 49
+    },
+    {
       "id": "n_d1_892",
       "trackId": "trk_kitchen_light_drums",
       "channel": 9,
@@ -7065,22 +6570,22 @@
       "velocity": 33
     },
     {
-      "id": "n_d1_137",
-      "trackId": "trk_kitchen_light_lead",
-      "channel": 0,
-      "tick": 50309,
-      "duration": 342,
-      "pitch": 61,
-      "velocity": 72
-    },
-    {
-      "id": "n_d1_874",
+      "id": "n_i2_174",
       "trackId": "trk_kitchen_light_extra",
       "channel": 3,
-      "tick": 50309,
-      "duration": 216,
-      "pitch": 57,
-      "velocity": 66
+      "tick": 50174,
+      "duration": 168,
+      "pitch": 54,
+      "velocity": 54
+    },
+    {
+      "id": "n_i2_42",
+      "trackId": "trk_kitchen_light_lead",
+      "channel": 0,
+      "tick": 50308,
+      "duration": 348,
+      "pitch": 66,
+      "velocity": 63
     },
     {
       "id": "n_d1_899",
@@ -7110,22 +6615,13 @@
       "velocity": 69
     },
     {
-      "id": "n_d1_138",
+      "id": "n_i2_43",
       "trackId": "trk_kitchen_light_lead",
       "channel": 0,
-      "tick": 50641,
-      "duration": 228,
-      "pitch": 64,
-      "velocity": 79
-    },
-    {
-      "id": "n_d1_875",
-      "trackId": "trk_kitchen_light_extra",
-      "channel": 3,
-      "tick": 50651,
-      "duration": 216,
-      "pitch": 54,
-      "velocity": 56
+      "tick": 50638,
+      "duration": 348,
+      "pitch": 62,
+      "velocity": 69
     },
     {
       "id": "n_d1_894",
@@ -7137,11 +6633,20 @@
       "velocity": 34
     },
     {
-      "id": "n_d1_880",
+      "id": "n_i2_175",
+      "trackId": "trk_kitchen_light_extra",
+      "channel": 3,
+      "tick": 50653,
+      "duration": 168,
+      "pitch": 57,
+      "velocity": 48
+    },
+    {
+      "id": "n_i2_233",
       "trackId": "trk_kitchen_light_bass",
       "channel": 4,
-      "tick": 50652,
-      "duration": 240,
+      "tick": 50788,
+      "duration": 480,
       "pitch": 42,
       "velocity": 72
     },
@@ -7155,31 +6660,13 @@
       "velocity": 63
     },
     {
-      "id": "n_d1_145",
+      "id": "n_i2_109",
       "trackId": "trk_kitchen_light_ctr",
       "channel": 2,
-      "tick": 50877,
-      "duration": 876,
-      "pitch": 50,
-      "velocity": 53
-    },
-    {
-      "id": "n_d1_876",
-      "trackId": "trk_kitchen_light_extra",
-      "channel": 3,
       "tick": 50878,
-      "duration": 216,
-      "pitch": 59,
-      "velocity": 66
-    },
-    {
-      "id": "n_d1_139",
-      "trackId": "trk_kitchen_light_lead",
-      "channel": 0,
-      "tick": 50879,
-      "duration": 342,
-      "pitch": 57,
-      "velocity": 83
+      "duration": 840,
+      "pitch": 54,
+      "velocity": 54
     },
     {
       "id": "n_d1_895",
@@ -7191,13 +6678,13 @@
       "velocity": 44
     },
     {
-      "id": "n_d1_881",
-      "trackId": "trk_kitchen_light_bass",
-      "channel": 4,
-      "tick": 50881,
-      "duration": 480,
-      "pitch": 38,
-      "velocity": 78
+      "id": "n_i2_44",
+      "trackId": "trk_kitchen_light_lead",
+      "channel": 0,
+      "tick": 51029,
+      "duration": 228,
+      "pitch": 66,
+      "velocity": 79
     },
     {
       "id": "n_d1_889",
@@ -7227,15 +6714,6 @@
       "velocity": 33
     },
     {
-      "id": "n_d1_877",
-      "trackId": "trk_kitchen_light_extra",
-      "channel": 3,
-      "tick": 51268,
-      "duration": 216,
-      "pitch": 57,
-      "velocity": 57
-    },
-    {
       "id": "n_d1_900",
       "trackId": "trk_kitchen_light_drums",
       "channel": 9,
@@ -7245,103 +6723,94 @@
       "velocity": 31
     },
     {
-      "id": "n_d1_140",
-      "trackId": "trk_kitchen_light_lead",
-      "channel": 0,
+      "id": "n_i2_176",
+      "trackId": "trk_kitchen_light_extra",
+      "channel": 3,
       "tick": 51271,
-      "duration": 456,
-      "pitch": 59,
-      "velocity": 83
+      "duration": 168,
+      "pitch": 62,
+      "velocity": 56
     },
     {
-      "id": "n_d1_882",
+      "id": "n_i2_45",
+      "trackId": "trk_kitchen_light_lead",
+      "channel": 0,
+      "tick": 51272,
+      "duration": 348,
+      "pitch": 59,
+      "velocity": 82
+    },
+    {
+      "id": "n_i2_268",
+      "trackId": "trk_kitchen_light_drums",
+      "channel": 9,
+      "tick": 51358,
+      "duration": 96,
+      "pitch": 42,
+      "velocity": 39
+    },
+    {
+      "id": "n_i2_234",
       "trackId": "trk_kitchen_light_bass",
       "channel": 4,
       "tick": 51359,
-      "duration": 240,
-      "pitch": 35,
-      "velocity": 73
-    },
-    {
-      "id": "n_d1_897",
-      "trackId": "trk_kitchen_light_drums",
-      "channel": 9,
-      "tick": 51361,
-      "duration": 120,
-      "pitch": 42,
-      "velocity": 40
-    },
-    {
-      "id": "n_d1_888",
-      "trackId": "trk_kitchen_light_drums",
-      "channel": 9,
-      "tick": 51368,
-      "duration": 240,
+      "duration": 420,
       "pitch": 38,
       "velocity": 70
     },
     {
-      "id": "n_d1_898",
+      "id": "n_i2_267",
       "trackId": "trk_kitchen_light_drums",
       "channel": 9,
-      "tick": 51610,
-      "duration": 120,
-      "pitch": 42,
-      "velocity": 37
+      "tick": 51368,
+      "duration": 96,
+      "pitch": 38,
+      "velocity": 71
     },
     {
-      "id": "n_d1_883",
-      "trackId": "trk_kitchen_light_bass",
-      "channel": 4,
-      "tick": 51612,
-      "duration": 216,
-      "pitch": 39,
-      "velocity": 67
-    },
-    {
-      "id": "n_d1_878",
-      "trackId": "trk_kitchen_light_extra",
-      "channel": 3,
-      "tick": 51615,
-      "duration": 216,
-      "pitch": 54,
-      "velocity": 65
-    },
-    {
-      "id": "n_d1_890",
-      "trackId": "trk_kitchen_light_drums",
-      "channel": 9,
-      "tick": 51760,
-      "duration": 120,
-      "pitch": 37,
-      "velocity": 29
-    },
-    {
-      "id": "n_d1_141",
+      "id": "n_i2_46",
       "trackId": "trk_kitchen_light_lead",
       "channel": 0,
-      "tick": 51840,
-      "duration": 456,
+      "tick": 51601,
+      "duration": 336,
       "pitch": 61,
-      "velocity": 87
+      "velocity": 76
     },
     {
-      "id": "n_d1_146",
+      "id": "n_i2_177",
+      "trackId": "trk_kitchen_light_extra",
+      "channel": 3,
+      "tick": 51612,
+      "duration": 168,
+      "pitch": 57,
+      "velocity": 48
+    },
+    {
+      "id": "n_i2_269",
+      "trackId": "trk_kitchen_light_drums",
+      "channel": 9,
+      "tick": 51620,
+      "duration": 96,
+      "pitch": 38,
+      "velocity": 38
+    },
+    {
+      "id": "n_i2_110",
       "trackId": "trk_kitchen_light_ctr",
       "channel": 2,
       "tick": 51840,
-      "duration": 840,
+      "duration": 780,
       "pitch": 52,
-      "velocity": 59
+      "velocity": 52
     },
     {
-      "id": "n_d1_901",
-      "trackId": "trk_kitchen_light_extra",
-      "channel": 3,
+      "id": "n_i2_235",
+      "trackId": "trk_kitchen_light_bass",
+      "channel": 4,
       "tick": 51840,
-      "duration": 216,
-      "pitch": 50,
-      "velocity": 57
+      "duration": 720,
+      "pitch": 40,
+      "velocity": 86
     },
     {
       "id": "n_d1_912",
@@ -7353,15 +6822,6 @@
       "velocity": 90
     },
     {
-      "id": "n_d1_907",
-      "trackId": "trk_kitchen_light_bass",
-      "channel": 4,
-      "tick": 51841,
-      "duration": 660,
-      "pitch": 40,
-      "velocity": 89
-    },
-    {
       "id": "n_d1_918",
       "trackId": "trk_kitchen_light_drums",
       "channel": 9,
@@ -7371,6 +6831,24 @@
       "velocity": 46
     },
     {
+      "id": "n_i2_47",
+      "trackId": "trk_kitchen_light_lead",
+      "channel": 0,
+      "tick": 51989,
+      "duration": 576,
+      "pitch": 62,
+      "velocity": 84
+    },
+    {
+      "id": "n_i2_178",
+      "trackId": "trk_kitchen_light_extra",
+      "channel": 3,
+      "tick": 52090,
+      "duration": 168,
+      "pitch": 56,
+      "velocity": 50
+    },
+    {
       "id": "n_d1_919",
       "trackId": "trk_kitchen_light_drums",
       "channel": 9,
@@ -7378,15 +6856,6 @@
       "duration": 120,
       "pitch": 42,
       "velocity": 34
-    },
-    {
-      "id": "n_d1_902",
-      "trackId": "trk_kitchen_light_extra",
-      "channel": 3,
-      "tick": 52229,
-      "duration": 216,
-      "pitch": 56,
-      "velocity": 59
     },
     {
       "id": "n_d1_926",
@@ -7407,15 +6876,6 @@
       "velocity": 45
     },
     {
-      "id": "n_d1_142",
-      "trackId": "trk_kitchen_light_lead",
-      "channel": 0,
-      "tick": 52321,
-      "duration": 228,
-      "pitch": 59,
-      "velocity": 76
-    },
-    {
       "id": "n_d1_915",
       "trackId": "trk_kitchen_light_drums",
       "channel": 9,
@@ -7425,13 +6885,22 @@
       "velocity": 66
     },
     {
-      "id": "n_d1_143",
+      "id": "n_i2_48",
       "trackId": "trk_kitchen_light_lead",
       "channel": 0,
       "tick": 52561,
-      "duration": 114,
-      "pitch": 56,
-      "velocity": 59
+      "duration": 336,
+      "pitch": 59,
+      "velocity": 76
+    },
+    {
+      "id": "n_i2_179",
+      "trackId": "trk_kitchen_light_extra",
+      "channel": 3,
+      "tick": 52570,
+      "duration": 168,
+      "pitch": 59,
+      "velocity": 54
     },
     {
       "id": "n_d1_921",
@@ -7443,22 +6912,13 @@
       "velocity": 35
     },
     {
-      "id": "n_d1_908",
+      "id": "n_i2_236",
       "trackId": "trk_kitchen_light_bass",
       "channel": 4,
-      "tick": 52572,
-      "duration": 240,
-      "pitch": 35,
-      "velocity": 74
-    },
-    {
-      "id": "n_d1_903",
-      "trackId": "trk_kitchen_light_extra",
-      "channel": 3,
       "tick": 52573,
-      "duration": 216,
-      "pitch": 53,
-      "velocity": 53
+      "duration": 360,
+      "pitch": 35,
+      "velocity": 70
     },
     {
       "id": "n_d1_913",
@@ -7470,184 +6930,148 @@
       "velocity": 61
     },
     {
-      "id": "n_d1_144",
-      "trackId": "trk_kitchen_light_lead",
-      "channel": 0,
-      "tick": 52711,
-      "duration": 798,
-      "pitch": 62,
-      "velocity": 61
-    },
-    {
-      "id": "n_d1_147",
+      "id": "n_i2_111",
       "trackId": "trk_kitchen_light_ctr",
       "channel": 2,
-      "tick": 52798,
-      "duration": 420,
-      "pitch": 56,
+      "tick": 52710,
+      "duration": 540,
+      "pitch": 53,
       "velocity": 56
     },
     {
-      "id": "n_d1_909",
-      "trackId": "trk_kitchen_light_bass",
-      "channel": 4,
-      "tick": 52799,
-      "duration": 480,
-      "pitch": 44,
-      "velocity": 81
-    },
-    {
-      "id": "n_d1_904",
-      "trackId": "trk_kitchen_light_extra",
-      "channel": 3,
+      "id": "n_i2_271",
+      "trackId": "trk_kitchen_light_drums",
+      "channel": 9,
       "tick": 52800,
-      "duration": 216,
-      "pitch": 59,
-      "velocity": 62
+      "duration": 96,
+      "pitch": 42,
+      "velocity": 39
     },
     {
-      "id": "n_d1_922",
+      "id": "n_i2_270",
       "trackId": "trk_kitchen_light_drums",
       "channel": 9,
       "tick": 52801,
-      "duration": 120,
-      "pitch": 42,
+      "duration": 96,
+      "pitch": 36,
+      "velocity": 76
+    },
+    {
+      "id": "n_i2_49",
+      "trackId": "trk_kitchen_light_lead",
+      "channel": 0,
+      "tick": 52952,
+      "duration": 540,
+      "pitch": 56,
+      "velocity": 65
+    },
+    {
+      "id": "n_i2_237",
+      "trackId": "trk_kitchen_light_bass",
+      "channel": 4,
+      "tick": 53051,
+      "duration": 360,
+      "pitch": 40,
+      "velocity": 75
+    },
+    {
+      "id": "n_i2_180",
+      "trackId": "trk_kitchen_light_extra",
+      "channel": 3,
+      "tick": 53054,
+      "duration": 168,
+      "pitch": 62,
+      "velocity": 59
+    },
+    {
+      "id": "n_i2_272",
+      "trackId": "trk_kitchen_light_drums",
+      "channel": 9,
+      "tick": 53062,
+      "duration": 96,
+      "pitch": 38,
+      "velocity": 36
+    },
+    {
+      "id": "n_i2_273",
+      "trackId": "trk_kitchen_light_drums",
+      "channel": 9,
+      "tick": 53199,
+      "duration": 96,
+      "pitch": 38,
       "velocity": 40
     },
     {
-      "id": "n_d1_917",
-      "trackId": "trk_kitchen_light_drums",
-      "channel": 9,
-      "tick": 52959,
-      "duration": 120,
-      "pitch": 38,
-      "velocity": 24
-    },
-    {
-      "id": "n_d1_914",
-      "trackId": "trk_kitchen_light_drums",
-      "channel": 9,
-      "tick": 53052,
-      "duration": 240,
-      "pitch": 36,
-      "velocity": 81
-    },
-    {
-      "id": "n_d1_923",
-      "trackId": "trk_kitchen_light_drums",
-      "channel": 9,
-      "tick": 53052,
-      "duration": 120,
-      "pitch": 42,
-      "velocity": 35
-    },
-    {
-      "id": "n_d1_905",
-      "trackId": "trk_kitchen_light_extra",
-      "channel": 3,
-      "tick": 53188,
-      "duration": 216,
-      "pitch": 56,
-      "velocity": 58
-    },
-    {
-      "id": "n_d1_927",
-      "trackId": "trk_kitchen_light_drums",
-      "channel": 9,
-      "tick": 53191,
-      "duration": 89,
-      "pitch": 42,
-      "velocity": 30
-    },
-    {
-      "id": "n_d1_910",
-      "trackId": "trk_kitchen_light_bass",
-      "channel": 4,
-      "tick": 53280,
-      "duration": 240,
-      "pitch": 40,
-      "velocity": 73
-    },
-    {
-      "id": "n_d1_924",
-      "trackId": "trk_kitchen_light_drums",
-      "channel": 9,
-      "tick": 53280,
-      "duration": 120,
-      "pitch": 42,
-      "velocity": 42
-    },
-    {
-      "id": "n_d1_148",
+      "id": "n_i2_112",
       "trackId": "trk_kitchen_light_ctr",
       "channel": 2,
-      "tick": 53281,
-      "duration": 420,
-      "pitch": 52,
-      "velocity": 51
+      "tick": 53279,
+      "duration": 336,
+      "pitch": 56,
+      "velocity": 62
     },
     {
-      "id": "n_d1_916",
+      "id": "n_i2_274",
       "trackId": "trk_kitchen_light_drums",
       "channel": 9,
-      "tick": 53290,
-      "duration": 240,
+      "tick": 53289,
+      "duration": 96,
       "pitch": 38,
-      "velocity": 70
+      "velocity": 57
     },
     {
-      "id": "n_d1_928",
+      "id": "n_i2_275",
       "trackId": "trk_kitchen_light_drums",
       "channel": 9,
-      "tick": 53429,
-      "duration": 120,
+      "tick": 53428,
+      "duration": 96,
       "pitch": 45,
-      "velocity": 44
-    },
-    {
-      "id": "n_d1_906",
-      "trackId": "trk_kitchen_light_extra",
-      "channel": 3,
-      "tick": 53531,
-      "duration": 216,
-      "pitch": 53,
-      "velocity": 61
-    },
-    {
-      "id": "n_d1_925",
-      "trackId": "trk_kitchen_light_drums",
-      "channel": 9,
-      "tick": 53531,
-      "duration": 120,
-      "pitch": 42,
-      "velocity": 35
-    },
-    {
-      "id": "n_d1_911",
-      "trackId": "trk_kitchen_light_bass",
-      "channel": 4,
-      "tick": 53532,
-      "duration": 216,
-      "pitch": 44,
-      "velocity": 69
-    },
-    {
-      "id": "n_d1_929",
-      "trackId": "trk_kitchen_light_drums",
-      "channel": 9,
-      "tick": 53533,
-      "duration": 120,
-      "pitch": 43,
       "velocity": 49
     },
     {
-      "id": "n_d1_930",
+      "id": "n_i2_238",
+      "trackId": "trk_kitchen_light_bass",
+      "channel": 4,
+      "tick": 53430,
+      "duration": 216,
+      "pitch": 44,
+      "velocity": 72
+    },
+    {
+      "id": "n_i2_277",
       "trackId": "trk_kitchen_light_drums",
       "channel": 9,
-      "tick": 53671,
-      "duration": 120,
-      "pitch": 41,
-      "velocity": 59
+      "tick": 53531,
+      "duration": 96,
+      "pitch": 36,
+      "velocity": 65
+    },
+    {
+      "id": "n_i2_181",
+      "trackId": "trk_kitchen_light_extra",
+      "channel": 3,
+      "tick": 53533,
+      "duration": 168,
+      "pitch": 59,
+      "velocity": 60
+    },
+    {
+      "id": "n_i2_276",
+      "trackId": "trk_kitchen_light_drums",
+      "channel": 9,
+      "tick": 53533,
+      "duration": 96,
+      "pitch": 43,
+      "velocity": 56
+    },
+    {
+      "id": "n_i2_50",
+      "trackId": "trk_kitchen_light_lead",
+      "channel": 0,
+      "tick": 53760,
+      "duration": 228,
+      "pitch": 64,
+      "velocity": 63
     },
     {
       "id": "n_d1_931",
@@ -7677,15 +7101,6 @@
       "velocity": 87
     },
     {
-      "id": "n_d1_149",
-      "trackId": "trk_kitchen_light_lead",
-      "channel": 0,
-      "tick": 53762,
-      "duration": 342,
-      "pitch": 64,
-      "velocity": 64
-    },
-    {
       "id": "n_d1_932",
       "trackId": "trk_kitchen_light_comp",
       "channel": 1,
@@ -7713,22 +7128,22 @@
       "velocity": 59
     },
     {
-      "id": "n_d1_940",
-      "trackId": "trk_kitchen_light_extra",
-      "channel": 3,
-      "tick": 54010,
-      "duration": 216,
-      "pitch": 52,
-      "velocity": 53
-    },
-    {
-      "id": "n_d1_150",
+      "id": "n_i2_51",
       "trackId": "trk_kitchen_light_lead",
       "channel": 0,
-      "tick": 54148,
-      "duration": 342,
+      "tick": 53998,
+      "duration": 108,
+      "pitch": 66,
+      "velocity": 56
+    },
+    {
+      "id": "n_i2_52",
+      "trackId": "trk_kitchen_light_lead",
+      "channel": 0,
+      "tick": 54149,
+      "duration": 348,
       "pitch": 61,
-      "velocity": 70
+      "velocity": 66
     },
     {
       "id": "n_d1_949",
@@ -7740,22 +7155,22 @@
       "velocity": 32
     },
     {
-      "id": "n_d1_151",
-      "trackId": "trk_kitchen_light_lead",
-      "channel": 0,
-      "tick": 54480,
-      "duration": 228,
-      "pitch": 64,
-      "velocity": 72
-    },
-    {
-      "id": "n_d1_941",
+      "id": "n_i2_182",
       "trackId": "trk_kitchen_light_extra",
       "channel": 3,
-      "tick": 54628,
-      "duration": 216,
-      "pitch": 59,
-      "velocity": 59
+      "tick": 54241,
+      "duration": 156,
+      "pitch": 56,
+      "velocity": 53
+    },
+    {
+      "id": "n_i2_53",
+      "trackId": "trk_kitchen_light_lead",
+      "channel": 0,
+      "tick": 54479,
+      "duration": 228,
+      "pitch": 64,
+      "velocity": 73
     },
     {
       "id": "n_d1_935",
@@ -7776,13 +7191,13 @@
       "velocity": 69
     },
     {
-      "id": "n_d1_152",
+      "id": "n_i2_54",
       "trackId": "trk_kitchen_light_lead",
       "channel": 0,
       "tick": 54721,
-      "duration": 342,
+      "duration": 348,
       "pitch": 57,
-      "velocity": 79
+      "velocity": 70
     },
     {
       "id": "n_d1_948",
@@ -7792,6 +7207,15 @@
       "duration": 120,
       "pitch": 37,
       "velocity": 51
+    },
+    {
+      "id": "n_i2_183",
+      "trackId": "trk_kitchen_light_extra",
+      "channel": 3,
+      "tick": 54872,
+      "duration": 156,
+      "pitch": 61,
+      "velocity": 54
     },
     {
       "id": "n_d1_936",
@@ -7812,13 +7236,13 @@
       "velocity": 77
     },
     {
-      "id": "n_d1_153",
+      "id": "n_i2_55",
       "trackId": "trk_kitchen_light_lead",
       "channel": 0,
-      "tick": 55111,
+      "tick": 55112,
       "duration": 456,
       "pitch": 59,
-      "velocity": 82
+      "velocity": 78
     },
     {
       "id": "n_d1_950",
@@ -7857,15 +7281,6 @@
       "velocity": 53
     },
     {
-      "id": "n_d1_942",
-      "trackId": "trk_kitchen_light_extra",
-      "channel": 3,
-      "tick": 55449,
-      "duration": 216,
-      "pitch": 56,
-      "velocity": 55
-    },
-    {
       "id": "n_d1_946",
       "trackId": "trk_kitchen_light_bass",
       "channel": 4,
@@ -7875,22 +7290,22 @@
       "velocity": 66
     },
     {
-      "id": "n_d1_154",
+      "id": "n_i2_184",
+      "trackId": "trk_kitchen_light_extra",
+      "channel": 3,
+      "tick": 55454,
+      "duration": 156,
+      "pitch": 59,
+      "velocity": 47
+    },
+    {
+      "id": "n_i2_56",
       "trackId": "trk_kitchen_light_lead",
       "channel": 0,
       "tick": 55680,
-      "duration": 456,
+      "duration": 576,
       "pitch": 61,
-      "velocity": 83
-    },
-    {
-      "id": "n_d1_963",
-      "trackId": "trk_kitchen_light_bass",
-      "channel": 4,
-      "tick": 55680,
-      "duration": 756,
-      "pitch": 44,
-      "velocity": 88
+      "velocity": 82
     },
     {
       "id": "n_d1_967",
@@ -7902,13 +7317,13 @@
       "velocity": 65
     },
     {
-      "id": "n_d1_951",
-      "trackId": "trk_kitchen_light_comp",
-      "channel": 1,
-      "tick": 55682,
-      "duration": 780,
-      "pitch": 49,
-      "velocity": 62
+      "id": "n_i2_239",
+      "trackId": "trk_kitchen_light_bass",
+      "channel": 4,
+      "tick": 55681,
+      "duration": 756,
+      "pitch": 44,
+      "velocity": 87
     },
     {
       "id": "n_d1_952",
@@ -7916,7 +7331,7 @@
       "channel": 1,
       "tick": 55714,
       "duration": 744,
-      "pitch": 52,
+      "pitch": 61,
       "velocity": 61
     },
     {
@@ -7938,22 +7353,13 @@
       "velocity": 63
     },
     {
-      "id": "n_d1_960",
+      "id": "n_i2_185",
       "trackId": "trk_kitchen_light_extra",
       "channel": 3,
-      "tick": 55930,
-      "duration": 216,
-      "pitch": 52,
-      "velocity": 59
-    },
-    {
-      "id": "n_d1_155",
-      "trackId": "trk_kitchen_light_lead",
-      "channel": 0,
-      "tick": 56159,
-      "duration": 228,
+      "tick": 56069,
+      "duration": 156,
       "pitch": 59,
-      "velocity": 72
+      "velocity": 49
     },
     {
       "id": "n_d1_969",
@@ -7965,31 +7371,22 @@
       "velocity": 30
     },
     {
-      "id": "n_d1_961",
-      "trackId": "trk_kitchen_light_extra",
-      "channel": 3,
-      "tick": 56548,
-      "duration": 216,
-      "pitch": 59,
-      "velocity": 61
-    },
-    {
-      "id": "n_d1_156",
+      "id": "n_i2_57",
       "trackId": "trk_kitchen_light_lead",
       "channel": 0,
-      "tick": 56550,
-      "duration": 114,
-      "pitch": 56,
-      "velocity": 57
+      "tick": 56311,
+      "duration": 336,
+      "pitch": 64,
+      "velocity": 76
     },
     {
-      "id": "n_d1_964",
+      "id": "n_i2_240",
       "trackId": "trk_kitchen_light_bass",
       "channel": 4,
       "tick": 56550,
       "duration": 312,
       "pitch": 44,
-      "velocity": 70
+      "velocity": 69
     },
     {
       "id": "n_d1_955",
@@ -8001,40 +7398,58 @@
       "velocity": 51
     },
     {
-      "id": "n_d1_157",
+      "id": "n_i2_58",
       "trackId": "trk_kitchen_light_lead",
       "channel": 0,
-      "tick": 56641,
-      "duration": 684,
-      "pitch": 59,
-      "velocity": 56
+      "tick": 56640,
+      "duration": 228,
+      "pitch": 61,
+      "velocity": 68
     },
     {
-      "id": "n_d1_968",
+      "id": "n_i2_186",
+      "trackId": "trk_kitchen_light_extra",
+      "channel": 3,
+      "tick": 56642,
+      "duration": 156,
+      "pitch": 56,
+      "velocity": 50
+    },
+    {
+      "id": "n_i2_278",
       "trackId": "trk_kitchen_light_drums",
       "channel": 9,
-      "tick": 56650,
-      "duration": 120,
+      "tick": 56647,
+      "duration": 96,
       "pitch": 37,
       "velocity": 48
     },
     {
-      "id": "n_d1_956",
-      "trackId": "trk_kitchen_light_comp",
-      "channel": 1,
-      "tick": 56890,
-      "duration": 229,
-      "pitch": 52,
-      "velocity": 51
+      "id": "n_i2_59",
+      "trackId": "trk_kitchen_light_lead",
+      "channel": 0,
+      "tick": 56881,
+      "duration": 540,
+      "pitch": 59,
+      "velocity": 58
     },
     {
-      "id": "n_d1_965",
+      "id": "n_i2_241",
       "trackId": "trk_kitchen_light_bass",
       "channel": 4,
-      "tick": 56892,
-      "duration": 420,
+      "tick": 56890,
+      "duration": 300,
       "pitch": 44,
-      "velocity": 76
+      "velocity": 72
+    },
+    {
+      "id": "n_i2_279",
+      "trackId": "trk_kitchen_light_drums",
+      "channel": 9,
+      "tick": 56902,
+      "duration": 96,
+      "pitch": 37,
+      "velocity": 32
     },
     {
       "id": "n_d1_957",
@@ -8042,17 +7457,17 @@
       "channel": 1,
       "tick": 57119,
       "duration": 420,
-      "pitch": 52,
+      "pitch": 61,
       "velocity": 51
     },
     {
-      "id": "n_d1_970",
+      "id": "n_i2_280",
       "trackId": "trk_kitchen_light_drums",
       "channel": 9,
-      "tick": 57119,
-      "duration": 120,
-      "pitch": 44,
-      "velocity": 32
+      "tick": 57127,
+      "duration": 96,
+      "pitch": 38,
+      "velocity": 42
     },
     {
       "id": "n_d1_958",
@@ -8073,22 +7488,49 @@
       "velocity": 52
     },
     {
-      "id": "n_d1_966",
-      "trackId": "trk_kitchen_light_bass",
-      "channel": 4,
-      "tick": 57372,
-      "duration": 216,
-      "pitch": 43,
-      "velocity": 70
+      "id": "n_i2_113",
+      "trackId": "trk_kitchen_light_ctr",
+      "channel": 2,
+      "tick": 57269,
+      "duration": 300,
+      "pitch": 47,
+      "velocity": 46
     },
     {
-      "id": "n_d1_962",
+      "id": "n_i2_242",
+      "trackId": "trk_kitchen_light_bass",
+      "channel": 4,
+      "tick": 57269,
+      "duration": 216,
+      "pitch": 43,
+      "velocity": 68
+    },
+    {
+      "id": "n_i2_281",
+      "trackId": "trk_kitchen_light_drums",
+      "channel": 9,
+      "tick": 57371,
+      "duration": 96,
+      "pitch": 45,
+      "velocity": 47
+    },
+    {
+      "id": "n_i2_187",
       "trackId": "trk_kitchen_light_extra",
       "channel": 3,
-      "tick": 57374,
-      "duration": 216,
-      "pitch": 56,
-      "velocity": 55
+      "tick": 57372,
+      "duration": 156,
+      "pitch": 61,
+      "velocity": 46
+    },
+    {
+      "id": "n_i2_282",
+      "trackId": "trk_kitchen_light_drums",
+      "channel": 9,
+      "tick": 57510,
+      "duration": 96,
+      "pitch": 43,
+      "velocity": 53
     },
     {
       "id": "n_d1_158",
@@ -8100,13 +7542,13 @@
       "velocity": 62
     },
     {
-      "id": "n_d1_971",
-      "trackId": "trk_kitchen_light_comp",
-      "channel": 1,
+      "id": "n_i2_114",
+      "trackId": "trk_kitchen_light_ctr",
+      "channel": 2,
       "tick": 57600,
-      "duration": 780,
-      "pitch": 49,
-      "velocity": 63
+      "duration": 840,
+      "pitch": 54,
+      "velocity": 51
     },
     {
       "id": "n_d1_983",
@@ -8141,7 +7583,7 @@
       "channel": 1,
       "tick": 57638,
       "duration": 744,
-      "pitch": 52,
+      "pitch": 61,
       "velocity": 64
     },
     {
@@ -8172,15 +7614,6 @@
       "velocity": 37
     },
     {
-      "id": "n_d1_980",
-      "trackId": "trk_kitchen_light_extra",
-      "channel": 3,
-      "tick": 57853,
-      "duration": 216,
-      "pitch": 52,
-      "velocity": 61
-    },
-    {
       "id": "n_d1_159",
       "trackId": "trk_kitchen_light_lead",
       "channel": 0,
@@ -8188,6 +7621,15 @@
       "duration": 342,
       "pitch": 61,
       "velocity": 68
+    },
+    {
+      "id": "n_i2_188",
+      "trackId": "trk_kitchen_light_extra",
+      "channel": 3,
+      "tick": 58078,
+      "duration": 156,
+      "pitch": 54,
+      "velocity": 52
     },
     {
       "id": "n_d1_996",
@@ -8244,15 +7686,6 @@
       "velocity": 49
     },
     {
-      "id": "n_d1_981",
-      "trackId": "trk_kitchen_light_extra",
-      "channel": 3,
-      "tick": 58470,
-      "duration": 216,
-      "pitch": 57,
-      "velocity": 63
-    },
-    {
       "id": "n_d1_984",
       "trackId": "trk_kitchen_light_bass",
       "channel": 4,
@@ -8271,6 +7704,15 @@
       "velocity": 78
     },
     {
+      "id": "n_i2_115",
+      "trackId": "trk_kitchen_light_ctr",
+      "channel": 2,
+      "tick": 58559,
+      "duration": 840,
+      "pitch": 49,
+      "velocity": 48
+    },
+    {
       "id": "n_d1_998",
       "trackId": "trk_kitchen_light_drums",
       "channel": 9,
@@ -8280,12 +7722,12 @@
       "velocity": 42
     },
     {
-      "id": "n_d1_169",
-      "trackId": "trk_kitchen_light_ctr",
-      "channel": 2,
-      "tick": 58562,
-      "duration": 876,
-      "pitch": 52,
+      "id": "n_i2_189",
+      "trackId": "trk_kitchen_light_extra",
+      "channel": 3,
+      "tick": 58708,
+      "duration": 156,
+      "pitch": 61,
       "velocity": 53
     },
     {
@@ -8316,15 +7758,6 @@
       "velocity": 38
     },
     {
-      "id": "n_d1_976",
-      "trackId": "trk_kitchen_light_comp",
-      "channel": 1,
-      "tick": 58813,
-      "duration": 226,
-      "pitch": 52,
-      "velocity": 53
-    },
-    {
       "id": "n_d1_985",
       "trackId": "trk_kitchen_light_bass",
       "channel": 4,
@@ -8348,7 +7781,7 @@
       "channel": 1,
       "tick": 59039,
       "duration": 420,
-      "pitch": 52,
+      "pitch": 61,
       "velocity": 59
     },
     {
@@ -8388,15 +7821,6 @@
       "velocity": 57
     },
     {
-      "id": "n_d1_982",
-      "trackId": "trk_kitchen_light_extra",
-      "channel": 3,
-      "tick": 59291,
-      "duration": 216,
-      "pitch": 54,
-      "velocity": 58
-    },
-    {
       "id": "n_d1_986",
       "trackId": "trk_kitchen_light_bass",
       "channel": 4,
@@ -8415,6 +7839,15 @@
       "velocity": 38
     },
     {
+      "id": "n_i2_190",
+      "trackId": "trk_kitchen_light_extra",
+      "channel": 3,
+      "tick": 59294,
+      "duration": 156,
+      "pitch": 57,
+      "velocity": 47
+    },
+    {
       "id": "n_d1_993",
       "trackId": "trk_kitchen_light_drums",
       "channel": 9,
@@ -8424,22 +7857,22 @@
       "velocity": 31
     },
     {
-      "id": "n_d1_1002",
-      "trackId": "trk_kitchen_light_comp",
-      "channel": 1,
+      "id": "n_i2_60",
+      "trackId": "trk_kitchen_light_lead",
+      "channel": 0,
       "tick": 59520,
-      "duration": 780,
-      "pitch": 49,
-      "velocity": 58
+      "duration": 456,
+      "pitch": 62,
+      "velocity": 79
     },
     {
-      "id": "n_d1_170",
+      "id": "n_i2_116",
       "trackId": "trk_kitchen_light_ctr",
       "channel": 2,
       "tick": 59520,
-      "duration": 840,
-      "pitch": 54,
-      "velocity": 62
+      "duration": 1320,
+      "pitch": 50,
+      "velocity": 53
     },
     {
       "id": "n_d1_1014",
@@ -8460,15 +7893,6 @@
       "velocity": 45
     },
     {
-      "id": "n_d1_163",
-      "trackId": "trk_kitchen_light_lead",
-      "channel": 0,
-      "tick": 59522,
-      "duration": 114,
-      "pitch": 62,
-      "velocity": 79
-    },
-    {
       "id": "n_d1_1018",
       "trackId": "trk_kitchen_light_drums",
       "channel": 9,
@@ -8483,7 +7907,7 @@
       "channel": 1,
       "tick": 59556,
       "duration": 744,
-      "pitch": 52,
+      "pitch": 61,
       "velocity": 57
     },
     {
@@ -8505,33 +7929,6 @@
       "velocity": 63
     },
     {
-      "id": "n_d1_164",
-      "trackId": "trk_kitchen_light_lead",
-      "channel": 0,
-      "tick": 59669,
-      "duration": 114,
-      "pitch": 61,
-      "velocity": 71
-    },
-    {
-      "id": "n_d1_165",
-      "trackId": "trk_kitchen_light_lead",
-      "channel": 0,
-      "tick": 59761,
-      "duration": 228,
-      "pitch": 62,
-      "velocity": 76
-    },
-    {
-      "id": "n_d1_1011",
-      "trackId": "trk_kitchen_light_extra",
-      "channel": 3,
-      "tick": 59769,
-      "duration": 216,
-      "pitch": 52,
-      "velocity": 53
-    },
-    {
       "id": "n_d1_1026",
       "trackId": "trk_kitchen_light_drums",
       "channel": 9,
@@ -8541,13 +7938,22 @@
       "velocity": 35
     },
     {
-      "id": "n_d1_166",
+      "id": "n_i2_191",
+      "trackId": "trk_kitchen_light_extra",
+      "channel": 3,
+      "tick": 59909,
+      "duration": 156,
+      "pitch": 57,
+      "velocity": 51
+    },
+    {
+      "id": "n_i2_61",
       "trackId": "trk_kitchen_light_lead",
       "channel": 0,
       "tick": 59999,
       "duration": 228,
       "pitch": 61,
-      "velocity": 71
+      "velocity": 74
     },
     {
       "id": "n_d1_1027",
@@ -8568,13 +7974,13 @@
       "velocity": 66
     },
     {
-      "id": "n_d1_167",
+      "id": "n_i2_62",
       "trackId": "trk_kitchen_light_lead",
       "channel": 0,
-      "tick": 60239,
+      "tick": 60238,
       "duration": 228,
       "pitch": 57,
-      "velocity": 66
+      "velocity": 70
     },
     {
       "id": "n_d1_1028",
@@ -8613,24 +8019,6 @@
       "velocity": 63
     },
     {
-      "id": "n_d1_1012",
-      "trackId": "trk_kitchen_light_extra",
-      "channel": 3,
-      "tick": 60393,
-      "duration": 216,
-      "pitch": 57,
-      "velocity": 64
-    },
-    {
-      "id": "n_d1_168",
-      "trackId": "trk_kitchen_light_lead",
-      "channel": 0,
-      "tick": 60479,
-      "duration": 684,
-      "pitch": 61,
-      "velocity": 57
-    },
-    {
       "id": "n_d1_1029",
       "trackId": "trk_kitchen_light_drums",
       "channel": 9,
@@ -8640,13 +8028,22 @@
       "velocity": 46
     },
     {
-      "id": "n_d1_171",
-      "trackId": "trk_kitchen_light_ctr",
-      "channel": 2,
-      "tick": 60482,
-      "duration": 420,
-      "pitch": 57,
-      "velocity": 55
+      "id": "n_i2_63",
+      "trackId": "trk_kitchen_light_lead",
+      "channel": 0,
+      "tick": 60481,
+      "duration": 336,
+      "pitch": 62,
+      "velocity": 65
+    },
+    {
+      "id": "n_i2_192",
+      "trackId": "trk_kitchen_light_extra",
+      "channel": 3,
+      "tick": 60481,
+      "duration": 156,
+      "pitch": 54,
+      "velocity": 50
     },
     {
       "id": "n_d1_1024",
@@ -8676,15 +8073,6 @@
       "velocity": 79
     },
     {
-      "id": "n_d1_1007",
-      "trackId": "trk_kitchen_light_comp",
-      "channel": 1,
-      "tick": 60732,
-      "duration": 229,
-      "pitch": 52,
-      "velocity": 49
-    },
-    {
       "id": "n_d1_1030",
       "trackId": "trk_kitchen_light_drums",
       "channel": 9,
@@ -8694,22 +8082,22 @@
       "velocity": 37
     },
     {
+      "id": "n_i2_64",
+      "trackId": "trk_kitchen_light_lead",
+      "channel": 0,
+      "tick": 60868,
+      "duration": 420,
+      "pitch": 61,
+      "velocity": 55
+    },
+    {
       "id": "n_d1_1008",
       "trackId": "trk_kitchen_light_comp",
       "channel": 1,
       "tick": 60961,
       "duration": 420,
-      "pitch": 52,
+      "pitch": 61,
       "velocity": 52
-    },
-    {
-      "id": "n_d1_172",
-      "trackId": "trk_kitchen_light_ctr",
-      "channel": 2,
-      "tick": 60961,
-      "duration": 420,
-      "pitch": 54,
-      "velocity": 51
     },
     {
       "id": "n_d1_1031",
@@ -8757,40 +8145,31 @@
       "velocity": 69
     },
     {
-      "id": "n_d1_1032",
+      "id": "n_i2_193",
+      "trackId": "trk_kitchen_light_extra",
+      "channel": 3,
+      "tick": 61214,
+      "duration": 156,
+      "pitch": 61,
+      "velocity": 45
+    },
+    {
+      "id": "n_i2_283",
       "trackId": "trk_kitchen_light_drums",
       "channel": 9,
-      "tick": 61212,
-      "duration": 120,
-      "pitch": 42,
+      "tick": 61223,
+      "duration": 96,
+      "pitch": 37,
       "velocity": 38
     },
     {
-      "id": "n_d1_1013",
-      "trackId": "trk_kitchen_light_extra",
-      "channel": 3,
-      "tick": 61213,
-      "duration": 216,
-      "pitch": 54,
-      "velocity": 57
-    },
-    {
-      "id": "n_d1_1021",
+      "id": "n_i2_284",
       "trackId": "trk_kitchen_light_drums",
       "channel": 9,
-      "tick": 61350,
-      "duration": 90,
-      "pitch": 36,
-      "velocity": 42
-    },
-    {
-      "id": "n_d1_173",
-      "trackId": "trk_kitchen_light_ctr",
-      "channel": 2,
-      "tick": 61440,
-      "duration": 360,
-      "pitch": 62,
-      "velocity": 59
+      "tick": 61357,
+      "duration": 96,
+      "pitch": 37,
+      "velocity": 30
     },
     {
       "id": "n_d1_1045",
@@ -8811,13 +8190,13 @@
       "velocity": 90
     },
     {
-      "id": "n_d1_1033",
-      "trackId": "trk_kitchen_light_comp",
-      "channel": 1,
+      "id": "n_i2_117",
+      "trackId": "trk_kitchen_light_ctr",
+      "channel": 2,
       "tick": 61441,
-      "duration": 780,
-      "pitch": 50,
-      "velocity": 60
+      "duration": 576,
+      "pitch": 53,
+      "velocity": 57
     },
     {
       "id": "n_d1_1056",
@@ -8856,15 +8235,6 @@
       "velocity": 57
     },
     {
-      "id": "n_d1_1042",
-      "trackId": "trk_kitchen_light_extra",
-      "channel": 3,
-      "tick": 61691,
-      "duration": 216,
-      "pitch": 53,
-      "velocity": 58
-    },
-    {
       "id": "n_d1_1057",
       "trackId": "trk_kitchen_light_drums",
       "channel": 9,
@@ -8872,15 +8242,6 @@
       "duration": 120,
       "pitch": 42,
       "velocity": 37
-    },
-    {
-      "id": "n_d1_174",
-      "trackId": "trk_kitchen_light_ctr",
-      "channel": 2,
-      "tick": 61832,
-      "duration": 360,
-      "pitch": 59,
-      "velocity": 65
     },
     {
       "id": "n_d1_1058",
@@ -8892,6 +8253,15 @@
       "velocity": 42
     },
     {
+      "id": "n_i2_194",
+      "trackId": "trk_kitchen_light_extra",
+      "channel": 3,
+      "tick": 61920,
+      "duration": 156,
+      "pitch": 57,
+      "velocity": 51
+    },
+    {
       "id": "n_d1_1052",
       "trackId": "trk_kitchen_light_drums",
       "channel": 9,
@@ -8901,6 +8271,15 @@
       "velocity": 66
     },
     {
+      "id": "n_i2_118",
+      "trackId": "trk_kitchen_light_ctr",
+      "channel": 2,
+      "tick": 62069,
+      "duration": 336,
+      "pitch": 57,
+      "velocity": 62
+    },
+    {
       "id": "n_d1_1059",
       "trackId": "trk_kitchen_light_drums",
       "channel": 9,
@@ -8908,15 +8287,6 @@
       "duration": 120,
       "pitch": 42,
       "velocity": 33
-    },
-    {
-      "id": "n_d1_175",
-      "trackId": "trk_kitchen_light_ctr",
-      "channel": 2,
-      "tick": 62173,
-      "duration": 240,
-      "pitch": 62,
-      "velocity": 70
     },
     {
       "id": "n_d1_1046",
@@ -8946,13 +8316,13 @@
       "velocity": 46
     },
     {
-      "id": "n_d1_1043",
-      "trackId": "trk_kitchen_light_extra",
-      "channel": 3,
-      "tick": 62313,
-      "duration": 216,
-      "pitch": 59,
-      "velocity": 58
+      "id": "n_i2_119",
+      "trackId": "trk_kitchen_light_ctr",
+      "channel": 2,
+      "tick": 62398,
+      "duration": 456,
+      "pitch": 50,
+      "velocity": 59
     },
     {
       "id": "n_d1_1060",
@@ -8964,13 +8334,13 @@
       "velocity": 44
     },
     {
-      "id": "n_d1_176",
-      "trackId": "trk_kitchen_light_ctr",
-      "channel": 2,
-      "tick": 62403,
-      "duration": 360,
-      "pitch": 57,
-      "velocity": 56
+      "id": "n_i2_195",
+      "trackId": "trk_kitchen_light_extra",
+      "channel": 3,
+      "tick": 62548,
+      "duration": 156,
+      "pitch": 62,
+      "velocity": 53
     },
     {
       "id": "n_d1_1054",
@@ -9000,15 +8370,6 @@
       "velocity": 34
     },
     {
-      "id": "n_d1_1038",
-      "trackId": "trk_kitchen_light_comp",
-      "channel": 1,
-      "tick": 62652,
-      "duration": 226,
-      "pitch": 53,
-      "velocity": 50
-    },
-    {
       "id": "n_d1_1051",
       "trackId": "trk_kitchen_light_drums",
       "channel": 9,
@@ -9018,15 +8379,6 @@
       "velocity": 75
     },
     {
-      "id": "n_d1_177",
-      "trackId": "trk_kitchen_light_ctr",
-      "channel": 2,
-      "tick": 62788,
-      "duration": 480,
-      "pitch": 57,
-      "velocity": 61
-    },
-    {
       "id": "n_d1_1039",
       "trackId": "trk_kitchen_light_comp",
       "channel": 1,
@@ -9034,6 +8386,15 @@
       "duration": 420,
       "pitch": 53,
       "velocity": 52
+    },
+    {
+      "id": "n_i2_120",
+      "trackId": "trk_kitchen_light_ctr",
+      "channel": 2,
+      "tick": 62880,
+      "duration": 420,
+      "pitch": 53,
+      "velocity": 54
     },
     {
       "id": "n_d1_1062",
@@ -9072,13 +8433,13 @@
       "velocity": 52
     },
     {
-      "id": "n_d1_1044",
+      "id": "n_i2_196",
       "trackId": "trk_kitchen_light_extra",
       "channel": 3,
-      "tick": 63132,
-      "duration": 216,
-      "pitch": 57,
-      "velocity": 54
+      "tick": 63131,
+      "duration": 156,
+      "pitch": 59,
+      "velocity": 47
     },
     {
       "id": "n_d1_1048",
@@ -9108,15 +8469,6 @@
       "velocity": 34
     },
     {
-      "id": "n_d1_1064",
-      "trackId": "trk_kitchen_light_comp",
-      "channel": 1,
-      "tick": 63360,
-      "duration": 780,
-      "pitch": 49,
-      "velocity": 59
-    },
-    {
       "id": "n_d1_1080",
       "trackId": "trk_kitchen_light_drums",
       "channel": 9,
@@ -9144,12 +8496,21 @@
       "velocity": 91
     },
     {
+      "id": "n_i2_121",
+      "trackId": "trk_kitchen_light_ctr",
+      "channel": 2,
+      "tick": 63362,
+      "duration": 780,
+      "pitch": 52,
+      "velocity": 57
+    },
+    {
       "id": "n_d1_1065",
       "trackId": "trk_kitchen_light_comp",
       "channel": 1,
       "tick": 63396,
       "duration": 744,
-      "pitch": 52,
+      "pitch": 61,
       "velocity": 56
     },
     {
@@ -9171,24 +8532,6 @@
       "velocity": 59
     },
     {
-      "id": "n_d1_178",
-      "trackId": "trk_kitchen_light_ctr",
-      "channel": 2,
-      "tick": 63612,
-      "duration": 480,
-      "pitch": 59,
-      "velocity": 60
-    },
-    {
-      "id": "n_d1_1073",
-      "trackId": "trk_kitchen_light_extra",
-      "channel": 3,
-      "tick": 63614,
-      "duration": 216,
-      "pitch": 52,
-      "velocity": 57
-    },
-    {
       "id": "n_d1_1088",
       "trackId": "trk_kitchen_light_drums",
       "channel": 9,
@@ -9196,6 +8539,15 @@
       "duration": 120,
       "pitch": 42,
       "velocity": 32
+    },
+    {
+      "id": "n_i2_197",
+      "trackId": "trk_kitchen_light_extra",
+      "channel": 3,
+      "tick": 63750,
+      "duration": 156,
+      "pitch": 59,
+      "velocity": 49
     },
     {
       "id": "n_d1_1089",
@@ -9214,15 +8566,6 @@
       "duration": 240,
       "pitch": 38,
       "velocity": 71
-    },
-    {
-      "id": "n_d1_179",
-      "trackId": "trk_kitchen_light_ctr",
-      "channel": 2,
-      "tick": 64089,
-      "duration": 360,
-      "pitch": 56,
-      "velocity": 55
     },
     {
       "id": "n_d1_1090",
@@ -9252,6 +8595,15 @@
       "velocity": 61
     },
     {
+      "id": "n_i2_122",
+      "trackId": "trk_kitchen_light_ctr",
+      "channel": 2,
+      "tick": 64230,
+      "duration": 900,
+      "pitch": 49,
+      "velocity": 49
+    },
+    {
       "id": "n_d1_1077",
       "trackId": "trk_kitchen_light_bass",
       "channel": 4,
@@ -9259,15 +8611,6 @@
       "duration": 312,
       "pitch": 37,
       "velocity": 71
-    },
-    {
-      "id": "n_d1_1074",
-      "trackId": "trk_kitchen_light_extra",
-      "channel": 3,
-      "tick": 64232,
-      "duration": 216,
-      "pitch": 59,
-      "velocity": 61
     },
     {
       "id": "n_d1_1091",
@@ -9279,6 +8622,15 @@
       "velocity": 45
     },
     {
+      "id": "n_i2_198",
+      "trackId": "trk_kitchen_light_extra",
+      "channel": 3,
+      "tick": 64321,
+      "duration": 156,
+      "pitch": 56,
+      "velocity": 46
+    },
+    {
       "id": "n_d1_1086",
       "trackId": "trk_kitchen_light_drums",
       "channel": 9,
@@ -9286,24 +8638,6 @@
       "duration": 120,
       "pitch": 38,
       "velocity": 29
-    },
-    {
-      "id": "n_d1_1069",
-      "trackId": "trk_kitchen_light_comp",
-      "channel": 1,
-      "tick": 64571,
-      "duration": 228,
-      "pitch": 52,
-      "velocity": 49
-    },
-    {
-      "id": "n_d1_180",
-      "trackId": "trk_kitchen_light_ctr",
-      "channel": 2,
-      "tick": 64572,
-      "duration": 660,
-      "pitch": 52,
-      "velocity": 52
     },
     {
       "id": "n_d1_1078",
@@ -9347,7 +8681,7 @@
       "channel": 1,
       "tick": 64799,
       "duration": 420,
-      "pitch": 52,
+      "pitch": 61,
       "velocity": 54
     },
     {
@@ -9378,13 +8712,13 @@
       "velocity": 56
     },
     {
-      "id": "n_d1_1075",
+      "id": "n_i2_199",
       "trackId": "trk_kitchen_light_extra",
       "channel": 3,
       "tick": 65052,
-      "duration": 216,
-      "pitch": 56,
-      "velocity": 56
+      "duration": 156,
+      "pitch": 61,
+      "velocity": 45
     },
     {
       "id": "n_d1_1079",
@@ -9412,6 +8746,15 @@
       "duration": 92,
       "pitch": 36,
       "velocity": 40
+    },
+    {
+      "id": "n_i2_123",
+      "trackId": "trk_kitchen_light_ctr",
+      "channel": 2,
+      "tick": 65280,
+      "duration": 1080,
+      "pitch": 50,
+      "velocity": 50
     },
     {
       "id": "n_d1_1107",
@@ -9447,15 +8790,6 @@
       "tick": 65281,
       "duration": 342,
       "pitch": 66,
-      "velocity": 62
-    },
-    {
-      "id": "n_d1_1095",
-      "trackId": "trk_kitchen_light_comp",
-      "channel": 1,
-      "tick": 65281,
-      "duration": 780,
-      "pitch": 50,
       "velocity": 62
     },
     {
@@ -9495,15 +8829,6 @@
       "velocity": 33
     },
     {
-      "id": "n_d1_1104",
-      "trackId": "trk_kitchen_light_extra",
-      "channel": 3,
-      "tick": 65535,
-      "duration": 216,
-      "pitch": 54,
-      "velocity": 57
-    },
-    {
       "id": "n_d1_182",
       "trackId": "trk_kitchen_light_lead",
       "channel": 0,
@@ -9520,6 +8845,15 @@
       "duration": 120,
       "pitch": 42,
       "velocity": 44
+    },
+    {
+      "id": "n_i2_200",
+      "trackId": "trk_kitchen_light_extra",
+      "channel": 3,
+      "tick": 65760,
+      "duration": 156,
+      "pitch": 54,
+      "velocity": 50
     },
     {
       "id": "n_d1_1114",
@@ -9576,15 +8910,6 @@
       "velocity": 68
     },
     {
-      "id": "n_d1_1105",
-      "trackId": "trk_kitchen_light_extra",
-      "channel": 3,
-      "tick": 66153,
-      "duration": 216,
-      "pitch": 59,
-      "velocity": 67
-    },
-    {
       "id": "n_d1_184",
       "trackId": "trk_kitchen_light_lead",
       "channel": 0,
@@ -9594,15 +8919,6 @@
       "velocity": 81
     },
     {
-      "id": "n_d1_190",
-      "trackId": "trk_kitchen_light_ctr",
-      "channel": 2,
-      "tick": 66241,
-      "duration": 876,
-      "pitch": 50,
-      "velocity": 53
-    },
-    {
       "id": "n_d1_1122",
       "trackId": "trk_kitchen_light_drums",
       "channel": 9,
@@ -9610,6 +8926,15 @@
       "duration": 120,
       "pitch": 42,
       "velocity": 42
+    },
+    {
+      "id": "n_i2_201",
+      "trackId": "trk_kitchen_light_extra",
+      "channel": 3,
+      "tick": 66388,
+      "duration": 156,
+      "pitch": 61,
+      "velocity": 54
     },
     {
       "id": "n_d1_1116",
@@ -9630,13 +8955,13 @@
       "velocity": 77
     },
     {
-      "id": "n_d1_1100",
-      "trackId": "trk_kitchen_light_comp",
-      "channel": 1,
+      "id": "n_i2_124",
+      "trackId": "trk_kitchen_light_ctr",
+      "channel": 2,
       "tick": 66493,
-      "duration": 228,
+      "duration": 600,
       "pitch": 54,
-      "velocity": 52
+      "velocity": 48
     },
     {
       "id": "n_d1_1109",
@@ -9711,15 +9036,6 @@
       "velocity": 57
     },
     {
-      "id": "n_d1_1106",
-      "trackId": "trk_kitchen_light_extra",
-      "channel": 3,
-      "tick": 66969,
-      "duration": 216,
-      "pitch": 57,
-      "velocity": 62
-    },
-    {
       "id": "n_d1_1125",
       "trackId": "trk_kitchen_light_drums",
       "channel": 9,
@@ -9738,6 +9054,15 @@
       "velocity": 64
     },
     {
+      "id": "n_i2_202",
+      "trackId": "trk_kitchen_light_extra",
+      "channel": 3,
+      "tick": 66974,
+      "duration": 156,
+      "pitch": 57,
+      "velocity": 48
+    },
+    {
       "id": "n_d1_1117",
       "trackId": "trk_kitchen_light_drums",
       "channel": 9,
@@ -9747,13 +9072,22 @@
       "velocity": 29
     },
     {
-      "id": "n_d1_1126",
-      "trackId": "trk_kitchen_light_comp",
-      "channel": 1,
+      "id": "n_i2_65",
+      "trackId": "trk_kitchen_light_lead",
+      "channel": 0,
       "tick": 67200,
-      "duration": 780,
-      "pitch": 50,
-      "velocity": 63
+      "duration": 456,
+      "pitch": 62,
+      "velocity": 83
+    },
+    {
+      "id": "n_i2_125",
+      "trackId": "trk_kitchen_light_ctr",
+      "channel": 2,
+      "tick": 67200,
+      "duration": 1380,
+      "pitch": 52,
+      "velocity": 51
     },
     {
       "id": "n_d1_1138",
@@ -9772,24 +9106,6 @@
       "duration": 240,
       "pitch": 36,
       "velocity": 94
-    },
-    {
-      "id": "n_d1_186",
-      "trackId": "trk_kitchen_light_lead",
-      "channel": 0,
-      "tick": 67202,
-      "duration": 456,
-      "pitch": 62,
-      "velocity": 86
-    },
-    {
-      "id": "n_d1_191",
-      "trackId": "trk_kitchen_light_ctr",
-      "channel": 2,
-      "tick": 67202,
-      "duration": 840,
-      "pitch": 52,
-      "velocity": 60
     },
     {
       "id": "n_d1_1149",
@@ -9828,15 +9144,6 @@
       "velocity": 58
     },
     {
-      "id": "n_d1_1135",
-      "trackId": "trk_kitchen_light_extra",
-      "channel": 3,
-      "tick": 67450,
-      "duration": 216,
-      "pitch": 54,
-      "velocity": 55
-    },
-    {
       "id": "n_d1_1150",
       "trackId": "trk_kitchen_light_drums",
       "channel": 9,
@@ -9844,6 +9151,15 @@
       "duration": 120,
       "pitch": 42,
       "velocity": 36
+    },
+    {
+      "id": "n_i2_203",
+      "trackId": "trk_kitchen_light_extra",
+      "channel": 3,
+      "tick": 67589,
+      "duration": 156,
+      "pitch": 59,
+      "velocity": 51
     },
     {
       "id": "n_d1_1151",
@@ -9855,13 +9171,13 @@
       "velocity": 42
     },
     {
-      "id": "n_d1_187",
+      "id": "n_i2_66",
       "trackId": "trk_kitchen_light_lead",
       "channel": 0,
       "tick": 67682,
       "duration": 228,
       "pitch": 61,
-      "velocity": 74
+      "velocity": 78
     },
     {
       "id": "n_d1_1146",
@@ -9873,13 +9189,13 @@
       "velocity": 71
     },
     {
-      "id": "n_d1_188",
+      "id": "n_i2_67",
       "trackId": "trk_kitchen_light_lead",
       "channel": 0,
-      "tick": 67921,
+      "tick": 67918,
       "duration": 228,
       "pitch": 57,
-      "velocity": 69
+      "velocity": 70
     },
     {
       "id": "n_d1_1152",
@@ -9900,15 +9216,6 @@
       "velocity": 50
     },
     {
-      "id": "n_d1_1136",
-      "trackId": "trk_kitchen_light_extra",
-      "channel": 3,
-      "tick": 68068,
-      "duration": 216,
-      "pitch": 61,
-      "velocity": 59
-    },
-    {
       "id": "n_d1_1139",
       "trackId": "trk_kitchen_light_bass",
       "channel": 4,
@@ -9927,22 +9234,22 @@
       "velocity": 63
     },
     {
-      "id": "n_d1_192",
-      "trackId": "trk_kitchen_light_ctr",
-      "channel": 2,
-      "tick": 68157,
-      "duration": 420,
-      "pitch": 54,
-      "velocity": 55
+      "id": "n_i2_204",
+      "trackId": "trk_kitchen_light_extra",
+      "channel": 3,
+      "tick": 68159,
+      "duration": 156,
+      "pitch": 56,
+      "velocity": 47
     },
     {
-      "id": "n_d1_189",
+      "id": "n_i2_68",
       "trackId": "trk_kitchen_light_lead",
       "channel": 0,
       "tick": 68160,
-      "duration": 798,
-      "pitch": 61,
-      "velocity": 59
+      "duration": 660,
+      "pitch": 59,
+      "velocity": 58
     },
     {
       "id": "n_d1_1153",
@@ -9961,15 +9268,6 @@
       "duration": 120,
       "pitch": 38,
       "velocity": 25
-    },
-    {
-      "id": "n_d1_1131",
-      "trackId": "trk_kitchen_light_comp",
-      "channel": 1,
-      "tick": 68411,
-      "duration": 231,
-      "pitch": 54,
-      "velocity": 49
     },
     {
       "id": "n_d1_1140",
@@ -9999,24 +9297,6 @@
       "velocity": 34
     },
     {
-      "id": "n_d1_193",
-      "trackId": "trk_kitchen_light_ctr",
-      "channel": 2,
-      "tick": 68641,
-      "duration": 420,
-      "pitch": 52,
-      "velocity": 48
-    },
-    {
-      "id": "n_d1_1155",
-      "trackId": "trk_kitchen_light_drums",
-      "channel": 9,
-      "tick": 68641,
-      "duration": 120,
-      "pitch": 42,
-      "velocity": 43
-    },
-    {
       "id": "n_d1_1132",
       "trackId": "trk_kitchen_light_comp",
       "channel": 1,
@@ -10026,13 +9306,13 @@
       "velocity": 52
     },
     {
-      "id": "n_d1_1147",
+      "id": "n_i2_285",
       "trackId": "trk_kitchen_light_drums",
       "channel": 9,
-      "tick": 68650,
-      "duration": 240,
+      "tick": 68648,
+      "duration": 96,
       "pitch": 38,
-      "velocity": 75
+      "velocity": 67
     },
     {
       "id": "n_d1_1133",
@@ -10053,6 +9333,15 @@
       "velocity": 52
     },
     {
+      "id": "n_i2_286",
+      "trackId": "trk_kitchen_light_drums",
+      "channel": 9,
+      "tick": 68800,
+      "duration": 96,
+      "pitch": 38,
+      "velocity": 31
+    },
+    {
       "id": "n_d1_1141",
       "trackId": "trk_kitchen_light_bass",
       "channel": 4,
@@ -10062,30 +9351,30 @@
       "velocity": 68
     },
     {
-      "id": "n_d1_1156",
+      "id": "n_i2_287",
       "trackId": "trk_kitchen_light_drums",
       "channel": 9,
-      "tick": 68891,
-      "duration": 120,
-      "pitch": 42,
-      "velocity": 35
+      "tick": 68893,
+      "duration": 96,
+      "pitch": 36,
+      "velocity": 62
     },
     {
-      "id": "n_d1_1137",
+      "id": "n_i2_205",
       "trackId": "trk_kitchen_light_extra",
       "channel": 3,
-      "tick": 68892,
-      "duration": 216,
-      "pitch": 56,
-      "velocity": 54
+      "tick": 68894,
+      "duration": 156,
+      "pitch": 61,
+      "velocity": 43
     },
     {
-      "id": "n_d1_1145",
+      "id": "n_i2_288",
       "trackId": "trk_kitchen_light_drums",
       "channel": 9,
-      "tick": 69030,
-      "duration": 90,
-      "pitch": 36,
+      "tick": 69029,
+      "duration": 96,
+      "pitch": 45,
       "velocity": 43
     },
     {
@@ -10107,6 +9396,15 @@
       "velocity": 93
     },
     {
+      "id": "n_i2_69",
+      "trackId": "trk_kitchen_light_lead",
+      "channel": 0,
+      "tick": 69121,
+      "duration": 348,
+      "pitch": 64,
+      "velocity": 61
+    },
+    {
       "id": "n_d1_1169",
       "trackId": "trk_kitchen_light_bass",
       "channel": 4,
@@ -10123,15 +9421,6 @@
       "duration": 120,
       "pitch": 42,
       "velocity": 41
-    },
-    {
-      "id": "n_d1_194",
-      "trackId": "trk_kitchen_light_lead",
-      "channel": 0,
-      "tick": 69122,
-      "duration": 342,
-      "pitch": 64,
-      "velocity": 60
     },
     {
       "id": "n_d1_1158",
@@ -10161,15 +9450,6 @@
       "velocity": 58
     },
     {
-      "id": "n_d1_1166",
-      "trackId": "trk_kitchen_light_extra",
-      "channel": 3,
-      "tick": 69372,
-      "duration": 216,
-      "pitch": 54,
-      "velocity": 53
-    },
-    {
       "id": "n_d1_1181",
       "trackId": "trk_kitchen_light_drums",
       "channel": 9,
@@ -10179,13 +9459,22 @@
       "velocity": 34
     },
     {
-      "id": "n_d1_195",
+      "id": "n_i2_70",
       "trackId": "trk_kitchen_light_lead",
       "channel": 0,
-      "tick": 69511,
-      "duration": 342,
+      "tick": 69512,
+      "duration": 348,
       "pitch": 61,
       "velocity": 65
+    },
+    {
+      "id": "n_i2_206",
+      "trackId": "trk_kitchen_light_extra",
+      "channel": 3,
+      "tick": 69599,
+      "duration": 156,
+      "pitch": 54,
+      "velocity": 50
     },
     {
       "id": "n_d1_1182",
@@ -10206,13 +9495,13 @@
       "velocity": 68
     },
     {
-      "id": "n_d1_196",
+      "id": "n_i2_71",
       "trackId": "trk_kitchen_light_lead",
       "channel": 0,
-      "tick": 69840,
+      "tick": 69841,
       "duration": 228,
       "pitch": 64,
-      "velocity": 70
+      "velocity": 71
     },
     {
       "id": "n_d1_1183",
@@ -10251,13 +9540,13 @@
       "velocity": 71
     },
     {
-      "id": "n_d1_1167",
-      "trackId": "trk_kitchen_light_extra",
-      "channel": 3,
-      "tick": 69993,
-      "duration": 216,
-      "pitch": 61,
-      "velocity": 63
+      "id": "n_i2_72",
+      "trackId": "trk_kitchen_light_lead",
+      "channel": 0,
+      "tick": 70081,
+      "duration": 456,
+      "pitch": 57,
+      "velocity": 75
     },
     {
       "id": "n_d1_1184",
@@ -10269,13 +9558,13 @@
       "velocity": 45
     },
     {
-      "id": "n_d1_197",
-      "trackId": "trk_kitchen_light_lead",
-      "channel": 0,
-      "tick": 70082,
-      "duration": 342,
-      "pitch": 57,
-      "velocity": 74
+      "id": "n_i2_207",
+      "trackId": "trk_kitchen_light_extra",
+      "channel": 3,
+      "tick": 70229,
+      "duration": 156,
+      "pitch": 61,
+      "velocity": 53
     },
     {
       "id": "n_d1_1178",
@@ -10323,15 +9612,6 @@
       "velocity": 48
     },
     {
-      "id": "n_d1_198",
-      "trackId": "trk_kitchen_light_lead",
-      "channel": 0,
-      "tick": 70468,
-      "duration": 456,
-      "pitch": 59,
-      "velocity": 80
-    },
-    {
       "id": "n_d1_1186",
       "trackId": "trk_kitchen_light_drums",
       "channel": 9,
@@ -10348,6 +9628,15 @@
       "duration": 420,
       "pitch": 54,
       "velocity": 49
+    },
+    {
+      "id": "n_i2_73",
+      "trackId": "trk_kitchen_light_lead",
+      "channel": 0,
+      "tick": 70562,
+      "duration": 228,
+      "pitch": 59,
+      "velocity": 72
     },
     {
       "id": "n_d1_1177",
@@ -10377,13 +9666,22 @@
       "velocity": 55
     },
     {
-      "id": "n_d1_1168",
+      "id": "n_i2_74",
+      "trackId": "trk_kitchen_light_lead",
+      "channel": 0,
+      "tick": 70800,
+      "duration": 216,
+      "pitch": 61,
+      "velocity": 77
+    },
+    {
+      "id": "n_i2_208",
       "trackId": "trk_kitchen_light_extra",
       "channel": 3,
-      "tick": 70811,
-      "duration": 216,
+      "tick": 70810,
+      "duration": 156,
       "pitch": 57,
-      "velocity": 56
+      "velocity": 46
     },
     {
       "id": "n_d1_1172",
@@ -10413,13 +9711,13 @@
       "velocity": 28
     },
     {
-      "id": "n_d1_199",
+      "id": "n_i2_75",
       "trackId": "trk_kitchen_light_lead",
       "channel": 0,
       "tick": 71040,
-      "duration": 114,
-      "pitch": 61,
-      "velocity": 80
+      "duration": 456,
+      "pitch": 64,
+      "velocity": 84
     },
     {
       "id": "n_d1_1204",
@@ -10485,24 +9783,6 @@
       "velocity": 61
     },
     {
-      "id": "n_d1_200",
-      "trackId": "trk_kitchen_light_lead",
-      "channel": 0,
-      "tick": 71188,
-      "duration": 114,
-      "pitch": 62,
-      "velocity": 72
-    },
-    {
-      "id": "n_d1_201",
-      "trackId": "trk_kitchen_light_lead",
-      "channel": 0,
-      "tick": 71281,
-      "duration": 228,
-      "pitch": 61,
-      "velocity": 77
-    },
-    {
       "id": "n_d1_1212",
       "trackId": "trk_kitchen_light_drums",
       "channel": 9,
@@ -10512,13 +9792,13 @@
       "velocity": 37
     },
     {
-      "id": "n_d1_1197",
+      "id": "n_i2_209",
       "trackId": "trk_kitchen_light_extra",
       "channel": 3,
-      "tick": 71292,
-      "duration": 216,
-      "pitch": 56,
-      "velocity": 60
+      "tick": 71430,
+      "duration": 156,
+      "pitch": 59,
+      "velocity": 49
     },
     {
       "id": "n_d1_1213",
@@ -10530,13 +9810,13 @@
       "velocity": 41
     },
     {
-      "id": "n_d1_202",
+      "id": "n_i2_76",
       "trackId": "trk_kitchen_light_lead",
       "channel": 0,
-      "tick": 71519,
+      "tick": 71522,
       "duration": 228,
-      "pitch": 59,
-      "velocity": 71
+      "pitch": 61,
+      "velocity": 72
     },
     {
       "id": "n_d1_1208",
@@ -10548,13 +9828,13 @@
       "velocity": 69
     },
     {
-      "id": "n_d1_203",
+      "id": "n_i2_77",
       "trackId": "trk_kitchen_light_lead",
       "channel": 0,
-      "tick": 71758,
-      "duration": 228,
-      "pitch": 56,
-      "velocity": 66
+      "tick": 71760,
+      "duration": 456,
+      "pitch": 59,
+      "velocity": 70
     },
     {
       "id": "n_d1_1214",
@@ -10564,15 +9844,6 @@
       "duration": 120,
       "pitch": 42,
       "velocity": 34
-    },
-    {
-      "id": "n_d1_1198",
-      "trackId": "trk_kitchen_light_extra",
-      "channel": 3,
-      "tick": 71910,
-      "duration": 216,
-      "pitch": 61,
-      "velocity": 64
     },
     {
       "id": "n_d1_1201",
@@ -10602,13 +9873,13 @@
       "velocity": 52
     },
     {
-      "id": "n_d1_204",
-      "trackId": "trk_kitchen_light_lead",
-      "channel": 0,
+      "id": "n_i2_210",
+      "trackId": "trk_kitchen_light_extra",
+      "channel": 3,
       "tick": 72000,
-      "duration": 684,
-      "pitch": 59,
-      "velocity": 60
+      "duration": 156,
+      "pitch": 56,
+      "velocity": 50
     },
     {
       "id": "n_d1_1215",
@@ -10627,6 +9898,15 @@
       "duration": 120,
       "pitch": 38,
       "velocity": 26
+    },
+    {
+      "id": "n_i2_78",
+      "trackId": "trk_kitchen_light_lead",
+      "channel": 0,
+      "tick": 72241,
+      "duration": 540,
+      "pitch": 61,
+      "velocity": 57
     },
     {
       "id": "n_d1_1193",
@@ -10728,13 +10008,13 @@
       "velocity": 35
     },
     {
-      "id": "n_d1_1199",
+      "id": "n_i2_211",
       "trackId": "trk_kitchen_light_extra",
       "channel": 3,
-      "tick": 72735,
-      "duration": 216,
-      "pitch": 59,
-      "velocity": 59
+      "tick": 72732,
+      "duration": 156,
+      "pitch": 61,
+      "velocity": 45
     },
     {
       "id": "n_d1_1207",
@@ -10760,7 +10040,7 @@
       "channel": 1,
       "tick": 72960,
       "duration": 780,
-      "pitch": 50,
+      "pitch": 54,
       "velocity": 62
     },
     {
@@ -10818,15 +10098,6 @@
       "velocity": 62
     },
     {
-      "id": "n_d1_1228",
-      "trackId": "trk_kitchen_light_extra",
-      "channel": 3,
-      "tick": 73213,
-      "duration": 216,
-      "pitch": 57,
-      "velocity": 61
-    },
-    {
       "id": "n_d1_1243",
       "trackId": "trk_kitchen_light_drums",
       "channel": 9,
@@ -10852,6 +10123,24 @@
       "duration": 120,
       "pitch": 42,
       "velocity": 43
+    },
+    {
+      "id": "n_i2_126",
+      "trackId": "trk_kitchen_light_ctr",
+      "channel": 2,
+      "tick": 73441,
+      "duration": 600,
+      "pitch": 54,
+      "velocity": 49
+    },
+    {
+      "id": "n_i2_212",
+      "trackId": "trk_kitchen_light_extra",
+      "channel": 3,
+      "tick": 73441,
+      "duration": 156,
+      "pitch": 54,
+      "velocity": 53
     },
     {
       "id": "n_d1_1238",
@@ -10899,15 +10188,6 @@
       "velocity": 52
     },
     {
-      "id": "n_d1_1229",
-      "trackId": "trk_kitchen_light_extra",
-      "channel": 3,
-      "tick": 73831,
-      "duration": 216,
-      "pitch": 61,
-      "velocity": 64
-    },
-    {
       "id": "n_d1_1232",
       "trackId": "trk_kitchen_light_bass",
       "channel": 4,
@@ -10935,13 +10215,13 @@
       "velocity": 43
     },
     {
-      "id": "n_d1_214",
-      "trackId": "trk_kitchen_light_ctr",
-      "channel": 2,
-      "tick": 73920,
-      "duration": 876,
-      "pitch": 50,
-      "velocity": 52
+      "id": "n_i2_213",
+      "trackId": "trk_kitchen_light_extra",
+      "channel": 3,
+      "tick": 74070,
+      "duration": 156,
+      "pitch": 61,
+      "velocity": 56
     },
     {
       "id": "n_d1_1240",
@@ -10951,15 +10231,6 @@
       "duration": 120,
       "pitch": 38,
       "velocity": 26
-    },
-    {
-      "id": "n_d1_1224",
-      "trackId": "trk_kitchen_light_comp",
-      "channel": 1,
-      "tick": 74171,
-      "duration": 228,
-      "pitch": 57,
-      "velocity": 53
     },
     {
       "id": "n_d1_1247",
@@ -10978,6 +10249,15 @@
       "duration": 240,
       "pitch": 36,
       "velocity": 79
+    },
+    {
+      "id": "n_i2_127",
+      "trackId": "trk_kitchen_light_ctr",
+      "channel": 2,
+      "tick": 74173,
+      "duration": 600,
+      "pitch": 50,
+      "velocity": 53
     },
     {
       "id": "n_d1_1233",
@@ -11052,6 +10332,15 @@
       "velocity": 33
     },
     {
+      "id": "n_i2_214",
+      "trackId": "trk_kitchen_light_extra",
+      "channel": 3,
+      "tick": 74652,
+      "duration": 156,
+      "pitch": 57,
+      "velocity": 48
+    },
+    {
       "id": "n_d1_1234",
       "trackId": "trk_kitchen_light_bass",
       "channel": 4,
@@ -11061,15 +10350,6 @@
       "velocity": 65
     },
     {
-      "id": "n_d1_1230",
-      "trackId": "trk_kitchen_light_extra",
-      "channel": 3,
-      "tick": 74653,
-      "duration": 216,
-      "pitch": 59,
-      "velocity": 58
-    },
-    {
       "id": "n_d1_1241",
       "trackId": "trk_kitchen_light_drums",
       "channel": 9,
@@ -11077,15 +10357,6 @@
       "duration": 120,
       "pitch": 37,
       "velocity": 30
-    },
-    {
-      "id": "n_d1_210",
-      "trackId": "trk_kitchen_light_lead",
-      "channel": 0,
-      "tick": 74880,
-      "duration": 456,
-      "pitch": 61,
-      "velocity": 87
     },
     {
       "id": "n_d1_1266",
@@ -11106,6 +10377,15 @@
       "velocity": 43
     },
     {
+      "id": "n_i2_79",
+      "trackId": "trk_kitchen_light_lead",
+      "channel": 0,
+      "tick": 74881,
+      "duration": 456,
+      "pitch": 61,
+      "velocity": 82
+    },
+    {
       "id": "n_d1_1250",
       "trackId": "trk_kitchen_light_comp",
       "channel": 1,
@@ -11115,22 +10395,22 @@
       "velocity": 57
     },
     {
-      "id": "n_d1_215",
-      "trackId": "trk_kitchen_light_ctr",
-      "channel": 2,
-      "tick": 74881,
-      "duration": 840,
-      "pitch": 52,
-      "velocity": 57
-    },
-    {
-      "id": "n_d1_1262",
+      "id": "n_i2_243",
       "trackId": "trk_kitchen_light_bass",
       "channel": 4,
       "tick": 74881,
-      "duration": 756,
+      "duration": 840,
       "pitch": 45,
-      "velocity": 87
+      "velocity": 84
+    },
+    {
+      "id": "n_i2_128",
+      "trackId": "trk_kitchen_light_ctr",
+      "channel": 2,
+      "tick": 74882,
+      "duration": 840,
+      "pitch": 49,
+      "velocity": 52
     },
     {
       "id": "n_d1_1251",
@@ -11169,22 +10449,13 @@
       "velocity": 38
     },
     {
-      "id": "n_d1_1259",
+      "id": "n_i2_215",
       "trackId": "trk_kitchen_light_extra",
       "channel": 3,
-      "tick": 75133,
-      "duration": 216,
-      "pitch": 57,
-      "velocity": 55
-    },
-    {
-      "id": "n_d1_211",
-      "trackId": "trk_kitchen_light_lead",
-      "channel": 0,
-      "tick": 75360,
-      "duration": 228,
-      "pitch": 59,
-      "velocity": 74
+      "tick": 75272,
+      "duration": 156,
+      "pitch": 54,
+      "velocity": 51
     },
     {
       "id": "n_d1_1275",
@@ -11196,6 +10467,15 @@
       "velocity": 45
     },
     {
+      "id": "n_i2_80",
+      "trackId": "trk_kitchen_light_lead",
+      "channel": 0,
+      "tick": 75362,
+      "duration": 228,
+      "pitch": 57,
+      "velocity": 70
+    },
+    {
       "id": "n_d1_1270",
       "trackId": "trk_kitchen_light_drums",
       "channel": 9,
@@ -11205,13 +10485,13 @@
       "velocity": 67
     },
     {
-      "id": "n_d1_212",
+      "id": "n_i2_81",
       "trackId": "trk_kitchen_light_lead",
       "channel": 0,
-      "tick": 75598,
-      "duration": 228,
-      "pitch": 56,
-      "velocity": 65
+      "tick": 75600,
+      "duration": 336,
+      "pitch": 59,
+      "velocity": 73
     },
     {
       "id": "n_d1_1276",
@@ -11241,67 +10521,67 @@
       "velocity": 64
     },
     {
-      "id": "n_d1_1260",
-      "trackId": "trk_kitchen_light_extra",
-      "channel": 3,
-      "tick": 75749,
-      "duration": 216,
-      "pitch": 61,
-      "velocity": 60
-    },
-    {
-      "id": "n_d1_1263",
+      "id": "n_i2_244",
       "trackId": "trk_kitchen_light_bass",
       "channel": 4,
-      "tick": 75751,
-      "duration": 312,
-      "pitch": 45,
-      "velocity": 73
+      "tick": 75749,
+      "duration": 300,
+      "pitch": 40,
+      "velocity": 65
     },
     {
-      "id": "n_d1_1277",
-      "trackId": "trk_kitchen_light_drums",
-      "channel": 9,
-      "tick": 75839,
-      "duration": 120,
-      "pitch": 42,
-      "velocity": 44
-    },
-    {
-      "id": "n_d1_213",
-      "trackId": "trk_kitchen_light_lead",
-      "channel": 0,
-      "tick": 75842,
-      "duration": 798,
-      "pitch": 57,
-      "velocity": 62
-    },
-    {
-      "id": "n_d1_216",
+      "id": "n_i2_129",
       "trackId": "trk_kitchen_light_ctr",
       "channel": 2,
-      "tick": 75842,
-      "duration": 420,
-      "pitch": 54,
-      "velocity": 54
+      "tick": 75750,
+      "duration": 660,
+      "pitch": 52,
+      "velocity": 46
     },
     {
-      "id": "n_d1_1272",
+      "id": "n_i2_289",
       "trackId": "trk_kitchen_light_drums",
       "channel": 9,
-      "tick": 75998,
-      "duration": 120,
-      "pitch": 38,
-      "velocity": 26
+      "tick": 75841,
+      "duration": 96,
+      "pitch": 42,
+      "velocity": 34
     },
     {
-      "id": "n_d1_1268",
+      "id": "n_i2_216",
+      "trackId": "trk_kitchen_light_extra",
+      "channel": 3,
+      "tick": 75990,
+      "duration": 156,
+      "pitch": 57,
+      "velocity": 46
+    },
+    {
+      "id": "n_i2_82",
+      "trackId": "trk_kitchen_light_lead",
+      "channel": 0,
+      "tick": 75992,
+      "duration": 540,
+      "pitch": 57,
+      "velocity": 57
+    },
+    {
+      "id": "n_i2_245",
+      "trackId": "trk_kitchen_light_bass",
+      "channel": 4,
+      "tick": 76090,
+      "duration": 540,
+      "pitch": 45,
+      "velocity": 64
+    },
+    {
+      "id": "n_i2_290",
       "trackId": "trk_kitchen_light_drums",
       "channel": 9,
-      "tick": 76091,
-      "duration": 240,
+      "tick": 76090,
+      "duration": 96,
       "pitch": 36,
-      "velocity": 79
+      "velocity": 65
     },
     {
       "id": "n_d1_1255",
@@ -11313,139 +10593,31 @@
       "velocity": 51
     },
     {
-      "id": "n_d1_1264",
-      "trackId": "trk_kitchen_light_bass",
-      "channel": 4,
-      "tick": 76092,
-      "duration": 420,
-      "pitch": 40,
-      "velocity": 78
-    },
-    {
-      "id": "n_d1_1278",
+      "id": "n_i2_291",
       "trackId": "trk_kitchen_light_drums",
       "channel": 9,
-      "tick": 76092,
-      "duration": 120,
-      "pitch": 42,
-      "velocity": 37
+      "tick": 76320,
+      "duration": 96,
+      "pitch": 45,
+      "velocity": 45
     },
     {
-      "id": "n_d1_217",
+      "id": "n_i2_292",
+      "trackId": "trk_kitchen_light_drums",
+      "channel": 9,
+      "tick": 76573,
+      "duration": 96,
+      "pitch": 41,
+      "velocity": 43
+    },
+    {
+      "id": "n_i2_130",
       "trackId": "trk_kitchen_light_ctr",
       "channel": 2,
-      "tick": 76319,
-      "duration": 420,
-      "pitch": 52,
-      "velocity": 48
-    },
-    {
-      "id": "n_d1_1279",
-      "trackId": "trk_kitchen_light_drums",
-      "channel": 9,
-      "tick": 76319,
-      "duration": 120,
-      "pitch": 42,
-      "velocity": 44
-    },
-    {
-      "id": "n_d1_1256",
-      "trackId": "trk_kitchen_light_comp",
-      "channel": 1,
-      "tick": 76320,
-      "duration": 420,
-      "pitch": 57,
-      "velocity": 52
-    },
-    {
-      "id": "n_d1_1271",
-      "trackId": "trk_kitchen_light_drums",
-      "channel": 9,
-      "tick": 76327,
-      "duration": 240,
-      "pitch": 38,
-      "velocity": 73
-    },
-    {
-      "id": "n_d1_1257",
-      "trackId": "trk_kitchen_light_comp",
-      "channel": 1,
-      "tick": 76338,
-      "duration": 402,
-      "pitch": 59,
-      "velocity": 49
-    },
-    {
-      "id": "n_d1_1258",
-      "trackId": "trk_kitchen_light_comp",
-      "channel": 1,
-      "tick": 76357,
-      "duration": 384,
-      "pitch": 61,
-      "velocity": 54
-    },
-    {
-      "id": "n_d1_1281",
-      "trackId": "trk_kitchen_light_drums",
-      "channel": 9,
-      "tick": 76470,
-      "duration": 120,
-      "pitch": 45,
-      "velocity": 46
-    },
-    {
-      "id": "n_d1_1265",
-      "trackId": "trk_kitchen_light_bass",
-      "channel": 4,
-      "tick": 76571,
-      "duration": 216,
-      "pitch": 39,
-      "velocity": 66
-    },
-    {
-      "id": "n_d1_1280",
-      "trackId": "trk_kitchen_light_drums",
-      "channel": 9,
-      "tick": 76572,
-      "duration": 120,
-      "pitch": 42,
-      "velocity": 37
-    },
-    {
-      "id": "n_d1_1261",
-      "trackId": "trk_kitchen_light_extra",
-      "channel": 3,
-      "tick": 76573,
-      "duration": 216,
-      "pitch": 59,
-      "velocity": 59
-    },
-    {
-      "id": "n_d1_1282",
-      "trackId": "trk_kitchen_light_drums",
-      "channel": 9,
-      "tick": 76573,
-      "duration": 120,
-      "pitch": 43,
-      "velocity": 50
-    },
-    {
-      "id": "n_d1_1283",
-      "trackId": "trk_kitchen_light_drums",
-      "channel": 9,
-      "tick": 76710,
-      "duration": 120,
-      "pitch": 41,
-      "velocity": 55
-    },
-    {
-      "id": "n_d1_1269",
-      "trackId": "trk_kitchen_light_drums",
-      "channel": 9,
-      "tick": 76711,
-      "duration": 120,
-      "pitch": 36,
-      "velocity": 44
+      "tick": 76800,
+      "duration": 1800,
+      "pitch": 53,
+      "velocity": 43
     },
     {
       "id": "n_d1_1284",
@@ -11473,15 +10645,6 @@
       "duration": 342,
       "pitch": 64,
       "velocity": 54
-    },
-    {
-      "id": "n_d1_227",
-      "trackId": "trk_kitchen_light_ctr",
-      "channel": 2,
-      "tick": 76803,
-      "duration": 1800,
-      "pitch": 52,
-      "velocity": 45
     },
     {
       "id": "n_d1_1285",
@@ -11556,13 +10719,13 @@
       "velocity": 54
     },
     {
-      "id": "n_d1_223",
+      "id": "n_i2_83",
       "trackId": "trk_kitchen_light_lead",
       "channel": 0,
       "tick": 78720,
-      "duration": 456,
+      "duration": 576,
       "pitch": 61,
-      "velocity": 75
+      "velocity": 70
     },
     {
       "id": "n_d1_1290",
@@ -11574,13 +10737,13 @@
       "velocity": 47
     },
     {
-      "id": "n_d1_228",
+      "id": "n_i2_131",
       "trackId": "trk_kitchen_light_ctr",
       "channel": 2,
       "tick": 78720,
       "duration": 1860,
       "pitch": 52,
-      "velocity": 36
+      "velocity": 37
     },
     {
       "id": "n_d1_1297",
@@ -11619,31 +10782,22 @@
       "velocity": 53
     },
     {
-      "id": "n_d1_224",
+      "id": "n_i2_84",
       "trackId": "trk_kitchen_light_lead",
       "channel": 0,
-      "tick": 79200,
-      "duration": 228,
+      "tick": 79351,
+      "duration": 336,
       "pitch": 59,
-      "velocity": 65
+      "velocity": 60
     },
     {
-      "id": "n_d1_225",
+      "id": "n_i2_85",
       "trackId": "trk_kitchen_light_lead",
       "channel": 0,
-      "tick": 79590,
-      "duration": 114,
+      "tick": 79679,
+      "duration": 780,
       "pitch": 56,
       "velocity": 47
-    },
-    {
-      "id": "n_d1_226",
-      "trackId": "trk_kitchen_light_lead",
-      "channel": 0,
-      "tick": 79678,
-      "duration": 684,
-      "pitch": 59,
-      "velocity": 48
     },
     {
       "id": "n_d1_1298",
@@ -11691,6 +10845,15 @@
       "velocity": 52
     },
     {
+      "id": "n_i2_132",
+      "trackId": "trk_kitchen_light_ctr",
+      "channel": 2,
+      "tick": 80640,
+      "duration": 1860,
+      "pitch": 50,
+      "velocity": 34
+    },
+    {
       "id": "n_d1_1303",
       "trackId": "trk_kitchen_light_bass",
       "channel": 4,
@@ -11707,15 +10870,6 @@
       "duration": 1200,
       "pitch": 50,
       "velocity": 50
-    },
-    {
-      "id": "n_d1_238",
-      "trackId": "trk_kitchen_light_ctr",
-      "channel": 2,
-      "tick": 80641,
-      "duration": 1800,
-      "pitch": 50,
-      "velocity": 38
     },
     {
       "id": "n_d1_1300",
@@ -11790,31 +10944,31 @@
       "velocity": 52
     },
     {
-      "id": "n_d1_1305",
+      "id": "n_i2_220",
       "trackId": "trk_kitchen_light_comp",
       "channel": 1,
       "tick": 82560,
       "duration": 1920,
       "pitch": 54,
-      "velocity": 41
+      "velocity": 36
     },
     {
-      "id": "n_d1_239",
+      "id": "n_i2_133",
       "trackId": "trk_kitchen_light_ctr",
       "channel": 2,
       "tick": 82560,
-      "duration": 1860,
-      "pitch": 52,
-      "velocity": 29
+      "duration": 1896,
+      "pitch": 49,
+      "velocity": 28
     },
     {
       "id": "n_d1_1309",
       "trackId": "trk_kitchen_light_bass",
       "channel": 4,
       "tick": 82560,
-      "duration": 1860,
+      "duration": 1920,
       "pitch": 45,
-      "velocity": 61
+      "velocity": 53
     },
     {
       "id": "n_d1_234",
@@ -11826,31 +10980,31 @@
       "velocity": 69
     },
     {
-      "id": "n_d1_1306",
+      "id": "n_i2_221",
       "trackId": "trk_kitchen_light_comp",
       "channel": 1,
-      "tick": 82615,
-      "duration": 1865,
+      "tick": 82620,
+      "duration": 1860,
       "pitch": 57,
-      "velocity": 39
+      "velocity": 33
     },
     {
-      "id": "n_d1_1307",
+      "id": "n_i2_222",
       "trackId": "trk_kitchen_light_comp",
       "channel": 1,
-      "tick": 82668,
-      "duration": 1812,
+      "tick": 82680,
+      "duration": 1800,
       "pitch": 59,
-      "velocity": 35
+      "velocity": 30
     },
     {
-      "id": "n_d1_1308",
+      "id": "n_i2_223",
       "trackId": "trk_kitchen_light_comp",
       "channel": 1,
-      "tick": 82722,
-      "duration": 1758,
+      "tick": 82740,
+      "duration": 1740,
       "pitch": 61,
-      "velocity": 39
+      "velocity": 28
     },
     {
       "id": "n_d1_235",

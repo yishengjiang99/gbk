@@ -41,9 +41,19 @@ All three drafts passed with 100. The drafts script selected d1 by its tie rule.
 ## Gate findings for the winner
 PASS 100; no hard failures and no warnings. −16.3 LUFS, −1.5 dBTP, low band 0.817 (minimum 0.60), centroid 718 Hz (maximum 1550 Hz), 0% note-time at or above C5, lead velocity SD 9.4. Rendered and mastered only with scripts/artist-render.ts; MP3 encoded directly from that render.
 
-## Ideas for Iteration 2
-1. Give the B section a more contrasting melodic answer: longer clarinet phrases or a phrase that starts on a different beat, while keeping the E4–C#4–E4 shape recognizable.
-2. Rewrite a few slightly mechanical second-bar endings, especially the repeated C#4 in bar 23, and make the cello lines more conversational instead of following a similar pattern each time.
-3. Separate the middle register: soft piano, cello and pizzicato currently overlap around C#3–D4. Consider moving the cello into a more sustained lower line and checking for mud.
-4. Add a clearer buildup into A2 at bar 31, and vary the drum fills, which use the same low tom pattern at each section end.
-5. Smooth the change into B at bar 17 and let the final A6/9 chord ring a little more gently in the outro.
+## Iteration 2 — Revision r1 (2026-12-30)
+Latest feedback still has no rejected or owner-rated songs. The most played songs are relaxed but keep moving at about 78–87 BPM, so A major and 81 BPM remain unchanged.
+
+- **B melody:** The clarinet now enters after the downbeat in B and uses longer notes. Bars 17–18 and 19–20 stretch the original rocking figure, bars 23–24 bring it back over Dm6, and bars 25–28 return to the original rhythm at a later point in the bar to lead back toward A2.
+- **Phrase endings:** Rewrote later second-bar endings in A, B and A2 with different contours and timing. Bar 24 no longer repeats C#4. The return at bar 29 has a small upper-neighbour ornament.
+- **Cello:** Rewrote the cello as a lower line with sustained notes, stepwise motion and answers during clarinet rests. It enters at the start of bar 17 to bridge from A. In the outro it descends F3–E3–D3–C#3.
+- **Middle register:** Pizzicato now plays shorter, fewer offbeat notes, mostly F#3–D4. In A2, the piano leaves low notes to the cello and plays fuller middle voicings. Slightly wider stereo placement separates piano and pizzicato. Close overlap (within two semitones) between piano and cello fell from 31.8 to 14.7 beats; between cello and pizzicato it fell from 10.2 to 2.4 beats.
+- **Transitions and drums:** Bar 16 eases into B with a soft piano chord, longer bass note and quiet rim finish, followed by a sustained bass note in bar 17. Bars 27–28 build into A2 at bar 29 and leave a brief pause before it; bar 30 fills into the full drums at bar 31. Small internal fills differ by phrase, and a soft tom figure leads into the outro.
+- **Outro:** The final A6/9 piano chord is gently rolled at a lower velocity and rings through the last bar.
+- **Verdict:** Kept r1. B is now easier to tell apart from A, the inner parts are less crowded, and each section boundary has its own transition. The tradeoff is lower motif recurrence (0.63 → 0.39), still above the 0.30 warning threshold; literal repeats remain 0.
+- **Gate:** PASS 100, no warnings. −16.3 LUFS, −1.5 dBTP, low band 0.818, centroid 718 Hz, 0% note-time at or above C5. No clipping. Checked through rendered-audio measurements. Rendered and mastered only with scripts/artist-render.ts; MP3 encoded directly from that render. Logged as r1 in drafts.json.
+
+## Plan for Iteration 3 — final polish
+1. Listen through the full song and polish clarinet dynamics, especially the broad B phrases; if B feels too far from the main hook, restore one more short fragment of the original rhythm.
+2. Check the balance of cello responses in bars 21–22 and 33–34 and the piano chords in A2, smoothing any remaining semitone rubs.
+3. Refine the last bars of the outro and confirm the final MP3, MIDI and project agree; rerun the gate before publishing on Day 3.

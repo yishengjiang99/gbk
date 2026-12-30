@@ -590,5 +590,180 @@
     }
   ],
   "picked": "d1",
-  "revisions": []
+  "revisions": [
+    {
+      "name": "r1",
+      "note": "Iteration 2: broader delayed clarinet phrases in B, varied phrase endings, lower conversational cello, clearer middle register, distinct transitions and drum fills, gentler final chord",
+      "before": {
+        "ok": true,
+        "score": 100,
+        "hardFails": [],
+        "inputs": {
+          "project": "/tmp/kl-before/project.json",
+          "midi": "/tmp/kl-before/kitchen_light.mid",
+          "audio": "/tmp/kl-before/kitchen_light.mp3"
+        },
+        "values": {
+          "project.tracks": 6,
+          "project.notes": 1309,
+          "midi.notes": 1309,
+          "midi.tracks": 6,
+          "audio.durationSec": 133.4,
+          "audio.sampleRate": 44100,
+          "emptyTracks.count": 0,
+          "length.durationSec": 133.4,
+          "register.pctNoteTimeAtOrAboveC5": 0,
+          "register.pctNoteTimeBelowC3": 20.7,
+          "register.medianPitch": 54,
+          "register.maxPitch": 66,
+          "thematicReturn.motif3Recurrence": 0.63,
+          "thematicReturn.unrelatedShare": 0,
+          "motif.motif3Recurrence": 0.63,
+          "motif.literalShare": 0,
+          "motif.variedShare": 1,
+          "motif.unrelatedShare": 0,
+          "motif.phrases2bar": 18,
+          "texture.densityContrast": 0.99,
+          "texture.activeTrackRange": 3,
+          "texture.velocityContrast": 6,
+          "texture.sections": 5,
+          "intro.introSec": 0,
+          "intro.leadEntrySec": 0,
+          "intro.fullTextureSec": 11.9,
+          "intro.bpm": 81,
+          "dynamics.velocitySd": 9.4,
+          "dynamics.velocityRange": 48,
+          "loudness.lufs": -16.3,
+          "truePeak.truePeakDb": -1.5,
+          "truePeak.samplePeakDb": -1.5,
+          "lowBand.lowBandShare": 0.817,
+          "lowBand.subShare": 0.067,
+          "brightness.centroidHz": 718,
+          "brightness.presenceShare": 0.003,
+          "brightness.airShare": 0
+        }
+      },
+      "after": {
+        "ok": true,
+        "score": 100,
+        "hardFails": [],
+        "inputs": {
+          "project": "/workspace/lofiluna/2026-12-29-kitchen-light/project.json",
+          "midi": "/workspace/lofiluna/2026-12-29-kitchen-light/kitchen_light.mid",
+          "audio": "/workspace/lofiluna/2026-12-29-kitchen-light/kitchen_light.mp3"
+        },
+        "values": {
+          "project.tracks": 6,
+          "project.notes": 1215,
+          "midi.notes": 1215,
+          "midi.tracks": 6,
+          "audio.durationSec": 133.4,
+          "audio.sampleRate": 44100,
+          "emptyTracks.count": 0,
+          "length.durationSec": 133.4,
+          "register.pctNoteTimeAtOrAboveC5": 0,
+          "register.pctNoteTimeBelowC3": 21.6,
+          "register.medianPitch": 54,
+          "register.maxPitch": 66,
+          "thematicReturn.motif3Recurrence": 0.39,
+          "thematicReturn.unrelatedShare": 0.06,
+          "motif.motif3Recurrence": 0.39,
+          "motif.literalShare": 0,
+          "motif.variedShare": 0.94,
+          "motif.unrelatedShare": 0.06,
+          "motif.phrases2bar": 18,
+          "texture.densityContrast": 0.96,
+          "texture.activeTrackRange": 3,
+          "texture.velocityContrast": 6.8,
+          "texture.sections": 5,
+          "intro.introSec": 0,
+          "intro.leadEntrySec": 0,
+          "intro.fullTextureSec": 11.9,
+          "intro.bpm": 81,
+          "dynamics.velocitySd": 9,
+          "dynamics.velocityRange": 46,
+          "loudness.lufs": -16.3,
+          "truePeak.truePeakDb": -1.5,
+          "truePeak.samplePeakDb": -1.5,
+          "lowBand.lowBandShare": 0.818,
+          "lowBand.subShare": 0.069,
+          "brightness.centroidHz": 718,
+          "brightness.presenceShare": 0.003,
+          "brightness.airShare": 0
+        }
+      },
+      "changed": [
+        {
+          "metric": "project.notes",
+          "before": 1309,
+          "after": 1215
+        },
+        {
+          "metric": "midi.notes",
+          "before": 1309,
+          "after": 1215
+        },
+        {
+          "metric": "register.pctNoteTimeBelowC3",
+          "before": 20.7,
+          "after": 21.6
+        },
+        {
+          "metric": "thematicReturn.motif3Recurrence",
+          "before": 0.63,
+          "after": 0.39
+        },
+        {
+          "metric": "thematicReturn.unrelatedShare",
+          "before": 0,
+          "after": 0.06
+        },
+        {
+          "metric": "motif.motif3Recurrence",
+          "before": 0.63,
+          "after": 0.39
+        },
+        {
+          "metric": "motif.variedShare",
+          "before": 1,
+          "after": 0.94
+        },
+        {
+          "metric": "motif.unrelatedShare",
+          "before": 0,
+          "after": 0.06
+        },
+        {
+          "metric": "texture.densityContrast",
+          "before": 0.99,
+          "after": 0.96
+        },
+        {
+          "metric": "texture.velocityContrast",
+          "before": 6,
+          "after": 6.8
+        },
+        {
+          "metric": "dynamics.velocitySd",
+          "before": 9.4,
+          "after": 9
+        },
+        {
+          "metric": "dynamics.velocityRange",
+          "before": 48,
+          "after": 46
+        },
+        {
+          "metric": "lowBand.lowBandShare",
+          "before": 0.817,
+          "after": 0.818
+        },
+        {
+          "metric": "lowBand.subShare",
+          "before": 0.067,
+          "after": 0.069
+        }
+      ]
+    }
+  ]
 }

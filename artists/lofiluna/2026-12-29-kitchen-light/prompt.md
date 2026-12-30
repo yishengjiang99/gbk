@@ -1,4 +1,4 @@
-# Kitchen Light — Plan (Lofi Luna, Iteration 1)
+# Kitchen Light — Plan (Lofi Luna, Iteration 2)
 
 **Title:** Kitchen Light
 **Description:** A warm, easy beat for making breakfast while the house is still quiet.
@@ -13,10 +13,10 @@ All pitched notes are below C5. Original melody.
 ## Register plan per track
 | Track | GM Patch | Filter | Range | Role |
 |---|---|---|---|---|
-| Clarinet Lead | GM 71 (Clarinet) | 1.90 kHz | G#3–F#4 (median C#4) | Warm middle-register hook with varied returns |
+| Clarinet Lead | GM 71 (Clarinet) | 1.90 kHz | G3–F#4 (median C#4) | Warm middle-register hook with varied returns |
 | Soft Piano | GM 0 (Acoustic Grand Piano) | 1.80 kHz | C#3–D4 | Swung chords in A, broken figures in A2; answers clarinet in bars 11–12 |
-| Cello | GM 42 (Cello) | 1.80 kHz | C#3–D4 | Low answers and sustained inner lines in B, A2 and Outro |
-| Pizzicato Strings | GM 45 (Pizzicato) | 1.80 kHz | C3–D4 | Gentle plucked figures in B and A2 |
+| Cello | GM 42 (Cello) | 1.80 kHz | B2–A3 | Lower sustained lines and answers in B, A2 and Outro |
+| Pizzicato Strings | GM 45 (Pizzicato) | 1.80 kHz | F3–D4 | Short offbeat figures above the cello in B and A2 |
 | Finger Bass | GM 33 (Finger Bass) | 1.10 kHz | B1–A2 | Warm syncopated roots and fifths with approach notes |
 | Soft Boom Kit | Ch 9 (Standard Kit) | 1.95 kHz | Kick, snare, rim, hats, low toms | Swung neo-soul with ghost notes and soft fills |
 
@@ -43,19 +43,19 @@ All pitched notes are below C5. Original melody.
 |---|---|---|
 | 1 | Intro | shift (shortened opening hint of the hook) |
 | 5 | A | none |
-| 7 | A | shift (+1 scale steps); ornament (upper-neighbour turn) |
+| 7 | A | shift (+1 scale step); descending ornament through F#4 |
 | 9 | A | reharmonize; fill + shift (answering half cadence) |
-| 13 | A | reharmonize; shift (second bar moved later) |
-| 15 | A | shift (+1 scale steps); shift (lower closing ending) |
-| 17 | B | reharmonize; ornament + fill (lower turn and passing tone) |
-| 19 | B | reharmonize; ornament + fill (lower turn and passing tone) |
-| 23 | B | reharmonize; ornament (upper-neighbour turn) |
-| 25 | B | reharmonize; fill + shift (settles on the last chord) |
-| 27 | B | reharmonize; fill + shift (answering half cadence) |
-| 29 | A2 | shift (lower closing ending) |
-| 31 | A2 | shift (+1 scale steps); ornament + fill (lower turn and passing tone) |
-| 35 | A2 | shift (+1 scale steps); fill (passing tone) |
-| 37 | A2 | reharmonize; ornament (upper-neighbour turn) |
-| 39 | A2 | reharmonize; fill + shift (settles on the last chord) |
-| 41 | Outro | reharmonize; shift (lower closing ending) |
+| 13 | A | reharmonize; upper step and lower ending |
+| 15 | A | shift (+1 scale step); softer descent into B |
+| 17 | B | delayed, expanded hook; longer notes |
+| 19 | B | expanded hook transposed down; different ending |
+| 23 | B | expanded hook over Dm6; rising answer |
+| 25 | B | shift (late entry); hook crosses into second bar |
+| 27 | B | shift (+1 scale step, late entry); half cadence leading to A2 |
+| 29 | A2 | ornament (upper neighbour); new ending |
+| 31 | A2 | shift (+1 scale step); descending ending |
+| 35 | A2 | shift (+1 scale step); shortened descending ending |
+| 37 | A2 | reharmonize; delayed rising ending |
+| 39 | A2 | fill; resolves early to A3 |
+| 41 | Outro | reharmonize; longer low ending |
 | 43 | Outro | reharmonize; shift (lower closing ending); end on tonic |

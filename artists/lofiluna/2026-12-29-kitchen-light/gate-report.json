@@ -54,7 +54,7 @@
       "status": "pass",
       "value": {
         "tracks": 6,
-        "notes": 1309
+        "notes": 1215
       },
       "target": "gbk project JSON with tracks[] and notes[]",
       "score": 1
@@ -64,7 +64,7 @@
       "hard": true,
       "status": "pass",
       "value": {
-        "notes": 1309,
+        "notes": 1215,
         "tracks": 6
       },
       "target": "parses and has notes",
@@ -108,7 +108,7 @@
       "status": "pass",
       "value": {
         "pctNoteTimeAtOrAboveC5": 0,
-        "pctNoteTimeBelowC3": 20.7,
+        "pctNoteTimeBelowC3": 21.6,
         "medianPitch": 54,
         "maxPitch": 66
       },
@@ -122,8 +122,8 @@
       "hard": true,
       "status": "pass",
       "value": {
-        "motif3Recurrence": 0.63,
-        "unrelatedShare": 0,
+        "motif3Recurrence": 0.39,
+        "unrelatedShare": 0.06,
         "lead": "Clarinet Lead"
       },
       "target": {
@@ -136,10 +136,10 @@
       "hard": false,
       "status": "pass",
       "value": {
-        "motif3Recurrence": 0.63,
+        "motif3Recurrence": 0.39,
         "literalShare": 0,
-        "variedShare": 1,
-        "unrelatedShare": 0,
+        "variedShare": 0.94,
+        "unrelatedShare": 0.06,
         "phrases2bar": 18
       },
       "target": {
@@ -155,9 +155,9 @@
       "hard": false,
       "status": "pass",
       "value": {
-        "densityContrast": 0.99,
+        "densityContrast": 0.96,
         "activeTrackRange": 3,
-        "velocityContrast": 6,
+        "velocityContrast": 6.8,
         "sections": 5,
         "sectionSource": "project.meta.sections"
       },
@@ -187,8 +187,8 @@
       "status": "pass",
       "value": {
         "lead": "Clarinet Lead",
-        "velocitySd": 9.4,
-        "velocityRange": 48
+        "velocitySd": 9,
+        "velocityRange": 46
       },
       "target": {
         "leadVelocitySdMin": 6
@@ -226,8 +226,8 @@
       "hard": true,
       "status": "pass",
       "value": {
-        "lowBandShare": 0.817,
-        "subShare": 0.067
+        "lowBandShare": 0.818,
+        "subShare": 0.069
       },
       "target": {
         "min": 0.6
@@ -256,28 +256,28 @@
       "lufs": -16.3,
       "samplePeakDb": -1.5,
       "truePeakDb": -1.5,
-      "lowBandShare": 0.817,
-      "subShare": 0.067,
+      "lowBandShare": 0.818,
+      "subShare": 0.069,
       "presenceShare": 0.003,
       "airShare": 0,
       "centroidHz": 718
     },
     "register": {
       "pctNoteTimeAtOrAboveC5": 0,
-      "pctNoteTimeBelowC3": 20.7,
+      "pctNoteTimeBelowC3": 21.6,
       "medianPitch": 54,
       "maxPitch": 66,
       "highTracks": []
     },
     "motif": {
       "lead": "Clarinet Lead",
-      "leadNotes": 171,
+      "leadNotes": 153,
       "leadMedianPitch": 61,
-      "motif3Recurrence": 0.63,
+      "motif3Recurrence": 0.39,
       "phrases2bar": 18,
       "literalShare": 0,
-      "variedShare": 1,
-      "unrelatedShare": 0
+      "variedShare": 0.94,
+      "unrelatedShare": 0.06
     },
     "texture": {
       "sectionSource": "project.meta.sections",
@@ -290,32 +290,32 @@
         },
         {
           "name": "A",
-          "notesPerBeat": 8.02,
+          "notesPerBeat": 7.77,
           "activeTracks": 4,
-          "meanVelocity": 58
+          "meanVelocity": 57.8
         },
         {
           "name": "B",
-          "notesPerBeat": 8.58,
+          "notesPerBeat": 7.48,
           "activeTracks": 5,
-          "meanVelocity": 57.3
+          "meanVelocity": 55.1
         },
         {
           "name": "A2",
-          "notesPerBeat": 8.79,
+          "notesPerBeat": 8.21,
           "activeTracks": 6,
-          "meanVelocity": 57.7
+          "meanVelocity": 56.7
         },
         {
           "name": "Outro",
-          "notesPerBeat": 3,
+          "notesPerBeat": 2.94,
           "activeTracks": 4,
-          "meanVelocity": 52
+          "meanVelocity": 51
         }
       ],
-      "densityContrast": 0.99,
+      "densityContrast": 0.96,
       "activeTrackRange": 3,
-      "velocityContrast": 6
+      "velocityContrast": 6.8
     },
     "intro": {
       "fullTextureSec": 11.9,
@@ -325,9 +325,9 @@
     },
     "dynamics": {
       "lead": "Clarinet Lead",
-      "leadNotes": 171,
-      "velocitySd": 9.4,
-      "velocityRange": 48
+      "leadNotes": 153,
+      "velocitySd": 9,
+      "velocityRange": 46
     }
   },
   "inputs": {
