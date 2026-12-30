@@ -791,6 +791,235 @@
           "after": 0
         }
       ]
+    },
+    {
+      "name": "r2",
+      "note": "Day 2: rephrased head with breaths, held cadences, ghost notes and short falls; darker kit; hand-written locked Rhodes/guitar/bass riff with transition fills; full 16-bar bari solo arc; building Rhodes solo; out-head countermelodies and rhythmic shout tag",
+      "before": {
+        "ok": true,
+        "score": 100,
+        "hardFails": [],
+        "inputs": {
+          "project": "/workspace/juniper-weekly/2026-12-29-umber-mountain-king/r1/project.json",
+          "midi": "/workspace/juniper-weekly/2026-12-29-umber-mountain-king/r1/umber_mountain_king.mid",
+          "audio": "/workspace/juniper-weekly/2026-12-29-umber-mountain-king/r1/song.wav"
+        },
+        "values": {
+          "project.tracks": 5,
+          "project.notes": 2562,
+          "midi.notes": 2562,
+          "midi.tracks": 5,
+          "audio.durationSec": 125,
+          "audio.sampleRate": 44100,
+          "emptyTracks.count": 0,
+          "length.durationSec": 125,
+          "register.pctNoteTimeAtOrAboveC5": 0,
+          "register.pctNoteTimeBelowC3": 10.5,
+          "register.medianPitch": 57,
+          "register.maxPitch": 71,
+          "thematicReturn.motif3Recurrence": 0.56,
+          "thematicReturn.unrelatedShare": 0.24,
+          "motif.motif3Recurrence": 0.56,
+          "motif.literalShare": 0.16,
+          "motif.variedShare": 0.6,
+          "motif.unrelatedShare": 0.24,
+          "motif.phrases2bar": 25,
+          "texture.densityContrast": 1.03,
+          "texture.activeTrackRange": 2,
+          "texture.velocityContrast": 12,
+          "texture.sections": 13,
+          "intro.introSec": 0,
+          "intro.leadEntrySec": 4.3,
+          "intro.fullTextureSec": 0,
+          "intro.bpm": 112,
+          "dynamics.velocitySd": 8.7,
+          "dynamics.velocityRange": 58,
+          "loudness.lufs": -16,
+          "truePeak.truePeakDb": -2.4,
+          "truePeak.samplePeakDb": -2.4,
+          "lowBand.lowBandShare": 0.578,
+          "lowBand.subShare": 0.077,
+          "brightness.centroidHz": 1547,
+          "brightness.presenceShare": 0.071,
+          "brightness.airShare": 0
+        }
+      },
+      "after": {
+        "ok": true,
+        "score": 100,
+        "hardFails": [],
+        "inputs": {
+          "project": "/workspace/juniper-weekly/2026-12-29-umber-mountain-king/r2/project.json",
+          "midi": "/workspace/juniper-weekly/2026-12-29-umber-mountain-king/r2/umber_mountain_king.mid",
+          "audio": "/workspace/juniper-weekly/2026-12-29-umber-mountain-king/r2/song.wav"
+        },
+        "values": {
+          "project.tracks": 5,
+          "project.notes": 1960,
+          "midi.notes": 1960,
+          "midi.tracks": 5,
+          "audio.durationSec": 133.3,
+          "audio.sampleRate": 44100,
+          "emptyTracks.count": 0,
+          "length.durationSec": 133.3,
+          "register.pctNoteTimeAtOrAboveC5": 0,
+          "register.pctNoteTimeBelowC3": 15.4,
+          "register.medianPitch": 58,
+          "register.maxPitch": 71,
+          "thematicReturn.motif3Recurrence": 0.47,
+          "thematicReturn.unrelatedShare": 0.4,
+          "motif.motif3Recurrence": 0.47,
+          "motif.literalShare": 0.08,
+          "motif.variedShare": 0.52,
+          "motif.unrelatedShare": 0.4,
+          "motif.phrases2bar": 25,
+          "texture.densityContrast": 1.23,
+          "texture.activeTrackRange": 2,
+          "texture.velocityContrast": 20.8,
+          "texture.sections": 16,
+          "intro.introSec": 2.1,
+          "intro.leadEntrySec": 4.3,
+          "intro.fullTextureSec": 2.1,
+          "intro.bpm": 112,
+          "dynamics.velocitySd": 11.3,
+          "dynamics.velocityRange": 61,
+          "loudness.lufs": -16,
+          "truePeak.truePeakDb": -1.3,
+          "truePeak.samplePeakDb": -1.3,
+          "lowBand.lowBandShare": 0.615,
+          "lowBand.subShare": 0.051,
+          "brightness.centroidHz": 1266,
+          "brightness.presenceShare": 0.059,
+          "brightness.airShare": 0
+        }
+      },
+      "changed": [
+        {
+          "metric": "project.notes",
+          "before": 2562,
+          "after": 1960
+        },
+        {
+          "metric": "midi.notes",
+          "before": 2562,
+          "after": 1960
+        },
+        {
+          "metric": "audio.durationSec",
+          "before": 125,
+          "after": 133.3
+        },
+        {
+          "metric": "length.durationSec",
+          "before": 125,
+          "after": 133.3
+        },
+        {
+          "metric": "register.pctNoteTimeBelowC3",
+          "before": 10.5,
+          "after": 15.4
+        },
+        {
+          "metric": "register.medianPitch",
+          "before": 57,
+          "after": 58
+        },
+        {
+          "metric": "thematicReturn.motif3Recurrence",
+          "before": 0.56,
+          "after": 0.47
+        },
+        {
+          "metric": "thematicReturn.unrelatedShare",
+          "before": 0.24,
+          "after": 0.4
+        },
+        {
+          "metric": "motif.motif3Recurrence",
+          "before": 0.56,
+          "after": 0.47
+        },
+        {
+          "metric": "motif.literalShare",
+          "before": 0.16,
+          "after": 0.08
+        },
+        {
+          "metric": "motif.variedShare",
+          "before": 0.6,
+          "after": 0.52
+        },
+        {
+          "metric": "motif.unrelatedShare",
+          "before": 0.24,
+          "after": 0.4
+        },
+        {
+          "metric": "texture.densityContrast",
+          "before": 1.03,
+          "after": 1.23
+        },
+        {
+          "metric": "texture.velocityContrast",
+          "before": 12,
+          "after": 20.8
+        },
+        {
+          "metric": "texture.sections",
+          "before": 13,
+          "after": 16
+        },
+        {
+          "metric": "intro.introSec",
+          "before": 0,
+          "after": 2.1
+        },
+        {
+          "metric": "intro.fullTextureSec",
+          "before": 0,
+          "after": 2.1
+        },
+        {
+          "metric": "dynamics.velocitySd",
+          "before": 8.7,
+          "after": 11.3
+        },
+        {
+          "metric": "dynamics.velocityRange",
+          "before": 58,
+          "after": 61
+        },
+        {
+          "metric": "truePeak.truePeakDb",
+          "before": -2.4,
+          "after": -1.3
+        },
+        {
+          "metric": "truePeak.samplePeakDb",
+          "before": -2.4,
+          "after": -1.3
+        },
+        {
+          "metric": "lowBand.lowBandShare",
+          "before": 0.578,
+          "after": 0.615
+        },
+        {
+          "metric": "lowBand.subShare",
+          "before": 0.077,
+          "after": 0.051
+        },
+        {
+          "metric": "brightness.centroidHz",
+          "before": 1547,
+          "after": 1266
+        },
+        {
+          "metric": "brightness.presenceShare",
+          "before": 0.071,
+          "after": 0.059
+        }
+      ]
     }
   ]
 }

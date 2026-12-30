@@ -60,3 +60,41 @@ brightness (1603 Hz, only 47 Hz under the ceiling) and a 0.48 literal share — 
 4. Extend the bari solo to a full 16-bar chorus (cut breakdown to 2 bars or tighten elsewhere to keep ≤ ~2:15) and give it a real arc (low/sparse → peak on B4 → hook quote).
 5. Replace the out-head guide tones with a written guitar/Rhodes countermelody and a Grieg-style accelerating "shout" tag before the coda (rhythmic, not faster tempo).
 6. Re-run precheck → render → `artist-drafts.mjs revise --name r2` → `artist-gate.mjs`; push Day 2. Day 3: final polish + publish.
+
+---
+
+## Day 2 — 2026-12-30 (Iteration 2 of 3) — not published
+
+### Changes (r2 → `compose_r2.py`, `project.json`, `umber_mountain_king.mid`)
+1. **Head phrasing:** retained Grieg's theme pitches; added breaths between statements, held cadences at the end of each A phrase, detached ghost notes and short descending falls. Guitar answers two of the opening-head breaths. Lead velocity SD is now 11.3.
+2. **Darker kit:** softer closed hats and snare, fewer crash cymbals, low-tom fills. Rhodes-solo bars use ride, adding half-open hat and snare as the solo builds; the F#-minor B sections use a cross-stick backbeat. Brightness changed through the drum pattern, velocities and track level only.
+3. **Locked accompaniment:** replaced random comping with written chord-specific Rhodes left-hand triads, guitar dyads and a two-bar bass riff, all locked to the kick. Every main section ends with a written bass fill into the next downbeat.
+4. **Solos:** new 16-bar hand-written bari chorus over the full head changes: low/sparse bars 1–4, developing middle register, climb through F# minor to **B4** in solo bar 12 (song bar 30), then the hook quote in bars 31–32 and a cadence. Rewrote the 8-bar Rhodes solo to grow from spaced low phrases into continuous lines peaking on B4. Second voices mostly lay out during solos, with only brief replies in gaps.
+5. **Out-head and ending:** replaced guide tones with alternating written countermelodies (guitar, Rhodes, guitar). Added a two-bar full-band shout tag whose rhythm accelerates from quarters to eighths to sixteenths at the same 112 BPM, followed by a short band rest and a quiet coda.
+6. **Form:** 56 → 60 bars. Breakdown shortened from 4 to 2 bars; the repeated Out B was removed to keep the length within about 2:15. Intro and breakdown are sparser. 16 sections recorded in `project.meta.sections`; all 5 tracks have notes. Optional trading fours was left out to preserve both complete solos within the time limit.
+
+Feedback pulled again: top songs remain Indigo Lantern Walk (5★), Flintlock Alley and Lantern Orchard; bottom songs are Ironwood Run and Cedar Switch; no rejected songs. Kept the early hook (bass at 0 s, bari at 4.3 s) and a duration just over two minutes.
+
+### Critique
+- The head has noticeably more room to breathe, and holding the cadences gives the theme a better question-and-answer shape. Some 32nd-note fall fragments are very quick; check by ear on Day 3 that they sound like falls rather than accidental blips.
+- The overall arrangement has a clearer arc. The Rhodes solo is still the quietest main section (−19.2 dB RMS versus about −18 dB in the heads), so its balance should be checked against stems.
+- The shout tag is the brightest two bars of the song, which is appropriate for the climax but should not rise further.
+- Removing Out B makes room for the longer bari solo and shout tag; the F#-minor material still appears in the opening head and both solos.
+- Motif recurrence fell from 0.56 to 0.47 and unrelated share rose from 0.24 to 0.40, both still within the gate targets. The main theme remains clearly present.
+
+### Day 2 gate (`artist-gate.mjs --artist juniperblue`, r2 render) → `gate-report.json`
+- **PASS — score 100/100**, 0 hard fails, 0 warnings. Revision r2 logged in `drafts.json` against r1.
+- Duration **133.3 s** (2:13.3) · lead entry 4.3 s
+- Register **0.0 % ≥ C5**, 15.4 % < C3, median pitch 58, max 71 (B4); bass range E2–F#3
+- Motif: recurrence 0.47, literal 0.08, varied 0.52, unrelated 0.40
+- Texture: density contrast 1.23, active-track range 2, velocity contrast 20.8, 16 sections
+- Dynamics: bari velocity SD **11.3**, range 61
+- Loudness **−16.0 LUFS**, true peak **−1.3 dBTP**
+- Low band **0.615** (floor 0.40), sub share 0.051 · **centroid 1266 Hz** (Day 1: 1547 Hz; Day 2 target ≤ ~1450 Hz)
+
+### Day 3 plan (2026-12-31)
+1. Fetch the current artist prompt from GitHub and pull fresh feedback.
+2. Check **tone and stem LUFS balance** using only gbk's renderer: measure individual stems, make sure the Rhodes solo and out-head guitar/Rhodes countermelodies are audible, keep the bass forward, and confirm the quiet ghost notes and falls work. Adjust track levels or velocities as needed.
+3. Final polish of transitions, especially Out A2 → Out A3, the shout tag into the coda, and the final chord; keep centroid ≤ 1450 Hz and duration ≤ ~2:15.
+4. Precheck → render with `artist-render.ts --artist juniperblue` → log revision r3 → run the gate with 0 hard fails.
+5. If the gate passes, publish as **juniperblue** via `scripts/artist-publish.mjs`, commit and push the final revision, and update state.
