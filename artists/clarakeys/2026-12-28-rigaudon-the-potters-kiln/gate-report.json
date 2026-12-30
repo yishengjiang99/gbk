@@ -54,7 +54,7 @@
       "status": "pass",
       "value": {
         "tracks": 3,
-        "notes": 453
+        "notes": 437
       },
       "target": "gbk project JSON with tracks[] and notes[]",
       "score": 1
@@ -64,7 +64,7 @@
       "hard": true,
       "status": "pass",
       "value": {
-        "notes": 453,
+        "notes": 437,
         "tracks": 3
       },
       "target": "parses and has notes",
@@ -75,7 +75,7 @@
       "hard": true,
       "status": "pass",
       "value": {
-        "durationSec": 87.5,
+        "durationSec": 87.6,
         "sampleRate": 44100
       },
       "target": "the final gbk render (MP3 or WAV)",
@@ -94,7 +94,7 @@
       "hard": true,
       "status": "pass",
       "value": {
-        "durationSec": 87.5,
+        "durationSec": 87.6,
         "from": "render"
       },
       "target": {
@@ -108,7 +108,7 @@
       "status": "pass",
       "value": {
         "pctNoteTimeAtOrAboveC5": 0,
-        "pctNoteTimeBelowC3": 61.8,
+        "pctNoteTimeBelowC3": 62.4,
         "medianPitch": 47,
         "maxPitch": 59
       },
@@ -123,7 +123,7 @@
       "status": "pass",
       "value": {
         "motif3Recurrence": 0.4,
-        "unrelatedShare": 0.07,
+        "unrelatedShare": 0,
         "lead": "Bassoon"
       },
       "target": {
@@ -138,8 +138,8 @@
       "value": {
         "motif3Recurrence": 0.4,
         "literalShare": 0,
-        "variedShare": 0.93,
-        "unrelatedShare": 0.07,
+        "variedShare": 1,
+        "unrelatedShare": 0,
         "phrases2bar": 15
       },
       "target": {
@@ -155,9 +155,9 @@
       "hard": false,
       "status": "pass",
       "value": {
-        "densityContrast": 1.13,
+        "densityContrast": 1.16,
         "activeTrackRange": 1,
-        "velocityContrast": 31.4,
+        "velocityContrast": 35,
         "sections": 6,
         "sectionSource": "project.meta.sections"
       },
@@ -187,8 +187,8 @@
       "status": "pass",
       "value": {
         "lead": "Bassoon",
-        "velocitySd": 15.4,
-        "velocityRange": 70
+        "velocitySd": 15.5,
+        "velocityRange": 75
       },
       "target": {
         "leadVelocitySdMin": 6
@@ -226,7 +226,7 @@
       "hard": true,
       "status": "pass",
       "value": {
-        "lowBandShare": 0.322,
+        "lowBandShare": 0.323,
         "subShare": 0.001
       },
       "target": {
@@ -239,7 +239,7 @@
       "hard": true,
       "status": "pass",
       "value": {
-        "centroidHz": 905,
+        "centroidHz": 903,
         "presenceShare": 0.007,
         "airShare": 0
       },
@@ -251,20 +251,20 @@
   ],
   "measured": {
     "audio": {
-      "durationSec": 87.5,
+      "durationSec": 87.6,
       "sampleRate": 44100,
       "lufs": -16.3,
       "samplePeakDb": -2.1,
       "truePeakDb": -2.1,
-      "lowBandShare": 0.322,
+      "lowBandShare": 0.323,
       "subShare": 0.001,
       "presenceShare": 0.007,
       "airShare": 0,
-      "centroidHz": 905
+      "centroidHz": 903
     },
     "register": {
       "pctNoteTimeAtOrAboveC5": 0,
-      "pctNoteTimeBelowC3": 61.8,
+      "pctNoteTimeBelowC3": 62.4,
       "medianPitch": 47,
       "maxPitch": 59,
       "highTracks": []
@@ -276,8 +276,8 @@
       "motif3Recurrence": 0.4,
       "phrases2bar": 15,
       "literalShare": 0,
-      "variedShare": 0.93,
-      "unrelatedShare": 0.07
+      "variedShare": 1,
+      "unrelatedShare": 0
     },
     "texture": {
       "sectionSource": "project.meta.sections",
@@ -302,9 +302,9 @@
         },
         {
           "name": "Trio, musette",
-          "notesPerBeat": 4.42,
+          "notesPerBeat": 3.75,
           "activeTracks": 3,
-          "meanVelocity": 57.9
+          "meanVelocity": 59.3
         },
         {
           "name": "Coda",
@@ -316,12 +316,12 @@
           "name": "end",
           "notesPerBeat": 0.75,
           "activeTracks": 2,
-          "meanVelocity": 59.3
+          "meanVelocity": 54.3
         }
       ],
-      "densityContrast": 1.13,
+      "densityContrast": 1.16,
       "activeTrackRange": 1,
-      "velocityContrast": 31.4
+      "velocityContrast": 35
     },
     "intro": {
       "fullTextureSec": 0,
@@ -332,13 +332,13 @@
     "dynamics": {
       "lead": "Bassoon",
       "leadNotes": 139,
-      "velocitySd": 15.4,
-      "velocityRange": 70
+      "velocitySd": 15.5,
+      "velocityRange": 75
     }
   },
   "inputs": {
-    "project": "/workspace/clara-weekly/current/iter2/project.json",
-    "midi": "/workspace/clara-weekly/current/iter2/iter2.mid",
-    "audio": "/workspace/clara-weekly/current/iter2/rigaudon-the-potters-kiln.mp3"
+    "project": "/workspace/clara-weekly/current/project.json",
+    "midi": "/workspace/clara-weekly/current/rigaudon-the-potters-kiln.mid",
+    "audio": "/workspace/clara-weekly/current/rigaudon-the-potters-kiln.mp3"
   }
 }
