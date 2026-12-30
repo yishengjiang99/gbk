@@ -593,5 +593,203 @@
     }
   ],
   "picked": "d1",
-  "revisions": []
+  "revisions": [
+    {
+      "name": "r2",
+      "note": "Iteration 2: reshaped hook into a single dotted-gallop arch; every return varied; added inversions, secondary dominants and minor-iv harmony; hand-written countermelodies; A-minor opening to the fugato; lower cello and trombone doublings; stronger sectional dynamics and a coda stretto before a luftpause.",
+      "before": {
+        "ok": true,
+        "score": 100,
+        "hardFails": [],
+        "inputs": {
+          "project": "/workspace/maestro-wip/galop-of-the-ironbark-sleighs/iter1-backup/project.json",
+          "midi": "/workspace/maestro-wip/galop-of-the-ironbark-sleighs/iter1-backup/galop-of-the-ironbark-sleighs.mid",
+          "audio": "/workspace/maestro-wip/galop-of-the-ironbark-sleighs/iter1-backup/song.wav"
+        },
+        "values": {
+          "project.tracks": 13,
+          "project.notes": 2882,
+          "midi.notes": 2882,
+          "midi.tracks": 13,
+          "audio.durationSec": 104.1,
+          "audio.sampleRate": 44100,
+          "emptyTracks.count": 0,
+          "length.durationSec": 104.1,
+          "register.pctNoteTimeAtOrAboveC5": 0,
+          "register.pctNoteTimeBelowC3": 22.7,
+          "register.medianPitch": 52,
+          "register.maxPitch": 71,
+          "thematicReturn.motif3Recurrence": 0.56,
+          "thematicReturn.unrelatedShare": 0.16,
+          "motif.motif3Recurrence": 0.56,
+          "motif.literalShare": 0.19,
+          "motif.variedShare": 0.65,
+          "motif.unrelatedShare": 0.16,
+          "motif.phrases2bar": 31,
+          "texture.densityContrast": 1.25,
+          "texture.activeTrackRange": 8,
+          "texture.velocityContrast": 11.1,
+          "texture.sections": 6,
+          "intro.introSec": 3.2,
+          "intro.fullTextureSec": 3.2,
+          "intro.bpm": 152,
+          "dynamics.velocitySd": 10,
+          "dynamics.velocityRange": 49,
+          "loudness.lufs": -15.5,
+          "truePeak.truePeakDb": -1.2,
+          "truePeak.samplePeakDb": -1.2,
+          "lowBand.lowBandShare": 0.401,
+          "lowBand.subShare": 0.032,
+          "brightness.centroidHz": 1090,
+          "brightness.presenceShare": 0.008,
+          "brightness.airShare": 0
+        }
+      },
+      "after": {
+        "ok": true,
+        "score": 100,
+        "hardFails": [],
+        "inputs": {
+          "project": "/workspace/maestro-wip/galop-of-the-ironbark-sleighs/iter2/project.json",
+          "midi": "/workspace/maestro-wip/galop-of-the-ironbark-sleighs/iter2/galop-of-the-ironbark-sleighs.mid",
+          "audio": "/workspace/maestro-wip/galop-of-the-ironbark-sleighs/iter2/song.wav"
+        },
+        "values": {
+          "project.tracks": 13,
+          "project.notes": 1938,
+          "midi.notes": 1938,
+          "midi.tracks": 13,
+          "audio.durationSec": 104.1,
+          "audio.sampleRate": 44100,
+          "emptyTracks.count": 0,
+          "length.durationSec": 104.1,
+          "register.pctNoteTimeAtOrAboveC5": 0,
+          "register.pctNoteTimeBelowC3": 34,
+          "register.medianPitch": 50,
+          "register.maxPitch": 71,
+          "thematicReturn.motif3Recurrence": 0.31,
+          "thematicReturn.unrelatedShare": 0.45,
+          "motif.motif3Recurrence": 0.31,
+          "motif.literalShare": 0,
+          "motif.variedShare": 0.55,
+          "motif.unrelatedShare": 0.45,
+          "motif.phrases2bar": 31,
+          "texture.densityContrast": 1.2,
+          "texture.activeTrackRange": 9,
+          "texture.velocityContrast": 35.3,
+          "texture.sections": 6,
+          "intro.introSec": 3.2,
+          "intro.fullTextureSec": 3.2,
+          "intro.bpm": 152,
+          "dynamics.velocitySd": 10.3,
+          "dynamics.velocityRange": 73,
+          "loudness.lufs": -15.5,
+          "truePeak.truePeakDb": -1.2,
+          "truePeak.samplePeakDb": -1.2,
+          "lowBand.lowBandShare": 0.515,
+          "lowBand.subShare": 0.041,
+          "brightness.centroidHz": 864,
+          "brightness.presenceShare": 0.003,
+          "brightness.airShare": 0
+        }
+      },
+      "changed": [
+        {
+          "metric": "project.notes",
+          "before": 2882,
+          "after": 1938
+        },
+        {
+          "metric": "midi.notes",
+          "before": 2882,
+          "after": 1938
+        },
+        {
+          "metric": "register.pctNoteTimeBelowC3",
+          "before": 22.7,
+          "after": 34
+        },
+        {
+          "metric": "register.medianPitch",
+          "before": 52,
+          "after": 50
+        },
+        {
+          "metric": "thematicReturn.motif3Recurrence",
+          "before": 0.56,
+          "after": 0.31
+        },
+        {
+          "metric": "thematicReturn.unrelatedShare",
+          "before": 0.16,
+          "after": 0.45
+        },
+        {
+          "metric": "motif.motif3Recurrence",
+          "before": 0.56,
+          "after": 0.31
+        },
+        {
+          "metric": "motif.literalShare",
+          "before": 0.19,
+          "after": 0
+        },
+        {
+          "metric": "motif.variedShare",
+          "before": 0.65,
+          "after": 0.55
+        },
+        {
+          "metric": "motif.unrelatedShare",
+          "before": 0.16,
+          "after": 0.45
+        },
+        {
+          "metric": "texture.densityContrast",
+          "before": 1.25,
+          "after": 1.2
+        },
+        {
+          "metric": "texture.activeTrackRange",
+          "before": 8,
+          "after": 9
+        },
+        {
+          "metric": "texture.velocityContrast",
+          "before": 11.1,
+          "after": 35.3
+        },
+        {
+          "metric": "dynamics.velocitySd",
+          "before": 10,
+          "after": 10.3
+        },
+        {
+          "metric": "dynamics.velocityRange",
+          "before": 49,
+          "after": 73
+        },
+        {
+          "metric": "lowBand.lowBandShare",
+          "before": 0.401,
+          "after": 0.515
+        },
+        {
+          "metric": "lowBand.subShare",
+          "before": 0.032,
+          "after": 0.041
+        },
+        {
+          "metric": "brightness.centroidHz",
+          "before": 1090,
+          "after": 864
+        },
+        {
+          "metric": "brightness.presenceShare",
+          "before": 0.008,
+          "after": 0.003
+        }
+      ]
+    }
+  ]
 }

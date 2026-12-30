@@ -53,3 +53,30 @@ No hard fails, so no revision pass was needed today.
 4. **Countermelodies:** hand-shape the A′ clarinet line (it is algorithmic now) so it has its own little motif (a rising 4th) answering the hook.
 5. **Coda:** add a one-bar luftpause before the final cadence and a real stretto (cellos one beat behind the horns).
 6. Keep the length at about 100–105 s and the hook at 3.2 s. Re-run the pre-check, render and gate, and log it with `artist-drafts.mjs revise`.
+
+## Iteration 2 (Day 2 of 3, 2026-12-30)
+
+Revised the chosen d1 draft with `gen-iter2.mjs`. Feedback was pulled again: still no rejected songs; Hoedown, Clockwork Skeleton Waltz, Farandole and Csardas remain at the top, so the tempo, 64-bar form and 3.2 s hook entry stay unchanged.
+
+- **Hook:** reshaped from three repeated dip-and-return figures into one dotted gallop that climbs to A4–B4 and descends to E4. Every later return changes melody, harmony or both; literal share is now 0.
+- **Harmony and counterpoint:** added first-inversion bass lines, secondary dominants (C♯7, D7, F♯7) and borrowed minor iv. Long shared tones in the slow strings are tied. Replaced the algorithmic counters with written countermelodies, including a clarinet rising-4th motif in A′.
+- **Orchestration:** cellos double the horns an octave lower; trombones join them in the climax. B is a cello/English horn dialogue ending in a soft brass chorale. C opens with four bars in A minor and builds through F♯ minor. The middle of A′ drops to six instruments before the climax.
+- **Coda:** cellos imitate the horns one beat behind; bar 62 is a luftpause with only a timpani pickup into the final A-major chord.
+- **Rendering:** pre-check, then `artist-render.ts --artist maestroaria`, with no additional mastering. Revision logged as `r2` in `drafts.json`.
+
+| | Iteration 1 | Iteration 2 |
+|---|---|---|
+| Gate score | 100 | 100 |
+| Hard fails / warnings | none / none | none / none |
+| LUFS / true peak | −15.5 / −1.2 dBTP | −15.5 / −1.2 dBTP |
+| Low band | 0.401 | 0.515 |
+| Centroid | 1090 Hz | 864 Hz |
+| Note-time below C3 | 22.7 % | 34.0 % |
+| Note-time at or above C5 | 0 % | 0 % |
+| Motif recurrence / literal / varied / unrelated | 0.56 / 0.19 / 0.65 / 0.16 | 0.31 / 0 / 0.55 / 0.45 |
+| Velocity contrast between sections | 11.1 | 35.3 |
+| Intro / duration | 3.2 s / 104.1 s | 3.2 s / 104.1 s |
+
+Audio analysis by section: B sits around −22 dBFS RMS, the A′ interlude around −20, and the climax and coda around −15. The luftpause falls to −29 dBFS, including the decaying reverb and timpani pickup.
+
+**Day 3 focus:** motif recurrence passes but is close to the 0.30 warning threshold (0.31). Consider bringing a few more of the A′ and coda phrases closer to the original hook while keeping each one varied. Not published; publishing is planned for Day 3.

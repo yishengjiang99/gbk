@@ -54,7 +54,7 @@
       "status": "pass",
       "value": {
         "tracks": 13,
-        "notes": 2882
+        "notes": 1938
       },
       "target": "gbk project JSON with tracks[] and notes[]",
       "score": 1
@@ -64,7 +64,7 @@
       "hard": true,
       "status": "pass",
       "value": {
-        "notes": 2882,
+        "notes": 1938,
         "tracks": 13
       },
       "target": "parses and has notes",
@@ -108,8 +108,8 @@
       "status": "pass",
       "value": {
         "pctNoteTimeAtOrAboveC5": 0,
-        "pctNoteTimeBelowC3": 22.7,
-        "medianPitch": 52,
+        "pctNoteTimeBelowC3": 34,
+        "medianPitch": 50,
         "maxPitch": 71
       },
       "target": {
@@ -122,8 +122,8 @@
       "hard": true,
       "status": "pass",
       "value": {
-        "motif3Recurrence": 0.56,
-        "unrelatedShare": 0.16,
+        "motif3Recurrence": 0.31,
+        "unrelatedShare": 0.45,
         "lead": "composite top voice"
       },
       "target": {
@@ -136,10 +136,10 @@
       "hard": false,
       "status": "pass",
       "value": {
-        "motif3Recurrence": 0.56,
-        "literalShare": 0.19,
-        "variedShare": 0.65,
-        "unrelatedShare": 0.16,
+        "motif3Recurrence": 0.31,
+        "literalShare": 0,
+        "variedShare": 0.55,
+        "unrelatedShare": 0.45,
         "phrases2bar": 31
       },
       "target": {
@@ -155,9 +155,9 @@
       "hard": false,
       "status": "pass",
       "value": {
-        "densityContrast": 1.25,
-        "activeTrackRange": 8,
-        "velocityContrast": 11.1,
+        "densityContrast": 1.2,
+        "activeTrackRange": 9,
+        "velocityContrast": 35.3,
         "sections": 6,
         "sectionSource": "project.meta.sections"
       },
@@ -187,8 +187,8 @@
       "status": "pass",
       "value": {
         "lead": "composite top voice",
-        "velocitySd": 10,
-        "velocityRange": 49
+        "velocitySd": 10.3,
+        "velocityRange": 73
       },
       "target": {
         "leadVelocitySdMin": 6
@@ -226,8 +226,8 @@
       "hard": true,
       "status": "pass",
       "value": {
-        "lowBandShare": 0.401,
-        "subShare": 0.032
+        "lowBandShare": 0.515,
+        "subShare": 0.041
       },
       "target": {
         "min": 0.3
@@ -239,8 +239,8 @@
       "hard": true,
       "status": "pass",
       "value": {
-        "centroidHz": 1090,
-        "presenceShare": 0.008,
+        "centroidHz": 864,
+        "presenceShare": 0.003,
         "airShare": 0
       },
       "target": {
@@ -256,72 +256,72 @@
       "lufs": -15.5,
       "samplePeakDb": -1.2,
       "truePeakDb": -1.2,
-      "lowBandShare": 0.401,
-      "subShare": 0.032,
-      "presenceShare": 0.008,
+      "lowBandShare": 0.515,
+      "subShare": 0.041,
+      "presenceShare": 0.003,
       "airShare": 0,
-      "centroidHz": 1090
+      "centroidHz": 864
     },
     "register": {
       "pctNoteTimeAtOrAboveC5": 0,
-      "pctNoteTimeBelowC3": 22.7,
-      "medianPitch": 52,
+      "pctNoteTimeBelowC3": 34,
+      "medianPitch": 50,
       "maxPitch": 71,
       "highTracks": []
     },
     "motif": {
       "lead": "composite top voice",
-      "leadNotes": 346,
+      "leadNotes": 359,
       "leadMedianPitch": 62,
-      "motif3Recurrence": 0.56,
+      "motif3Recurrence": 0.31,
       "phrases2bar": 31,
-      "literalShare": 0.19,
-      "variedShare": 0.65,
-      "unrelatedShare": 0.16
+      "literalShare": 0,
+      "variedShare": 0.55,
+      "unrelatedShare": 0.45
     },
     "texture": {
       "sectionSource": "project.meta.sections",
       "sections": [
         {
-          "name": "Intro (runner pulse)",
-          "notesPerBeat": 4.75,
-          "activeTracks": 5,
-          "meanVelocity": 88.9
+          "name": "Intro (low runner pulse)",
+          "notesPerBeat": 2.38,
+          "activeTracks": 4,
+          "meanVelocity": 73.7
         },
         {
-          "name": "A (hook: horns + cellos)",
-          "notesPerBeat": 11.33,
-          "activeTracks": 12,
-          "meanVelocity": 86.7
-        },
-        {
-          "name": "B (F-major sleigh song: cellos + English horn, no brass)",
-          "notesPerBeat": 6.77,
-          "activeTracks": 7,
-          "meanVelocity": 77.8
-        },
-        {
-          "name": "C (F-sharp-minor fugato, entries climb bassoons -> violas -> horns)",
-          "notesPerBeat": 7.05,
-          "activeTracks": 9,
-          "meanVelocity": 86.7
-        },
-        {
-          "name": "A' (full return: hook + new clarinet/English-horn countermelody)",
-          "notesPerBeat": 17.27,
+          "name": "A (hook: horns over low cellos)",
+          "notesPerBeat": 9.16,
           "activeTracks": 13,
-          "meanVelocity": 86.6
+          "meanVelocity": 78.9
         },
         {
-          "name": "Coda (stretto + held A-major cadence)",
-          "notesPerBeat": 12.73,
-          "activeTracks": 12,
-          "meanVelocity": 86.5
+          "name": "B (F-major sleigh song: cello and English horn dialogue)",
+          "notesPerBeat": 4.85,
+          "activeTracks": 10,
+          "meanVelocity": 60.4
+        },
+        {
+          "name": "C (A-minor shadow into F-sharp-minor fugato)",
+          "notesPerBeat": 6.23,
+          "activeTracks": 10,
+          "meanVelocity": 87
+        },
+        {
+          "name": "A' (return with clarinet countermelody and low-brass climax)",
+          "notesPerBeat": 10.19,
+          "activeTracks": 13,
+          "meanVelocity": 84.6
+        },
+        {
+          "name": "Coda (stretto, luftpause, final cadence)",
+          "notesPerBeat": 6.27,
+          "activeTracks": 9,
+          "meanVelocity": 95.7
         }
       ],
-      "densityContrast": 1.25,
-      "activeTrackRange": 8,
-      "velocityContrast": 11.1
+      "densityContrast": 1.2,
+      "activeTrackRange": 9,
+      "velocityContrast": 35.3
     },
     "intro": {
       "fullTextureSec": 3.2,
@@ -330,14 +330,14 @@
     },
     "dynamics": {
       "lead": "composite top voice",
-      "leadNotes": 346,
-      "velocitySd": 10,
-      "velocityRange": 49
+      "leadNotes": 359,
+      "velocitySd": 10.3,
+      "velocityRange": 73
     }
   },
   "inputs": {
-    "project": "/workspace/maestro-wip/galop-of-the-ironbark-sleighs/project.json",
-    "midi": "/workspace/maestro-wip/galop-of-the-ironbark-sleighs/galop-of-the-ironbark-sleighs.mid",
-    "audio": "/workspace/maestro-wip/galop-of-the-ironbark-sleighs/song.wav"
+    "project": "/workspace/maestro-wip/galop-of-the-ironbark-sleighs/iter2/project.json",
+    "midi": "/workspace/maestro-wip/galop-of-the-ironbark-sleighs/iter2/galop-of-the-ironbark-sleighs.mid",
+    "audio": "/workspace/maestro-wip/galop-of-the-ironbark-sleighs/iter2/song.wav"
   }
 }
