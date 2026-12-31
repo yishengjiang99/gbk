@@ -157,7 +157,7 @@
       "value": {
         "densityContrast": 0.96,
         "activeTrackRange": 3,
-        "velocityContrast": 6.8,
+        "velocityContrast": 8.3,
         "sections": 5,
         "sectionSource": "project.meta.sections"
       },
@@ -187,8 +187,8 @@
       "status": "pass",
       "value": {
         "lead": "Clarinet Lead",
-        "velocitySd": 9,
-        "velocityRange": 46
+        "velocitySd": 10,
+        "velocityRange": 53
       },
       "target": {
         "leadVelocitySdMin": 6
@@ -213,8 +213,8 @@
       "hard": true,
       "status": "pass",
       "value": {
-        "truePeakDb": -1.5,
-        "samplePeakDb": -1.5
+        "truePeakDb": -1.4,
+        "samplePeakDb": -1.4
       },
       "target": {
         "maxDb": -1
@@ -239,7 +239,7 @@
       "hard": true,
       "status": "pass",
       "value": {
-        "centroidHz": 718,
+        "centroidHz": 714,
         "presenceShare": 0.003,
         "airShare": 0
       },
@@ -254,13 +254,13 @@
       "durationSec": 133.4,
       "sampleRate": 44100,
       "lufs": -16.3,
-      "samplePeakDb": -1.5,
-      "truePeakDb": -1.5,
+      "samplePeakDb": -1.4,
+      "truePeakDb": -1.4,
       "lowBandShare": 0.818,
       "subShare": 0.069,
       "presenceShare": 0.003,
       "airShare": 0,
-      "centroidHz": 718
+      "centroidHz": 714
     },
     "register": {
       "pctNoteTimeAtOrAboveC5": 0,
@@ -298,24 +298,24 @@
           "name": "B",
           "notesPerBeat": 7.48,
           "activeTracks": 5,
-          "meanVelocity": 55.1
+          "meanVelocity": 55.2
         },
         {
           "name": "A2",
           "notesPerBeat": 8.21,
           "activeTracks": 6,
-          "meanVelocity": 56.7
+          "meanVelocity": 56.2
         },
         {
           "name": "Outro",
           "notesPerBeat": 2.94,
           "activeTracks": 4,
-          "meanVelocity": 51
+          "meanVelocity": 49.5
         }
       ],
       "densityContrast": 0.96,
       "activeTrackRange": 3,
-      "velocityContrast": 6.8
+      "velocityContrast": 8.3
     },
     "intro": {
       "fullTextureSec": 11.9,
@@ -326,13 +326,13 @@
     "dynamics": {
       "lead": "Clarinet Lead",
       "leadNotes": 153,
-      "velocitySd": 9,
-      "velocityRange": 46
+      "velocitySd": 10,
+      "velocityRange": 53
     }
   },
   "inputs": {
-    "project": "/workspace/lofiluna/2026-12-29-kitchen-light/project.json",
-    "midi": "/workspace/lofiluna/2026-12-29-kitchen-light/kitchen_light.mid",
-    "audio": "/workspace/lofiluna/2026-12-29-kitchen-light/kitchen_light.mp3"
+    "project": "/workspace/gbk/artists/lofiluna/2026-12-29-kitchen-light/project.json",
+    "midi": "/workspace/gbk/artists/lofiluna/2026-12-29-kitchen-light/kitchen_light.mid",
+    "audio": "/workspace/gbk/artists/lofiluna/2026-12-29-kitchen-light/kitchen_light.mp3"
   }
 }

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "proj_kitchen_light_i1",
-  "revision": 2,
+  "revision": 3,
   "name": "Kitchen Light",
   "ppq": 480,
   "format": 1,
@@ -3876,7 +3876,7 @@
       "tick": 30962,
       "duration": 456,
       "pitch": 64,
-      "velocity": 62
+      "velocity": 59
     },
     {
       "id": "n_i2_134",
@@ -3993,7 +3993,7 @@
       "tick": 31921,
       "duration": 456,
       "pitch": 64,
-      "velocity": 77
+      "velocity": 80
     },
     {
       "id": "n_d1_621",
@@ -4065,7 +4065,7 @@
       "tick": 32400,
       "duration": 456,
       "pitch": 57,
-      "velocity": 81
+      "velocity": 86
     },
     {
       "id": "n_d1_623",
@@ -4146,7 +4146,7 @@
       "tick": 32880,
       "duration": 696,
       "pitch": 59,
-      "velocity": 76
+      "velocity": 80
     },
     {
       "id": "n_d1_644",
@@ -4236,7 +4236,7 @@
       "tick": 33600,
       "duration": 228,
       "pitch": 61,
-      "velocity": 68
+      "velocity": 69
     },
     {
       "id": "n_d1_647",
@@ -4407,7 +4407,7 @@
       "tick": 34800,
       "duration": 456,
       "pitch": 62,
-      "velocity": 60
+      "velocity": 57
     },
     {
       "id": "n_i2_142",
@@ -4542,7 +4542,7 @@
       "tick": 35761,
       "duration": 456,
       "pitch": 62,
-      "velocity": 75
+      "velocity": 78
     },
     {
       "id": "n_d1_666",
@@ -4614,7 +4614,7 @@
       "tick": 36240,
       "duration": 456,
       "pitch": 55,
-      "velocity": 79
+      "velocity": 84
     },
     {
       "id": "n_i2_145",
@@ -4704,7 +4704,7 @@
       "tick": 36720,
       "duration": 696,
       "pitch": 57,
-      "velocity": 74
+      "velocity": 78
     },
     {
       "id": "n_d1_699",
@@ -4785,7 +4785,7 @@
       "tick": 37439,
       "duration": 228,
       "pitch": 61,
-      "velocity": 68
+      "velocity": 69
     },
     {
       "id": "n_i2_148",
@@ -4929,7 +4929,7 @@
       "tick": 38400,
       "duration": 456,
       "pitch": 54,
-      "velocity": 57
+      "velocity": 51
     },
     {
       "id": "n_i2_229",
@@ -4983,7 +4983,7 @@
       "tick": 38879,
       "duration": 456,
       "pitch": 57,
-      "velocity": 63
+      "velocity": 57
     },
     {
       "id": "n_d1_728",
@@ -5055,7 +5055,7 @@
       "tick": 39362,
       "duration": 336,
       "pitch": 56,
-      "velocity": 60
+      "velocity": 54
     },
     {
       "id": "n_d1_724",
@@ -5100,7 +5100,7 @@
       "tick": 39748,
       "duration": 540,
       "pitch": 54,
-      "velocity": 56
+      "velocity": 50
     },
     {
       "id": "n_d1_732",
@@ -5163,7 +5163,7 @@
       "tick": 40320,
       "duration": 660,
       "pitch": 51,
-      "velocity": 58
+      "velocity": 52
     },
     {
       "id": "n_d1_742",
@@ -5262,7 +5262,7 @@
       "tick": 41054,
       "duration": 456,
       "pitch": 54,
-      "velocity": 61
+      "velocity": 55
     },
     {
       "id": "n_d1_748",
@@ -5316,7 +5316,7 @@
       "tick": 41533,
       "duration": 600,
       "pitch": 57,
-      "velocity": 53
+      "velocity": 48
     },
     {
       "id": "n_d1_749",
@@ -5433,7 +5433,7 @@
       "tick": 42478,
       "duration": 456,
       "pitch": 65,
-      "velocity": 61
+      "velocity": 58
     },
     {
       "id": "n_i2_158",
@@ -5559,7 +5559,7 @@
       "tick": 43440,
       "duration": 456,
       "pitch": 65,
-      "velocity": 78
+      "velocity": 81
     },
     {
       "id": "n_d1_776",
@@ -5631,7 +5631,7 @@
       "tick": 43921,
       "duration": 456,
       "pitch": 59,
-      "velocity": 80
+      "velocity": 85
     },
     {
       "id": "n_i2_161",
@@ -5712,7 +5712,7 @@
       "tick": 44400,
       "duration": 456,
       "pitch": 61,
-      "velocity": 76
+      "velocity": 80
     },
     {
       "id": "n_i2_102",
@@ -5775,7 +5775,7 @@
       "tick": 44881,
       "duration": 336,
       "pitch": 62,
-      "velocity": 72
+      "velocity": 75
     },
     {
       "id": "n_d1_798",
@@ -6036,7 +6036,7 @@
       "tick": 46562,
       "duration": 348,
       "pitch": 64,
-      "velocity": 61
+      "velocity": 59
     },
     {
       "id": "n_d1_832",
@@ -6090,7 +6090,7 @@
       "tick": 46950,
       "duration": 348,
       "pitch": 61,
-      "velocity": 68
+      "velocity": 69
     },
     {
       "id": "n_d1_830",
@@ -6135,7 +6135,7 @@
       "tick": 47278,
       "duration": 228,
       "pitch": 64,
-      "velocity": 77
+      "velocity": 80
     },
     {
       "id": "n_d1_831",
@@ -6198,7 +6198,7 @@
       "tick": 47520,
       "duration": 348,
       "pitch": 57,
-      "velocity": 79
+      "velocity": 83
     },
     {
       "id": "n_d1_842",
@@ -6252,7 +6252,7 @@
       "tick": 47912,
       "duration": 348,
       "pitch": 59,
-      "velocity": 73
+      "velocity": 77
     },
     {
       "id": "n_d1_835",
@@ -6315,7 +6315,7 @@
       "tick": 48238,
       "duration": 576,
       "pitch": 61,
-      "velocity": 76
+      "velocity": 80
     },
     {
       "id": "n_d1_864",
@@ -6396,7 +6396,7 @@
       "tick": 48872,
       "duration": 336,
       "pitch": 59,
-      "velocity": 67
+      "velocity": 69
     },
     {
       "id": "n_d1_854",
@@ -6585,7 +6585,7 @@
       "tick": 50308,
       "duration": 348,
       "pitch": 66,
-      "velocity": 63
+      "velocity": 61
     },
     {
       "id": "n_d1_899",
@@ -6684,7 +6684,7 @@
       "tick": 51029,
       "duration": 228,
       "pitch": 66,
-      "velocity": 79
+      "velocity": 81
     },
     {
       "id": "n_d1_889",
@@ -6738,7 +6738,7 @@
       "tick": 51272,
       "duration": 348,
       "pitch": 59,
-      "velocity": 82
+      "velocity": 86
     },
     {
       "id": "n_i2_268",
@@ -6774,7 +6774,7 @@
       "tick": 51601,
       "duration": 336,
       "pitch": 61,
-      "velocity": 76
+      "velocity": 80
     },
     {
       "id": "n_i2_177",
@@ -6837,7 +6837,7 @@
       "tick": 51989,
       "duration": 576,
       "pitch": 62,
-      "velocity": 84
+      "velocity": 89
     },
     {
       "id": "n_i2_178",
@@ -6891,7 +6891,7 @@
       "tick": 52561,
       "duration": 336,
       "pitch": 59,
-      "velocity": 76
+      "velocity": 79
     },
     {
       "id": "n_i2_179",
@@ -7080,7 +7080,7 @@
       "tick": 53760,
       "duration": 780,
       "pitch": 49,
-      "velocity": 57
+      "velocity": 54
     },
     {
       "id": "n_d1_947",
@@ -7107,7 +7107,7 @@
       "tick": 53795,
       "duration": 744,
       "pitch": 52,
-      "velocity": 55
+      "velocity": 52
     },
     {
       "id": "n_d1_933",
@@ -7116,7 +7116,7 @@
       "tick": 53834,
       "duration": 708,
       "pitch": 56,
-      "velocity": 56
+      "velocity": 53
     },
     {
       "id": "n_d1_934",
@@ -7125,7 +7125,7 @@
       "tick": 53869,
       "duration": 672,
       "pitch": 59,
-      "velocity": 59
+      "velocity": 56
     },
     {
       "id": "n_i2_51",
@@ -7179,7 +7179,7 @@
       "tick": 54630,
       "duration": 360,
       "pitch": 56,
-      "velocity": 49
+      "velocity": 47
     },
     {
       "id": "n_d1_944",
@@ -7224,7 +7224,7 @@
       "tick": 54969,
       "duration": 231,
       "pitch": 52,
-      "velocity": 53
+      "velocity": 50
     },
     {
       "id": "n_d1_945",
@@ -7260,7 +7260,7 @@
       "tick": 55200,
       "duration": 420,
       "pitch": 52,
-      "velocity": 54
+      "velocity": 51
     },
     {
       "id": "n_d1_938",
@@ -7269,7 +7269,7 @@
       "tick": 55217,
       "duration": 402,
       "pitch": 56,
-      "velocity": 52
+      "velocity": 49
     },
     {
       "id": "n_d1_939",
@@ -7278,7 +7278,7 @@
       "tick": 55236,
       "duration": 384,
       "pitch": 59,
-      "velocity": 53
+      "velocity": 50
     },
     {
       "id": "n_d1_946",
@@ -7332,7 +7332,7 @@
       "tick": 55714,
       "duration": 744,
       "pitch": 61,
-      "velocity": 61
+      "velocity": 58
     },
     {
       "id": "n_d1_953",
@@ -7341,7 +7341,7 @@
       "tick": 55754,
       "duration": 708,
       "pitch": 56,
-      "velocity": 56
+      "velocity": 53
     },
     {
       "id": "n_d1_954",
@@ -7350,7 +7350,7 @@
       "tick": 55789,
       "duration": 672,
       "pitch": 59,
-      "velocity": 63
+      "velocity": 60
     },
     {
       "id": "n_i2_185",
@@ -7395,7 +7395,7 @@
       "tick": 56552,
       "duration": 360,
       "pitch": 56,
-      "velocity": 51
+      "velocity": 48
     },
     {
       "id": "n_i2_58",
@@ -7458,7 +7458,7 @@
       "tick": 57119,
       "duration": 420,
       "pitch": 61,
-      "velocity": 51
+      "velocity": 48
     },
     {
       "id": "n_i2_280",
@@ -7476,7 +7476,7 @@
       "tick": 57140,
       "duration": 402,
       "pitch": 56,
-      "velocity": 53
+      "velocity": 50
     },
     {
       "id": "n_d1_959",
@@ -7485,7 +7485,7 @@
       "tick": 57157,
       "duration": 384,
       "pitch": 59,
-      "velocity": 52
+      "velocity": 49
     },
     {
       "id": "n_i2_113",
@@ -7584,7 +7584,7 @@
       "tick": 57638,
       "duration": 744,
       "pitch": 61,
-      "velocity": 64
+      "velocity": 61
     },
     {
       "id": "n_d1_973",
@@ -7593,7 +7593,7 @@
       "tick": 57672,
       "duration": 708,
       "pitch": 54,
-      "velocity": 62
+      "velocity": 59
     },
     {
       "id": "n_d1_974",
@@ -7602,7 +7602,7 @@
       "tick": 57708,
       "duration": 672,
       "pitch": 57,
-      "velocity": 65
+      "velocity": 62
     },
     {
       "id": "n_d1_995",
@@ -7683,7 +7683,7 @@
       "tick": 58470,
       "duration": 360,
       "pitch": 54,
-      "velocity": 49
+      "velocity": 47
     },
     {
       "id": "n_d1_984",
@@ -7782,7 +7782,7 @@
       "tick": 59039,
       "duration": 420,
       "pitch": 61,
-      "velocity": 59
+      "velocity": 56
     },
     {
       "id": "n_d1_1000",
@@ -7809,7 +7809,7 @@
       "tick": 59057,
       "duration": 402,
       "pitch": 54,
-      "velocity": 51
+      "velocity": 48
     },
     {
       "id": "n_d1_979",
@@ -7818,7 +7818,7 @@
       "tick": 59076,
       "duration": 384,
       "pitch": 57,
-      "velocity": 57
+      "velocity": 54
     },
     {
       "id": "n_d1_986",
@@ -7908,7 +7908,7 @@
       "tick": 59556,
       "duration": 744,
       "pitch": 61,
-      "velocity": 57
+      "velocity": 54
     },
     {
       "id": "n_d1_1004",
@@ -7917,7 +7917,7 @@
       "tick": 59590,
       "duration": 708,
       "pitch": 54,
-      "velocity": 58
+      "velocity": 55
     },
     {
       "id": "n_d1_1005",
@@ -7926,7 +7926,7 @@
       "tick": 59627,
       "duration": 672,
       "pitch": 57,
-      "velocity": 63
+      "velocity": 60
     },
     {
       "id": "n_d1_1026",
@@ -7998,7 +7998,7 @@
       "tick": 60387,
       "duration": 360,
       "pitch": 54,
-      "velocity": 50
+      "velocity": 48
     },
     {
       "id": "n_d1_1015",
@@ -8097,7 +8097,7 @@
       "tick": 60961,
       "duration": 420,
       "pitch": 61,
-      "velocity": 52
+      "velocity": 49
     },
     {
       "id": "n_d1_1031",
@@ -8124,7 +8124,7 @@
       "tick": 60979,
       "duration": 402,
       "pitch": 54,
-      "velocity": 54
+      "velocity": 51
     },
     {
       "id": "n_d1_1010",
@@ -8133,7 +8133,7 @@
       "tick": 60996,
       "duration": 384,
       "pitch": 57,
-      "velocity": 52
+      "velocity": 49
     },
     {
       "id": "n_d1_1017",
@@ -8196,7 +8196,7 @@
       "tick": 61441,
       "duration": 576,
       "pitch": 53,
-      "velocity": 57
+      "velocity": 51
     },
     {
       "id": "n_d1_1056",
@@ -8214,7 +8214,7 @@
       "tick": 61476,
       "duration": 744,
       "pitch": 53,
-      "velocity": 54
+      "velocity": 51
     },
     {
       "id": "n_d1_1035",
@@ -8223,7 +8223,7 @@
       "tick": 61512,
       "duration": 708,
       "pitch": 57,
-      "velocity": 60
+      "velocity": 57
     },
     {
       "id": "n_d1_1036",
@@ -8232,7 +8232,7 @@
       "tick": 61546,
       "duration": 672,
       "pitch": 59,
-      "velocity": 57
+      "velocity": 54
     },
     {
       "id": "n_d1_1057",
@@ -8277,7 +8277,7 @@
       "tick": 62069,
       "duration": 336,
       "pitch": 57,
-      "velocity": 62
+      "velocity": 56
     },
     {
       "id": "n_d1_1059",
@@ -8313,7 +8313,7 @@
       "tick": 62311,
       "duration": 360,
       "pitch": 57,
-      "velocity": 46
+      "velocity": 44
     },
     {
       "id": "n_i2_119",
@@ -8322,7 +8322,7 @@
       "tick": 62398,
       "duration": 456,
       "pitch": 50,
-      "velocity": 59
+      "velocity": 53
     },
     {
       "id": "n_d1_1060",
@@ -8385,7 +8385,7 @@
       "tick": 62878,
       "duration": 420,
       "pitch": 53,
-      "velocity": 52
+      "velocity": 49
     },
     {
       "id": "n_i2_120",
@@ -8394,7 +8394,7 @@
       "tick": 62880,
       "duration": 420,
       "pitch": 53,
-      "velocity": 54
+      "velocity": 49
     },
     {
       "id": "n_d1_1062",
@@ -8421,7 +8421,7 @@
       "tick": 62900,
       "duration": 402,
       "pitch": 57,
-      "velocity": 52
+      "velocity": 49
     },
     {
       "id": "n_d1_1041",
@@ -8430,7 +8430,7 @@
       "tick": 62915,
       "duration": 384,
       "pitch": 59,
-      "velocity": 52
+      "velocity": 49
     },
     {
       "id": "n_i2_196",
@@ -8502,7 +8502,7 @@
       "tick": 63362,
       "duration": 780,
       "pitch": 52,
-      "velocity": 57
+      "velocity": 51
     },
     {
       "id": "n_d1_1065",
@@ -8511,7 +8511,7 @@
       "tick": 63396,
       "duration": 744,
       "pitch": 61,
-      "velocity": 56
+      "velocity": 53
     },
     {
       "id": "n_d1_1066",
@@ -8520,7 +8520,7 @@
       "tick": 63433,
       "duration": 708,
       "pitch": 56,
-      "velocity": 62
+      "velocity": 59
     },
     {
       "id": "n_d1_1067",
@@ -8529,7 +8529,7 @@
       "tick": 63470,
       "duration": 672,
       "pitch": 59,
-      "velocity": 59
+      "velocity": 56
     },
     {
       "id": "n_d1_1088",
@@ -8583,7 +8583,7 @@
       "tick": 64227,
       "duration": 360,
       "pitch": 56,
-      "velocity": 49
+      "velocity": 47
     },
     {
       "id": "n_d1_1081",
@@ -8601,7 +8601,7 @@
       "tick": 64230,
       "duration": 900,
       "pitch": 49,
-      "velocity": 49
+      "velocity": 44
     },
     {
       "id": "n_d1_1077",
@@ -8682,7 +8682,7 @@
       "tick": 64799,
       "duration": 420,
       "pitch": 61,
-      "velocity": 54
+      "velocity": 51
     },
     {
       "id": "n_d1_1085",
@@ -8700,7 +8700,7 @@
       "tick": 64819,
       "duration": 402,
       "pitch": 56,
-      "velocity": 54
+      "velocity": 51
     },
     {
       "id": "n_d1_1072",
@@ -8709,7 +8709,7 @@
       "tick": 64838,
       "duration": 384,
       "pitch": 59,
-      "velocity": 56
+      "velocity": 53
     },
     {
       "id": "n_i2_199",
@@ -8799,7 +8799,7 @@
       "tick": 65315,
       "duration": 744,
       "pitch": 54,
-      "velocity": 63
+      "velocity": 60
     },
     {
       "id": "n_d1_1097",
@@ -8808,7 +8808,7 @@
       "tick": 65354,
       "duration": 708,
       "pitch": 57,
-      "velocity": 58
+      "velocity": 55
     },
     {
       "id": "n_d1_1098",
@@ -8817,7 +8817,7 @@
       "tick": 65390,
       "duration": 672,
       "pitch": 59,
-      "velocity": 61
+      "velocity": 58
     },
     {
       "id": "n_d1_1119",
@@ -8898,7 +8898,7 @@
       "tick": 66149,
       "duration": 360,
       "pitch": 57,
-      "velocity": 51
+      "velocity": 48
     },
     {
       "id": "n_d1_1108",
@@ -9006,7 +9006,7 @@
       "tick": 66721,
       "duration": 420,
       "pitch": 54,
-      "velocity": 56
+      "velocity": 53
     },
     {
       "id": "n_d1_1115",
@@ -9024,7 +9024,7 @@
       "tick": 66740,
       "duration": 402,
       "pitch": 57,
-      "velocity": 51
+      "velocity": 48
     },
     {
       "id": "n_d1_1103",
@@ -9033,7 +9033,7 @@
       "tick": 66757,
       "duration": 384,
       "pitch": 59,
-      "velocity": 57
+      "velocity": 54
     },
     {
       "id": "n_d1_1125",
@@ -9123,7 +9123,7 @@
       "tick": 67236,
       "duration": 744,
       "pitch": 54,
-      "velocity": 59
+      "velocity": 56
     },
     {
       "id": "n_d1_1128",
@@ -9132,7 +9132,7 @@
       "tick": 67271,
       "duration": 708,
       "pitch": 56,
-      "velocity": 56
+      "velocity": 53
     },
     {
       "id": "n_d1_1129",
@@ -9141,7 +9141,7 @@
       "tick": 67308,
       "duration": 672,
       "pitch": 61,
-      "velocity": 58
+      "velocity": 55
     },
     {
       "id": "n_d1_1150",
@@ -9213,7 +9213,7 @@
       "tick": 68068,
       "duration": 360,
       "pitch": 56,
-      "velocity": 50
+      "velocity": 48
     },
     {
       "id": "n_d1_1139",
@@ -9303,7 +9303,7 @@
       "tick": 68642,
       "duration": 420,
       "pitch": 54,
-      "velocity": 52
+      "velocity": 49
     },
     {
       "id": "n_i2_285",
@@ -9321,7 +9321,7 @@
       "tick": 68660,
       "duration": 402,
       "pitch": 56,
-      "velocity": 51
+      "velocity": 48
     },
     {
       "id": "n_d1_1134",
@@ -9330,7 +9330,7 @@
       "tick": 68677,
       "duration": 384,
       "pitch": 61,
-      "velocity": 52
+      "velocity": 49
     },
     {
       "id": "n_i2_286",
@@ -10842,7 +10842,7 @@
       "tick": 80640,
       "duration": 342,
       "pitch": 64,
-      "velocity": 52
+      "velocity": 48
     },
     {
       "id": "n_i2_132",
@@ -10851,7 +10851,7 @@
       "tick": 80640,
       "duration": 1860,
       "pitch": 50,
-      "velocity": 34
+      "velocity": 31
     },
     {
       "id": "n_d1_1303",
@@ -10869,7 +10869,7 @@
       "tick": 80641,
       "duration": 1200,
       "pitch": 50,
-      "velocity": 50
+      "velocity": 46
     },
     {
       "id": "n_d1_1300",
@@ -10878,7 +10878,7 @@
       "tick": 80682,
       "duration": 1158,
       "pitch": 57,
-      "velocity": 50
+      "velocity": 46
     },
     {
       "id": "n_d1_1301",
@@ -10887,7 +10887,7 @@
       "tick": 80725,
       "duration": 1116,
       "pitch": 59,
-      "velocity": 44
+      "velocity": 40
     },
     {
       "id": "n_d1_1302",
@@ -10896,7 +10896,7 @@
       "tick": 80764,
       "duration": 1074,
       "pitch": 61,
-      "velocity": 46
+      "velocity": 42
     },
     {
       "id": "n_d1_230",
@@ -10905,7 +10905,7 @@
       "tick": 81028,
       "duration": 342,
       "pitch": 61,
-      "velocity": 52
+      "velocity": 48
     },
     {
       "id": "n_d1_231",
@@ -10914,7 +10914,7 @@
       "tick": 81361,
       "duration": 228,
       "pitch": 64,
-      "velocity": 62
+      "velocity": 57
     },
     {
       "id": "n_d1_232",
@@ -10923,7 +10923,7 @@
       "tick": 81601,
       "duration": 342,
       "pitch": 57,
-      "velocity": 66
+      "velocity": 61
     },
     {
       "id": "n_d1_233",
@@ -10932,7 +10932,7 @@
       "tick": 81989,
       "duration": 456,
       "pitch": 59,
-      "velocity": 68
+      "velocity": 63
     },
     {
       "id": "n_d1_1304",
@@ -10950,7 +10950,7 @@
       "tick": 82560,
       "duration": 1920,
       "pitch": 54,
-      "velocity": 36
+      "velocity": 33
     },
     {
       "id": "n_i2_133",
@@ -10959,7 +10959,7 @@
       "tick": 82560,
       "duration": 1896,
       "pitch": 49,
-      "velocity": 28
+      "velocity": 26
     },
     {
       "id": "n_d1_1309",
@@ -10977,7 +10977,7 @@
       "tick": 82561,
       "duration": 456,
       "pitch": 61,
-      "velocity": 69
+      "velocity": 63
     },
     {
       "id": "n_i2_221",
@@ -10986,7 +10986,7 @@
       "tick": 82620,
       "duration": 1860,
       "pitch": 57,
-      "velocity": 33
+      "velocity": 30
     },
     {
       "id": "n_i2_222",
@@ -10995,7 +10995,7 @@
       "tick": 82680,
       "duration": 1800,
       "pitch": 59,
-      "velocity": 30
+      "velocity": 28
     },
     {
       "id": "n_i2_223",
@@ -11004,7 +11004,7 @@
       "tick": 82740,
       "duration": 1740,
       "pitch": 61,
-      "velocity": 28
+      "velocity": 26
     },
     {
       "id": "n_d1_235",
@@ -11013,7 +11013,7 @@
       "tick": 83040,
       "duration": 228,
       "pitch": 59,
-      "velocity": 58
+      "velocity": 53
     },
     {
       "id": "n_d1_236",
@@ -11022,7 +11022,7 @@
       "tick": 83432,
       "duration": 114,
       "pitch": 56,
-      "velocity": 39
+      "velocity": 36
     },
     {
       "id": "n_d1_237",
@@ -11031,7 +11031,7 @@
       "tick": 83519,
       "duration": 855,
       "pitch": 57,
-      "velocity": 44
+      "velocity": 40
     }
   ],
   "ccs": [],

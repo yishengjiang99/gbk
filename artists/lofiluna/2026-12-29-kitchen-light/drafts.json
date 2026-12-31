@@ -764,6 +764,140 @@
           "after": 0.069
         }
       ]
+    },
+    {
+      "name": "r2",
+      "note": "final polish: phrase-shaped clarinet dynamics in B, softer cello answers bars 21-22/33-34, lighter A2 piano, gentler last bars",
+      "before": {
+        "ok": true,
+        "score": 100,
+        "hardFails": [],
+        "inputs": {
+          "project": "/tmp/kl-r2/project.json",
+          "midi": "/tmp/kl-r2/kitchen_light.mid",
+          "audio": "/tmp/kl-r2/kitchen_light.mp3"
+        },
+        "values": {
+          "project.tracks": 6,
+          "project.notes": 1215,
+          "midi.notes": 1215,
+          "midi.tracks": 6,
+          "audio.durationSec": 133.4,
+          "audio.sampleRate": 44100,
+          "emptyTracks.count": 0,
+          "length.durationSec": 133.4,
+          "register.pctNoteTimeAtOrAboveC5": 0,
+          "register.pctNoteTimeBelowC3": 21.6,
+          "register.medianPitch": 54,
+          "register.maxPitch": 66,
+          "thematicReturn.motif3Recurrence": 0.39,
+          "thematicReturn.unrelatedShare": 0.06,
+          "motif.motif3Recurrence": 0.39,
+          "motif.literalShare": 0,
+          "motif.variedShare": 0.94,
+          "motif.unrelatedShare": 0.06,
+          "motif.phrases2bar": 18,
+          "texture.densityContrast": 0.96,
+          "texture.activeTrackRange": 3,
+          "texture.velocityContrast": 6.8,
+          "texture.sections": 5,
+          "intro.introSec": 0,
+          "intro.leadEntrySec": 0,
+          "intro.fullTextureSec": 11.9,
+          "intro.bpm": 81,
+          "dynamics.velocitySd": 9,
+          "dynamics.velocityRange": 46,
+          "loudness.lufs": -16.3,
+          "truePeak.truePeakDb": -1.5,
+          "truePeak.samplePeakDb": -1.5,
+          "lowBand.lowBandShare": 0.818,
+          "lowBand.subShare": 0.069,
+          "brightness.centroidHz": 718,
+          "brightness.presenceShare": 0.003,
+          "brightness.airShare": 0
+        }
+      },
+      "after": {
+        "ok": true,
+        "score": 100,
+        "hardFails": [],
+        "inputs": {
+          "project": "/tmp/kl-r3/project.json",
+          "midi": "/tmp/kl-r3/kitchen_light.mid",
+          "audio": "/tmp/kl-r3/kitchen_light.mp3"
+        },
+        "values": {
+          "project.tracks": 6,
+          "project.notes": 1215,
+          "midi.notes": 1215,
+          "midi.tracks": 6,
+          "audio.durationSec": 133.4,
+          "audio.sampleRate": 44100,
+          "emptyTracks.count": 0,
+          "length.durationSec": 133.4,
+          "register.pctNoteTimeAtOrAboveC5": 0,
+          "register.pctNoteTimeBelowC3": 21.6,
+          "register.medianPitch": 54,
+          "register.maxPitch": 66,
+          "thematicReturn.motif3Recurrence": 0.39,
+          "thematicReturn.unrelatedShare": 0.06,
+          "motif.motif3Recurrence": 0.39,
+          "motif.literalShare": 0,
+          "motif.variedShare": 0.94,
+          "motif.unrelatedShare": 0.06,
+          "motif.phrases2bar": 18,
+          "texture.densityContrast": 0.96,
+          "texture.activeTrackRange": 3,
+          "texture.velocityContrast": 8.3,
+          "texture.sections": 5,
+          "intro.introSec": 0,
+          "intro.leadEntrySec": 0,
+          "intro.fullTextureSec": 11.9,
+          "intro.bpm": 81,
+          "dynamics.velocitySd": 10,
+          "dynamics.velocityRange": 53,
+          "loudness.lufs": -16.3,
+          "truePeak.truePeakDb": -1.4,
+          "truePeak.samplePeakDb": -1.4,
+          "lowBand.lowBandShare": 0.818,
+          "lowBand.subShare": 0.069,
+          "brightness.centroidHz": 714,
+          "brightness.presenceShare": 0.003,
+          "brightness.airShare": 0
+        }
+      },
+      "changed": [
+        {
+          "metric": "texture.velocityContrast",
+          "before": 6.8,
+          "after": 8.3
+        },
+        {
+          "metric": "dynamics.velocitySd",
+          "before": 9,
+          "after": 10
+        },
+        {
+          "metric": "dynamics.velocityRange",
+          "before": 46,
+          "after": 53
+        },
+        {
+          "metric": "truePeak.truePeakDb",
+          "before": -1.5,
+          "after": -1.4
+        },
+        {
+          "metric": "truePeak.samplePeakDb",
+          "before": -1.5,
+          "after": -1.4
+        },
+        {
+          "metric": "brightness.centroidHz",
+          "before": 718,
+          "after": 714
+        }
+      ]
     }
   ]
 }

@@ -1,4 +1,4 @@
-# Kitchen Light — Plan (Lofi Luna, Iteration 2)
+# Kitchen Light — Release (Lofi Luna, Iteration 3)
 
 **Title:** Kitchen Light
 **Description:** A warm, easy beat for making breakfast while the house is still quiet.

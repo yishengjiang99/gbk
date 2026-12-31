@@ -57,3 +57,11 @@ Latest feedback still has no rejected or owner-rated songs. The most played song
 1. Listen through the full song and polish clarinet dynamics, especially the broad B phrases; if B feels too far from the main hook, restore one more short fragment of the original rhythm.
 2. Check the balance of cello responses in bars 21–22 and 33–34 and the piano chords in A2, smoothing any remaining semitone rubs.
 3. Refine the last bars of the outro and confirm the final MP3, MIDI and project agree; rerun the gate before publishing on Day 3.
+
+## Iteration 3 — Final polish r2 (2026-12-31)
+- **Clarinet in B (bars 17–28):** each two-bar phrase now swells gently toward its middle and eases off at the end, so the long B lines breathe instead of sitting at one level. Lead velocity SD 9 → 10, range 46 → 53.
+- **Cello answers:** bars 21–22 and 33–34 are about 10% softer so they answer the clarinet without crowding it.
+- **A2 piano:** chords in bars 29–36 are slightly lighter, leaving room for the returning hook.
+- **Ending:** the last two bars (all but bass) are a little softer so the rolled final chord fades more gently.
+- **Gate:** PASS, no warnings. −16.3 LUFS, −1.4 dBTP, low band 0.818, centroid 714 Hz, 0% note-time at or above C5. Rendered and mastered only with scripts/artist-render.ts. Logged as r2 in drafts.json.
+- **Verdict:** kept r2 and published as the final version.
