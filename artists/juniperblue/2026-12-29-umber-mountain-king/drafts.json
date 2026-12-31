@@ -1020,6 +1020,180 @@
           "after": 0.059
         }
       ]
+    },
+    {
+      "name": "r3",
+      "note": "Day 3 stem balance: Rhodes and guitar forward, lead up front, warmer cymbals; polished falls, transitions and final chord",
+      "before": {
+        "ok": true,
+        "score": 100,
+        "hardFails": [],
+        "inputs": {
+          "project": "/workspace/juniper-weekly/2026-12-29-umber-mountain-king/r2/project.json",
+          "midi": "/workspace/juniper-weekly/2026-12-29-umber-mountain-king/r2/umber_mountain_king.mid",
+          "audio": "/tmp/umber-d3/r2.wav"
+        },
+        "values": {
+          "project.tracks": 5,
+          "project.notes": 1960,
+          "midi.notes": 1960,
+          "midi.tracks": 5,
+          "audio.durationSec": 133.3,
+          "audio.sampleRate": 44100,
+          "emptyTracks.count": 0,
+          "length.durationSec": 133.3,
+          "register.pctNoteTimeAtOrAboveC5": 0,
+          "register.pctNoteTimeBelowC3": 15.4,
+          "register.medianPitch": 58,
+          "register.maxPitch": 71,
+          "thematicReturn.motif3Recurrence": 0.47,
+          "thematicReturn.unrelatedShare": 0.4,
+          "motif.motif3Recurrence": 0.47,
+          "motif.literalShare": 0.08,
+          "motif.variedShare": 0.52,
+          "motif.unrelatedShare": 0.4,
+          "motif.phrases2bar": 25,
+          "texture.densityContrast": 1.23,
+          "texture.activeTrackRange": 2,
+          "texture.velocityContrast": 20.8,
+          "texture.sections": 16,
+          "intro.introSec": 2.1,
+          "intro.leadEntrySec": 4.3,
+          "intro.fullTextureSec": 2.1,
+          "intro.bpm": 112,
+          "dynamics.velocitySd": 11.3,
+          "dynamics.velocityRange": 61,
+          "loudness.lufs": -16,
+          "truePeak.truePeakDb": -1.3,
+          "truePeak.samplePeakDb": -1.3,
+          "lowBand.lowBandShare": 0.615,
+          "lowBand.subShare": 0.051,
+          "brightness.centroidHz": 1266,
+          "brightness.presenceShare": 0.059,
+          "brightness.airShare": 0
+        }
+      },
+      "after": {
+        "ok": true,
+        "score": 100,
+        "hardFails": [],
+        "inputs": {
+          "project": "/workspace/gbk/artists/juniperblue/2026-12-29-umber-mountain-king/project.json",
+          "midi": "/workspace/gbk/artists/juniperblue/2026-12-29-umber-mountain-king/umber_mountain_king.mid",
+          "audio": "/workspace/gbk/artists/juniperblue/2026-12-29-umber-mountain-king/song.mp3"
+        },
+        "values": {
+          "project.tracks": 5,
+          "project.notes": 1960,
+          "midi.notes": 1960,
+          "midi.tracks": 5,
+          "audio.durationSec": 133.3,
+          "audio.sampleRate": 44100,
+          "emptyTracks.count": 0,
+          "length.durationSec": 133.3,
+          "register.pctNoteTimeAtOrAboveC5": 0,
+          "register.pctNoteTimeBelowC3": 15.2,
+          "register.medianPitch": 58,
+          "register.maxPitch": 71,
+          "thematicReturn.motif3Recurrence": 0.49,
+          "thematicReturn.unrelatedShare": 0.4,
+          "motif.motif3Recurrence": 0.49,
+          "motif.literalShare": 0.08,
+          "motif.variedShare": 0.52,
+          "motif.unrelatedShare": 0.4,
+          "motif.phrases2bar": 25,
+          "texture.densityContrast": 1.22,
+          "texture.activeTrackRange": 2,
+          "texture.velocityContrast": 15.7,
+          "texture.sections": 16,
+          "intro.introSec": 2.1,
+          "intro.leadEntrySec": 4.3,
+          "intro.fullTextureSec": 2.1,
+          "intro.bpm": 112,
+          "dynamics.velocitySd": 9.8,
+          "dynamics.velocityRange": 54,
+          "loudness.lufs": -16.3,
+          "truePeak.truePeakDb": -1.5,
+          "truePeak.samplePeakDb": -1.5,
+          "lowBand.lowBandShare": 0.511,
+          "lowBand.subShare": 0.061,
+          "brightness.centroidHz": 1248,
+          "brightness.presenceShare": 0.08,
+          "brightness.airShare": 0
+        }
+      },
+      "changed": [
+        {
+          "metric": "register.pctNoteTimeBelowC3",
+          "before": 15.4,
+          "after": 15.2
+        },
+        {
+          "metric": "thematicReturn.motif3Recurrence",
+          "before": 0.47,
+          "after": 0.49
+        },
+        {
+          "metric": "motif.motif3Recurrence",
+          "before": 0.47,
+          "after": 0.49
+        },
+        {
+          "metric": "texture.densityContrast",
+          "before": 1.23,
+          "after": 1.22
+        },
+        {
+          "metric": "texture.velocityContrast",
+          "before": 20.8,
+          "after": 15.7
+        },
+        {
+          "metric": "dynamics.velocitySd",
+          "before": 11.3,
+          "after": 9.8
+        },
+        {
+          "metric": "dynamics.velocityRange",
+          "before": 61,
+          "after": 54
+        },
+        {
+          "metric": "loudness.lufs",
+          "before": -16,
+          "after": -16.3
+        },
+        {
+          "metric": "truePeak.truePeakDb",
+          "before": -1.3,
+          "after": -1.5
+        },
+        {
+          "metric": "truePeak.samplePeakDb",
+          "before": -1.3,
+          "after": -1.5
+        },
+        {
+          "metric": "lowBand.lowBandShare",
+          "before": 0.615,
+          "after": 0.511
+        },
+        {
+          "metric": "lowBand.subShare",
+          "before": 0.051,
+          "after": 0.061
+        },
+        {
+          "metric": "brightness.centroidHz",
+          "before": 1266,
+          "after": 1248
+        },
+        {
+          "metric": "brightness.presenceShare",
+          "before": 0.059,
+          "after": 0.08
+        }
+      ]
     }
   ]
 }

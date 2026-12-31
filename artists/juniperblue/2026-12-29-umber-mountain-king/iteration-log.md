@@ -98,3 +98,86 @@ Feedback pulled again: top songs remain Indigo Lantern Walk (5★), Flintlock Al
 3. Final polish of transitions, especially Out A2 → Out A3, the shout tag into the coda, and the final chord; keep centroid ≤ 1450 Hz and duration ≤ ~2:15.
 4. Precheck → render with `artist-render.ts --artist juniperblue` → log revision r3 → run the gate with 0 hard fails.
 5. If the gate passes, publish as **juniperblue** via `scripts/artist-publish.mjs`, commit and push the final revision, and update state.
+
+
+---
+
+## Day 3 — 2026-12-31 (Iteration 3 of 3) — published
+
+Fetched the current artist prompt from GitHub and pulled fresh feedback. Top songs remain Indigo Lantern Walk (5★), Flintlock Alley and Lantern Orchard; bottom songs are Ironwood Run and Cedar Switch; 0 rejected songs. Kept the early hook and the roughly two-minute length.
+
+### Per-section stem LUFS
+Each stem was rendered solo with the other tracks muted, using gbk's scripts/artist-render.ts, and measured per section with ffmpeg ebur128. The renderer's reported whole-file normalization gain was subtracted so the stems are comparable. Dashes mean the track is silent or only a faint tail remains.
+
+**Day 2 (r2):**
+
+| Section | Baritone Sax | Rhodes | Jazz Guitar | Fingered Bass | Drum Kit |
+|---| ---: | ---: | ---: | ---: | ---: |
+| Intro | — | — | -51.0 | -33.3 | -41.9 |
+| Head A1 | -35.0 | -55.6 | -52.7 | -33.5 | -41.2 |
+| Head A2 | -34.7 | -55.3 | -51.8 | -33.5 | -40.3 |
+| Head B | -35.8 | -55.5 | — | -33.5 | -41.7 |
+| Head A3 | -34.4 | -54.6 | -51.7 | -33.0 | -39.7 |
+| Bari Solo 1 | -37.7 | -55.7 | — | -34.0 | -41.4 |
+| Bari Solo 2 | -35.4 | -55.5 | -49.6 | -33.6 | -41.2 |
+| Bari Solo 3 | -33.1 | -54.4 | — | -32.9 | -42.7 |
+| Bari Solo 4 | -33.9 | -54.3 | -51.7 | -32.7 | -39.5 |
+| Rhodes Solo | -40.2 | -49.9 | -51.7 | -33.2 | -40.4 |
+| Breakdown | -38.3 | — | — | -33.2 | -43.1 |
+| Out A1 | -34.2 | -55.0 | -47.3 | -33.3 | -39.8 |
+| Out A2 | -33.7 | -52.0 | -51.6 | -33.3 | -39.9 |
+| Out A3 | -32.8 | -53.8 | -45.9 | -32.5 | -39.4 |
+| Shout Tag | -32.5 | -50.8 | -46.1 | -33.2 | -38.7 |
+| Coda | -37.9 | -58.0 | — | -36.8 | -45.4 |
+| Overall | -34.4 | -53.4 | -48.6 | -33.2 | -40.2 |
+
+**Day 3 (r3):**
+
+| Section | Baritone Sax | Rhodes | Jazz Guitar | Fingered Bass | Drum Kit |
+|---| ---: | ---: | ---: | ---: | ---: |
+| Intro | — | — | -43.6 | -38.6 | -44.6 |
+| Head A1 | -37.1 | -45.2 | -45.7 | -38.9 | -43.8 |
+| Head A2 | -36.9 | -44.9 | -44.7 | -38.8 | -43.0 |
+| Head B | -37.9 | -45.2 | -61.7 | -38.9 | -44.4 |
+| Head A3 | -36.4 | -44.2 | -44.7 | -38.3 | -42.4 |
+| Bari Solo 1 | -39.2 | -45.4 | — | -39.3 | -44.0 |
+| Bari Solo 2 | -37.6 | -45.2 | -42.9 | -39.0 | -43.9 |
+| Bari Solo 3 | -35.5 | -44.0 | — | -38.2 | -45.4 |
+| Bari Solo 4 | -36.1 | -43.9 | -44.8 | -38.1 | -42.2 |
+| Rhodes Solo | -44.4 | -38.5 | -46.7 | -39.6 | -43.1 |
+| Breakdown | -40.4 | — | — | -38.5 | -45.8 |
+| Out A1 | -36.3 | -44.6 | -40.5 | -38.7 | -42.5 |
+| Out A2 | -35.9 | -40.8 | -44.4 | -38.7 | -42.6 |
+| Out A3 | -35.0 | -43.4 | -39.1 | -37.9 | -42.1 |
+| Shout Tag | -35.5 | -41.7 | -40.1 | -38.7 | -41.4 |
+| Coda | -40.0 | -46.3 | — | -42.3 | -48.1 |
+| Overall | -36.6 | -42.6 | -41.9 | -38.7 | -42.9 |
+
+### Critique
+- In r2 the bass was louder than the bari overall, and the Rhodes and guitar sat 19.0 and 14.2 LU below the lead. The harmony and the out-head countermelodies were effectively buried; the Rhodes solo was 16.7 LU below the bass in its own section.
+- After rebalancing, the bari is the loudest voice in every head, bari-solo section and the coda. The bass sits just under it, the Rhodes leads its own solo, and the guitar and Rhodes out-head countermelodies are audible without competing with the lead.
+- Lowering the bass reduced the low-band share from 0.615 to 0.511, still comfortably above the 0.40 floor. The presence share rose slightly (0.059 to 0.080) as the other instruments came forward, while the centroid fell slightly.
+- Lead velocity SD fell from 11.3 to 9.8 because the loudest upper and shout-tag notes were softened and the quietest ghosts and falls were lifted; it remains well above 6. Motif recurrence improved from 0.47 to 0.49; unrelated share stayed at 0.40.
+- Checks today were based on note data, stem measurements and the gate; no separate listening pass was possible here.
+
+### Changes (r3 → compose_r3.py, project.json, umber_mountain_king.mid)
+1. **Mix:** track volumes (CC7) Bari 124 → 110, Rhodes 70 → 127, Jazz Guitar 64 → 95, Bass 101 → 74, Drums 82 → 70.
+2. **Tone:** kept the already warm baritone sax, tine Rhodes, jazz guitar and fingered bass patches. Softened bari notes at or above G4, and the shout tag. Lowered hi-hat and ride velocities by 3 and crash velocities by 10, and shortened the crashes. No pitched notes were moved to change brightness.
+3. **Features:** lifted the Rhodes solo melody and out-head countermelody, softened the Rhodes left hand, lowered bass and bari replies under the Rhodes solo, and lengthened guitar comping dyads.
+4. **Articulation:** made bari falls longer and connected (sixteenths after long notes, eighth-note triplets on short ones) and slightly lifted and lengthened the ghost notes.
+5. **Transitions:** Out A2 now releases Rhodes and guitar just before Out A3, with a graded low-tom crescendo into bar 53. All pitched parts stop cleanly for the band rest before the coda. The final Bm6 is a gently rolled Rhodes chord, and bari, bass and Rhodes release together over the B2 pedal.
+
+### Day 3 gate (artist-gate.mjs --artist juniperblue, final song.mp3) → gate-report.json
+- **PASS — score 100/100**, 0 hard fails, 0 warnings. Revision r3 logged in drafts.json against r2.
+- Duration 133.3 s · lead entry 4.3 s
+- Register 0.0 % ≥ C5, 15.2 % < C3, median pitch 58; lead max B4; bass E2–F#3, coda pedal B2
+- Motif: recurrence 0.49, literal 0.08, varied 0.52, unrelated 0.4
+- Texture: density contrast 1.22, active-track range 2, 16 sections
+- Dynamics: bari velocity SD 9.8, range 54
+- Loudness **-16.3 LUFS**, true peak **-1.5 dBTP** (WAV render: −16.0 LUFS, −1.2 dBTP)
+- Low band 0.511, sub share 0.061 · **centroid 1248 Hz** (ceiling 1650 Hz)
+
+### Publication
+- **Published URL:** https://compose.grepawk.com/s/umber-mountain-king-epzeqrxk
+- **Artist account:** juniperblue, via scripts/artist-publish.mjs; includes the MIDI (5 tracks, all with notes).
+- **Source Classic Credit:** In the Hall of the Mountain King — Edvard Grieg, Peer Gynt, Op. 23 (1875), public domain.
