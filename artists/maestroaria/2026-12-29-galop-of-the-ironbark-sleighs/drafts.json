@@ -790,6 +790,178 @@
           "after": 0.003
         }
       ]
+    },
+    {
+      "name": "r3",
+      "note": "Final iteration 3: restored recognizable hook contours in A-prime and coda with varied harmonies and cadences; replaced the duplicate final phrase of A-prime with a dominant lead into the coda; added an English-horn reply in B; separated cello and English horn in the fugato; rewrote the B-section chorale; made cello stretto closer; sharpened offbeats and phrase dynamics; sustained principal contrabass strokes and added low harp to the final chord.",
+      "before": {
+        "ok": true,
+        "score": 100,
+        "hardFails": [],
+        "inputs": {
+          "project": "/workspace/maestro-wip/galop-of-the-ironbark-sleighs/iter2/project.json",
+          "midi": "/workspace/maestro-wip/galop-of-the-ironbark-sleighs/iter2/galop-of-the-ironbark-sleighs.mid",
+          "audio": "/workspace/maestro-wip/galop-of-the-ironbark-sleighs/iter2/song.wav"
+        },
+        "values": {
+          "project.tracks": 13,
+          "project.notes": 1938,
+          "midi.notes": 1938,
+          "midi.tracks": 13,
+          "audio.durationSec": 104.1,
+          "audio.sampleRate": 44100,
+          "emptyTracks.count": 0,
+          "length.durationSec": 104.1,
+          "register.pctNoteTimeAtOrAboveC5": 0,
+          "register.pctNoteTimeBelowC3": 34,
+          "register.medianPitch": 50,
+          "register.maxPitch": 71,
+          "thematicReturn.motif3Recurrence": 0.31,
+          "thematicReturn.unrelatedShare": 0.45,
+          "motif.motif3Recurrence": 0.31,
+          "motif.literalShare": 0,
+          "motif.variedShare": 0.55,
+          "motif.unrelatedShare": 0.45,
+          "motif.phrases2bar": 31,
+          "texture.densityContrast": 1.2,
+          "texture.activeTrackRange": 9,
+          "texture.velocityContrast": 35.3,
+          "texture.sections": 6,
+          "intro.introSec": 3.2,
+          "intro.fullTextureSec": 3.2,
+          "intro.bpm": 152,
+          "dynamics.velocitySd": 10.3,
+          "dynamics.velocityRange": 73,
+          "loudness.lufs": -15.5,
+          "truePeak.truePeakDb": -1.2,
+          "truePeak.samplePeakDb": -1.2,
+          "lowBand.lowBandShare": 0.515,
+          "lowBand.subShare": 0.041,
+          "brightness.centroidHz": 864,
+          "brightness.presenceShare": 0.003,
+          "brightness.airShare": 0
+        }
+      },
+      "after": {
+        "ok": true,
+        "score": 100,
+        "hardFails": [],
+        "inputs": {
+          "project": "/workspace/maestro-wip/galop-of-the-ironbark-sleighs/iter3/project.json",
+          "midi": "/workspace/maestro-wip/galop-of-the-ironbark-sleighs/iter3/galop-of-the-ironbark-sleighs.mid",
+          "audio": "/workspace/maestro-wip/galop-of-the-ironbark-sleighs/iter3/song.wav"
+        },
+        "values": {
+          "project.tracks": 13,
+          "project.notes": 1978,
+          "midi.notes": 1978,
+          "midi.tracks": 13,
+          "audio.durationSec": 104.1,
+          "audio.sampleRate": 44100,
+          "emptyTracks.count": 0,
+          "length.durationSec": 104.1,
+          "register.pctNoteTimeAtOrAboveC5": 0,
+          "register.pctNoteTimeBelowC3": 33.3,
+          "register.medianPitch": 50,
+          "register.maxPitch": 71,
+          "thematicReturn.motif3Recurrence": 0.32,
+          "thematicReturn.unrelatedShare": 0.32,
+          "motif.motif3Recurrence": 0.32,
+          "motif.literalShare": 0,
+          "motif.variedShare": 0.68,
+          "motif.unrelatedShare": 0.32,
+          "motif.phrases2bar": 31,
+          "texture.densityContrast": 1.22,
+          "texture.activeTrackRange": 9,
+          "texture.velocityContrast": 35.3,
+          "texture.sections": 6,
+          "intro.introSec": 3.2,
+          "intro.fullTextureSec": 3.2,
+          "intro.bpm": 152,
+          "dynamics.velocitySd": 10.8,
+          "dynamics.velocityRange": 68,
+          "loudness.lufs": -15.5,
+          "truePeak.truePeakDb": -1.2,
+          "truePeak.samplePeakDb": -1.2,
+          "lowBand.lowBandShare": 0.524,
+          "lowBand.subShare": 0.042,
+          "brightness.centroidHz": 852,
+          "brightness.presenceShare": 0.003,
+          "brightness.airShare": 0
+        }
+      },
+      "changed": [
+        {
+          "metric": "project.notes",
+          "before": 1938,
+          "after": 1978
+        },
+        {
+          "metric": "midi.notes",
+          "before": 1938,
+          "after": 1978
+        },
+        {
+          "metric": "register.pctNoteTimeBelowC3",
+          "before": 34,
+          "after": 33.3
+        },
+        {
+          "metric": "thematicReturn.motif3Recurrence",
+          "before": 0.31,
+          "after": 0.32
+        },
+        {
+          "metric": "thematicReturn.unrelatedShare",
+          "before": 0.45,
+          "after": 0.32
+        },
+        {
+          "metric": "motif.motif3Recurrence",
+          "before": 0.31,
+          "after": 0.32
+        },
+        {
+          "metric": "motif.variedShare",
+          "before": 0.55,
+          "after": 0.68
+        },
+        {
+          "metric": "motif.unrelatedShare",
+          "before": 0.45,
+          "after": 0.32
+        },
+        {
+          "metric": "texture.densityContrast",
+          "before": 1.2,
+          "after": 1.22
+        },
+        {
+          "metric": "dynamics.velocitySd",
+          "before": 10.3,
+          "after": 10.8
+        },
+        {
+          "metric": "dynamics.velocityRange",
+          "before": 73,
+          "after": 68
+        },
+        {
+          "metric": "lowBand.lowBandShare",
+          "before": 0.515,
+          "after": 0.524
+        },
+        {
+          "metric": "lowBand.subShare",
+          "before": 0.041,
+          "after": 0.042
+        },
+        {
+          "metric": "brightness.centroidHz",
+          "before": 864,
+          "after": 852
+        }
+      ]
     }
   ]
 }

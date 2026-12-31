@@ -80,3 +80,42 @@ Revised the chosen d1 draft with `gen-iter2.mjs`. Feedback was pulled again: sti
 Audio analysis by section: B sits around −22 dBFS RMS, the A′ interlude around −20, and the climax and coda around −15. The luftpause falls to −29 dBFS, including the decaying reverb and timpani pickup.
 
 **Day 3 focus:** motif recurrence passes but is close to the 0.30 warning threshold (0.31). Consider bringing a few more of the A′ and coda phrases closer to the original hook while keeping each one varied. Not published; publishing is planned for Day 3.
+
+## Iteration 3 (Day 3 of 3, 2026-12-31) — final polish and release
+
+- **Published URL:** https://compose.grepawk.com/s/galop-of-the-ironbark-sleighs-t97a9z2b
+- **Artist:** @maestroaria
+- **Labels:** classical, cinematic
+- **Tags:** galop, orchestral, winter, dance, low-strings, brass, a-major
+- **Shared prompt:** `prompt.md`, condensed below the platform's 4,000-character limit.
+
+Feedback was pulled again: no rejected songs, and Hoedown, Clockwork Skeleton Waltz, Farandole and Csardas remain the leading songs. The key, tempo, 64-bar form and early hook are unchanged.
+
+Final audit and changes (`gen-iter3.mjs`, logged as `r3` in `drafts.json`):
+- **Hook and returns:** kept the original two-bar statement. Brought several A′ and coda phrases back to the hook's contour while changing their harmony or cadences. Bars 55–56 had duplicated the melody and harmony of bars 9–10; they now rise over Bm–E7 into the coda. Bar 46 no longer ends with an octave leap.
+- **Voice leading:** hand-voiced the horn and bassoon chorale in bars 27–30, retaining common tones and resolving the final leading tone into A minor. Smoothed the English horn's minor-iv turn in bars 25–26.
+- **Texture and dialogue:** added an English horn reply in bar 22; moved the fugato cellos in bars 35–36 an octave below the English horn instead of doubling it in unison; added quiet sustained violas before the climax; made the coda's cello imitation closer to the horns; added a low rolled harp chord to the final cadence. The luftpause remains intact.
+- **Dynamics and bass:** shortened and differentiated the offbeats, eased phrase endings, tucked the A′ countermelodies slightly behind the lead, and sustained the principal contrabass strokes a little longer.
+- **Rendering and verification:** pre-checked, then rendered with `node --import tsx/esm scripts/artist-render.ts --artist maestroaria`, without additional mastering. All 13 tracks contain notes. Parsed the MIDI independently: its 1,978 notes exactly match the project.
+
+| | Iteration 2 | Iteration 3 |
+|---|---|---|
+| Gate score | 100 | 100 |
+| Hard fails / warnings | none / none | none / none |
+| LUFS / true peak | −15.5 / −1.2 dBTP | −15.5 / −1.2 dBTP |
+| Low band | 0.515 | 0.524 |
+| Centroid | 864 Hz | 852 Hz |
+| Note-time below C3 | 34.0 % | 33.3 % |
+| Note-time at or above C5 | 0 % | 0 % |
+| Motif recurrence / literal / varied / unrelated | 0.31 / 0 / 0.55 / 0.45 | 0.32 / 0 / 0.68 / 0.32 |
+| Density contrast | 1.20 | 1.22 |
+| Lead velocity standard deviation | 10.3 | 10.8 |
+
+Measured section levels retain the same arc: B about −22 dBFS, the A′ interlude about −20, the climax about −15, and the luftpause about −30, including remaining reverb.
+
+Publishing through `scripts/artist-publish.mjs` created the share and uploaded audio and MIDI, but the metadata request rejected the detailed prompt because it exceeded 4,000 characters. The same existing share was then completed with the condensed prompt, labels and tags; no duplicate was created.
+
+## Iteration summary
+1. **Day 1 (2026-12-29):** wrote three drafts and chose d1 for its memorable horn hook and clear orchestral form.
+2. **Day 2 (2026-12-30):** reshaped the hook, enriched the harmony and countermelodies, widened the dynamics, and added the coda stretto and luftpause.
+3. **Day 3 (2026-12-31):** restored clearer but still varied hook returns, refined voice leading and orchestration, and released the song under @maestroaria.
