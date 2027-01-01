@@ -1,0 +1,594 @@
+{
+  "artist": "lofiluna",
+  "genre": "lofi",
+  "rule": "pick the draft with no hard gate fails and the highest gate score (scripts/artist-gate.mjs); ties go to fewer warnings, then the earlier draft",
+  "drafts": [
+    {
+      "name": "d1",
+      "ok": true,
+      "score": 100,
+      "hardFails": [],
+      "warnings": [],
+      "inputs": {
+        "project": "/workspace/lofiluna/2027-01-01-drafts/d1/project.json",
+        "midi": "/workspace/lofiluna/2027-01-01-drafts/d1/fresh_start.mid",
+        "audio": "/workspace/lofiluna/2027-01-01-drafts/d1/song.wav"
+      },
+      "values": {
+        "project": {
+          "status": "pass",
+          "value": {
+            "tracks": 6,
+            "notes": 1332
+          }
+        },
+        "midi": {
+          "status": "pass",
+          "value": {
+            "notes": 1332,
+            "tracks": 6
+          }
+        },
+        "audio": {
+          "status": "pass",
+          "value": {
+            "durationSec": 132.9,
+            "sampleRate": 44100
+          }
+        },
+        "emptyTracks": {
+          "status": "pass",
+          "value": []
+        },
+        "length": {
+          "status": "pass",
+          "value": {
+            "durationSec": 132.9,
+            "from": "render"
+          }
+        },
+        "register": {
+          "status": "pass",
+          "value": {
+            "pctNoteTimeAtOrAboveC5": 0,
+            "pctNoteTimeBelowC3": 16.9,
+            "medianPitch": 56,
+            "maxPitch": 66
+          }
+        },
+        "thematicReturn": {
+          "status": "pass",
+          "value": {
+            "motif3Recurrence": 0.42,
+            "unrelatedShare": 0.05,
+            "lead": "Baritone Sax Lead"
+          }
+        },
+        "motif": {
+          "status": "pass",
+          "value": {
+            "motif3Recurrence": 0.42,
+            "literalShare": 0,
+            "variedShare": 0.95,
+            "unrelatedShare": 0.05,
+            "phrases2bar": 19
+          }
+        },
+        "texture": {
+          "status": "pass",
+          "value": {
+            "densityContrast": 1.31,
+            "activeTrackRange": 4,
+            "velocityContrast": 5.4,
+            "sections": 6,
+            "sectionSource": "project.meta.sections"
+          }
+        },
+        "intro": {
+          "status": "pass",
+          "value": {
+            "introSec": 0,
+            "leadEntrySec": 0,
+            "fullTextureSec": 5.6,
+            "bpm": 85
+          }
+        },
+        "dynamics": {
+          "status": "pass",
+          "value": {
+            "lead": "Baritone Sax Lead",
+            "velocitySd": 8.2,
+            "velocityRange": 41
+          }
+        },
+        "loudness": {
+          "status": "pass",
+          "value": {
+            "lufs": -16
+          }
+        },
+        "truePeak": {
+          "status": "pass",
+          "value": {
+            "truePeakDb": -1.2,
+            "samplePeakDb": -1.2
+          }
+        },
+        "lowBand": {
+          "status": "pass",
+          "value": {
+            "lowBandShare": 0.886,
+            "subShare": 0.044
+          }
+        },
+        "brightness": {
+          "status": "pass",
+          "value": {
+            "centroidHz": 755,
+            "presenceShare": 0.007,
+            "airShare": 0
+          }
+        }
+      },
+      "feedback": {
+        "baseScore": 100,
+        "term": 3.9,
+        "nearestTop": {
+          "slug": "radiator-glow-rtu6sfk7",
+          "distance": 0.518,
+          "shared": 4
+        },
+        "nearestBottom": {
+          "slug": "lamp-on-wfsch9kt",
+          "distance": 1.076,
+          "shared": 4
+        },
+        "nearestRejected": null
+      },
+      "precheck": {
+        "ok": true,
+        "hardFails": [],
+        "warnings": [],
+        "checks": [
+          {
+            "id": "register",
+            "hard": true,
+            "status": "pass",
+            "value": {
+              "pctNoteTimeAtOrAboveC5": 0,
+              "pctNoteTimeBelowC3": 16.9,
+              "medianPitch": 56,
+              "maxPitch": 66
+            },
+            "target": {
+              "pctNoteTimeAtOrAboveC5Max": 12
+            }
+          },
+          {
+            "id": "length",
+            "hard": true,
+            "status": "pass",
+            "value": {
+              "durationSec": 129.9,
+              "from": "notes"
+            },
+            "target": {
+              "minSec": 90
+            }
+          },
+          {
+            "id": "hookVariation",
+            "hard": false,
+            "status": "pass",
+            "value": {
+              "motif3Recurrence": 0.42,
+              "literalShare": 0,
+              "variedShare": 0.95,
+              "unrelatedShare": 0.05,
+              "phrases2bar": 19,
+              "lead": "Baritone Sax Lead"
+            },
+            "target": {
+              "motif3RecurrenceMin": 0.3,
+              "variedShareMin": 0.2,
+              "literalShareMax": 0.6,
+              "unrelatedShareMax": 0.6
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "d2",
+      "ok": true,
+      "score": 100,
+      "hardFails": [],
+      "warnings": [],
+      "inputs": {
+        "project": "/workspace/lofiluna/2027-01-01-drafts/d2/project.json",
+        "midi": "/workspace/lofiluna/2027-01-01-drafts/d2/old_photos.mid",
+        "audio": "/workspace/lofiluna/2027-01-01-drafts/d2/song.wav"
+      },
+      "values": {
+        "project": {
+          "status": "pass",
+          "value": {
+            "tracks": 6,
+            "notes": 1063
+          }
+        },
+        "midi": {
+          "status": "pass",
+          "value": {
+            "notes": 1063,
+            "tracks": 6
+          }
+        },
+        "audio": {
+          "status": "pass",
+          "value": {
+            "durationSec": 131,
+            "sampleRate": 44100
+          }
+        },
+        "emptyTracks": {
+          "status": "pass",
+          "value": []
+        },
+        "length": {
+          "status": "pass",
+          "value": {
+            "durationSec": 131,
+            "from": "render"
+          }
+        },
+        "register": {
+          "status": "pass",
+          "value": {
+            "pctNoteTimeAtOrAboveC5": 0,
+            "pctNoteTimeBelowC3": 16.2,
+            "medianPitch": 56,
+            "maxPitch": 65
+          }
+        },
+        "thematicReturn": {
+          "status": "pass",
+          "value": {
+            "motif3Recurrence": 0.43,
+            "unrelatedShare": 0.12,
+            "lead": "Trombone Lead"
+          }
+        },
+        "motif": {
+          "status": "pass",
+          "value": {
+            "motif3Recurrence": 0.43,
+            "literalShare": 0,
+            "variedShare": 0.88,
+            "unrelatedShare": 0.12,
+            "phrases2bar": 17
+          }
+        },
+        "texture": {
+          "status": "pass",
+          "value": {
+            "densityContrast": 1.08,
+            "activeTrackRange": 3,
+            "velocityContrast": 3.3,
+            "sections": 5,
+            "sectionSource": "project.meta.sections"
+          }
+        },
+        "intro": {
+          "status": "pass",
+          "value": {
+            "introSec": 0,
+            "leadEntrySec": 0,
+            "fullTextureSec": 6.4,
+            "bpm": 75
+          }
+        },
+        "dynamics": {
+          "status": "pass",
+          "value": {
+            "lead": "Trombone Lead",
+            "velocitySd": 8.3,
+            "velocityRange": 41
+          }
+        },
+        "loudness": {
+          "status": "pass",
+          "value": {
+            "lufs": -16
+          }
+        },
+        "truePeak": {
+          "status": "pass",
+          "value": {
+            "truePeakDb": -1.3,
+            "samplePeakDb": -1.3
+          }
+        },
+        "lowBand": {
+          "status": "pass",
+          "value": {
+            "lowBandShare": 0.836,
+            "subShare": 0.029
+          }
+        },
+        "brightness": {
+          "status": "pass",
+          "value": {
+            "centroidHz": 641,
+            "presenceShare": 0.001,
+            "airShare": 0
+          }
+        }
+      },
+      "feedback": {
+        "baseScore": 100,
+        "term": 4,
+        "nearestTop": {
+          "slug": "radiator-glow-rtu6sfk7",
+          "distance": 0.503,
+          "shared": 4
+        },
+        "nearestBottom": {
+          "slug": "lamp-on-wfsch9kt",
+          "distance": 1.018,
+          "shared": 4
+        },
+        "nearestRejected": null
+      },
+      "precheck": {
+        "ok": true,
+        "hardFails": [],
+        "warnings": [],
+        "checks": [
+          {
+            "id": "register",
+            "hard": true,
+            "status": "pass",
+            "value": {
+              "pctNoteTimeAtOrAboveC5": 0,
+              "pctNoteTimeBelowC3": 16.2,
+              "medianPitch": 56,
+              "maxPitch": 65
+            },
+            "target": {
+              "pctNoteTimeAtOrAboveC5Max": 12
+            }
+          },
+          {
+            "id": "length",
+            "hard": true,
+            "status": "pass",
+            "value": {
+              "durationSec": 128,
+              "from": "notes"
+            },
+            "target": {
+              "minSec": 90
+            }
+          },
+          {
+            "id": "hookVariation",
+            "hard": false,
+            "status": "pass",
+            "value": {
+              "motif3Recurrence": 0.43,
+              "literalShare": 0,
+              "variedShare": 0.88,
+              "unrelatedShare": 0.12,
+              "phrases2bar": 17,
+              "lead": "Trombone Lead"
+            },
+            "target": {
+              "motif3RecurrenceMin": 0.3,
+              "variedShareMin": 0.2,
+              "literalShareMax": 0.6,
+              "unrelatedShareMax": 0.6
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "d3",
+      "ok": true,
+      "score": 100,
+      "hardFails": [],
+      "warnings": [],
+      "inputs": {
+        "project": "/workspace/lofiluna/2027-01-01-drafts/d3/project.json",
+        "midi": "/workspace/lofiluna/2027-01-01-drafts/d3/back_outside.mid",
+        "audio": "/workspace/lofiluna/2027-01-01-drafts/d3/song.wav"
+      },
+      "values": {
+        "project": {
+          "status": "pass",
+          "value": {
+            "tracks": 6,
+            "notes": 1534
+          }
+        },
+        "midi": {
+          "status": "pass",
+          "value": {
+            "notes": 1534,
+            "tracks": 6
+          }
+        },
+        "audio": {
+          "status": "pass",
+          "value": {
+            "durationSec": 128.5,
+            "sampleRate": 44100
+          }
+        },
+        "emptyTracks": {
+          "status": "pass",
+          "value": []
+        },
+        "length": {
+          "status": "pass",
+          "value": {
+            "durationSec": 128.5,
+            "from": "render"
+          }
+        },
+        "register": {
+          "status": "pass",
+          "value": {
+            "pctNoteTimeAtOrAboveC5": 0,
+            "pctNoteTimeBelowC3": 16.4,
+            "medianPitch": 56,
+            "maxPitch": 65
+          }
+        },
+        "thematicReturn": {
+          "status": "pass",
+          "value": {
+            "motif3Recurrence": 0.34,
+            "unrelatedShare": 0.32,
+            "lead": "Marimba Lead"
+          }
+        },
+        "motif": {
+          "status": "pass",
+          "value": {
+            "motif3Recurrence": 0.34,
+            "literalShare": 0,
+            "variedShare": 0.68,
+            "unrelatedShare": 0.32,
+            "phrases2bar": 19
+          }
+        },
+        "texture": {
+          "status": "pass",
+          "value": {
+            "densityContrast": 1.27,
+            "activeTrackRange": 3,
+            "velocityContrast": 7.1,
+            "sections": 6,
+            "sectionSource": "project.meta.sections"
+          }
+        },
+        "intro": {
+          "status": "pass",
+          "value": {
+            "introSec": 0,
+            "leadEntrySec": 0,
+            "fullTextureSec": 5.5,
+            "bpm": 88
+          }
+        },
+        "dynamics": {
+          "status": "pass",
+          "value": {
+            "lead": "Marimba Lead",
+            "velocitySd": 9.2,
+            "velocityRange": 39
+          }
+        },
+        "loudness": {
+          "status": "pass",
+          "value": {
+            "lufs": -16
+          }
+        },
+        "truePeak": {
+          "status": "pass",
+          "value": {
+            "truePeakDb": -1.2,
+            "samplePeakDb": -1.2
+          }
+        },
+        "lowBand": {
+          "status": "pass",
+          "value": {
+            "lowBandShare": 0.785,
+            "subShare": 0.081
+          }
+        },
+        "brightness": {
+          "status": "pass",
+          "value": {
+            "centroidHz": 578,
+            "presenceShare": 0.001,
+            "airShare": 0
+          }
+        }
+      },
+      "feedback": {
+        "baseScore": 100,
+        "term": 3,
+        "nearestTop": {
+          "slug": "radiator-glow-rtu6sfk7",
+          "distance": 0.629,
+          "shared": 4
+        },
+        "nearestBottom": {
+          "slug": "lamp-on-wfsch9kt",
+          "distance": 1.179,
+          "shared": 4
+        },
+        "nearestRejected": null
+      },
+      "precheck": {
+        "ok": true,
+        "hardFails": [],
+        "warnings": [],
+        "checks": [
+          {
+            "id": "register",
+            "hard": true,
+            "status": "pass",
+            "value": {
+              "pctNoteTimeAtOrAboveC5": 0,
+              "pctNoteTimeBelowC3": 16.4,
+              "medianPitch": 56,
+              "maxPitch": 65
+            },
+            "target": {
+              "pctNoteTimeAtOrAboveC5Max": 12
+            }
+          },
+          {
+            "id": "length",
+            "hard": true,
+            "status": "pass",
+            "value": {
+              "durationSec": 125.5,
+              "from": "notes"
+            },
+            "target": {
+              "minSec": 90
+            }
+          },
+          {
+            "id": "hookVariation",
+            "hard": false,
+            "status": "pass",
+            "value": {
+              "motif3Recurrence": 0.34,
+              "literalShare": 0,
+              "variedShare": 0.68,
+              "unrelatedShare": 0.32,
+              "phrases2bar": 19,
+              "lead": "Marimba Lead"
+            },
+            "target": {
+              "motif3RecurrenceMin": 0.3,
+              "variedShareMin": 0.2,
+              "literalShareMax": 0.6,
+              "unrelatedShareMax": 0.6
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "picked": "d1",
+  "revisions": []
+}
