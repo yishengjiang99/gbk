@@ -54,7 +54,7 @@
       "status": "pass",
       "value": {
         "tracks": 4,
-        "notes": 786
+        "notes": 781
       },
       "target": "gbk project JSON with tracks[] and notes[]",
       "score": 1
@@ -64,7 +64,7 @@
       "hard": true,
       "status": "pass",
       "value": {
-        "notes": 786,
+        "notes": 781,
         "tracks": 4
       },
       "target": "parses and has notes",
@@ -75,7 +75,7 @@
       "hard": true,
       "status": "pass",
       "value": {
-        "durationSec": 82.2,
+        "durationSec": 83.9,
         "sampleRate": 44100
       },
       "target": "the final gbk render (MP3 or WAV)",
@@ -94,7 +94,7 @@
       "hard": true,
       "status": "pass",
       "value": {
-        "durationSec": 82.2,
+        "durationSec": 83.9,
         "from": "render"
       },
       "target": {
@@ -108,7 +108,7 @@
       "status": "pass",
       "value": {
         "pctNoteTimeAtOrAboveC5": 0,
-        "pctNoteTimeBelowC3": 57.2,
+        "pctNoteTimeBelowC3": 55.8,
         "medianPitch": 46,
         "maxPitch": 67
       },
@@ -122,8 +122,8 @@
       "hard": true,
       "status": "pass",
       "value": {
-        "motif3Recurrence": 0.38,
-        "unrelatedShare": 0.12,
+        "motif3Recurrence": 0.36,
+        "unrelatedShare": 0.15,
         "lead": "Clarinet"
       },
       "target": {
@@ -136,10 +136,10 @@
       "hard": false,
       "status": "pass",
       "value": {
-        "motif3Recurrence": 0.38,
-        "literalShare": 0.08,
-        "variedShare": 0.81,
-        "unrelatedShare": 0.12,
+        "motif3Recurrence": 0.36,
+        "literalShare": 0,
+        "variedShare": 0.85,
+        "unrelatedShare": 0.15,
         "phrases2bar": 26
       },
       "target": {
@@ -155,9 +155,9 @@
       "hard": false,
       "status": "pass",
       "value": {
-        "densityContrast": 0.41,
-        "activeTrackRange": 1,
-        "velocityContrast": 29.9,
+        "densityContrast": 0.6,
+        "activeTrackRange": 2,
+        "velocityContrast": 31.1,
         "sections": 7,
         "sectionSource": "project.meta.sections"
       },
@@ -187,8 +187,8 @@
       "status": "pass",
       "value": {
         "lead": "Clarinet",
-        "velocitySd": 10.5,
-        "velocityRange": 51
+        "velocitySd": 10.9,
+        "velocityRange": 53
       },
       "target": {
         "leadVelocitySdMin": 6
@@ -213,8 +213,8 @@
       "hard": true,
       "status": "pass",
       "value": {
-        "truePeakDb": -2,
-        "samplePeakDb": -2
+        "truePeakDb": -1.5,
+        "samplePeakDb": -1.5
       },
       "target": {
         "maxDb": -1
@@ -226,7 +226,7 @@
       "hard": true,
       "status": "pass",
       "value": {
-        "lowBandShare": 0.483,
+        "lowBandShare": 0.48,
         "subShare": 0.001
       },
       "target": {
@@ -239,8 +239,8 @@
       "hard": true,
       "status": "pass",
       "value": {
-        "centroidHz": 869,
-        "presenceShare": 0.006,
+        "centroidHz": 877,
+        "presenceShare": 0.007,
         "airShare": 0
       },
       "target": {
@@ -251,33 +251,33 @@
   ],
   "measured": {
     "audio": {
-      "durationSec": 82.2,
+      "durationSec": 83.9,
       "sampleRate": 44100,
       "lufs": -16.3,
-      "samplePeakDb": -2,
-      "truePeakDb": -2,
-      "lowBandShare": 0.483,
+      "samplePeakDb": -1.5,
+      "truePeakDb": -1.5,
+      "lowBandShare": 0.48,
       "subShare": 0.001,
-      "presenceShare": 0.006,
+      "presenceShare": 0.007,
       "airShare": 0,
-      "centroidHz": 869
+      "centroidHz": 877
     },
     "register": {
       "pctNoteTimeAtOrAboveC5": 0,
-      "pctNoteTimeBelowC3": 57.2,
+      "pctNoteTimeBelowC3": 55.8,
       "medianPitch": 46,
       "maxPitch": 67,
       "highTracks": []
     },
     "motif": {
       "lead": "Clarinet",
-      "leadNotes": 192,
+      "leadNotes": 185,
       "leadMedianPitch": 60,
-      "motif3Recurrence": 0.38,
+      "motif3Recurrence": 0.36,
       "phrases2bar": 26,
-      "literalShare": 0.08,
-      "variedShare": 0.81,
-      "unrelatedShare": 0.12
+      "literalShare": 0,
+      "variedShare": 0.85,
+      "unrelatedShare": 0.15
     },
     "texture": {
       "sectionSource": "project.meta.sections",
@@ -302,32 +302,32 @@
         },
         {
           "name": "A2, full carousel",
-          "notesPerBeat": 2.83,
+          "notesPerBeat": 2.94,
           "activeTracks": 4,
-          "meanVelocity": 78.6
+          "meanVelocity": 78.1
         },
         {
           "name": "Episode, B-flat major",
-          "notesPerBeat": 2.15,
-          "activeTracks": 4,
-          "meanVelocity": 59.7
+          "notesPerBeat": 1.65,
+          "activeTracks": 3,
+          "meanVelocity": 58.1
         },
         {
           "name": "A3 and coda",
-          "notesPerBeat": 2.78,
+          "notesPerBeat": 3,
           "activeTracks": 4,
-          "meanVelocity": 65.9
+          "meanVelocity": 65.7
         },
         {
           "name": "Close",
-          "notesPerBeat": 1.83,
-          "activeTracks": 3,
-          "meanVelocity": 48.7
+          "notesPerBeat": 1.56,
+          "activeTracks": 2,
+          "meanVelocity": 47
         }
       ],
-      "densityContrast": 0.41,
-      "activeTrackRange": 1,
-      "velocityContrast": 29.9
+      "densityContrast": 0.6,
+      "activeTrackRange": 2,
+      "velocityContrast": 31.1
     },
     "intro": {
       "fullTextureSec": 0,
@@ -337,9 +337,9 @@
     },
     "dynamics": {
       "lead": "Clarinet",
-      "leadNotes": 192,
-      "velocitySd": 10.5,
-      "velocityRange": 51
+      "leadNotes": 185,
+      "velocitySd": 10.9,
+      "velocityRange": 53
     }
   },
   "inputs": {
