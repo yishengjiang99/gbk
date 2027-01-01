@@ -1,0 +1,762 @@
+{
+  "artist": "maestroaria",
+  "genre": "classical",
+  "rule": "pick the draft with no hard gate fails and the highest gate score (scripts/artist-gate.mjs); ties go to fewer warnings, then the earlier draft",
+  "drafts": [
+    {
+      "name": "d1",
+      "ok": true,
+      "score": 100,
+      "hardFails": [],
+      "warnings": [],
+      "inputs": {
+        "project": "/workspace/maestro-wip/rachenitsa-at-the-linden-threshold/drafts/d1/project.json",
+        "midi": "/workspace/maestro-wip/rachenitsa-at-the-linden-threshold/drafts/d1/rachenitsa-at-the-linden-threshold.mid",
+        "audio": "/workspace/maestro-wip/rachenitsa-at-the-linden-threshold/drafts/d1/song.wav"
+      },
+      "values": {
+        "project": {
+          "status": "pass",
+          "value": {
+            "tracks": 13,
+            "notes": 1934
+          }
+        },
+        "midi": {
+          "status": "pass",
+          "value": {
+            "notes": 1934,
+            "tracks": 13
+          }
+        },
+        "audio": {
+          "status": "pass",
+          "value": {
+            "durationSec": 109.7,
+            "sampleRate": 44100
+          }
+        },
+        "emptyTracks": {
+          "status": "pass",
+          "value": []
+        },
+        "length": {
+          "status": "pass",
+          "value": {
+            "durationSec": 109.7,
+            "from": "render"
+          }
+        },
+        "register": {
+          "status": "pass",
+          "value": {
+            "pctNoteTimeAtOrAboveC5": 0,
+            "pctNoteTimeBelowC3": 38.8,
+            "medianPitch": 49,
+            "maxPitch": 69
+          }
+        },
+        "thematicReturn": {
+          "status": "pass",
+          "value": {
+            "motif3Recurrence": 0.66,
+            "unrelatedShare": 0.13,
+            "lead": "composite top voice"
+          }
+        },
+        "motif": {
+          "status": "pass",
+          "value": {
+            "motif3Recurrence": 0.66,
+            "literalShare": 0.13,
+            "variedShare": 0.74,
+            "unrelatedShare": 0.13,
+            "phrases2bar": 31
+          }
+        },
+        "texture": {
+          "status": "pass",
+          "value": {
+            "densityContrast": 0.92,
+            "activeTrackRange": 9,
+            "velocityContrast": 17.1,
+            "sections": 6,
+            "sectionSource": "project.meta.sections"
+          }
+        },
+        "intro": {
+          "status": "pass",
+          "value": {
+            "introSec": 3.3,
+            "leadEntrySec": null,
+            "fullTextureSec": 3.3,
+            "bpm": 126
+          }
+        },
+        "dynamics": {
+          "status": "pass",
+          "value": {
+            "lead": "composite top voice",
+            "velocitySd": 13.2,
+            "velocityRange": 62
+          }
+        },
+        "loudness": {
+          "status": "pass",
+          "value": {
+            "lufs": -15.5
+          }
+        },
+        "truePeak": {
+          "status": "pass",
+          "value": {
+            "truePeakDb": -1.4,
+            "samplePeakDb": -1.4
+          }
+        },
+        "lowBand": {
+          "status": "pass",
+          "value": {
+            "lowBandShare": 0.606,
+            "subShare": 0.007
+          }
+        },
+        "brightness": {
+          "status": "pass",
+          "value": {
+            "centroidHz": 793,
+            "presenceShare": 0.002,
+            "airShare": 0
+          }
+        }
+      },
+      "feedback": {
+        "baseScore": 100,
+        "term": 0,
+        "nearestTop": {
+          "slug": "farandole-of-the-basalt-causeway-kxabz9h3",
+          "distance": 1.207,
+          "shared": 14
+        },
+        "nearestBottom": {
+          "slug": "legend-of-the-cinder-fjord-jgrzwzvy",
+          "distance": 1.273,
+          "shared": 4
+        },
+        "nearestRejected": null
+      },
+      "precheck": {
+        "ok": true,
+        "hardFails": [],
+        "warnings": [],
+        "checks": [
+          {
+            "id": "register",
+            "hard": true,
+            "status": "pass",
+            "value": {
+              "pctNoteTimeAtOrAboveC5": 0,
+              "pctNoteTimeBelowC3": 38.8,
+              "medianPitch": 49,
+              "maxPitch": 69
+            },
+            "target": {
+              "pctNoteTimeAtOrAboveC5Max": 10
+            }
+          },
+          {
+            "id": "length",
+            "hard": true,
+            "status": "pass",
+            "value": {
+              "durationSec": 106.3,
+              "from": "notes"
+            },
+            "target": {
+              "minSec": 90
+            }
+          },
+          {
+            "id": "hookVariation",
+            "hard": false,
+            "status": "pass",
+            "value": {
+              "motif3Recurrence": 0.66,
+              "literalShare": 0.13,
+              "variedShare": 0.74,
+              "unrelatedShare": 0.13,
+              "phrases2bar": 31,
+              "lead": "composite top voice"
+            },
+            "target": {
+              "motif3RecurrenceMin": 0.3,
+              "variedShareMin": 0.2,
+              "literalShareMax": 0.6,
+              "unrelatedShareMax": 0.6
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "d2",
+      "ok": true,
+      "score": 100,
+      "hardFails": [],
+      "warnings": [],
+      "inputs": {
+        "project": "/workspace/maestro-wip/rachenitsa-at-the-linden-threshold/drafts/d2/project.json",
+        "midi": "/workspace/maestro-wip/rachenitsa-at-the-linden-threshold/drafts/d2/rachenitsa-at-the-linden-threshold.mid",
+        "audio": "/workspace/maestro-wip/rachenitsa-at-the-linden-threshold/drafts/d2/song.wav"
+      },
+      "values": {
+        "project": {
+          "status": "pass",
+          "value": {
+            "tracks": 13,
+            "notes": 1675
+          }
+        },
+        "midi": {
+          "status": "pass",
+          "value": {
+            "notes": 1675,
+            "tracks": 13
+          }
+        },
+        "audio": {
+          "status": "pass",
+          "value": {
+            "durationSec": 109.8,
+            "sampleRate": 44100
+          }
+        },
+        "emptyTracks": {
+          "status": "pass",
+          "value": []
+        },
+        "length": {
+          "status": "pass",
+          "value": {
+            "durationSec": 109.8,
+            "from": "render"
+          }
+        },
+        "register": {
+          "status": "pass",
+          "value": {
+            "pctNoteTimeAtOrAboveC5": 0,
+            "pctNoteTimeBelowC3": 34.7,
+            "medianPitch": 50,
+            "maxPitch": 69
+          }
+        },
+        "thematicReturn": {
+          "status": "pass",
+          "value": {
+            "motif3Recurrence": 0.69,
+            "unrelatedShare": 0.17,
+            "lead": "composite top voice"
+          }
+        },
+        "motif": {
+          "status": "pass",
+          "value": {
+            "motif3Recurrence": 0.69,
+            "literalShare": 0.14,
+            "variedShare": 0.69,
+            "unrelatedShare": 0.17,
+            "phrases2bar": 29
+          }
+        },
+        "texture": {
+          "status": "pass",
+          "value": {
+            "densityContrast": 1.2,
+            "activeTrackRange": 10,
+            "velocityContrast": 21.5,
+            "sections": 6,
+            "sectionSource": "project.meta.sections"
+          }
+        },
+        "intro": {
+          "status": "pass",
+          "value": {
+            "introSec": 3.6,
+            "leadEntrySec": null,
+            "fullTextureSec": 3.6,
+            "bpm": 118
+          }
+        },
+        "dynamics": {
+          "status": "pass",
+          "value": {
+            "lead": "composite top voice",
+            "velocitySd": 11.7,
+            "velocityRange": 67
+          }
+        },
+        "loudness": {
+          "status": "pass",
+          "value": {
+            "lufs": -15.5
+          }
+        },
+        "truePeak": {
+          "status": "pass",
+          "value": {
+            "truePeakDb": -1.2,
+            "samplePeakDb": -1.2
+          }
+        },
+        "lowBand": {
+          "status": "pass",
+          "value": {
+            "lowBandShare": 0.664,
+            "subShare": 0.013
+          }
+        },
+        "brightness": {
+          "status": "pass",
+          "value": {
+            "centroidHz": 863,
+            "presenceShare": 0.003,
+            "airShare": 0
+          }
+        }
+      },
+      "feedback": {
+        "baseScore": 100,
+        "term": 0,
+        "nearestTop": {
+          "slug": "pavane-of-the-ironwood-pilgrims-mq8i4h37",
+          "distance": 1.166,
+          "shared": 4
+        },
+        "nearestBottom": {
+          "slug": "legend-of-the-cinder-fjord-jgrzwzvy",
+          "distance": 1.12,
+          "shared": 4
+        },
+        "nearestRejected": null
+      },
+      "precheck": {
+        "ok": true,
+        "hardFails": [],
+        "warnings": [],
+        "checks": [
+          {
+            "id": "register",
+            "hard": true,
+            "status": "pass",
+            "value": {
+              "pctNoteTimeAtOrAboveC5": 0,
+              "pctNoteTimeBelowC3": 34.7,
+              "medianPitch": 50,
+              "maxPitch": 69
+            },
+            "target": {
+              "pctNoteTimeAtOrAboveC5Max": 10
+            }
+          },
+          {
+            "id": "length",
+            "hard": true,
+            "status": "pass",
+            "value": {
+              "durationSec": 106.4,
+              "from": "notes"
+            },
+            "target": {
+              "minSec": 90
+            }
+          },
+          {
+            "id": "hookVariation",
+            "hard": false,
+            "status": "pass",
+            "value": {
+              "motif3Recurrence": 0.69,
+              "literalShare": 0.14,
+              "variedShare": 0.69,
+              "unrelatedShare": 0.17,
+              "phrases2bar": 29,
+              "lead": "composite top voice"
+            },
+            "target": {
+              "motif3RecurrenceMin": 0.3,
+              "variedShareMin": 0.2,
+              "literalShareMax": 0.6,
+              "unrelatedShareMax": 0.6
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "d3",
+      "ok": true,
+      "score": 100,
+      "hardFails": [],
+      "warnings": [],
+      "inputs": {
+        "project": "/workspace/maestro-wip/rachenitsa-at-the-linden-threshold/drafts/d3/project.json",
+        "midi": "/workspace/maestro-wip/rachenitsa-at-the-linden-threshold/drafts/d3/rachenitsa-at-the-linden-threshold.mid",
+        "audio": "/workspace/maestro-wip/rachenitsa-at-the-linden-threshold/drafts/d3/song.wav"
+      },
+      "values": {
+        "project": {
+          "status": "pass",
+          "value": {
+            "tracks": 13,
+            "notes": 1976
+          }
+        },
+        "midi": {
+          "status": "pass",
+          "value": {
+            "notes": 1976,
+            "tracks": 13
+          }
+        },
+        "audio": {
+          "status": "pass",
+          "value": {
+            "durationSec": 109.6,
+            "sampleRate": 44100
+          }
+        },
+        "emptyTracks": {
+          "status": "pass",
+          "value": []
+        },
+        "length": {
+          "status": "pass",
+          "value": {
+            "durationSec": 109.6,
+            "from": "render"
+          }
+        },
+        "register": {
+          "status": "pass",
+          "value": {
+            "pctNoteTimeAtOrAboveC5": 0,
+            "pctNoteTimeBelowC3": 34.2,
+            "medianPitch": 50,
+            "maxPitch": 67
+          }
+        },
+        "thematicReturn": {
+          "status": "pass",
+          "value": {
+            "motif3Recurrence": 0.51,
+            "unrelatedShare": 0.22,
+            "lead": "composite top voice"
+          }
+        },
+        "motif": {
+          "status": "pass",
+          "value": {
+            "motif3Recurrence": 0.51,
+            "literalShare": 0.06,
+            "variedShare": 0.72,
+            "unrelatedShare": 0.22,
+            "phrases2bar": 32
+          }
+        },
+        "texture": {
+          "status": "pass",
+          "value": {
+            "densityContrast": 0.88,
+            "activeTrackRange": 9,
+            "velocityContrast": 17,
+            "sections": 6,
+            "sectionSource": "project.meta.sections"
+          }
+        },
+        "intro": {
+          "status": "pass",
+          "value": {
+            "introSec": 3.1,
+            "leadEntrySec": null,
+            "fullTextureSec": 3.1,
+            "bpm": 134
+          }
+        },
+        "dynamics": {
+          "status": "pass",
+          "value": {
+            "lead": "composite top voice",
+            "velocitySd": 15.2,
+            "velocityRange": 64
+          }
+        },
+        "loudness": {
+          "status": "pass",
+          "value": {
+            "lufs": -15.5
+          }
+        },
+        "truePeak": {
+          "status": "pass",
+          "value": {
+            "truePeakDb": -1.2,
+            "samplePeakDb": -1.2
+          }
+        },
+        "lowBand": {
+          "status": "pass",
+          "value": {
+            "lowBandShare": 0.587,
+            "subShare": 0.009
+          }
+        },
+        "brightness": {
+          "status": "pass",
+          "value": {
+            "centroidHz": 823,
+            "presenceShare": 0.003,
+            "airShare": 0
+          }
+        }
+      },
+      "feedback": {
+        "baseScore": 100,
+        "term": 0,
+        "nearestTop": {
+          "slug": "farandole-of-the-basalt-causeway-kxabz9h3",
+          "distance": 1.068,
+          "shared": 14
+        },
+        "nearestBottom": {
+          "slug": "legend-of-the-cinder-fjord-jgrzwzvy",
+          "distance": 1.455,
+          "shared": 4
+        },
+        "nearestRejected": null
+      },
+      "precheck": {
+        "ok": true,
+        "hardFails": [],
+        "warnings": [],
+        "checks": [
+          {
+            "id": "register",
+            "hard": true,
+            "status": "pass",
+            "value": {
+              "pctNoteTimeAtOrAboveC5": 0,
+              "pctNoteTimeBelowC3": 34.2,
+              "medianPitch": 50,
+              "maxPitch": 67
+            },
+            "target": {
+              "pctNoteTimeAtOrAboveC5Max": 10
+            }
+          },
+          {
+            "id": "length",
+            "hard": true,
+            "status": "pass",
+            "value": {
+              "durationSec": 106.2,
+              "from": "notes"
+            },
+            "target": {
+              "minSec": 90
+            }
+          },
+          {
+            "id": "hookVariation",
+            "hard": false,
+            "status": "pass",
+            "value": {
+              "motif3Recurrence": 0.51,
+              "literalShare": 0.06,
+              "variedShare": 0.72,
+              "unrelatedShare": 0.22,
+              "phrases2bar": 32,
+              "lead": "composite top voice"
+            },
+            "target": {
+              "motif3RecurrenceMin": 0.3,
+              "variedShareMin": 0.2,
+              "literalShareMax": 0.6,
+              "unrelatedShareMax": 0.6
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "picked": "d1",
+  "revisions": [
+    {
+      "name": "r1",
+      "note": "English horn answers in B, wider dynamic arc, lighter tuba in opening A, timpani roll into A', breath before final chord and low harp ending",
+      "before": {
+        "ok": true,
+        "score": 100,
+        "hardFails": [],
+        "inputs": {
+          "project": "/workspace/maestro-wip/rachenitsa-at-the-linden-threshold/drafts/d1/project.json",
+          "midi": "/workspace/maestro-wip/rachenitsa-at-the-linden-threshold/drafts/d1/rachenitsa-at-the-linden-threshold.mid",
+          "audio": "/workspace/maestro-wip/rachenitsa-at-the-linden-threshold/drafts/d1/song.wav"
+        },
+        "values": {
+          "project.tracks": 13,
+          "project.notes": 1934,
+          "midi.notes": 1934,
+          "midi.tracks": 13,
+          "audio.durationSec": 109.7,
+          "audio.sampleRate": 44100,
+          "emptyTracks.count": 0,
+          "length.durationSec": 109.7,
+          "register.pctNoteTimeAtOrAboveC5": 0,
+          "register.pctNoteTimeBelowC3": 38.8,
+          "register.medianPitch": 49,
+          "register.maxPitch": 69,
+          "thematicReturn.motif3Recurrence": 0.66,
+          "thematicReturn.unrelatedShare": 0.13,
+          "motif.motif3Recurrence": 0.66,
+          "motif.literalShare": 0.13,
+          "motif.variedShare": 0.74,
+          "motif.unrelatedShare": 0.13,
+          "motif.phrases2bar": 31,
+          "texture.densityContrast": 0.92,
+          "texture.activeTrackRange": 9,
+          "texture.velocityContrast": 17.1,
+          "texture.sections": 6,
+          "intro.introSec": 3.3,
+          "intro.fullTextureSec": 3.3,
+          "intro.bpm": 126,
+          "dynamics.velocitySd": 13.2,
+          "dynamics.velocityRange": 62,
+          "loudness.lufs": -15.5,
+          "truePeak.truePeakDb": -1.4,
+          "truePeak.samplePeakDb": -1.4,
+          "lowBand.lowBandShare": 0.606,
+          "lowBand.subShare": 0.007,
+          "brightness.centroidHz": 793,
+          "brightness.presenceShare": 0.002,
+          "brightness.airShare": 0
+        }
+      },
+      "after": {
+        "ok": true,
+        "score": 100,
+        "hardFails": [],
+        "inputs": {
+          "project": "/workspace/maestro-wip/rachenitsa-at-the-linden-threshold/drafts/r1/project.json",
+          "midi": "/workspace/maestro-wip/rachenitsa-at-the-linden-threshold/drafts/r1/rachenitsa-at-the-linden-threshold.mid",
+          "audio": "/workspace/maestro-wip/rachenitsa-at-the-linden-threshold/drafts/r1/song.wav"
+        },
+        "values": {
+          "project.tracks": 13,
+          "project.notes": 1945,
+          "midi.notes": 1945,
+          "midi.tracks": 13,
+          "audio.durationSec": 109.7,
+          "audio.sampleRate": 44100,
+          "emptyTracks.count": 0,
+          "length.durationSec": 109.7,
+          "register.pctNoteTimeAtOrAboveC5": 0,
+          "register.pctNoteTimeBelowC3": 38.6,
+          "register.medianPitch": 49,
+          "register.maxPitch": 69,
+          "thematicReturn.motif3Recurrence": 0.62,
+          "thematicReturn.unrelatedShare": 0.13,
+          "motif.motif3Recurrence": 0.62,
+          "motif.literalShare": 0.13,
+          "motif.variedShare": 0.74,
+          "motif.unrelatedShare": 0.13,
+          "motif.phrases2bar": 31,
+          "texture.densityContrast": 0.92,
+          "texture.activeTrackRange": 9,
+          "texture.velocityContrast": 18.1,
+          "texture.sections": 6,
+          "intro.introSec": 3.3,
+          "intro.fullTextureSec": 3.3,
+          "intro.bpm": 126,
+          "dynamics.velocitySd": 14.9,
+          "dynamics.velocityRange": 70,
+          "loudness.lufs": -15.5,
+          "truePeak.truePeakDb": -1.3,
+          "truePeak.samplePeakDb": -1.3,
+          "lowBand.lowBandShare": 0.604,
+          "lowBand.subShare": 0.007,
+          "brightness.centroidHz": 797,
+          "brightness.presenceShare": 0.003,
+          "brightness.airShare": 0
+        }
+      },
+      "changed": [
+        {
+          "metric": "project.notes",
+          "before": 1934,
+          "after": 1945
+        },
+        {
+          "metric": "midi.notes",
+          "before": 1934,
+          "after": 1945
+        },
+        {
+          "metric": "register.pctNoteTimeBelowC3",
+          "before": 38.8,
+          "after": 38.6
+        },
+        {
+          "metric": "thematicReturn.motif3Recurrence",
+          "before": 0.66,
+          "after": 0.62
+        },
+        {
+          "metric": "motif.motif3Recurrence",
+          "before": 0.66,
+          "after": 0.62
+        },
+        {
+          "metric": "texture.velocityContrast",
+          "before": 17.1,
+          "after": 18.1
+        },
+        {
+          "metric": "dynamics.velocitySd",
+          "before": 13.2,
+          "after": 14.9
+        },
+        {
+          "metric": "dynamics.velocityRange",
+          "before": 62,
+          "after": 70
+        },
+        {
+          "metric": "truePeak.truePeakDb",
+          "before": -1.4,
+          "after": -1.3
+        },
+        {
+          "metric": "truePeak.samplePeakDb",
+          "before": -1.4,
+          "after": -1.3
+        },
+        {
+          "metric": "lowBand.lowBandShare",
+          "before": 0.606,
+          "after": 0.604
+        },
+        {
+          "metric": "brightness.centroidHz",
+          "before": 793,
+          "after": 797
+        },
+        {
+          "metric": "brightness.presenceShare",
+          "before": 0.002,
+          "after": 0.003
+        }
+      ]
+    }
+  ]
+}
