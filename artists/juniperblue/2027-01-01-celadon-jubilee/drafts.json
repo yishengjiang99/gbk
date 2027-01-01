@@ -1,0 +1,791 @@
+{
+  "artist": "juniperblue",
+  "genre": "jazz",
+  "rule": "pick the draft with no hard gate fails and the highest gate score (scripts/artist-gate.mjs); ties go to fewer warnings, then the earlier draft",
+  "drafts": [
+    {
+      "name": "d1",
+      "ok": true,
+      "score": 100,
+      "hardFails": [],
+      "warnings": [],
+      "inputs": {
+        "project": "/workspace/juniper-weekly/2027-01-01-celadon-jubilee/drafts/d1/project.json",
+        "midi": "/workspace/juniper-weekly/2027-01-01-celadon-jubilee/drafts/d1/celadon_jubilee_d1.mid",
+        "audio": "/workspace/juniper-weekly/2027-01-01-celadon-jubilee/drafts/d1/song.wav"
+      },
+      "values": {
+        "project": {
+          "status": "pass",
+          "value": {
+            "tracks": 5,
+            "notes": 2348
+          }
+        },
+        "midi": {
+          "status": "pass",
+          "value": {
+            "notes": 2348,
+            "tracks": 5
+          }
+        },
+        "audio": {
+          "status": "pass",
+          "value": {
+            "durationSec": 116.9,
+            "sampleRate": 44100
+          }
+        },
+        "emptyTracks": {
+          "status": "pass",
+          "value": []
+        },
+        "length": {
+          "status": "pass",
+          "value": {
+            "durationSec": 116.9,
+            "from": "render"
+          }
+        },
+        "register": {
+          "status": "pass",
+          "value": {
+            "pctNoteTimeAtOrAboveC5": 0,
+            "pctNoteTimeBelowC3": 15.4,
+            "medianPitch": 59,
+            "maxPitch": 71
+          }
+        },
+        "thematicReturn": {
+          "status": "pass",
+          "value": {
+            "motif3Recurrence": 0.44,
+            "unrelatedShare": 0.3,
+            "lead": "Clarinet"
+          }
+        },
+        "motif": {
+          "status": "pass",
+          "value": {
+            "motif3Recurrence": 0.44,
+            "literalShare": 0.37,
+            "variedShare": 0.33,
+            "unrelatedShare": 0.3,
+            "phrases2bar": 27
+          }
+        },
+        "texture": {
+          "status": "pass",
+          "value": {
+            "densityContrast": 0.98,
+            "activeTrackRange": 1,
+            "velocityContrast": 13.2,
+            "sections": 19,
+            "sectionSource": "project.meta.sections"
+          }
+        },
+        "intro": {
+          "status": "pass",
+          "value": {
+            "introSec": 0,
+            "leadEntrySec": 3,
+            "fullTextureSec": 0,
+            "bpm": 158
+          }
+        },
+        "dynamics": {
+          "status": "pass",
+          "value": {
+            "lead": "Clarinet",
+            "velocitySd": 6.7,
+            "velocityRange": 43
+          }
+        },
+        "loudness": {
+          "status": "pass",
+          "value": {
+            "lufs": -16
+          }
+        },
+        "truePeak": {
+          "status": "pass",
+          "value": {
+            "truePeakDb": -2.9,
+            "samplePeakDb": -2.9
+          }
+        },
+        "lowBand": {
+          "status": "pass",
+          "value": {
+            "lowBandShare": 0.692,
+            "subShare": 0.003
+          }
+        },
+        "brightness": {
+          "status": "pass",
+          "value": {
+            "centroidHz": 765,
+            "presenceShare": 0.005,
+            "airShare": 0
+          }
+        }
+      },
+      "feedback": {
+        "baseScore": 100,
+        "term": 0,
+        "nearestTop": {
+          "slug": "indigo-lantern-walk-bntd6ccx",
+          "distance": 1.566,
+          "shared": 4
+        },
+        "nearestBottom": {
+          "slug": "ironwood-run-4qwxbgtf",
+          "distance": 1.894,
+          "shared": 4
+        },
+        "nearestRejected": null
+      },
+      "precheck": {
+        "ok": true,
+        "hardFails": [],
+        "warnings": [],
+        "checks": [
+          {
+            "id": "register",
+            "hard": true,
+            "status": "pass",
+            "value": {
+              "pctNoteTimeAtOrAboveC5": 0,
+              "pctNoteTimeBelowC3": 15.4,
+              "medianPitch": 59,
+              "maxPitch": 71
+            },
+            "target": {
+              "pctNoteTimeAtOrAboveC5Max": 12
+            }
+          },
+          {
+            "id": "length",
+            "hard": true,
+            "status": "pass",
+            "value": {
+              "durationSec": 112.4,
+              "from": "notes"
+            },
+            "target": {
+              "minSec": 90
+            }
+          },
+          {
+            "id": "hookVariation",
+            "hard": false,
+            "status": "pass",
+            "value": {
+              "motif3Recurrence": 0.44,
+              "literalShare": 0.37,
+              "variedShare": 0.33,
+              "unrelatedShare": 0.3,
+              "phrases2bar": 27,
+              "lead": "Clarinet"
+            },
+            "target": {
+              "motif3RecurrenceMin": 0.3,
+              "variedShareMin": 0.2,
+              "literalShareMax": 0.6,
+              "unrelatedShareMax": 0.6
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "d2",
+      "ok": true,
+      "score": 100,
+      "hardFails": [],
+      "warnings": [],
+      "inputs": {
+        "project": "/workspace/juniper-weekly/2027-01-01-celadon-jubilee/drafts/d2/project.json",
+        "midi": "/workspace/juniper-weekly/2027-01-01-celadon-jubilee/drafts/d2/celadon_jubilee_d2.mid",
+        "audio": "/workspace/juniper-weekly/2027-01-01-celadon-jubilee/drafts/d2/song.wav"
+      },
+      "values": {
+        "project": {
+          "status": "pass",
+          "value": {
+            "tracks": 5,
+            "notes": 2324
+          }
+        },
+        "midi": {
+          "status": "pass",
+          "value": {
+            "notes": 2324,
+            "tracks": 5
+          }
+        },
+        "audio": {
+          "status": "pass",
+          "value": {
+            "durationSec": 130.7,
+            "sampleRate": 44100
+          }
+        },
+        "emptyTracks": {
+          "status": "pass",
+          "value": []
+        },
+        "length": {
+          "status": "pass",
+          "value": {
+            "durationSec": 130.7,
+            "from": "render"
+          }
+        },
+        "register": {
+          "status": "pass",
+          "value": {
+            "pctNoteTimeAtOrAboveC5": 0,
+            "pctNoteTimeBelowC3": 16.3,
+            "medianPitch": 59,
+            "maxPitch": 68
+          }
+        },
+        "thematicReturn": {
+          "status": "pass",
+          "value": {
+            "motif3Recurrence": 0.38,
+            "unrelatedShare": 0.35,
+            "lead": "French Horn"
+          }
+        },
+        "motif": {
+          "status": "pass",
+          "value": {
+            "motif3Recurrence": 0.38,
+            "literalShare": 0.35,
+            "variedShare": 0.31,
+            "unrelatedShare": 0.35,
+            "phrases2bar": 26
+          }
+        },
+        "texture": {
+          "status": "pass",
+          "value": {
+            "densityContrast": 0.72,
+            "activeTrackRange": 1,
+            "velocityContrast": 7.6,
+            "sections": 17,
+            "sectionSource": "project.meta.sections"
+          }
+        },
+        "intro": {
+          "status": "pass",
+          "value": {
+            "introSec": 0,
+            "leadEntrySec": 3.9,
+            "fullTextureSec": 0,
+            "bpm": 124
+          }
+        },
+        "dynamics": {
+          "status": "pass",
+          "value": {
+            "lead": "French Horn",
+            "velocitySd": 6,
+            "velocityRange": 37
+          }
+        },
+        "loudness": {
+          "status": "pass",
+          "value": {
+            "lufs": -16
+          }
+        },
+        "truePeak": {
+          "status": "pass",
+          "value": {
+            "truePeakDb": -1.8,
+            "samplePeakDb": -1.8
+          }
+        },
+        "lowBand": {
+          "status": "pass",
+          "value": {
+            "lowBandShare": 0.722,
+            "subShare": 0.011
+          }
+        },
+        "brightness": {
+          "status": "pass",
+          "value": {
+            "centroidHz": 653,
+            "presenceShare": 0.001,
+            "airShare": 0
+          }
+        }
+      },
+      "feedback": {
+        "baseScore": 100,
+        "term": 0,
+        "nearestTop": {
+          "slug": "indigo-lantern-walk-bntd6ccx",
+          "distance": 2.167,
+          "shared": 4
+        },
+        "nearestBottom": {
+          "slug": "cedar-switch-7ad53589",
+          "distance": 1.288,
+          "shared": 4
+        },
+        "nearestRejected": null
+      },
+      "precheck": {
+        "ok": true,
+        "hardFails": [],
+        "warnings": [],
+        "checks": [
+          {
+            "id": "register",
+            "hard": true,
+            "status": "pass",
+            "value": {
+              "pctNoteTimeAtOrAboveC5": 0,
+              "pctNoteTimeBelowC3": 16.3,
+              "medianPitch": 59,
+              "maxPitch": 68
+            },
+            "target": {
+              "pctNoteTimeAtOrAboveC5Max": 12
+            }
+          },
+          {
+            "id": "length",
+            "hard": true,
+            "status": "pass",
+            "value": {
+              "durationSec": 125.8,
+              "from": "notes"
+            },
+            "target": {
+              "minSec": 90
+            }
+          },
+          {
+            "id": "hookVariation",
+            "hard": false,
+            "status": "pass",
+            "value": {
+              "motif3Recurrence": 0.38,
+              "literalShare": 0.35,
+              "variedShare": 0.31,
+              "unrelatedShare": 0.35,
+              "phrases2bar": 26,
+              "lead": "French Horn"
+            },
+            "target": {
+              "motif3RecurrenceMin": 0.3,
+              "variedShareMin": 0.2,
+              "literalShareMax": 0.6,
+              "unrelatedShareMax": 0.6
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "d3",
+      "ok": true,
+      "score": 99.9,
+      "hardFails": [],
+      "warnings": [
+        "dynamics"
+      ],
+      "inputs": {
+        "project": "/workspace/juniper-weekly/2027-01-01-celadon-jubilee/drafts/d3/project.json",
+        "midi": "/workspace/juniper-weekly/2027-01-01-celadon-jubilee/drafts/d3/celadon_jubilee_d3.mid",
+        "audio": "/workspace/juniper-weekly/2027-01-01-celadon-jubilee/drafts/d3/song.wav"
+      },
+      "values": {
+        "project": {
+          "status": "pass",
+          "value": {
+            "tracks": 5,
+            "notes": 1786
+          }
+        },
+        "midi": {
+          "status": "pass",
+          "value": {
+            "notes": 1786,
+            "tracks": 5
+          }
+        },
+        "audio": {
+          "status": "pass",
+          "value": {
+            "durationSec": 145.2,
+            "sampleRate": 44100
+          }
+        },
+        "emptyTracks": {
+          "status": "pass",
+          "value": []
+        },
+        "length": {
+          "status": "pass",
+          "value": {
+            "durationSec": 145.2,
+            "from": "render"
+          }
+        },
+        "register": {
+          "status": "pass",
+          "value": {
+            "pctNoteTimeAtOrAboveC5": 0,
+            "pctNoteTimeBelowC3": 10.9,
+            "medianPitch": 59,
+            "maxPitch": 70
+          }
+        },
+        "thematicReturn": {
+          "status": "pass",
+          "value": {
+            "motif3Recurrence": 0.43,
+            "unrelatedShare": 0.41,
+            "lead": "Jazz Guitar"
+          }
+        },
+        "motif": {
+          "status": "pass",
+          "value": {
+            "motif3Recurrence": 0.43,
+            "literalShare": 0.3,
+            "variedShare": 0.3,
+            "unrelatedShare": 0.41,
+            "phrases2bar": 27
+          }
+        },
+        "texture": {
+          "status": "pass",
+          "value": {
+            "densityContrast": 1.08,
+            "activeTrackRange": 1,
+            "velocityContrast": 17.2,
+            "sections": 17,
+            "sectionSource": "project.meta.sections"
+          }
+        },
+        "intro": {
+          "status": "pass",
+          "value": {
+            "introSec": 0,
+            "leadEntrySec": 0,
+            "fullTextureSec": 0,
+            "bpm": 108
+          }
+        },
+        "dynamics": {
+          "status": "warn",
+          "value": {
+            "lead": "Jazz Guitar",
+            "velocitySd": 5.9,
+            "velocityRange": 33
+          }
+        },
+        "loudness": {
+          "status": "pass",
+          "value": {
+            "lufs": -16
+          }
+        },
+        "truePeak": {
+          "status": "pass",
+          "value": {
+            "truePeakDb": -1.2,
+            "samplePeakDb": -1.2
+          }
+        },
+        "lowBand": {
+          "status": "pass",
+          "value": {
+            "lowBandShare": 0.596,
+            "subShare": 0.008
+          }
+        },
+        "brightness": {
+          "status": "pass",
+          "value": {
+            "centroidHz": 619,
+            "presenceShare": 0.005,
+            "airShare": 0
+          }
+        }
+      },
+      "feedback": {
+        "baseScore": 99.94,
+        "term": 0,
+        "nearestTop": {
+          "slug": "lantern-orchard-hz9z924b",
+          "distance": 2.61,
+          "shared": 4
+        },
+        "nearestBottom": {
+          "slug": "cedar-switch-7ad53589",
+          "distance": 1.072,
+          "shared": 4
+        },
+        "nearestRejected": null
+      },
+      "precheck": {
+        "ok": true,
+        "hardFails": [],
+        "warnings": [],
+        "checks": [
+          {
+            "id": "register",
+            "hard": true,
+            "status": "pass",
+            "value": {
+              "pctNoteTimeAtOrAboveC5": 0,
+              "pctNoteTimeBelowC3": 10.9,
+              "medianPitch": 59,
+              "maxPitch": 70
+            },
+            "target": {
+              "pctNoteTimeAtOrAboveC5Max": 12
+            }
+          },
+          {
+            "id": "length",
+            "hard": true,
+            "status": "pass",
+            "value": {
+              "durationSec": 139.9,
+              "from": "notes"
+            },
+            "target": {
+              "minSec": 90
+            }
+          },
+          {
+            "id": "hookVariation",
+            "hard": false,
+            "status": "pass",
+            "value": {
+              "motif3Recurrence": 0.43,
+              "literalShare": 0.3,
+              "variedShare": 0.3,
+              "unrelatedShare": 0.41,
+              "phrases2bar": 27,
+              "lead": "Jazz Guitar"
+            },
+            "target": {
+              "motif3RecurrenceMin": 0.3,
+              "variedShareMin": 0.2,
+              "literalShareMax": 0.6,
+              "unrelatedShareMax": 0.6
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "picked": "d1",
+  "revisions": [
+    {
+      "name": "r1",
+      "note": "Added stop-time solo opening, reharmonized French horn chorus, drum trade and flat-VI climax tag; widened dynamics and rebalanced stems.",
+      "before": {
+        "ok": true,
+        "score": 100,
+        "hardFails": [],
+        "inputs": {
+          "project": "/workspace/juniper-weekly/2027-01-01-celadon-jubilee/drafts/d1/project.json",
+          "midi": "/workspace/juniper-weekly/2027-01-01-celadon-jubilee/drafts/d1/celadon_jubilee_d1.mid",
+          "audio": "/workspace/juniper-weekly/2027-01-01-celadon-jubilee/drafts/d1/song.wav"
+        },
+        "values": {
+          "project.tracks": 5,
+          "project.notes": 2348,
+          "midi.notes": 2348,
+          "midi.tracks": 5,
+          "audio.durationSec": 116.9,
+          "audio.sampleRate": 44100,
+          "emptyTracks.count": 0,
+          "length.durationSec": 116.9,
+          "register.pctNoteTimeAtOrAboveC5": 0,
+          "register.pctNoteTimeBelowC3": 15.4,
+          "register.medianPitch": 59,
+          "register.maxPitch": 71,
+          "thematicReturn.motif3Recurrence": 0.44,
+          "thematicReturn.unrelatedShare": 0.3,
+          "motif.motif3Recurrence": 0.44,
+          "motif.literalShare": 0.37,
+          "motif.variedShare": 0.33,
+          "motif.unrelatedShare": 0.3,
+          "motif.phrases2bar": 27,
+          "texture.densityContrast": 0.98,
+          "texture.activeTrackRange": 1,
+          "texture.velocityContrast": 13.2,
+          "texture.sections": 19,
+          "intro.introSec": 0,
+          "intro.leadEntrySec": 3,
+          "intro.fullTextureSec": 0,
+          "intro.bpm": 158,
+          "dynamics.velocitySd": 6.7,
+          "dynamics.velocityRange": 43,
+          "loudness.lufs": -16,
+          "truePeak.truePeakDb": -2.9,
+          "truePeak.samplePeakDb": -2.9,
+          "lowBand.lowBandShare": 0.692,
+          "lowBand.subShare": 0.003,
+          "brightness.centroidHz": 765,
+          "brightness.presenceShare": 0.005,
+          "brightness.airShare": 0
+        }
+      },
+      "after": {
+        "ok": true,
+        "score": 100,
+        "hardFails": [],
+        "inputs": {
+          "project": "/workspace/juniper-weekly/2027-01-01-celadon-jubilee/r1/project.json",
+          "midi": "/workspace/juniper-weekly/2027-01-01-celadon-jubilee/r1/celadon_jubilee.mid",
+          "audio": "/workspace/juniper-weekly/2027-01-01-celadon-jubilee/r1/song.wav"
+        },
+        "values": {
+          "project.tracks": 5,
+          "project.notes": 2553,
+          "midi.notes": 2553,
+          "midi.tracks": 5,
+          "audio.durationSec": 129,
+          "audio.sampleRate": 44100,
+          "emptyTracks.count": 0,
+          "length.durationSec": 129,
+          "register.pctNoteTimeAtOrAboveC5": 0,
+          "register.pctNoteTimeBelowC3": 14.4,
+          "register.medianPitch": 59,
+          "register.maxPitch": 71,
+          "thematicReturn.motif3Recurrence": 0.39,
+          "thematicReturn.unrelatedShare": 0.3,
+          "motif.motif3Recurrence": 0.39,
+          "motif.literalShare": 0.37,
+          "motif.variedShare": 0.33,
+          "motif.unrelatedShare": 0.3,
+          "motif.phrases2bar": 30,
+          "texture.densityContrast": 0.98,
+          "texture.activeTrackRange": 1,
+          "texture.velocityContrast": 10.5,
+          "texture.sections": 21,
+          "intro.introSec": 0,
+          "intro.leadEntrySec": 3,
+          "intro.fullTextureSec": 0,
+          "intro.bpm": 158,
+          "dynamics.velocitySd": 10,
+          "dynamics.velocityRange": 53,
+          "loudness.lufs": -16,
+          "truePeak.truePeakDb": -1.2,
+          "truePeak.samplePeakDb": -1.2,
+          "lowBand.lowBandShare": 0.466,
+          "lowBand.subShare": 0.059,
+          "brightness.centroidHz": 1119,
+          "brightness.presenceShare": 0.011,
+          "brightness.airShare": 0
+        }
+      },
+      "changed": [
+        {
+          "metric": "project.notes",
+          "before": 2348,
+          "after": 2553
+        },
+        {
+          "metric": "midi.notes",
+          "before": 2348,
+          "after": 2553
+        },
+        {
+          "metric": "audio.durationSec",
+          "before": 116.9,
+          "after": 129
+        },
+        {
+          "metric": "length.durationSec",
+          "before": 116.9,
+          "after": 129
+        },
+        {
+          "metric": "register.pctNoteTimeBelowC3",
+          "before": 15.4,
+          "after": 14.4
+        },
+        {
+          "metric": "thematicReturn.motif3Recurrence",
+          "before": 0.44,
+          "after": 0.39
+        },
+        {
+          "metric": "motif.motif3Recurrence",
+          "before": 0.44,
+          "after": 0.39
+        },
+        {
+          "metric": "motif.phrases2bar",
+          "before": 27,
+          "after": 30
+        },
+        {
+          "metric": "texture.velocityContrast",
+          "before": 13.2,
+          "after": 10.5
+        },
+        {
+          "metric": "texture.sections",
+          "before": 19,
+          "after": 21
+        },
+        {
+          "metric": "dynamics.velocitySd",
+          "before": 6.7,
+          "after": 10
+        },
+        {
+          "metric": "dynamics.velocityRange",
+          "before": 43,
+          "after": 53
+        },
+        {
+          "metric": "truePeak.truePeakDb",
+          "before": -2.9,
+          "after": -1.2
+        },
+        {
+          "metric": "truePeak.samplePeakDb",
+          "before": -2.9,
+          "after": -1.2
+        },
+        {
+          "metric": "lowBand.lowBandShare",
+          "before": 0.692,
+          "after": 0.466
+        },
+        {
+          "metric": "lowBand.subShare",
+          "before": 0.003,
+          "after": 0.059
+        },
+        {
+          "metric": "brightness.centroidHz",
+          "before": 765,
+          "after": 1119
+        },
+        {
+          "metric": "brightness.presenceShare",
+          "before": 0.005,
+          "after": 0.011
+        }
+      ]
+    }
+  ]
+}
