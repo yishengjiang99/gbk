@@ -44,3 +44,19 @@ Final MP3: PASS 100; no hard failures and no warnings. −16.3 LUFS, −1.4 dBTP
 - Vary the opening of a few later hook returns, particularly in B.
 - Give bar 35 a different harmony that still fits the sax line, since bar 34 is also Gbmaj9.
 - Check the balance between accordion and sax, and the responses during sax rests.
+
+## Iteration 2 — Revision r1 (2027-01-02)
+Read the current Lofi Luna prompt from GitHub main and pulled fresh feedback. There are still no rejected or owner-rated songs. Top songs remain Late Tea, Day Off and Radiator Glow, which start quickly; the opening hook at 0 seconds, Eb Dorian and 85 BPM are unchanged.
+
+- **Sax:** Bars 15, 19 and 35 now enter after the downbeat. Bars 17, 23, 25 and 33 keep the rising opening and add a small turn near the top of the phrase. The first two statements stay as they were so the hook remains easy to recognize. The final Eb4 is held a little longer and fades more gently.
+- **Harmony:** Bar 35 changes from Gbmaj9 to Ebm9, which supports the whole sax phrase and removes the repeated chord after bar 34. Rhodes, accordion, harp and bass all follow the new chord.
+- **Groove:** B now uses half-time drums with the main snare on beat 3 and soft rim clicks. The upright bass stops repeating roots and plays longer notes on beat 1 and the offbeat after beat 3, together with the kick. From bar 35, A2 uses a different shared kick-and-bass pattern and drops some extra hi-hats. Quiet low tom fills at the end of bar 30 lead out of the break into A2; bar 38 gets its own small fill.
+- **Texture:** In B, bars 15–22, the accordion plays softer low chords and the harp plays fewer notes. Rhodes returns with offbeat chords in bars 23–26 while the harp rests. A2 starts without harp for four bars, then the harp joins. In the outro, harp replaces accordion for the last two bars.
+- **Responses and balance:** Each sax rest now has a different answer. Harp takes bars 9–10, removing the crowded Rhodes answer there, including two very short duplicate notes. Accordion plays a softer falling answer in bars 21–22. Harp answers in the break over sustained Rhodes, and harp and accordion alternate in bars 37–38. Accordion stays quieter beneath the sax, leaving the lead clear.
+- **Measurements:** Revision logged as r1 in drafts.json. Score 100 → 100. Motif recurrence 0.42 → 0.34, varied phrases 0.95 → 0.89, unrelated phrases 0.05 → 0.11; literal repeats remain 0. The lower recurrence is the tradeoff for more varied returns, and all values remain within the gate targets.
+- **Gate:** PASS 100, no warnings. −16.3 LUFS, −1.4 dBTP, low band 0.886, centroid 757 Hz, 0% note-time at or above C5. Rendered and mastered only with scripts/artist-render.ts; MP3 encoded directly from that render. Review based on the score and rendered-audio measurements.
+- **Verdict:** Kept r1. The middle of the song now feels clearly different from the opening, the sax has more room, and every response to a sax rest is distinct. Not published; final iteration is Day 3.
+
+## Plan for Iteration 3 — final polish
+- Check the balance of the quieter half-time B section and the transition at bar 30.
+- Refine final-phrase dynamics and check that the MP3, MIDI and project agree before publishing on Day 3.

@@ -54,7 +54,7 @@
       "status": "pass",
       "value": {
         "tracks": 6,
-        "notes": 1332
+        "notes": 1244
       },
       "target": "gbk project JSON with tracks[] and notes[]",
       "score": 1
@@ -64,7 +64,7 @@
       "hard": true,
       "status": "pass",
       "value": {
-        "notes": 1332,
+        "notes": 1244,
         "tracks": 6
       },
       "target": "parses and has notes",
@@ -108,7 +108,7 @@
       "status": "pass",
       "value": {
         "pctNoteTimeAtOrAboveC5": 0,
-        "pctNoteTimeBelowC3": 16.9,
+        "pctNoteTimeBelowC3": 16.1,
         "medianPitch": 56,
         "maxPitch": 66
       },
@@ -122,8 +122,8 @@
       "hard": true,
       "status": "pass",
       "value": {
-        "motif3Recurrence": 0.42,
-        "unrelatedShare": 0.05,
+        "motif3Recurrence": 0.34,
+        "unrelatedShare": 0.11,
         "lead": "Baritone Sax Lead"
       },
       "target": {
@@ -136,10 +136,10 @@
       "hard": false,
       "status": "pass",
       "value": {
-        "motif3Recurrence": 0.42,
+        "motif3Recurrence": 0.34,
         "literalShare": 0,
-        "variedShare": 0.95,
-        "unrelatedShare": 0.05,
+        "variedShare": 0.89,
+        "unrelatedShare": 0.11,
         "phrases2bar": 19
       },
       "target": {
@@ -155,9 +155,9 @@
       "hard": false,
       "status": "pass",
       "value": {
-        "densityContrast": 1.31,
+        "densityContrast": 1.25,
         "activeTrackRange": 4,
-        "velocityContrast": 5.4,
+        "velocityContrast": 7.3,
         "sections": 6,
         "sectionSource": "project.meta.sections"
       },
@@ -187,8 +187,8 @@
       "status": "pass",
       "value": {
         "lead": "Baritone Sax Lead",
-        "velocitySd": 8.2,
-        "velocityRange": 41
+        "velocitySd": 8.1,
+        "velocityRange": 44
       },
       "target": {
         "leadVelocitySdMin": 6
@@ -239,7 +239,7 @@
       "hard": true,
       "status": "pass",
       "value": {
-        "centroidHz": 733,
+        "centroidHz": 757,
         "presenceShare": 0.007,
         "airShare": 0
       },
@@ -260,24 +260,24 @@
       "subShare": 0.044,
       "presenceShare": 0.007,
       "airShare": 0,
-      "centroidHz": 733
+      "centroidHz": 757
     },
     "register": {
       "pctNoteTimeAtOrAboveC5": 0,
-      "pctNoteTimeBelowC3": 16.9,
+      "pctNoteTimeBelowC3": 16.1,
       "medianPitch": 56,
       "maxPitch": 66,
       "highTracks": []
     },
     "motif": {
       "lead": "Baritone Sax Lead",
-      "leadNotes": 176,
+      "leadNotes": 184,
       "leadMedianPitch": 63,
-      "motif3Recurrence": 0.42,
+      "motif3Recurrence": 0.34,
       "phrases2bar": 19,
       "literalShare": 0,
-      "variedShare": 0.95,
-      "unrelatedShare": 0.05
+      "variedShare": 0.89,
+      "unrelatedShare": 0.11
     },
     "texture": {
       "sectionSource": "project.meta.sections",
@@ -290,38 +290,38 @@
         },
         {
           "name": "A",
-          "notesPerBeat": 8.42,
-          "activeTracks": 4,
-          "meanVelocity": 56.1
+          "notesPerBeat": 8.31,
+          "activeTracks": 5,
+          "meanVelocity": 55.8
         },
         {
           "name": "B",
-          "notesPerBeat": 7.73,
-          "activeTracks": 5,
-          "meanVelocity": 55.3
+          "notesPerBeat": 6.5,
+          "activeTracks": 6,
+          "meanVelocity": 50.8
         },
         {
           "name": "Break",
-          "notesPerBeat": 2.75,
-          "activeTracks": 3,
-          "meanVelocity": 58.6
+          "notesPerBeat": 2.88,
+          "activeTracks": 6,
+          "meanVelocity": 52.7
         },
         {
           "name": "A2",
-          "notesPerBeat": 9.4,
+          "notesPerBeat": 8.75,
           "activeTracks": 6,
-          "meanVelocity": 53.4
+          "meanVelocity": 54
         },
         {
           "name": "Outro",
-          "notesPerBeat": 2.81,
-          "activeTracks": 4,
-          "meanVelocity": 53.2
+          "notesPerBeat": 3.13,
+          "activeTracks": 5,
+          "meanVelocity": 51.7
         }
       ],
-      "densityContrast": 1.31,
+      "densityContrast": 1.25,
       "activeTrackRange": 4,
-      "velocityContrast": 5.4
+      "velocityContrast": 7.3
     },
     "intro": {
       "fullTextureSec": 5.6,
@@ -331,9 +331,9 @@
     },
     "dynamics": {
       "lead": "Baritone Sax Lead",
-      "leadNotes": 176,
-      "velocitySd": 8.2,
-      "velocityRange": 41
+      "leadNotes": 184,
+      "velocitySd": 8.1,
+      "velocityRange": 44
     }
   },
   "inputs": {

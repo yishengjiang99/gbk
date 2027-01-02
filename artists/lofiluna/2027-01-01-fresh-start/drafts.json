@@ -590,5 +590,175 @@
     }
   ],
   "picked": "d1",
-  "revisions": []
+  "revisions": [
+    {
+      "name": "r1",
+      "note": "Iteration 2: varied later sax returns; bar 35 Gbmaj9 to Ebm9; half-time B with longer bass; distinct responses during sax rests; alternating accompaniment between sections",
+      "before": {
+        "ok": true,
+        "score": 100,
+        "hardFails": [],
+        "inputs": {
+          "project": "/tmp/fresh-start-i2/before/project.json",
+          "midi": "/tmp/fresh-start-i2/before/fresh_start.mid",
+          "audio": "/tmp/fresh-start-i2/before/fresh_start.mp3"
+        },
+        "values": {
+          "project.tracks": 6,
+          "project.notes": 1332,
+          "midi.notes": 1332,
+          "midi.tracks": 6,
+          "audio.durationSec": 132.9,
+          "audio.sampleRate": 44100,
+          "emptyTracks.count": 0,
+          "length.durationSec": 132.9,
+          "register.pctNoteTimeAtOrAboveC5": 0,
+          "register.pctNoteTimeBelowC3": 16.9,
+          "register.medianPitch": 56,
+          "register.maxPitch": 66,
+          "thematicReturn.motif3Recurrence": 0.42,
+          "thematicReturn.unrelatedShare": 0.05,
+          "motif.motif3Recurrence": 0.42,
+          "motif.literalShare": 0,
+          "motif.variedShare": 0.95,
+          "motif.unrelatedShare": 0.05,
+          "motif.phrases2bar": 19,
+          "texture.densityContrast": 1.31,
+          "texture.activeTrackRange": 4,
+          "texture.velocityContrast": 5.4,
+          "texture.sections": 6,
+          "intro.introSec": 0,
+          "intro.leadEntrySec": 0,
+          "intro.fullTextureSec": 5.6,
+          "intro.bpm": 85,
+          "dynamics.velocitySd": 8.2,
+          "dynamics.velocityRange": 41,
+          "loudness.lufs": -16.3,
+          "truePeak.truePeakDb": -1.4,
+          "truePeak.samplePeakDb": -1.4,
+          "lowBand.lowBandShare": 0.886,
+          "lowBand.subShare": 0.044,
+          "brightness.centroidHz": 733,
+          "brightness.presenceShare": 0.007,
+          "brightness.airShare": 0
+        }
+      },
+      "after": {
+        "ok": true,
+        "score": 100,
+        "hardFails": [],
+        "inputs": {
+          "project": "/tmp/fresh-start-i2/after/project.json",
+          "midi": "/tmp/fresh-start-i2/after/fresh_start.mid",
+          "audio": "/tmp/fresh-start-i2/after/fresh_start.mp3"
+        },
+        "values": {
+          "project.tracks": 6,
+          "project.notes": 1244,
+          "midi.notes": 1244,
+          "midi.tracks": 6,
+          "audio.durationSec": 132.9,
+          "audio.sampleRate": 44100,
+          "emptyTracks.count": 0,
+          "length.durationSec": 132.9,
+          "register.pctNoteTimeAtOrAboveC5": 0,
+          "register.pctNoteTimeBelowC3": 16.1,
+          "register.medianPitch": 56,
+          "register.maxPitch": 66,
+          "thematicReturn.motif3Recurrence": 0.34,
+          "thematicReturn.unrelatedShare": 0.11,
+          "motif.motif3Recurrence": 0.34,
+          "motif.literalShare": 0,
+          "motif.variedShare": 0.89,
+          "motif.unrelatedShare": 0.11,
+          "motif.phrases2bar": 19,
+          "texture.densityContrast": 1.25,
+          "texture.activeTrackRange": 4,
+          "texture.velocityContrast": 7.3,
+          "texture.sections": 6,
+          "intro.introSec": 0,
+          "intro.leadEntrySec": 0,
+          "intro.fullTextureSec": 5.6,
+          "intro.bpm": 85,
+          "dynamics.velocitySd": 8.1,
+          "dynamics.velocityRange": 44,
+          "loudness.lufs": -16.3,
+          "truePeak.truePeakDb": -1.4,
+          "truePeak.samplePeakDb": -1.4,
+          "lowBand.lowBandShare": 0.886,
+          "lowBand.subShare": 0.044,
+          "brightness.centroidHz": 757,
+          "brightness.presenceShare": 0.007,
+          "brightness.airShare": 0
+        }
+      },
+      "changed": [
+        {
+          "metric": "project.notes",
+          "before": 1332,
+          "after": 1244
+        },
+        {
+          "metric": "midi.notes",
+          "before": 1332,
+          "after": 1244
+        },
+        {
+          "metric": "register.pctNoteTimeBelowC3",
+          "before": 16.9,
+          "after": 16.1
+        },
+        {
+          "metric": "thematicReturn.motif3Recurrence",
+          "before": 0.42,
+          "after": 0.34
+        },
+        {
+          "metric": "thematicReturn.unrelatedShare",
+          "before": 0.05,
+          "after": 0.11
+        },
+        {
+          "metric": "motif.motif3Recurrence",
+          "before": 0.42,
+          "after": 0.34
+        },
+        {
+          "metric": "motif.variedShare",
+          "before": 0.95,
+          "after": 0.89
+        },
+        {
+          "metric": "motif.unrelatedShare",
+          "before": 0.05,
+          "after": 0.11
+        },
+        {
+          "metric": "texture.densityContrast",
+          "before": 1.31,
+          "after": 1.25
+        },
+        {
+          "metric": "texture.velocityContrast",
+          "before": 5.4,
+          "after": 7.3
+        },
+        {
+          "metric": "dynamics.velocitySd",
+          "before": 8.2,
+          "after": 8.1
+        },
+        {
+          "metric": "dynamics.velocityRange",
+          "before": 41,
+          "after": 44
+        },
+        {
+          "metric": "brightness.centroidHz",
+          "before": 733,
+          "after": 757
+        }
+      ]
+    }
+  ]
 }
