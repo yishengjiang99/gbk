@@ -757,6 +757,208 @@
           "after": 0.003
         }
       ]
+    },
+    {
+      "name": "r2",
+      "note": "Iteration 2: new dipping-and-rising hook with distinct returns, handwritten Lydian harmony and smoother voice leading, independent countermelodies, clarinet-to-viola B, fuller bass and wider dynamics",
+      "before": {
+        "ok": true,
+        "score": 100,
+        "hardFails": [],
+        "inputs": {
+          "project": "/workspace/maestro-wip/rachenitsa-at-the-linden-threshold/drafts/r1/project.json",
+          "midi": "/workspace/maestro-wip/rachenitsa-at-the-linden-threshold/drafts/r1/rachenitsa-at-the-linden-threshold.mid",
+          "audio": "/workspace/maestro-wip/rachenitsa-at-the-linden-threshold/drafts/r1/song.wav"
+        },
+        "values": {
+          "project.tracks": 13,
+          "project.notes": 1945,
+          "midi.notes": 1945,
+          "midi.tracks": 13,
+          "audio.durationSec": 109.7,
+          "audio.sampleRate": 44100,
+          "emptyTracks.count": 0,
+          "length.durationSec": 109.7,
+          "register.pctNoteTimeAtOrAboveC5": 0,
+          "register.pctNoteTimeBelowC3": 38.6,
+          "register.medianPitch": 49,
+          "register.maxPitch": 69,
+          "thematicReturn.motif3Recurrence": 0.62,
+          "thematicReturn.unrelatedShare": 0.13,
+          "motif.motif3Recurrence": 0.62,
+          "motif.literalShare": 0.13,
+          "motif.variedShare": 0.74,
+          "motif.unrelatedShare": 0.13,
+          "motif.phrases2bar": 31,
+          "texture.densityContrast": 0.92,
+          "texture.activeTrackRange": 9,
+          "texture.velocityContrast": 18.1,
+          "texture.sections": 6,
+          "intro.introSec": 3.3,
+          "intro.fullTextureSec": 3.3,
+          "intro.bpm": 126,
+          "dynamics.velocitySd": 14.9,
+          "dynamics.velocityRange": 70,
+          "loudness.lufs": -15.5,
+          "truePeak.truePeakDb": -1.3,
+          "truePeak.samplePeakDb": -1.3,
+          "lowBand.lowBandShare": 0.604,
+          "lowBand.subShare": 0.007,
+          "brightness.centroidHz": 797,
+          "brightness.presenceShare": 0.003,
+          "brightness.airShare": 0
+        }
+      },
+      "after": {
+        "ok": true,
+        "score": 100,
+        "hardFails": [],
+        "inputs": {
+          "project": "/workspace/maestro-wip/rachenitsa-at-the-linden-threshold/drafts/r2/project.json",
+          "midi": "/workspace/maestro-wip/rachenitsa-at-the-linden-threshold/drafts/r2/rachenitsa-at-the-linden-threshold.mid",
+          "audio": "/workspace/maestro-wip/rachenitsa-at-the-linden-threshold/drafts/r2/song.wav"
+        },
+        "values": {
+          "project.tracks": 13,
+          "project.notes": 1937,
+          "midi.notes": 1937,
+          "midi.tracks": 13,
+          "audio.durationSec": 109.7,
+          "audio.sampleRate": 44100,
+          "emptyTracks.count": 0,
+          "length.durationSec": 109.7,
+          "register.pctNoteTimeAtOrAboveC5": 0,
+          "register.pctNoteTimeBelowC3": 38.9,
+          "register.medianPitch": 49,
+          "register.maxPitch": 69,
+          "thematicReturn.motif3Recurrence": 0.36,
+          "thematicReturn.unrelatedShare": 0.42,
+          "motif.motif3Recurrence": 0.36,
+          "motif.literalShare": 0,
+          "motif.variedShare": 0.58,
+          "motif.unrelatedShare": 0.42,
+          "motif.phrases2bar": 31,
+          "texture.densityContrast": 0.84,
+          "texture.activeTrackRange": 8,
+          "texture.velocityContrast": 26.4,
+          "texture.sections": 6,
+          "intro.introSec": 3.3,
+          "intro.fullTextureSec": 3.3,
+          "intro.bpm": 126,
+          "dynamics.velocitySd": 16.6,
+          "dynamics.velocityRange": 71,
+          "loudness.lufs": -15.5,
+          "truePeak.truePeakDb": -1.2,
+          "truePeak.samplePeakDb": -1.2,
+          "lowBand.lowBandShare": 0.632,
+          "lowBand.subShare": 0.011,
+          "brightness.centroidHz": 822,
+          "brightness.presenceShare": 0.002,
+          "brightness.airShare": 0
+        }
+      },
+      "changed": [
+        {
+          "metric": "project.notes",
+          "before": 1945,
+          "after": 1937
+        },
+        {
+          "metric": "midi.notes",
+          "before": 1945,
+          "after": 1937
+        },
+        {
+          "metric": "register.pctNoteTimeBelowC3",
+          "before": 38.6,
+          "after": 38.9
+        },
+        {
+          "metric": "thematicReturn.motif3Recurrence",
+          "before": 0.62,
+          "after": 0.36
+        },
+        {
+          "metric": "thematicReturn.unrelatedShare",
+          "before": 0.13,
+          "after": 0.42
+        },
+        {
+          "metric": "motif.motif3Recurrence",
+          "before": 0.62,
+          "after": 0.36
+        },
+        {
+          "metric": "motif.literalShare",
+          "before": 0.13,
+          "after": 0
+        },
+        {
+          "metric": "motif.variedShare",
+          "before": 0.74,
+          "after": 0.58
+        },
+        {
+          "metric": "motif.unrelatedShare",
+          "before": 0.13,
+          "after": 0.42
+        },
+        {
+          "metric": "texture.densityContrast",
+          "before": 0.92,
+          "after": 0.84
+        },
+        {
+          "metric": "texture.activeTrackRange",
+          "before": 9,
+          "after": 8
+        },
+        {
+          "metric": "texture.velocityContrast",
+          "before": 18.1,
+          "after": 26.4
+        },
+        {
+          "metric": "dynamics.velocitySd",
+          "before": 14.9,
+          "after": 16.6
+        },
+        {
+          "metric": "dynamics.velocityRange",
+          "before": 70,
+          "after": 71
+        },
+        {
+          "metric": "truePeak.truePeakDb",
+          "before": -1.3,
+          "after": -1.2
+        },
+        {
+          "metric": "truePeak.samplePeakDb",
+          "before": -1.3,
+          "after": -1.2
+        },
+        {
+          "metric": "lowBand.lowBandShare",
+          "before": 0.604,
+          "after": 0.632
+        },
+        {
+          "metric": "lowBand.subShare",
+          "before": 0.007,
+          "after": 0.011
+        },
+        {
+          "metric": "brightness.centroidHz",
+          "before": 797,
+          "after": 822
+        },
+        {
+          "metric": "brightness.presenceShare",
+          "before": 0.003,
+          "after": 0.002
+        }
+      ]
     }
   ]
 }

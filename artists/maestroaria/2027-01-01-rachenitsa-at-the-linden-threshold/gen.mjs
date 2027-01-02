@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Maestro Aria — Rachenitsa at the Linden Threshold. Usage: node gen.mjs [d1|d2|d3] [outDir]
+// Maestro Aria — Rachenitsa at the Linden Threshold. Usage: LINDEN_REV=r2 node gen.mjs d1 [outDir] (current iteration 2)
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
@@ -484,6 +484,79 @@ for(const whichDraft of Object.keys(TRANSITIONS)){
 }
 for(const d of ["d1","d2","d3"]) for(const sec of CONFIGS[d].sections) for(const u of sec[3]) if(u[0]==="broad") u[1]=d==="d2"?"@C/E | @G7+@C":"@C | @G7+@C";
 
+
+// Day 2 / Iteration 2. Enable with LINDEN_REV=r2 node gen.mjs d1 <outDir>.
+const ITER2=which==="d1" && process.env.LINDEN_REV==="r2";
+if(ITER2){
+ const c=CONFIGS.d1, x=textures.d1;
+ c.H="C4:1 G3:1 C4:2 E4:2 G4:1 | F#4:2 D4:1 E4:1 D4:3";
+ c.Q="D4:1 A3:1 D4:2 F#4:2 A4:1 | G4:2 E4:2 C4:3";
+
+ // Each section now has its own accompaniment pattern as well as its own instruments.
+ x.intro=T({bass:"dance",tuba:true,pads:[["bassoons",41,53,2,57]],comp:[["pizzicato",43,55,2,"off",57]],vel:72});
+ x.a=T({tuba:true,bass:"linden",pads:[["bassoons",41,53,2,51],["slowStrings",40,52,2,52]],comp:[["pizzicato",43,55,2,"off",61],["violas",48,59,1,"pulse",56]],arp:"low",vel:83,leadVel:89});
+ x.a2=T({tuba:true,bass:"linden",pads:[["slowStrings",40,53,2,59]],comp:[["pizzicato",43,55,2,"off",65],["bassoons",41,53,1,"lilt",60]],arp:"low",timp:"light",counter:"englishHorn",vel:90,leadVel:92});
+ x.b=T({bass:"sway",pads:[["slowStrings",40,52,2,48]],arp:"flow",counter:"cellos",vel:64,leadVel:86});
+ x.b2=T({bass:"lilt",pads:[["slowStrings",40,52,2,51],["bassoons",41,53,1,49]],comp:[["pizzicato",45,57,1,"lilt",52]],arp:"flow",counter:"clarinets",vel:70,leadVel:84});
+ x.c=T({bass:"pulse",comp:[["pizzicato",43,55,2,"off",56]],pads:[["horns",45,55,1,49]],vel:75,leadVel:84});
+ x.cmid=T({bass:"pulse",tuba:true,comp:[["pizzicato",43,55,2,"lilt",62]],pads:[["slowStrings",40,52,2,54]],counter:"englishHorn",vel:82,leadVel:88});
+ x.c2=T({bass:"drive",tuba:true,pads:[["slowStrings",40,53,2,62]],comp:[["violas",48,59,1,"off",63]],timp:"drive",brass:[41,53,67],vel:90,leadVel:93});
+ x.ap=T({tuba:true,bass:"linden",pads:[["slowStrings",40,53,2,62]],comp:[["pizzicato",43,55,2,"off",69],["bassoons",41,53,1,"pulse",63]],arp:"low",timp:"dance",brass:[40,52,66],counter:"clarinets",vel:98,leadVel:101});
+ x.apSoft=T({bass:"lilt",pads:[],comp:[["pizzicato",45,57,1,"lilt",53]],arp:"flow",counter:"violas",vel:70,leadVel:83});
+ x.coda=T({tuba:true,bass:"dance",pads:[["slowStrings",40,53,2,54]],comp:[["pizzicato",43,55,1,"off",56]],counter:"bassoons",vel:78,leadVel:84});
+ x.coda2=T({bass:"sway",pads:[["slowStrings",40,53,2,46]],arp:"flow",counter:"englishHorn",vel:62,leadVel:72});
+
+ const HORN=lead(["horns",0],["cellos",-1,.9]);
+ const BRASS=lead(["horns",0],["trombones",-1,.82],["cellos",-1,.86]);
+ const LOWDEV=lead(["cellos",-1]);
+ // [bar, chord pair, actual melody, variation, texture override, lead override]
+ const P=[
+ [3,c.hc,c.H,"none (first statement)",null,null],
+ [5,c.qc,c.Q,"shift + fill; answering phrase closes on C",null,null],
+ [7,"@Am7 | @D","C4:1 G3:1 C4:2 E4:2 G4:1 | F#4:1 G4:1 F#4:1 E4:1 D4:3","ornament + fill + reharmonize",null,null],
+ [9,"@C/E | @D/F#","C4:1 G3:1 C4:2 E4:1 F#4:1 G4:1 | F#4:2 D4:1 E4:1 D4:3","fill + reharmonize; rising bass",null,null],
+ [11,"@D/A | @Am7","D4:1 A3:1 D4:2 F#4:2 A4:1 | G4:1 E4:1 D4:1 E4:1 C4:3","shift + fill + reharmonize",null,FULL],
+ [13,"@C | @D","C4:1 G3:1 C4:2 E4:2 G4:1 | F#4:2 D4:1 E4:1 F#4:1 E4:1 D4:1","ornament + fill",null,FULL],
+ [15,"@Bm7 | @Am7","B3:1 F#3:1 B3:2 D4:2 F#4:1 | E4:2 C4:1 D4:1 C4:3","shift down + reharmonize",null,null],
+ [17,"@Fm7 | @Eb7","Ab3:1 Eb3:1 Ab3:2 C4:2 Eb4:1 | Db4:2 Bb3:1 C4:1 G3:3","shift + fill + reharmonize; pivot to A-flat",null,lead(["horns",0],["trombones",-1,.85])],
+
+ [19,"@Ab | @Db","Ab3:1 Eb3:1 Ab3:2 C4:2 Eb4:1 | Db4:2 Ab3:1 Bb3:1 Ab3:3","shift to A-flat + reharmonize; clarinet",null,null],
+ [21,"@Bbm | @Ab/C","Bb3:1 F3:1 Bb3:2 Db4:2 F4:1 | Eb4:2 C4:2 Ab3:3","shift + reharmonize; answer",null,null],
+ [23,"@Fm7 | @Db","Ab3:1 Eb3:1 Ab3:2 C4:2 Eb4:1 | Db4:1 Eb4:1 Db4:1 C4:1 Ab3:3","shift + ornament + reharmonize",null,null],
+ [25,"@Db | @Ab","Db4:1 Ab3:1 Db4:2 F4:2 Eb4:1 | Eb4:2 C4:2 Ab3:3","shift + fill + reharmonize; violas take over",null,[["violas",0]]],
+ [27,"@Bbm | @Eb7","Bb3:1 F3:1 Bb3:2 Db4:2 F4:1 | Eb4:2 Bb3:1 Db4:1 Eb4:3","shift + fill + reharmonize",null,[["violas",0]]],
+ [29,"@Fm7 | @G7","Ab3:1 Eb3:1 Ab3:2 C4:2 Eb4:1 | D4:2 B3:1 D4:1 G3:3","shift + fill + reharmonize; dominant pivot",null,[["violas",0]]],
+
+ [31,"@Cm | @Bb","C4:1 G3:1 C4:2 Eb4:2 G4:1 | F4:2 D4:1 Eb4:1 D4:3","shift to C Dorian + reharmonize",null,LOWDEV],
+ [33,"@F7 | @Cm","A3:1 F3:1 A3:2 C4:2 F4:1 | Eb4:2 D4:1 Eb4:1 C4:3","shift + ornament + reharmonize",null,LOWDEV],
+ [35,"@Dm | @C","D4:1 A3:1 D4:2 F4:2 A4:1 | G4:2 E4:1 D4:1 E4:3","shift into D Dorian + fill + reharmonize","cmid",[["trombones",-1],["bassoons",-1,.85]]],
+ [37,"@F | @Dm","C4:1 A3:1 C4:2 F4:2 A4:1 | F4:2 D4:1 E4:1 D4:3","shift + reharmonize","cmid",[["cellos",-1],["violas",0,.85]]],
+ [39,"@G | @Em7","D4:1 B3:1 D4:2 G4:2 F4:1 | E4:2 B3:1 D4:1 E4:3","shift + fill + reharmonize","c2",[["horns",0],["bassoons",-1,.85]]],
+ [41,"@D | @G7","D4:1 A3:1 D4:2 F#4:2 A4:1 | G4:2 F4:1 D4:1 B3:3","shift + fill + reharmonize; dominant preparation","c2",FULL],
+
+ [43,"@C | @D","C4:1 G3:1 C4:2 E4:2 G4:1 | F#4:2 D4:1 E4:1 F#4:2 D4:1","ornament",null,BRASS],
+ [45,"@D | @Am7","D4:1 A3:1 D4:2 F#4:1 G4:1 A4:1 | G4:2 E4:2 C4:3","fill + reharmonize",null,BRASS],
+ [47,"@Am7 | @D/F#","A3:1 E3:1 A3:2 C4:2 E4:1 | F#4:2 D4:1 E4:1 D4:3","shift down + reharmonize",null,HORN],
+ [49,"@C | @D","C4:1 G3:1 C4:1 D4:1 E4:1 F#4:1 G4:1 | F#4:2 D4:1 E4:1 D4:2 -:1","fill + reharmonize; English horn and cello duet","apSoft",[["englishHorn",0],["cellos",-1,.85]]],
+ [51,"@Bm7 | @D","B3:1 F#3:1 B3:2 D4:2 F#4:1 | F#4:1 G4:1 F#4:1 E4:1 D4:3","shift + ornament + fill + reharmonize","apSoft",[["englishHorn",0],["cellos",-1,.85]]],
+ [53,"@C | @D","C4:1 G3:1 C4:2 E4:2 G4:1 | A4:2 F#4:1 E4:1 D4:3","shift + fill","ap",FULL],
+ [55,"@Am7 | @D","C4:1 G3:1 C4:2 E4:1 F#4:1 G4:1 | F#4:2 D4:1 E4:1 D4:1 E4:1 D4:1","ornament + fill + reharmonize","ap",FULL],
+ [57,"@D | @G7/B+@C","D4:1 A3:1 D4:2 F#4:2 A4:1 | G4:1 F4:1 D4:1 B3:1 C4:3","shift + fill + reharmonize; full cadence","ap",FULL],
+
+ [59,"@C | @D","-:1 C4:1 G3:1 C4:1 E4:2 G4:1 | F#4:2 D4:1 E4:1 D4:3","shift rhythmically","coda",HORN],
+ [61,"@C/E | @D+@C","C4:1 G3:1 C4:2 E4:2 G4:1 | F#4:2 D4:2 C4:3","shift rhythmically + reharmonize; broadened Lydian cadence","coda2",[["clarinets",0],["cellos",-1,.8]]],
+ ];
+ let b=1;
+ for(const sec of c.sections) for(const u of sec[3]){
+   const q=P.find(z=>z[0]===b);
+   if(q){
+     u[1]=q[1];u[6]=q[2];u[5]=q[3];u[3]=q[4]||u[3];u[4]=q[5];
+   }
+   b+=2;
+ }
+ c.sections[2][0]="B (A-flat major: clarinet to violas)";
+}
+
 const cfg=CONFIGS[which];
 if(!cfg) throw new Error("Unknown draft "+which);
 const TX=textures[which];
@@ -525,6 +598,14 @@ function voicing(ch,lo,hi,n,key) {
    if(prev && prev.length===n) for(let i=0;i<n;i++) cost+=Math.abs(arr[i]-prev[i]);
    else cost+=arr.reduce((a,p)=>a+Math.abs(p-(lo+hi)/2),0)*.35;
    if(n>1 && arr[n-1]-arr[0]>12) cost+=2;
+            if(ITER2 && prev && prev.length===n){
+              for(let j=1;j<n;j++){
+                const before=mod(prev[j]-prev[j-1]), after=mod(arr[j]-arr[j-1]);
+                if((before===0||before===7)&&before===after&&arr[j]!==prev[j]&&arr[j-1]!==prev[j-1])cost+=6;
+              }
+              for(let j=0;j<n;j++)if(arr[j]===prev[j])cost-=.45;
+            }
+            if(ITER2)for(let j=1;j<n;j++)if(arr[j-1]<45&&arr[j]-arr[j-1]<5)cost+=5;
    for(let i=1;i<n;i++) if(arr[i]-arr[i-1]<3) cost+=8;
    if(cost<bc){bc=cost;best=[...arr];}
    return;
@@ -753,7 +834,8 @@ for(const u of timeline) {
     case "skew": bp=[[0,2.7,"r",0],[3,1.8,"f",-10],[5,1.8,"r",-6]]; break;
     case "sway": bp=[[0,4,"r",-5],[4,3,"r",-14]]; break;
     case "pulse": bp=[[0,2,"r",0],[2,2,"r",-14],[4,3,"f",-7]]; break;
-    case "drive": bp=[[0,1.8,"r",0],[2,1,"f",-12],[3,1,"r",-17],[4,1.8,"r",-5],[6,1,"f",-13]]; break;
+    case "linden": bp=[[0,2,"r",2],[2,1.8,"f",-13],[4,1.9,"r",-5],[6,.95,"a",-10]]; break;
+     case "drive": bp=[[0,1.8,"r",0],[2,1,"f",-12],[3,1,"r",-17],[4,1.8,"r",-5],[6,1,"f",-13]]; break;
     default: throw new Error("Bad bass "+X.bass);
    }
    // Ensure every internal chord change gets its own bass note.
@@ -766,18 +848,31 @@ for(const u of timeline) {
      const [t,d,kind,dv]=bp[j];
      const r=rootAt(t);
      let x=kind==="r"?r:kind==="f"?fifthAt(t):r+12;
+      if(kind==="a"){
+        // Connect successive bars with a stepwise approach to the next bass note.
+        const next=harmony.find(z=>z.start===bs+7);
+        if(next){
+          const target=lowRoot(next.ch.bass,34);
+          const mode=MODES[chordAt(bs+t).mode];
+          const candidates=[target-2,target-1,target+1,target+2].filter(y=>y>=34&&y<=48);
+          const diatonic=candidates.filter(y=>mode.s.includes(mod(y-mode.t)));
+          const pool=diatonic.length?diatonic:candidates;
+          pool.sort((a,c)=>Math.abs(a-r)-Math.abs(c-r));
+          x=pool[0]??r;
+        }else x=r;
+      }
      const h=chordAt(bs+t);
      const dur=Math.min(d,h.end-(bs+t));
      if(X.bass==="sway" && t===4 && segs.length===1) continue;
-     add("contrabasses",bs+t,X.bass==="sway"&&t===0&&segs.length===1?6.8:dur*.94,x,bv+dv);
+     add("contrabasses",bs+t,X.bass==="sway"&&t===0&&segs.length===1?6.8:dur*(ITER2?.98:.94),x,bv+dv);
    }
    if(X.tuba) {
      for(const h of segs) {
        const r=lowRoot(h.ch.bass,34);
        if(X.bass==="sway") add("tuba",h.start,h.end-h.start-.2,r,bv-18);
        else {
-         add("tuba",h.start,Math.min(1.8,h.end-h.start),r,bv-10);
-         if(segs.length===1) add("tuba",bs+4,2.4,nearest(h.ch.pcs[2],r+3,34,47),bv-20);
+         add("tuba",h.start,Math.min(ITER2?2.8:1.8,h.end-h.start),r,bv-10);
+         if(segs.length===1) add("tuba",bs+4,ITER2?2.8:2.4,nearest(h.ch.pcs[2],r+3,34,47),bv-20);
        }
      }
    }
@@ -838,7 +933,7 @@ for(const u of timeline) {
    }
  }
 
- if(X.counter && p && !u.lead?.some(l=>l[0]===X.counter)) {
+ if(!ITER2 && X.counter && p && !u.lead?.some(l=>l[0]===X.counter)) {
    // A descending counter-line that answers the hook, voiced below the melody.
    const k=X.counter;
    const rhythm=[[0,2],[2,2],[4,3],[7,4],[11,2]];
@@ -864,7 +959,7 @@ for(const u of timeline) {
 
 
 // Day 1 revision of the selected draft. Enable with LINDEN_REV=r1.
-const REVISED=process.env.LINDEN_REV==="r1";
+const REVISED=process.env.LINDEN_REV==="r1" || ITER2;
 if(REVISED && which==="d1"){
  // English horn answers the clarinet in the first half of B, below its sustained notes.
  for(const u of timeline.filter(u=>u.bar>=19 && u.bar<=23 && u.p)){
@@ -897,7 +992,7 @@ if(REVISED && which==="d1"){
    if(n.t<finalStart && n.t+n.d>finalStart-1) n.d=Math.max(.2,finalStart-1-n.t);
 
    // Lift the tuba off some alternating fifths, leaving the contrabass line clearer.
-   if(n.key==="tuba" && b>=3 && b<=6 && n.t%7===4) n.d=0;
+   if(!ITER2 && n.key==="tuba" && b>=3 && b<=6 && n.t%7===4) n.d=0;
  }
  // Replace the final bar's ordinary timpani hit in bar 42 with a soft rising roll on G.
  for(let i=notes.length-1;i>=0;i--) if(notes[i].key==="timpani" && notes[i].t>=41*7 && notes[i].t<42*7) notes.splice(i,1);
@@ -909,6 +1004,89 @@ if(REVISED && which==="d1"){
  // The closing chord gets a quiet low harp roll, reinforcing the warm ending.
  [36,43,48,52,55].forEach((x,i)=>add("harp",62*7+i*.5,8-i*.5,x,61-i*3,"end"));
  for(let i=notes.length-1;i>=0;i--) if(notes[i].d<=0) notes.splice(i,1);
+}
+
+
+// Iteration 2: independent counterpoint, fuller bass, and a wider dynamic arc.
+if(ITER2){
+ const remove=(pred)=>{for(let i=notes.length-1;i>=0;i--) if(pred(notes[i])) notes.splice(i,1);};
+ const barsOf=n=>Math.floor((n.t+1e-6)/7)+1;
+
+ // First intro bar: low bassoon fragment. Second bar: clarinet foreshadows the arch.
+ [[1,1,55],[2,1,60],[3,1,64],[4,2.6,66]].forEach(([t,d,p],i)=>add("clarinets",7+t,d,p,49+i*3,"intro"));
+
+ // Day 1's English-horn replies are replaced by continuous counterpoint.
+ remove(n=>n.role==="counter" || (n.role==="reply") );
+
+ // Written counterpoint. Each phrase starts with a rest so the lead's first gesture remains clear.
+ const written={
+  11:["englishHorn","-:2 F#3:2 A3:1 F#3:2 | E3:3 G3:1 A3:2 C4:1"],
+  13:["englishHorn","-:2 E3:2 G3:1 A3:1 G3:1 | F#3:2 A3:2 F#3:3"],
+  15:["englishHorn","-:2 F#3:2 A3:1 F#3:2 | G3:2 E3:2 A3:3"],
+  19:["cellos",  "-:2 C3:2 Eb3:1 C3:2 | F3:2 Ab3:1 F3:1 Db3:3"],
+  21:["cellos",  "-:2 Db3:2 F3:1 Db3:2 | C3:3 Eb3:1 C3:3"],
+  23:["cellos",  "-:2 C3:2 Ab2:1 C3:2 | Ab2:2 Db3:2 F3:2 -:1"],
+  25:["clarinets","-:2 F3:2 Ab3:2 F3:1 | Eb3:2 Ab3:2 Eb3:3"],
+  27:["clarinets","-:2 F3:2 Bb3:2 F3:1 | Eb3:2 G3:2 Eb3:3"],
+  29:["clarinets","-:2 F3:2 Ab3:1 F3:2 | G3:2 F3:2 D3:3"],
+  31:["bassoons","-:2 Eb3:2 G3:2 Eb3:1 | D3:2 F3:2 Bb2:3"],
+  33:["bassoons","-:2 A2:2 C3:2 Eb3:1 | C3:2 Eb3:2 G3:3"],
+  35:["englishHorn","-:2 F3:2 A3:1 F3:2 | G3:2 E3:2 G3:3"],
+  37:["englishHorn","-:2 A3:1 C4:1 A3:3 | F3:2 A3:2 F3:3"],
+  39:["clarinets","-:2 G3:2 B3:1 D4:2 | B3:2 G3:2 E3:3"],
+  41:["clarinets","-:2 D3:2 F#3:2 A3:1 | B3:2 D3:2 G3:2 -:1"],
+
+  43:["clarinets","-:2 E3:2 G3:1 C4:2 | A3:2 D3:1 F#3:1 A3:3"],
+  45:["clarinets","-:2 F#3:2 A3:1 F#3:2 | E3:2 G3:1 A3:1 C4:2 -:1"],
+  47:["clarinets","-:2 E3:2 G3:1 E3:2 | F#3:2 D3:2 F#3:3"],
+  49:["violas","-:2 E3:2 G3:1 E3:2 | A3:2 F#3:2 D3:3"],
+  51:["violas","-:2 D3:2 F#3:1 A3:2 | F#3:2 E3:1 F#3:1 D3:2 -:1"],
+  53:["clarinets","-:2 G3:1 C4:1 E3:3 | F#3:2 A3:1 D3:1 F#3:3"],
+  55:["clarinets","-:2 E3:1 G3:1 C4:1 A3:2 | A3:2 F#3:1 E3:1 D3:3"],
+  57:["clarinets","-:2 A3:2 F#3:1 D3:2 | D3:2 F3:1 D3:1 E3:3"],
+
+  59:["bassoons","-:4 G3:1 E3:2 | D3:2 F#3:2 D3:3"],
+  61:["englishHorn","-:2 C4:2 G3:3 | A3:2 F#3:2 E3:3"],
+ };
+
+
+ // All written countermelodies are checked against each instrument's playable range.
+ const mins={bassoons:34,clarinets:50,englishHorn:52,horns:41,trombones:40,violas:48,cellos:36};
+ for(const [bs,[k,s]] of Object.entries(written)){
+   const b=Number(bs), start=(b-1)*7;
+   let p=parse(s);
+   if(Math.min(...p.map(n=>n[2]))<mins[k]) throw new Error("Counter line below instrument range at "+b);
+   for(const [t,d,x] of p){
+     const arc=8*Math.sin(Math.PI*t/14);
+     const base=b>=43&&b<=47?79:b>=53&&b<=57?82:b>=19&&b<=30?61:b>=59?55:67;
+     add(k,start+t,Math.min(d*.94,62*7-1-(start+t)),x,base+arc,"counter");
+   }
+ }
+
+ // Final return, bars 53–58: a second, slower independent line in trombones.
+ for(const [b,s] of [[53,"-:2 C3:2 G2:3 | A2:4 D3:3"],[55,"-:2 C3:2 A2:3 | D3:4 A2:3"],[57,"-:2 D3:2 A2:3 | F2:4 G2:3"]]){
+   const start=(b-1)*7;
+   for(const [t,d,x] of parse(s)) add("trombones",start+t,d*.95,x,66+5*Math.sin(Math.PI*t/14),"counter");
+ }
+
+ for(const n of notes){
+   const b=barsOf(n);
+   if(b>=19 && b<=30 && n.role==="lead") n.v=Math.min(108,n.v+4);
+   if(b>=43 && b<=48) n.v=Math.min(118,n.v+2);
+   if(b>=53 && b<=58) n.v=Math.min(118,n.v+4+(b>=57?2:0));
+   if(b>=59 && b<=62) n.v=Math.max(24,Math.round(n.v*(1-(b-59)*.045)));
+   if(b>=63) n.v=Math.max(24,Math.round(n.v*.90));
+   if((n.key==="contrabasses"||n.key==="tuba") && n.role==="acc") n.v=Math.min(118,n.v+4);
+ }
+}
+
+// Keep the contrabass monophonic when an approach note interrupts a sustained chord.
+if(ITER2){
+ const bass=notes.filter(n=>n.key==="contrabasses").sort((a,b)=>a.t-b.t);
+ for(let i=0;i<bass.length-1;i++){
+   const gap=bass[i+1].t-bass[i].t;
+   if(gap>0 && bass[i].d>gap) bass[i].d=Math.max(.2,gap-.06);
+ }
 }
 
 // Remove any accidental collisions: end a note before another instance of the same pitch.
@@ -931,15 +1109,25 @@ for(const d of used) for(const [controller,value] of [[7,d.vol],[10,d.pan],[11,1
 const outNotes=clean.map((n,i)=>({id:"n_"+(i+1),trackId:TK[n.key].id,channel:TK[n.key].ch,tick:Math.round(n.t*E8),duration:Math.max(30,Math.round(n.d*E8)),pitch:n.p,velocity:n.v}));
 const endTick=totalBars*TPB;
 const project={
- schemaVersion:1,id:"proj_linden_"+which,revision:REVISED?2:1,name:TITLE,ppq:PPQ,format:1,tracks,notes:outNotes,ccs,
+ schemaVersion:1,id:"proj_linden_"+which,revision:ITER2?3:REVISED?2:1,name:TITLE,ppq:PPQ,format:1,tracks,notes:outNotes,ccs,
  pitchBends:[],channelPressure:[],polyPressure:[],programs,
  tempos:[{tick:0,microPerQuarter:Math.round(60000000/cfg.bpm)}],
  timeSigs:[{tick:0,numerator:7,denominator:8}],raw:[],endTick,
  selection:{noteIds:[]},loop:{enabled:false,startTick:0,endTick},
- meta:{owner:"agent",key:"C Lydian",style:"classical",draft:which,iteration:1,
+ meta:{owner:"agent",key:"C Lydian",style:"classical",draft:which,iteration:ITER2?2:1,
  descriptors:{style:"classical",mood:"hopeful, welcoming New Year rachenitsa for low orchestra in 7/8"},
  sections}
 };
+
+if(ITER2){
+ for(const [k,vol] of [["contrabasses",126],["tuba",115]]){
+   const tr=project.tracks.find(t=>t.id===TK[k].id);
+   if(tr){
+     tr.mix.volume=vol;
+     for(const cc of project.ccs)if(cc.trackId===tr.id&&cc.controller===7)cc.value=vol;
+   }
+ }
+}
 
 // MIDI export
 const u32=n=>[(n>>>24)&255,(n>>>16)&255,(n>>>8)&255,n&255],u16=n=>[(n>>8)&255,n&255];

@@ -57,3 +57,18 @@ Revision r1 (logged in drafts.json):
 - Bring out the clarinet lead in the low A-flat middle section, or give its second half to the violas.
 - Vary the repeated G-based harmonies under open phrases and restore more Lydian D chords.
 - Write a more independent clarinet countermelody for A′.
+
+## Iteration 2 (Day 2 of 3, 2027-01-02)
+
+Revision r2, logged in drafts.json against r1. Rendered only with gbk's artist-render.ts --artist maestroaria; no additional mastering.
+
+- **Hook and early entry:** Rewrote the hook as a dip followed by a continuous rise to G4 and a descent: C4–G3–C4–E4–G4 | F♯4–D4–E4–D4. The clarinet foreshadows it in bar 2; the main hook and a nine-track ensemble enter at bar 3 (3.3 s). Every return is a different ornament, fill, shift or reharmonization, with no exact repeats.
+- **Harmony and voice leading:** Replaced automatic harmonization with written modal progressions. Restored D and inversions of D beneath open phrases, removed most repeated G-based harmony, and used first-inversion bass motion such as C/E–D/F♯–D/A and G7/B–C. Inner voicings retain common tones, avoid close intervals in the low register and penalize parallel fifths and octaves. The coda now closes through a Lydian D–C cadence.
+- **Countermelodies:** Wrote independent lines that enter after the lead's opening gesture: English horn in A, cellos and clarinet in B, bassoon, English horn and clarinet in the development, and a prominent clarinet line in A′. The last six melodic bars of the climax add a trombone inner line.
+- **Orchestration and dynamics:** Clarinet leads the first half of B more prominently; violas lead from bar 25. The development passes from cellos to trombones and bassoons and then to horns. Bars 49–52 become an English-horn and cello duet. Dynamics build to the strongest point in bars 53–58 and recede through the coda.
+- **Bass:** Slightly raised contrabass and tuba levels, lengthened their notes, and added stepwise contrabass connections between bars while preserving the 2+2+3 accents.
+- **Result:** 100 → 100, no hard fails or warnings. Low band 0.604 → 0.632; note-time below C3 38.6% → 38.9%; notes at or above C5 remain 0%. Section velocity contrast 18.1 → 26.4; lead velocity standard deviation 14.9 → 16.6. Literal phrase share 0.13 → 0; varied share 0.74 → 0.58. Thematic recurrence decreased from 0.62 to 0.36, and unrelated share rose from 0.13 to 0.42; both remain within the gate's targets.
+- **Final gate:** −15.5 LUFS, -1.2 dBTP, centroid 822 Hz. Rendered length 109.7 s including tail.
+
+### Day 3 focus
+Bring a few of the development and middle-section returns closer to the main hook's opening figure, and check the balance of the trombone inner line against the trombone chords in bars 53–58.
