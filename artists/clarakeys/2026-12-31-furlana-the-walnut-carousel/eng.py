@@ -109,6 +109,8 @@ def build(plan, ts, bpm, title, key, mood, lead, out, others=(), rit=0.84, bass_
                 tempo=bpm*(1-(1-rit)*(k/max(1,nsec-1)))
             elif k==nsec-1:
                 tempo=bpm*0.975
+            if 'bar_tempos' in s and s['bar_tempos'][k] is not None:
+                tempo=s['bar_tempos'][k]
             tempos.append((t,round(tempo,2)))
 
             cc=[z.strip() for z in c.split('|')]

@@ -54,7 +54,7 @@
       "status": "pass",
       "value": {
         "tracks": 4,
-        "notes": 781
+        "notes": 788
       },
       "target": "gbk project JSON with tracks[] and notes[]",
       "score": 1
@@ -64,7 +64,7 @@
       "hard": true,
       "status": "pass",
       "value": {
-        "notes": 781,
+        "notes": 788,
         "tracks": 4
       },
       "target": "parses and has notes",
@@ -75,7 +75,7 @@
       "hard": true,
       "status": "pass",
       "value": {
-        "durationSec": 83.9,
+        "durationSec": 84.7,
         "sampleRate": 44100
       },
       "target": "the final gbk render (MP3 or WAV)",
@@ -94,7 +94,7 @@
       "hard": true,
       "status": "pass",
       "value": {
-        "durationSec": 83.9,
+        "durationSec": 84.7,
         "from": "render"
       },
       "target": {
@@ -108,7 +108,7 @@
       "status": "pass",
       "value": {
         "pctNoteTimeAtOrAboveC5": 0,
-        "pctNoteTimeBelowC3": 55.8,
+        "pctNoteTimeBelowC3": 54.4,
         "medianPitch": 46,
         "maxPitch": 67
       },
@@ -157,7 +157,7 @@
       "value": {
         "densityContrast": 0.6,
         "activeTrackRange": 2,
-        "velocityContrast": 31.1,
+        "velocityContrast": 31.5,
         "sections": 7,
         "sectionSource": "project.meta.sections"
       },
@@ -226,7 +226,7 @@
       "hard": true,
       "status": "pass",
       "value": {
-        "lowBandShare": 0.48,
+        "lowBandShare": 0.462,
         "subShare": 0.001
       },
       "target": {
@@ -239,7 +239,7 @@
       "hard": true,
       "status": "pass",
       "value": {
-        "centroidHz": 877,
+        "centroidHz": 878,
         "presenceShare": 0.007,
         "airShare": 0
       },
@@ -251,20 +251,20 @@
   ],
   "measured": {
     "audio": {
-      "durationSec": 83.9,
+      "durationSec": 84.7,
       "sampleRate": 44100,
       "lufs": -16.3,
       "samplePeakDb": -1.5,
       "truePeakDb": -1.5,
-      "lowBandShare": 0.48,
+      "lowBandShare": 0.462,
       "subShare": 0.001,
       "presenceShare": 0.007,
       "airShare": 0,
-      "centroidHz": 877
+      "centroidHz": 878
     },
     "register": {
       "pctNoteTimeAtOrAboveC5": 0,
-      "pctNoteTimeBelowC3": 55.8,
+      "pctNoteTimeBelowC3": 54.4,
       "medianPitch": 46,
       "maxPitch": 67,
       "highTracks": []
@@ -290,25 +290,25 @@
         },
         {
           "name": "A', horn enters",
-          "notesPerBeat": 2.77,
+          "notesPerBeat": 2.79,
           "activeTracks": 4,
-          "meanVelocity": 72.5
+          "meanVelocity": 72.2
         },
         {
           "name": "B, D minor dialogue",
-          "notesPerBeat": 2.39,
+          "notesPerBeat": 2.46,
           "activeTracks": 4,
-          "meanVelocity": 72.4
+          "meanVelocity": 72.2
         },
         {
           "name": "A2, full carousel",
-          "notesPerBeat": 2.94,
+          "notesPerBeat": 2.92,
           "activeTracks": 4,
           "meanVelocity": 78.1
         },
         {
           "name": "Episode, B-flat major",
-          "notesPerBeat": 1.65,
+          "notesPerBeat": 1.69,
           "activeTracks": 3,
           "meanVelocity": 58.1
         },
@@ -316,18 +316,18 @@
           "name": "A3 and coda",
           "notesPerBeat": 3,
           "activeTracks": 4,
-          "meanVelocity": 65.7
+          "meanVelocity": 65.6
         },
         {
           "name": "Close",
           "notesPerBeat": 1.56,
           "activeTracks": 2,
-          "meanVelocity": 47
+          "meanVelocity": 46.6
         }
       ],
       "densityContrast": 0.6,
       "activeTrackRange": 2,
-      "velocityContrast": 31.1
+      "velocityContrast": 31.5
     },
     "intro": {
       "fullTextureSec": 0,

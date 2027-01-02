@@ -144,3 +144,26 @@ Final ritardandi lengthen these slightly; the render adds a tail. Instrumentatio
 | Piano RH melody | Db3–Gb4 (49–66) |
 | Piano accompaniment | Ab1–Gb3 (32–54) |
 | Whole piece | 0% at or above C5 |
+
+## Final version — Iteration 3 (2027-01-02)
+The following summary was shared with the published song and supersedes earlier details where they differ.
+
+Compose an original, buoyant and playful furlana for clarinet, French horn, cello and piano, evoking a carved walnut carousel turning.
+
+- **Key / meter / tempo:** F major, 6/8, quarter = 120 (dotted quarter = 80); poco meno mosso in the B-flat episode, ritardando to the end.
+- **Form:** 53 bars, about 85 seconds: A (1–8) – A′ (9–16) – B in D minor (17–28) – A2 (29–36) – B-flat major episode (37–44) – A3 (45–50) – close (51–53).
+- **Hook:** the clarinet opens with a rising A3–C4–F4–E4, answered by D4–B♭3–G3. Later returns ornament, fill, shift or reharmonize it.
+
+| Bar | Hook return | Variation |
+|---|---|---|
+| 1 | Opening statement | none |
+| 9 | A′ | shift (rhythmic) + reharmonize + fill |
+| 17 | B, D minor | shift + reharmonize |
+| 29 | A2 | reharmonize |
+| 37 | Episode | shift (up a step) + reharmonize (to the lowered seventh) |
+| 45 | A3 | fill + reharmonize |
+| 47 | A3 in B-flat | shift + fill |
+| 51 | Close | fill + reharmonize |
+
+- **Texture:** clarinet, cello and piano open; the horn enters in A′ with an inner line. In B the clarinet and horn converse while the cello answers; A2 is the full quartet with horn countermelody. The quiet episode is a sustained chorale without horn, before the final refrain. The close is for clarinet and piano, ending on a softly rolled F major chord.
+- **Register:** warm low registers throughout: clarinet E3–G4, horn G2–B♭3, cello C2–B♭2, piano G1–F3, with deep piano octaves and full bass.

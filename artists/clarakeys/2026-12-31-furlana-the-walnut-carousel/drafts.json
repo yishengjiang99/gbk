@@ -799,6 +799,150 @@
           "after": 0.007
         }
       ]
+    },
+    {
+      "name": "iter-3",
+      "note": "final polish: independent A-prime horn line, clearer horn/cello spacing, B-section cello fills, filled final-refrain hook, slightly slower episode, continuous final ritardando",
+      "before": {
+        "ok": true,
+        "score": 100,
+        "hardFails": [],
+        "inputs": {
+          "project": "/workspace/clara-weekly/current/iter2/project.json",
+          "midi": "/workspace/clara-weekly/current/iter2/iter2.mid",
+          "audio": "/workspace/clara-weekly/current/iter2/iter2.mp3"
+        },
+        "values": {
+          "project.tracks": 4,
+          "project.notes": 781,
+          "midi.notes": 781,
+          "midi.tracks": 4,
+          "audio.durationSec": 83.9,
+          "audio.sampleRate": 44100,
+          "emptyTracks.count": 0,
+          "length.durationSec": 83.9,
+          "register.pctNoteTimeAtOrAboveC5": 0,
+          "register.pctNoteTimeBelowC3": 55.8,
+          "register.medianPitch": 46,
+          "register.maxPitch": 67,
+          "thematicReturn.motif3Recurrence": 0.36,
+          "thematicReturn.unrelatedShare": 0.15,
+          "motif.motif3Recurrence": 0.36,
+          "motif.literalShare": 0,
+          "motif.variedShare": 0.85,
+          "motif.unrelatedShare": 0.15,
+          "motif.phrases2bar": 26,
+          "texture.densityContrast": 0.6,
+          "texture.activeTrackRange": 2,
+          "texture.velocityContrast": 31.1,
+          "texture.sections": 7,
+          "intro.introSec": 0,
+          "intro.leadEntrySec": 0,
+          "intro.fullTextureSec": 0,
+          "intro.bpm": 120,
+          "dynamics.velocitySd": 10.9,
+          "dynamics.velocityRange": 53,
+          "loudness.lufs": -16.3,
+          "truePeak.truePeakDb": -1.5,
+          "truePeak.samplePeakDb": -1.5,
+          "lowBand.lowBandShare": 0.48,
+          "lowBand.subShare": 0.001,
+          "brightness.centroidHz": 877,
+          "brightness.presenceShare": 0.007,
+          "brightness.airShare": 0
+        }
+      },
+      "after": {
+        "ok": true,
+        "score": 100,
+        "hardFails": [],
+        "inputs": {
+          "project": "/workspace/clara-weekly/current/iter3/project.json",
+          "midi": "/workspace/clara-weekly/current/iter3/iter3.mid",
+          "audio": "/workspace/clara-weekly/current/iter3/iter3.mp3"
+        },
+        "values": {
+          "project.tracks": 4,
+          "project.notes": 788,
+          "midi.notes": 788,
+          "midi.tracks": 4,
+          "audio.durationSec": 84.7,
+          "audio.sampleRate": 44100,
+          "emptyTracks.count": 0,
+          "length.durationSec": 84.7,
+          "register.pctNoteTimeAtOrAboveC5": 0,
+          "register.pctNoteTimeBelowC3": 54.4,
+          "register.medianPitch": 46,
+          "register.maxPitch": 67,
+          "thematicReturn.motif3Recurrence": 0.36,
+          "thematicReturn.unrelatedShare": 0.15,
+          "motif.motif3Recurrence": 0.36,
+          "motif.literalShare": 0,
+          "motif.variedShare": 0.85,
+          "motif.unrelatedShare": 0.15,
+          "motif.phrases2bar": 26,
+          "texture.densityContrast": 0.6,
+          "texture.activeTrackRange": 2,
+          "texture.velocityContrast": 31.5,
+          "texture.sections": 7,
+          "intro.introSec": 0,
+          "intro.leadEntrySec": 0,
+          "intro.fullTextureSec": 0,
+          "intro.bpm": 120,
+          "dynamics.velocitySd": 10.9,
+          "dynamics.velocityRange": 53,
+          "loudness.lufs": -16.3,
+          "truePeak.truePeakDb": -1.5,
+          "truePeak.samplePeakDb": -1.5,
+          "lowBand.lowBandShare": 0.462,
+          "lowBand.subShare": 0.001,
+          "brightness.centroidHz": 878,
+          "brightness.presenceShare": 0.007,
+          "brightness.airShare": 0
+        }
+      },
+      "changed": [
+        {
+          "metric": "project.notes",
+          "before": 781,
+          "after": 788
+        },
+        {
+          "metric": "midi.notes",
+          "before": 781,
+          "after": 788
+        },
+        {
+          "metric": "audio.durationSec",
+          "before": 83.9,
+          "after": 84.7
+        },
+        {
+          "metric": "length.durationSec",
+          "before": 83.9,
+          "after": 84.7
+        },
+        {
+          "metric": "register.pctNoteTimeBelowC3",
+          "before": 55.8,
+          "after": 54.4
+        },
+        {
+          "metric": "texture.velocityContrast",
+          "before": 31.1,
+          "after": 31.5
+        },
+        {
+          "metric": "lowBand.lowBandShare",
+          "before": 0.48,
+          "after": 0.462
+        },
+        {
+          "metric": "brightness.centroidHz",
+          "before": 877,
+          "after": 878
+        }
+      ]
     }
   ]
 }
