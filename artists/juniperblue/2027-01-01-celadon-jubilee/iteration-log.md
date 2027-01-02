@@ -60,3 +60,43 @@ r1 is logged in drafts.json against d1.
 - Write more individual bass fills into section changes and refine the French horn countermelody.
 
 Not published; publication is planned for Day 3 after three daily iterations.
+
+## Day 2 — 2027-01-02 (iteration 2/3)
+
+Feedback was pulled before revising. Top and bottom songs are the same as on Day 1; there are still no rejected songs. The arrangement remains an energetic D major hard-bop tune with an early hook.
+
+### Critique of Day 1
+- The opening and closing heads moved through long stretches of quarter notes with few places for the clarinet to breathe.
+- Both solos stayed close to paraphrases of the theme and lacked a distinct build and release. The French horn background lines in the clarinet solo sometimes overlapped the soloist.
+- The only exchange with the drums was a short two-bar call and two-bar reply.
+- The French horn countermelody was fairly busy, and the low-band share (0.466) was closer to the 0.40 floor than desirable.
+
+### Changes (compose_day2.py)
+1. Reframed both heads: the first A keeps Beethoven's quarter-note theme recognizable, while later phrases use rests, sustained notes, pickups and notes tied across barlines. The lead now has 12 notes crossing barlines. A first version varied the rhythms so much that motif recurrence fell to 0.24 in the pre-check; restoring the original quarter-note figure in several returns brought it back to 0.31.
+2. Hand-wrote a new clarinet solo: a stop-time question, a syncopated phrase with blue notes, a bebop eighth-note climb to B4 (sounding), and a relaxed return. Hand-wrote a new French horn solo: lyrical opening, low chromatic passage, stepwise ascent to A4 (sounding), and a gentle descent. The other horn lays out or answers only in the soloist's gaps.
+3. Reduced the intro to bass and piano with a clarinet pickup. Made the first two bars of the breakdown a clarinet-and-bass duet, and removed most drums from the final bridge and coda.
+4. Expanded the drum exchange into 16 bars of trading fours: clarinet, drums, French horn, drums. The song grows from 82 to 94 bars (124.6 → 142.8 s). All 24 sections are recorded in `project.meta.sections`.
+5. Wrote a new, more sustained French horn countermelody for the final chorus and adjusted two chords to support the new melodic lines.
+6. Added bass approach fills at seven section changes, lengthened walking bass notes, and raised bass volume from 66 to 73. Clarinet volume is unchanged. Rendered only with gbk's engine.
+
+### Day 2 gate → gate-report.json
+**PASS — 100/100**, 0 hard fails, 0 warnings.
+
+| Metric | Day 1 | Day 2 |
+|---|---:|---:|
+| Rendered duration | 129.0 s | 147.3 s |
+| Note-time at or above C5 | 0% | 0% |
+| Centroid | 1119 Hz | 1027 Hz |
+| Low band (60–250 Hz) | 0.466 | 0.561 |
+| Lead velocity SD | 10.0 | 8.2 |
+| Motif recurrence / literal / varied / unrelated | 0.39 / 0.37 / 0.33 / 0.30 | 0.31 / 0.34 / 0.34 / 0.31 |
+| Texture density contrast | 0.98 | 1.15 |
+| Loudness / true peak | −16.0 LUFS / −1.2 dBTP | −16.0 LUFS / −1.2 dBTP |
+
+Registers: clarinet A3–B4, French horn F3–A4, piano E3–Ab4, upright bass Db2–F3. Checks used note data and the gate; no separate listening pass was available.
+
+### Day 3 plan (2027-01-03)
+- Widen the clarinet dynamics again toward Day 1's 10.0 SD; 8.2 still clears the minimum of 6.
+- Review the balances and the joins into and out of the new trading-fours section before the final render, then publish only if the final gate passes.
+
+Not published; publication remains planned for Day 3.

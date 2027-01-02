@@ -54,7 +54,7 @@
       "status": "pass",
       "value": {
         "tracks": 5,
-        "notes": 2553
+        "notes": 2605
       },
       "target": "gbk project JSON with tracks[] and notes[]",
       "score": 1
@@ -64,7 +64,7 @@
       "hard": true,
       "status": "pass",
       "value": {
-        "notes": 2553,
+        "notes": 2605,
         "tracks": 5
       },
       "target": "parses and has notes",
@@ -75,7 +75,7 @@
       "hard": true,
       "status": "pass",
       "value": {
-        "durationSec": 129,
+        "durationSec": 147.3,
         "sampleRate": 44100
       },
       "target": "the final gbk render (MP3 or WAV)",
@@ -94,7 +94,7 @@
       "hard": true,
       "status": "pass",
       "value": {
-        "durationSec": 129,
+        "durationSec": 147.3,
         "from": "render"
       },
       "target": {
@@ -108,7 +108,7 @@
       "status": "pass",
       "value": {
         "pctNoteTimeAtOrAboveC5": 0,
-        "pctNoteTimeBelowC3": 14.4,
+        "pctNoteTimeBelowC3": 15.1,
         "medianPitch": 59,
         "maxPitch": 71
       },
@@ -122,8 +122,8 @@
       "hard": true,
       "status": "pass",
       "value": {
-        "motif3Recurrence": 0.39,
-        "unrelatedShare": 0.3,
+        "motif3Recurrence": 0.31,
+        "unrelatedShare": 0.31,
         "lead": "Clarinet"
       },
       "target": {
@@ -136,11 +136,11 @@
       "hard": false,
       "status": "pass",
       "value": {
-        "motif3Recurrence": 0.39,
-        "literalShare": 0.37,
-        "variedShare": 0.33,
-        "unrelatedShare": 0.3,
-        "phrases2bar": 30
+        "motif3Recurrence": 0.31,
+        "literalShare": 0.34,
+        "variedShare": 0.34,
+        "unrelatedShare": 0.31,
+        "phrases2bar": 32
       },
       "target": {
         "motif3RecurrenceMin": 0.3,
@@ -155,10 +155,10 @@
       "hard": false,
       "status": "pass",
       "value": {
-        "densityContrast": 0.98,
+        "densityContrast": 1.15,
         "activeTrackRange": 1,
-        "velocityContrast": 10.5,
-        "sections": 21,
+        "velocityContrast": 15.5,
+        "sections": 24,
         "sectionSource": "project.meta.sections"
       },
       "target": {
@@ -171,9 +171,9 @@
       "hard": false,
       "status": "pass",
       "value": {
-        "introSec": 0,
-        "leadEntrySec": 3,
-        "fullTextureSec": 0,
+        "introSec": 1.5,
+        "leadEntrySec": 2.9,
+        "fullTextureSec": 1.5,
         "bpm": 158
       },
       "target": {
@@ -187,8 +187,8 @@
       "status": "pass",
       "value": {
         "lead": "Clarinet",
-        "velocitySd": 10,
-        "velocityRange": 53
+        "velocitySd": 8.2,
+        "velocityRange": 42
       },
       "target": {
         "leadVelocitySdMin": 6
@@ -226,8 +226,8 @@
       "hard": true,
       "status": "pass",
       "value": {
-        "lowBandShare": 0.466,
-        "subShare": 0.059
+        "lowBandShare": 0.561,
+        "subShare": 0.049
       },
       "target": {
         "min": 0.4
@@ -239,8 +239,8 @@
       "hard": true,
       "status": "pass",
       "value": {
-        "centroidHz": 1119,
-        "presenceShare": 0.011,
+        "centroidHz": 1027,
+        "presenceShare": 0.009,
         "airShare": 0
       },
       "target": {
@@ -251,179 +251,197 @@
   ],
   "measured": {
     "audio": {
-      "durationSec": 129,
+      "durationSec": 147.3,
       "sampleRate": 44100,
       "lufs": -16,
       "samplePeakDb": -1.2,
       "truePeakDb": -1.2,
-      "lowBandShare": 0.466,
-      "subShare": 0.059,
-      "presenceShare": 0.011,
+      "lowBandShare": 0.561,
+      "subShare": 0.049,
+      "presenceShare": 0.009,
       "airShare": 0,
-      "centroidHz": 1119
+      "centroidHz": 1027
     },
     "register": {
       "pctNoteTimeAtOrAboveC5": 0,
-      "pctNoteTimeBelowC3": 14.4,
+      "pctNoteTimeBelowC3": 15.1,
       "medianPitch": 59,
       "maxPitch": 71,
       "highTracks": []
     },
     "motif": {
       "lead": "Clarinet",
-      "leadNotes": 262,
-      "leadMedianPitch": 64,
-      "motif3Recurrence": 0.39,
-      "phrases2bar": 30,
-      "literalShare": 0.37,
-      "variedShare": 0.33,
-      "unrelatedShare": 0.3
+      "leadNotes": 252,
+      "leadMedianPitch": 64.5,
+      "motif3Recurrence": 0.31,
+      "phrases2bar": 32,
+      "literalShare": 0.34,
+      "variedShare": 0.34,
+      "unrelatedShare": 0.31
     },
     "texture": {
       "sectionSource": "project.meta.sections",
       "sections": [
         {
           "name": "Intro",
-          "notesPerBeat": 8,
+          "notesPerBeat": 2.75,
           "activeTracks": 4,
-          "meanVelocity": 60.3
+          "meanVelocity": 60
         },
         {
           "name": "Head A1",
-          "notesPerBeat": 8.56,
-          "activeTracks": 4,
-          "meanVelocity": 60.9
-        },
-        {
-          "name": "Head A2",
-          "notesPerBeat": 8.81,
+          "notesPerBeat": 8.63,
           "activeTracks": 4,
           "meanVelocity": 61
         },
         {
+          "name": "Head A2",
+          "notesPerBeat": 8.69,
+          "activeTracks": 4,
+          "meanVelocity": 60.7
+        },
+        {
           "name": "Head B",
-          "notesPerBeat": 5.81,
+          "notesPerBeat": 5.94,
           "activeTracks": 5,
-          "meanVelocity": 58.8
+          "meanVelocity": 57.4
         },
         {
           "name": "Head A3",
-          "notesPerBeat": 9.19,
+          "notesPerBeat": 8.94,
           "activeTracks": 5,
-          "meanVelocity": 62
+          "meanVelocity": 61.1
         },
         {
           "name": "Clarinet Solo 1",
-          "notesPerBeat": 6.13,
-          "activeTracks": 4,
-          "meanVelocity": 64.8
+          "notesPerBeat": 6.06,
+          "activeTracks": 5,
+          "meanVelocity": 63.6
         },
         {
           "name": "Clarinet Solo 2",
-          "notesPerBeat": 9.63,
-          "activeTracks": 5,
-          "meanVelocity": 63.2
-        },
-        {
-          "name": "Clarinet Solo 3",
-          "notesPerBeat": 5.94,
+          "notesPerBeat": 9.31,
           "activeTracks": 5,
           "meanVelocity": 62.5
         },
         {
+          "name": "Clarinet Solo 3",
+          "notesPerBeat": 5.81,
+          "activeTracks": 4,
+          "meanVelocity": 63.6
+        },
+        {
           "name": "Clarinet Solo 4",
-          "notesPerBeat": 9.19,
+          "notesPerBeat": 9,
           "activeTracks": 5,
-          "meanVelocity": 62.8
+          "meanVelocity": 61.9
         },
         {
           "name": "French Horn Solo 1",
-          "notesPerBeat": 5.63,
+          "notesPerBeat": 4.5,
           "activeTracks": 4,
-          "meanVelocity": 63.1
+          "meanVelocity": 62.2
         },
         {
           "name": "French Horn Solo 2",
-          "notesPerBeat": 9.13,
+          "notesPerBeat": 8.75,
           "activeTracks": 4,
-          "meanVelocity": 64.4
+          "meanVelocity": 62
         },
         {
           "name": "French Horn Solo 3",
-          "notesPerBeat": 9.19,
+          "notesPerBeat": 8.88,
           "activeTracks": 5,
-          "meanVelocity": 64.8
+          "meanVelocity": 63.9
         },
         {
           "name": "French Horn Solo 4",
-          "notesPerBeat": 8.94,
+          "notesPerBeat": 8.56,
           "activeTracks": 4,
-          "meanVelocity": 64.6
+          "meanVelocity": 61.8
         },
         {
           "name": "Breakdown",
-          "notesPerBeat": 2.44,
+          "notesPerBeat": 2.5,
           "activeTracks": 5,
-          "meanVelocity": 66.2
+          "meanVelocity": 63.9
         },
         {
-          "name": "Drum Trade",
-          "notesPerBeat": 6.19,
+          "name": "Trade 1 - Clarinet Four",
+          "notesPerBeat": 8.56,
           "activeTracks": 4,
-          "meanVelocity": 63.2
+          "meanVelocity": 58.9
+        },
+        {
+          "name": "Trade 1 - Drum Four",
+          "notesPerBeat": 1.81,
+          "activeTracks": 4,
+          "meanVelocity": 51.1
+        },
+        {
+          "name": "Trade 2 - French Horn Four",
+          "notesPerBeat": 8.38,
+          "activeTracks": 4,
+          "meanVelocity": 59.3
+        },
+        {
+          "name": "Trade 2 - Drum Four",
+          "notesPerBeat": 2.44,
+          "activeTracks": 4,
+          "meanVelocity": 53.3
         },
         {
           "name": "Out A1",
-          "notesPerBeat": 10,
+          "notesPerBeat": 9.06,
           "activeTracks": 5,
-          "meanVelocity": 64.9
+          "meanVelocity": 63.8
         },
         {
           "name": "Out A2",
-          "notesPerBeat": 10.06,
+          "notesPerBeat": 9.69,
           "activeTracks": 5,
-          "meanVelocity": 64.8
+          "meanVelocity": 64.3
         },
         {
           "name": "Out B",
-          "notesPerBeat": 6.88,
+          "notesPerBeat": 3.56,
           "activeTracks": 5,
-          "meanVelocity": 63.5
+          "meanVelocity": 63.4
         },
         {
           "name": "Out A3",
-          "notesPerBeat": 10,
+          "notesPerBeat": 9.63,
           "activeTracks": 5,
-          "meanVelocity": 65
+          "meanVelocity": 64.5
         },
         {
           "name": "Flat-VI Tag",
-          "notesPerBeat": 9,
+          "notesPerBeat": 8.81,
           "activeTracks": 5,
           "meanVelocity": 66.6
         },
         {
           "name": "Coda",
-          "notesPerBeat": 4.9,
+          "notesPerBeat": 3.96,
           "activeTracks": 5,
-          "meanVelocity": 56.1
+          "meanVelocity": 59.7
         }
       ],
-      "densityContrast": 0.98,
+      "densityContrast": 1.15,
       "activeTrackRange": 1,
-      "velocityContrast": 10.5
+      "velocityContrast": 15.5
     },
     "intro": {
-      "fullTextureSec": 0,
-      "leadEntrySec": 3,
-      "introSec": 0,
+      "fullTextureSec": 1.5,
+      "leadEntrySec": 2.9,
+      "introSec": 1.5,
       "bpm": 158
     },
     "dynamics": {
       "lead": "Clarinet",
-      "leadNotes": 262,
-      "velocitySd": 10,
-      "velocityRange": 53
+      "leadNotes": 252,
+      "velocitySd": 8.2,
+      "velocityRange": 42
     }
   },
   "inputs": {
